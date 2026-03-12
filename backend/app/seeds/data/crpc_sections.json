@@ -1,0 +1,961 @@
+[
+  {
+    "section_number": "41",
+    "title": "When Police May Arrest Without Warrant",
+    "description": "A police officer may without warrant arrest any person who has committed a cognizable offence, or against whom a reasonable complaint or credible information has been received, or a reasonable suspicion exists of having committed a cognizable offence punishable with imprisonment up to 7 years or more.",
+    "simplified_text": "Police can arrest you without a warrant if: (1) you committed a cognizable offence, (2) a credible complaint exists against you, (3) you are a proclaimed offender, (4) you possess stolen property, (5) you obstruct a police officer, or (6) you are a deserter from armed forces. For offences with less than 7 years imprisonment, police should normally issue a notice under 41A instead of arresting.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "35",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "41A",
+    "title": "Notice of Appearance Before Police Officer",
+    "description": "The police officer shall, in all cases where arrest is not required under Section 41(1), issue a notice directing the person against whom a reasonable complaint or credible information exists to appear before him or at such other place as may be specified in the notice.",
+    "simplified_text": "If an offence carries less than 7 years imprisonment, police MUST first issue a notice asking you to appear at the station instead of arresting you directly. If you comply with the notice, you cannot be arrested. This is a critical safeguard against unnecessary arrests. Non-compliance with this notice allows police to then arrest.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "35(3)",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "46",
+    "title": "How Arrest Is Made",
+    "description": "In making an arrest, the police officer or other person shall actually touch or confine the body of the person to be arrested, unless there is a submission to custody by word or action. A woman shall not be arrested after sunset and before sunrise except in exceptional circumstances with prior permission of a Judicial Magistrate.",
+    "simplified_text": "Arrest is made by physically touching or confining the person, or by the person voluntarily surrendering. IMPORTANT: A woman CANNOT be arrested between sunset and sunrise except in exceptional cases, and only with written permission from a female officer and a Judicial Magistrate of first class.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "40",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "49",
+    "title": "No Unnecessary Restraint",
+    "description": "The person arrested shall not be subjected to more restraint than is necessary to prevent his escape.",
+    "simplified_text": "Police cannot use excessive force or unnecessary handcuffs. The arrested person should only be restrained to the minimum extent needed to prevent escape. Handcuffing is generally not allowed unless the person is a dangerous criminal or likely to escape.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "43",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "50",
+    "title": "Person Arrested to Be Informed of Grounds of Arrest",
+    "description": "Every police officer or other person arresting any person without warrant shall forthwith communicate to him full particulars of the offence for which he is arrested or other grounds for such arrest.",
+    "simplified_text": "When you are arrested, the police MUST immediately tell you WHY you are being arrested and the specific offence. If arrested for a bailable offence, they must also tell you that you have the right to be released on bail. This is a fundamental constitutional right under Article 22(1).",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "44",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "50A",
+    "title": "Obligation to Inform Family of Arrest",
+    "description": "Every police officer or other person making arrest shall forthwith give information regarding such arrest and place where the arrested person is being held to any of his friends, relatives, or such other person as may be disclosed or nominated by the arrested person.",
+    "simplified_text": "When someone is arrested, police MUST immediately inform a family member, friend, or any person nominated by the arrested person about: (1) the fact of arrest, and (2) the place where they are being held. This information must also be displayed at the police station. This prevents secret/illegal detention.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "44(2)",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "55A",
+    "title": "Health and Safety of Arrested Person",
+    "description": "It shall be the duty of the person having the custody of an accused to take reasonable care of the health and safety of the accused.",
+    "simplified_text": "The police or any custodian is legally bound to take care of the health and safety of the arrested person. Any custodial torture, injury, or neglect leading to harm is a violation of this duty and can lead to action against the officers responsible.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "49",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "57",
+    "title": "Person Arrested Not to Be Detained More Than 24 Hours",
+    "description": "No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate, exceed twenty-four hours.",
+    "simplified_text": "Police CANNOT keep an arrested person in custody for more than 24 hours without producing them before a Magistrate. This 24-hour limit excludes travel time to the court. If not produced before a Magistrate within 24 hours, the detention becomes illegal and the person must be released.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "51",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "125",
+    "title": "Order for Maintenance of Wives, Children and Parents",
+    "description": "If any person having sufficient means neglects or refuses to maintain his wife unable to maintain herself, his legitimate or illegitimate minor child, his legitimate or illegitimate child who has attained majority but is unable to maintain itself by reason of physical or mental abnormality, or his father or mother unable to maintain themselves, a Magistrate of the first class may order such person to make a monthly allowance for their maintenance.",
+    "simplified_text": "A Magistrate can order a person to pay monthly maintenance to: (1) Wife who cannot maintain herself (including divorced wife who has not remarried), (2) Minor children (legitimate or illegitimate), (3) Adult children with physical/mental disability, (4) Aged parents who cannot maintain themselves. This applies to ALL religions. The wife is not entitled if she is living in adultery or refuses to live with her husband without sufficient reason.",
+    "punishment": "Failure to pay can lead to imprisonment up to one month or until payment",
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "144",
+    "chapter": "IX - Order for Maintenance of Wives, Children and Parents",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "126",
+    "title": "Procedure for Maintenance Proceedings",
+    "description": "Proceedings under Section 125 may be taken against any person in any district where he resides or is, or where he last resided with his wife or the mother of the illegitimate child.",
+    "simplified_text": "Maintenance case can be filed in any district where the husband resides, or where the wife last lived with the husband. This makes it convenient for the wife/claimant to file the case. The Magistrate shall fix a monthly allowance and can also order interim maintenance during the pendency of the proceedings.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "145",
+    "chapter": "IX - Order for Maintenance of Wives, Children and Parents",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "128",
+    "title": "Enforcement of Order of Maintenance",
+    "description": "A copy of the order of maintenance shall be given to the person in whose favour it is made and if the allowance is not paid, the magistrate can issue a warrant for levying the amount or sentence the person to imprisonment for a term which may extend to one month for each month's allowance remaining unpaid.",
+    "simplified_text": "If a person ordered to pay maintenance fails to pay, the Magistrate can: (1) issue a warrant to recover the money from their property, or (2) sentence them to up to one month imprisonment for each unpaid month. The wife/children can enforce the maintenance order through the court.",
+    "punishment": "Up to 1 month imprisonment for each month's default",
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "147",
+    "chapter": "IX - Order for Maintenance of Wives, Children and Parents",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "154",
+    "title": "Information in Cognizable Cases (FIR)",
+    "description": "Every information relating to the commission of a cognizable offence, if given orally to an officer in charge of a police station, shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing, shall be signed by the person giving it, and the substance thereof shall be entered in a book kept in the prescribed form.",
+    "simplified_text": "When you report a cognizable offence (like theft, assault, murder) at a police station, the police MUST register an FIR. The FIR must be: (1) written down, (2) read to you, (3) signed by you, and (4) a copy given to you FREE of cost. If the SHO refuses to register, you can send the complaint by post to the Superintendent of Police. The Supreme Court (Lalita Kumari case 2014) held that FIR registration is MANDATORY - police cannot refuse.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "173",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "155",
+    "title": "Information as to Non-Cognizable Cases",
+    "description": "When information is given to an officer in charge of a police station of the commission of a non-cognizable offence, he shall enter or cause to be entered the substance of the information in a book and refer the informant to the Magistrate. No police officer shall investigate a non-cognizable case without the order of a Magistrate having power to try such case or commit the case for trial.",
+    "simplified_text": "For non-cognizable offences (like defamation, cheating below certain value), the police will record the information but CANNOT investigate without a Magistrate's order. They will refer you to the Magistrate. You need to file a complaint before the Magistrate directly for non-cognizable offences.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "174",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "156",
+    "title": "Police Officer's Power to Investigate Cognizable Cases",
+    "description": "Any officer in charge of a police station may, without the order of a Magistrate, investigate any cognizable case which a court having jurisdiction over the local area within the limits of such station would have power to inquire into or try. Any Magistrate empowered under Section 190 may order such an investigation.",
+    "simplified_text": "Police can investigate any cognizable offence in their jurisdiction without needing a Magistrate's permission. IMPORTANT: Under Section 156(3), a Magistrate can direct the police to register an FIR and investigate if the police are not doing so. This is a powerful remedy if police refuse to act on your complaint.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "175",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "157",
+    "title": "Procedure for Investigation",
+    "description": "If from information received or otherwise, an officer in charge of a police station has reason to suspect the commission of a cognizable offence, he shall forthwith send a report of the same to a Magistrate and shall proceed in person or depute a subordinate officer to proceed to the spot to investigate the facts and circumstances of the case.",
+    "simplified_text": "After registering an FIR, the police officer must: (1) send a report to the Magistrate, (2) personally go to the crime scene or send a subordinate, (3) investigate the facts and circumstances. This ensures investigation begins promptly after FIR registration.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "176",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "160",
+    "title": "Police Officer's Power to Require Attendance of Witnesses",
+    "description": "Any police officer making an investigation may require the attendance of any person, being within the limits of his own or any adjoining station, who appears to be acquainted with the facts and circumstances of the case. No male person under the age of fifteen years or above sixty-five years, or woman or mentally or physically disabled person shall be required to attend at any place other than his residence.",
+    "simplified_text": "During investigation, police can summon witnesses to the station. However, special protections exist: Boys under 15, men over 65, all women, and disabled persons CANNOT be asked to come to the police station - the police must go to their residence to record statements.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "179",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "161",
+    "title": "Examination of Witnesses by Police",
+    "description": "Any police officer making an investigation may examine orally any person supposed to be acquainted with the facts and circumstances of the case. Such person shall be bound to answer truly all questions other than those the answers to which would have a tendency to expose him to a criminal charge or to a penalty or forfeiture.",
+    "simplified_text": "Police can question witnesses during investigation. Witnesses must answer truthfully BUT have the right to refuse answers that could incriminate them (right against self-incrimination). Statements made to police are NOT admissible as evidence in court under Section 162 except for contradictions.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "180",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "164",
+    "title": "Recording of Confessions and Statements by Magistrate",
+    "description": "Any Metropolitan Magistrate or Judicial Magistrate may record any confession or statement made to him in the course of an investigation or at any time afterwards before the commencement of the inquiry or trial. The Magistrate shall explain to the person that he is not bound to make a confession and if he does, it may be used as evidence against him.",
+    "simplified_text": "Confessions or statements during investigation can be recorded by a Magistrate (NOT police). Before recording, the Magistrate MUST warn the person that: (1) they are not obligated to confess, (2) the confession can be used against them in court. The Magistrate must ensure the confession is voluntary and not obtained through police pressure.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "183",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "165",
+    "title": "Search by Police Officer Without Warrant",
+    "description": "Whenever an officer in charge of a police station or a police officer making an investigation has reasonable grounds for believing that anything necessary for the purposes of an investigation may be found in any place within the limits of the police station, he may search for the same after recording in writing the grounds of his belief.",
+    "simplified_text": "Police can search a place without a warrant during investigation if they have reasonable grounds to believe evidence is present. They MUST: (1) record written reasons for the search, (2) send a copy of the grounds to the nearest Magistrate, (3) conduct the search in presence of two independent witnesses from the locality.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "185",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "167",
+    "title": "Procedure When Investigation Cannot Be Completed in 24 Hours (Remand & Default Bail)",
+    "description": "Whenever any person is arrested and detained in custody, and it appears that the investigation cannot be completed within twenty-four hours, the officer in charge of the police station shall forward the accused to the nearest Judicial Magistrate. The Magistrate may authorize detention in police custody for up to 15 days and judicial custody for up to 60 or 90 days depending on the offence.",
+    "simplified_text": "If police cannot complete investigation in 24 hours, they must produce the accused before a Magistrate who can remand to: (1) Police custody - max 15 days, (2) Judicial custody - max 60 days (offences with less than 10 years) or 90 days (offences with 10+ years/death). VERY IMPORTANT: Section 167(2) provides DEFAULT BAIL - if the chargesheet is not filed within 60/90 days, the accused has an INDEFEASIBLE RIGHT to bail. This right must be exercised before the chargesheet is filed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "187",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "169",
+    "title": "Release of Accused When Evidence Is Deficient",
+    "description": "If upon investigation, it appears to the officer in charge that there is not sufficient evidence or reasonable ground of suspicion to justify forwarding the accused to a Magistrate, the officer shall release the accused on his executing a bond to appear if and when so required before a Magistrate.",
+    "simplified_text": "If during investigation the police find insufficient evidence against the accused, they must release the person on a bond (promise to appear before court if needed). The police cannot continue to detain someone when there is no evidence against them.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "189",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "173",
+    "title": "Report of Police Officer on Completion of Investigation (Chargesheet)",
+    "description": "Every investigation shall be completed without unnecessary delay and the officer in charge of the police station shall forward to a Magistrate a report in the prescribed form setting forth the names of the parties, nature of the information, names of witnesses, whether offence appears to have been committed and if so by whom, and whether the accused has been arrested or released on bond.",
+    "simplified_text": "After completing investigation, the police must file a CHARGESHEET (also called police report/final report) before the Magistrate. The chargesheet must contain: names of accused, offence details, witnesses, evidence collected. If police find no evidence, they file a CLOSURE REPORT. The Magistrate can accept or reject the closure report. An accused has the right to get a copy of the chargesheet.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "193",
+    "chapter": "XII - Information to the Police and their Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "177",
+    "title": "Ordinary Place of Inquiry and Trial",
+    "description": "Every offence shall ordinarily be inquired into and tried by a Court within whose local jurisdiction it was committed.",
+    "simplified_text": "A criminal case must normally be tried in the court of the area where the offence was committed. For example, if a theft occurs in Delhi, the case should be tried in a Delhi court, not in Mumbai.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "197",
+    "chapter": "XIII - Jurisdiction of Criminal Courts",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "190",
+    "title": "Cognizance of Offences by Magistrate",
+    "description": "Any Magistrate of the first class may take cognizance of any offence upon receiving a complaint of facts constituting such offence, upon a police report, or upon information received from any person other than a police officer.",
+    "simplified_text": "A Magistrate can take cognizance (officially acknowledge and start proceedings) of an offence in 3 ways: (1) on a written complaint by any person, (2) on a police chargesheet/report, or (3) on their own knowledge or information. This is important when police refuse to file FIR - you can directly approach the Magistrate under this section.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "210",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "197",
+    "title": "Prosecution of Judges and Public Servants",
+    "description": "When any person who is a Judge, Magistrate, or public servant not removable from office save by the Government is accused of any offence alleged to have been committed while acting in discharge of official duty, no Court shall take cognizance except with the previous sanction of the Government.",
+    "simplified_text": "Government servants (including police officers and judges) cannot be prosecuted for acts done during their official duty without prior government sanction/permission. This protects public servants from frivolous cases but can sometimes shield corrupt officials. The Supreme Court has held that only acts done genuinely in discharge of duty are protected, not criminal acts done under the color of office.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "218",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "200",
+    "title": "Examination of Complainant in Complaint Cases",
+    "description": "A Magistrate taking cognizance of an offence on complaint shall examine upon oath the complainant and the witnesses present, if any, and the substance of such examination shall be reduced to writing.",
+    "simplified_text": "When you file a private complaint before a Magistrate, the Magistrate will first examine you under oath before proceeding. This helps the Magistrate verify if there is a prima facie case before summoning the accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "223",
+    "chapter": "XV - Complaints to Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "225",
+    "title": "Trial to Be Conducted by Public Prosecutor",
+    "description": "In every trial before a Court of Session, the prosecution shall be conducted by a Public Prosecutor.",
+    "simplified_text": "In Sessions Court (which tries serious offences like murder, dacoity), only the Public Prosecutor (government lawyer) can conduct the prosecution. The victim's private lawyer can assist but cannot conduct the prosecution independently.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "248",
+    "chapter": "XVIII - Trial Before a Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "227",
+    "title": "Discharge of Accused in Sessions Trial",
+    "description": "If upon consideration of the record of the case and the documents submitted therewith, and after hearing the submissions of the accused and the prosecution, the Judge considers that there is not sufficient ground for proceeding against the accused, he shall discharge the accused and record his reasons for so doing.",
+    "simplified_text": "In a Sessions trial, after considering the police chargesheet and evidence, if the Judge finds no sufficient grounds to proceed, the accused is DISCHARGED (case dropped against them). Discharge means there was not enough evidence even to frame charges. The accused can apply for discharge at this stage.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "250",
+    "chapter": "XVIII - Trial Before a Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "228",
+    "title": "Framing of Charge in Sessions Trial",
+    "description": "If after such consideration and hearing, the Judge is of opinion that there is ground for presuming that the accused has committed an offence which is exclusively triable by the Court of Session, he shall frame in writing a charge against the accused.",
+    "simplified_text": "If the Judge finds sufficient grounds to believe the accused committed the offence, charges are formally framed (written out) and read to the accused. The accused is then asked whether they plead guilty or wish to be tried. This is a crucial stage - once charges are framed, the trial proper begins.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "251",
+    "chapter": "XVIII - Trial Before a Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "232",
+    "title": "Acquittal in Sessions Trial",
+    "description": "If after taking the evidence for the prosecution, examining the accused and hearing the prosecution and defence, the Judge considers that there is no evidence that the accused committed the offence, the Judge shall record an order of acquittal.",
+    "simplified_text": "After hearing all prosecution evidence, if the Judge finds no evidence of guilt, the accused is ACQUITTED (declared not guilty). An acquittal at this stage means the prosecution completely failed to prove its case.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "255",
+    "chapter": "XVIII - Trial Before a Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "238",
+    "title": "Compliance with Section 207 in Warrant Trials on Police Report",
+    "description": "When in any warrant-case instituted on a police report, the accused appears or is brought before a Magistrate at the commencement of the trial, the Magistrate shall satisfy himself that the documents referred to in Section 207 have been furnished to the accused.",
+    "simplified_text": "At the start of a warrant trial based on a police chargesheet, the Magistrate must ensure the accused has received copies of: (1) the FIR, (2) police report/chargesheet, (3) statements of witnesses recorded under Section 161, (4) confessions recorded under Section 164, and (5) all other documents sent with the chargesheet. This is the accused's right.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "261",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "239",
+    "title": "Discharge in Warrant Trial",
+    "description": "If upon considering the police report and the documents sent with it and making such examination of the accused as the Magistrate thinks necessary, the Magistrate considers the charge against the accused to be groundless, he shall discharge the accused and record his reasons for doing so.",
+    "simplified_text": "In a warrant trial (for offences punishable with more than 2 years), if after reviewing the chargesheet and evidence the Magistrate finds the charges groundless, the accused is discharged. The accused's lawyer can argue for discharge at this stage.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "262",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "244",
+    "title": "Evidence for Prosecution in Warrant Trial on Complaint",
+    "description": "When in any warrant case instituted otherwise than on a police report, the accused appears or is brought before a Magistrate, the Magistrate shall proceed to hear the prosecution and take all such evidence as may be produced in support of the prosecution.",
+    "simplified_text": "In warrant trial cases started by private complaint (not police FIR), the Magistrate hears the prosecution evidence first. This is the stage where the complainant's witnesses are examined and cross-examined by the defence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "267",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "251",
+    "title": "Substance of Accusation to Be Stated in Summons Trial",
+    "description": "When in a summons case the accused appears or is brought before the Magistrate, the particulars of the offence of which he is accused shall be stated to him, and he shall be asked whether he pleads guilty or has any defence to make.",
+    "simplified_text": "In a summons trial (for lighter offences with up to 2 years punishment), the Magistrate reads out the accusation and asks whether the accused pleads guilty. If the accused pleads guilty, the Magistrate can convict directly. If not, the trial proceeds with evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "274",
+    "chapter": "XX - Trial of Summons Cases by Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "260",
+    "title": "Power to Try Summarily",
+    "description": "Any Chief Judicial Magistrate, Metropolitan Magistrate, or Magistrate of the first class specially empowered may try in a summary way offences not punishable with death, imprisonment for life, or imprisonment for a term exceeding two years.",
+    "simplified_text": "Minor offences (punishable up to 2 years imprisonment) can be tried in a SUMMARY manner - a faster, simplified trial procedure. This includes offences like petty theft (under Rs 2000), receiving stolen property, lurking house-trespass, etc. The maximum sentence in summary trial is 3 months imprisonment.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "283",
+    "chapter": "XXI - Summary Trials",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "313",
+    "title": "Power to Examine the Accused",
+    "description": "In every inquiry or trial, for the purpose of enabling the accused personally to explain any circumstances appearing in the evidence against him, the court may at any stage, without previously warning the accused, put such questions to him as the court considers necessary, and the accused shall not render himself liable to punishment by refusing to answer such questions or by giving false answers to them.",
+    "simplified_text": "The court can question the accused at any stage to give them a chance to explain evidence against them. VERY IMPORTANT: The accused CANNOT be punished for refusing to answer or even for giving false answers under this section. This is different from witnesses who must tell the truth. This is part of the right against self-incrimination.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "351",
+    "chapter": "XXIII - Evidence in Inquiries and Trials",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "320",
+    "title": "Compounding of Offences",
+    "description": "The offences punishable under the sections of the Indian Penal Code specified in the first two columns of the Table next following may be compounded by the persons mentioned in the third column of that Table.",
+    "simplified_text": "Certain offences can be COMPOUNDED (settled between parties, leading to acquittal). Some offences like simple hurt, defamation, criminal trespass can be compounded by the victim without court permission. Some other offences like voluntarily causing grievous hurt, theft, cheating can be compounded only with the court's permission. Serious offences like murder, rape, dacoity CANNOT be compounded.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "359",
+    "chapter": "XXIV - General Provisions as to Inquiries and Trials",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "354",
+    "title": "Language and Contents of Judgment",
+    "description": "Every judgment shall be written in the language of the Court and shall contain the point or points for determination, the decision thereon, and the reasons for the decision. When the conviction is for an offence punishable with death, the judgment shall state the special reasons for the sentence.",
+    "simplified_text": "Every criminal judgment must contain: (1) the issues/charges considered, (2) the decision (guilty/not guilty), and (3) reasons for the decision. For death penalty, the court must give SPECIAL REASONS why life imprisonment is not sufficient. This ensures judicial accountability and allows meaningful appeals.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "392",
+    "chapter": "XXVII - The Judgment",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "357",
+    "title": "Order to Pay Compensation to Victim",
+    "description": "When a Court imposes a sentence of fine or a sentence of which fine forms a part, the Court may order the whole or any part of the fine recovered to be applied in the payment to any person of compensation for any loss or injury caused by the offence.",
+    "simplified_text": "When the court convicts someone, it can order compensation to be paid to the victim from the fine amount. Even when no fine is imposed, the court can order the convicted person to pay compensation to the victim for the loss suffered. This provides immediate relief to victims without needing a separate civil suit.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "395",
+    "chapter": "XXVII - The Judgment",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "372",
+    "title": "No Appeal Against Acquittal Except by State Government",
+    "description": "No appeal shall lie from a judgment or order of acquittal passed by any Court except as provided for under this Code or by any other law for the time being in force.",
+    "simplified_text": "Generally, the State Government (through the Public Prosecutor) can appeal against an acquittal. The victim/complainant has a limited right to challenge acquittals. This was amended to give victims some appeal rights. The High Court can also be approached under Section 378 for leave to appeal against acquittal.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "410",
+    "chapter": "XXIX - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "374",
+    "title": "Appeals from Convictions",
+    "description": "Any person convicted on a trial held by a High Court, Sessions Judge, or Magistrate may appeal. Appeal from conviction by the High Court lies to the Supreme Court. Appeal from conviction by Sessions Judge lies to the High Court. Appeal from conviction by Magistrate lies to the Sessions Judge.",
+    "simplified_text": "Right to appeal against conviction: (1) Convicted by Sessions Court - appeal to High Court, (2) Convicted by Magistrate - appeal to Sessions Court, (3) Convicted by High Court - appeal to Supreme Court. If you plead guilty, appeal is limited to the extent of sentence only. First appeal is a matter of RIGHT - the appellate court re-examines all evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "412",
+    "chapter": "XXIX - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "378",
+    "title": "Appeal Against Acquittal",
+    "description": "The State Government may direct the Public Prosecutor to present an appeal to the High Court from an order of acquittal passed by any Court. The complainant may file an application for grant of special leave to appeal from an order of acquittal.",
+    "simplified_text": "The State Government can appeal against acquittals in the High Court through the Public Prosecutor. A private complainant can also seek special leave from the High Court to appeal against acquittal. The High Court will grant leave only if the acquittal appears perverse or based on wrong appreciation of evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "419",
+    "chapter": "XXIX - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "389",
+    "title": "Suspension of Sentence Pending Appeal (Stay of Sentence)",
+    "description": "Pending any appeal by a convicted person, the Appellate Court may order that the execution of the sentence or order appealed against be suspended and also, if he is in confinement, that he be released on bail, or on his own bond.",
+    "simplified_text": "While your appeal is pending, the appellate court can: (1) SUSPEND the sentence (so you don't serve it during the appeal), and (2) grant you BAIL during the appeal. This is commonly used to get convicted persons released while their appeal is being heard, especially when the appeal has good prospects of success.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "430",
+    "chapter": "XXIX - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "397",
+    "title": "Calling for Records to Exercise Powers of Revision",
+    "description": "The High Court or any Sessions Judge may call for and examine the record of any proceeding before any inferior Criminal Court situate within its or his local jurisdiction for the purpose of satisfying itself or himself as to the correctness, legality or propriety of any finding, sentence or order.",
+    "simplified_text": "The High Court or Sessions Court can call for records of any lower court case to check if the order was correct, legal, and proper. This is the REVISION power - used when appeal is not available or when there is a patent illegality. Revision is not a substitute for appeal and has a narrower scope.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "442",
+    "chapter": "XXX - Reference and Revision",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "401",
+    "title": "High Court's Powers of Revision",
+    "description": "In the case of any proceeding the record of which has been called for by itself or which otherwise comes to its knowledge, the High Court may, in its discretion, exercise any of the powers conferred on a Court of Appeal by Sections 386, 389, 390, and 391.",
+    "simplified_text": "The High Court in revision can: (1) acquit the accused, (2) reduce the sentence, (3) enhance the sentence (after notice to accused), (4) alter the finding, or (5) order retrial. However, it cannot convert an acquittal into a conviction in revision. Revision petitions are useful when there is a miscarriage of justice.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "446",
+    "chapter": "XXX - Reference and Revision",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "436",
+    "title": "In What Cases Bail Is to Be Taken (Bailable Offences)",
+    "description": "When any person other than a person accused of a non-bailable offence is arrested or detained without warrant by an officer in charge of a police station, or appears or is brought before a Court, and is prepared at any time while in the custody of such officer or at any stage of the proceeding before such Court to give bail, such person shall be released on bail.",
+    "simplified_text": "For BAILABLE offences, bail is a matter of RIGHT. The police station or court MUST release you on bail if you can furnish the bail bond. Neither police nor the Magistrate has discretion to refuse bail in bailable offences. If you cannot afford a surety, you can be released on personal bond. This is an absolute right.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "478",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "437",
+    "title": "When Bail May Be Taken in Case of Non-Bailable Offence",
+    "description": "When any person accused of or suspected of the commission of any non-bailable offence is arrested or detained without warrant, he may be released on bail, but he shall not be so released if there appear reasonable grounds for believing that he has been guilty of an offence punishable with death or imprisonment for life.",
+    "simplified_text": "For NON-BAILABLE offences, bail is at the court's discretion (not a right). The court considers: (1) nature and gravity of offence, (2) evidence against the accused, (3) likelihood of fleeing justice, (4) criminal history, (5) possibility of tampering with evidence/witnesses. Bail is generally NOT granted for offences punishable with death or life imprisonment, except for women, children under 16, or sick/infirm persons.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "479",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "438",
+    "title": "Direction for Grant of Bail to Person Apprehending Arrest (Anticipatory Bail)",
+    "description": "Where any person has reason to believe that he may be arrested on accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction that in the event of such arrest he shall be released on bail.",
+    "simplified_text": "ANTICIPATORY BAIL can be sought BEFORE actual arrest when you have reason to believe you may be arrested in a non-bailable case. Apply to Sessions Court or High Court. The court considers: (1) nature of accusation, (2) background of applicant, (3) possibility of fleeing, (4) whether accusation is to injure/humiliate. If granted, upon arrest you will be released immediately on bail. The court can impose conditions like cooperating with investigation, not leaving India, etc.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "482",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "439",
+    "title": "Special Powers of High Court or Court of Session Regarding Bail",
+    "description": "A High Court or Court of Session may direct that any person accused of an offence and in custody be released on bail, and if the offence is of the nature specified in sub-section (3) of section 437, may impose any condition which it considers necessary.",
+    "simplified_text": "The High Court and Sessions Court have WIDE powers to grant bail even in serious offences where the Magistrate cannot grant bail. They can also cancel bail already granted. If bail is rejected by a lower court, you can approach the Sessions Court and then the High Court. The Supreme Court can also grant bail under Article 136 of the Constitution in exceptional cases.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "483",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "440",
+    "title": "Amount of Bond and Reduction Thereof",
+    "description": "The amount of every bond shall be fixed with due regard to the circumstances of the case and shall not be excessive.",
+    "simplified_text": "The bail bond amount must be REASONABLE and not excessive. The court must consider the financial condition of the accused. If the bail amount is too high for the accused to afford, they can apply for reduction. The Supreme Court has repeatedly held that imposing unreasonably high bail amounts defeats the purpose of bail and amounts to denial of bail.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "484",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "441",
+    "title": "Bond of Accused and Sureties",
+    "description": "Every person released on bail shall be required to execute a bond, and may be required to furnish one or more sureties. The court may allow a person to be released on his own bond without sureties in appropriate cases.",
+    "simplified_text": "When granted bail, you must sign a bail bond (a written promise to appear in court). The court may also require sureties (people who guarantee your appearance). If you cannot find sureties, you can request release on PERSONAL BOND (without sureties). Courts should not insist on local sureties if it causes hardship, especially for persons from other states.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "485",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "460",
+    "title": "Irregularities Which Do Not Vitiate Proceedings",
+    "description": "If any Magistrate not empowered by law to do any of the following things, namely to issue a search warrant, to order attachment, to receive a complaint, to issue process, to take cognizance, or to make over a case, erroneously does that thing in good faith, his proceedings shall not be set aside merely on the ground of such error.",
+    "simplified_text": "Minor procedural errors by a Magistrate done in good faith do not automatically invalidate the proceedings. This prevents cases from being dismissed on technicalities when substantial justice has been done.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "503",
+    "chapter": "XXXV - Irregular Proceedings",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "468",
+    "title": "Bar to Taking Cognizance After Lapse of Period of Limitation",
+    "description": "No Court shall take cognizance of an offence of the category specified in sub-section (2), after the expiry of the period of limitation. The period is: 6 months for offences punishable with fine only, 1 year for offences punishable with imprisonment up to 1 year, 3 years for offences punishable with imprisonment between 1 to 3 years.",
+    "simplified_text": "There is a time limit to file criminal cases: (1) 6 months for offences punishable with fine only, (2) 1 year for offences up to 1 year imprisonment, (3) 3 years for offences between 1-3 years imprisonment. For offences punishable with more than 3 years, there is NO limitation period. The period runs from the date of offence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "512",
+    "chapter": "XXXVI - Limitation for Taking Cognizance of Certain Offences",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "482",
+    "title": "Saving of Inherent Powers of High Court",
+    "description": "Nothing in this Code shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Code, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.",
+    "simplified_text": "Section 482 gives the High Court INHERENT POWERS to: (1) give effect to orders under CrPC, (2) prevent ABUSE OF PROCESS of court, and (3) secure the ENDS OF JUSTICE. This is most commonly used to QUASH FIRs and criminal proceedings when they are frivolous, malicious, or where the allegations do not make out any offence. This is one of the most frequently invoked provisions in criminal law practice. Typical cases: matrimonial disputes where criminal cases are filed for harassment, commercial disputes wrongly given criminal color, and cases where parties have settled.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "528",
+    "chapter": "XXXVII - Miscellaneous",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "91",
+    "title": "Summons to Produce Document or Other Thing",
+    "description": "Whenever any Court or officer in charge of a police station considers that the production of any document or other thing is necessary or desirable for the purposes of any investigation, inquiry, trial or other proceeding under this Code, it may issue a summons to the person in whose possession or power such document or thing is believed to be.",
+    "simplified_text": "Courts and police officers can summon any person to produce documents or things needed for investigation or trial. This is used to obtain bank records, phone records, CCTV footage, property documents, etc. Non-compliance is an offence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "94",
+    "chapter": "VII - Processes to Compel the Production of Things",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "93",
+    "title": "When Search Warrant May Be Issued",
+    "description": "Where any Court has reason to believe that a person to whom a summons has been addressed will not produce the document or thing as required, or where such document or thing is not known to be in the possession of any person, the Court may issue a search warrant.",
+    "simplified_text": "A court can issue a search warrant when: (1) a person is likely to disobey a summons to produce documents, (2) the document/thing is not known to be with any specific person, (3) a general inspection or search is needed. The warrant must specify the place to be searched and things to be seized.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "96",
+    "chapter": "VII - Processes to Compel the Production of Things",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "100",
+    "title": "Persons in Charge of Closed Place to Allow Search",
+    "description": "Whenever any place liable to search or inspection under this Chapter is closed, any person residing in or being in charge of such place shall, on demand of the officer or other person executing the warrant, allow him free ingress thereto and afford all reasonable facilities for a search therein.",
+    "simplified_text": "When police come with a search warrant, the person in charge of the premises MUST allow entry and cooperate with the search. If they refuse, the police can break open the door. The search must be conducted in presence of two independent witnesses from the locality, and a list of all seized items must be prepared and signed by witnesses.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "103",
+    "chapter": "VII - Processes to Compel the Production of Things",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "41B",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "description": "Every police officer while making an arrest shall bear an accurate, visible and clear identification of his name, designation, and prepare a memorandum of arrest attested by at least one witness who is a member of the family of the person arrested or a respectable member of the locality.",
+    "simplified_text": "When making an arrest, the police officer MUST: (1) wear visible name tag and designation, (2) prepare a memo of arrest signed by a family member or local witness, (3) inform the arrested person of the right to have someone informed. These are D.K. Basu guidelines made statutory to prevent custodial abuse.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "36",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "41C",
+    "title": "Control Room at Districts",
+    "description": "The State Government shall establish a police control room in every district and at State level which shall display on a conspicuous notice board the names and addresses of persons arrested and the nature of offence with which they are charged.",
+    "simplified_text": "Every district must have a police control room that displays details of all arrested persons including their names, addresses, and offences charged. This ensures transparency in arrests and helps families track arrested persons. The information must be prominently displayed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "37",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "41D",
+    "title": "Right of Arrested Person to Meet an Advocate",
+    "description": "When any person is arrested and interrogated by the police, he shall be entitled to meet an advocate of his choice during interrogation, though not throughout interrogation.",
+    "simplified_text": "Every arrested person has the RIGHT to consult a lawyer during police interrogation. While the lawyer need not be present throughout the entire interrogation, the arrested person must be given opportunity to meet their lawyer. This is a fundamental right under Article 22(1) of the Constitution.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "38",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Arrest by Magistrate",
+    "description": "When any offence is committed in the presence of a Magistrate, whether Executive or Judicial, within his local jurisdiction, he may himself arrest or order any person to arrest the offender, and may thereupon commit the offender to custody.",
+    "simplified_text": "A Magistrate can personally arrest or order the arrest of anyone committing an offence in their presence within their jurisdiction. The Magistrate can then commit the offender to custody. This applies to both Executive and Judicial Magistrates.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "39",
+    "chapter": "V - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "437A",
+    "title": "Bail on Conclusion of Trial and Pending Appeal",
+    "description": "Every Court granting bail to an accused shall order the accused to furnish bail bonds with sureties to appear before the higher Court as and when such Court issues notice in respect of any appeal.",
+    "simplified_text": "When a trial ends, the court must take a bail bond from the accused to ensure they appear before the appellate court if an appeal is filed. This applies even if the accused is acquitted, to ensure their availability if the prosecution appeals.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "480",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "204",
+    "title": "Issue of Process (Summons or Warrant)",
+    "description": "If in the opinion of a Magistrate taking cognizance of an offence there is sufficient ground for proceeding, he shall issue summons for the attendance of the accused, or may issue a warrant if the case warrants immediate arrest.",
+    "simplified_text": "After taking cognizance and examining the complainant, if the Magistrate finds sufficient grounds, they issue SUMMONS (for lighter offences) or WARRANT (for serious offences) to the accused. This is the stage when the accused officially learns of the case against them and must appear in court.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "227",
+    "chapter": "XV - Complaints to Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "207",
+    "title": "Supply of Copy of Police Report and Other Documents to Accused",
+    "description": "In any case where the proceeding has been instituted on a police report, the Magistrate shall furnish to the accused, free of cost, a copy of the police report, the FIR, statements of witnesses recorded under Section 161, confessions under Section 164, and any other documents forwarded to the Magistrate with the police report.",
+    "simplified_text": "The accused has the RIGHT to receive FREE copies of: (1) the FIR, (2) police chargesheet, (3) all witness statements recorded by police, (4) confessions recorded by Magistrate, and (5) all documents submitted with the chargesheet. This ensures the accused can properly prepare their defence. Denial of these documents is a violation of fair trial rights.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "bnss_equivalent": "230",
+    "chapter": "XVI - Commencement of Proceedings Before Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  }
+]

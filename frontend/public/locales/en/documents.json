@@ -1,0 +1,32 @@
+{
+  "templates": {
+    "title": "Document Templates",
+    "subtitle": "Generate RTI applications, FIRs, legal notices and more",
+    "statsLine": "{{count}} templates in {{categories}} categories",
+    "fillTemplate": "Fill template",
+    "field": "field",
+    "fields": "fields",
+    "noTemplates": "No templates available",
+    "noTemplatesDesc": "Document templates will appear here once they are added. Check back later."
+  },
+  "fill": {
+    "notFound": "Not Found",
+    "templateNotFound": "Template not found",
+    "templateNotFoundDesc": "The template you're looking for doesn't exist or has been removed.",
+    "browseAll": "Browse all templates",
+    "fieldsFilled": "{{filled}}/{{total}} fields filled",
+    "fillDetails": "Fill in the details",
+    "preview": "Preview",
+    "generatePreview": "Generate Preview",
+    "generating": "Generating...",
+    "download": "Download",
+    "downloadSuccess": "Downloaded successfully",
+    "downloadDesc": "Your document has been saved.",
+    "noPreview": "No preview yet",
+    "noPreviewDesc": "Fill in the form fields and click \"Generate Preview\" to see your completed document.",
+    "previewGenerated": "Preview generated. Click Download to save as a text file.",
+    "required": "{{field}} is required",
+    "enterPlaceholder": "Enter {{field}}...",
+    "templates": "Templates"
+  }
+}

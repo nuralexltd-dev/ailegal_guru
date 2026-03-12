@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "আইনি জ্ঞানভাণ্ডার",
+    "subtitle": "BNS, IPC এবং সংবিধানের ধারাসমূহ ব্রাউজ করুন",
+    "searchPlaceholder": "ধারা নম্বর, শিরোনাম, বা কীওয়ার্ড দিয়ে খুঁজুন...",
+    "search": "খুঁজুন",
+    "allCodes": "সকল কোড",
+    "allCategories": "সকল বিভাগ",
+    "lawCode": "আইনি কোড",
+    "categories": "বিভাগসমূহ",
+    "noSections": "কোনো ধারা পাওয়া যায়নি",
+    "noSectionsFiltered": "আপনি যা খুঁজছেন তা পেতে ফিল্টার বা অনুসন্ধান পরিবর্তন করে দেখুন।",
+    "noSectionsDefault": "আইনি ধারাসমূহ লোড হলে এখানে দেখা যাবে।",
+    "clearAllFilters": "সকল ফিল্টার মুছুন",
+    "section": "ধারা"
+  },
+  "detail": {
+    "simplifiedExplanation": "সরলীকৃত ব্যাখ্যা",
+    "fullLegalText": "সম্পূর্ণ আইনি পাঠ",
+    "punishment": "শাস্তি",
+    "equivalentSection": "সমতুল্য ধারা",
+    "bnsEquivalent": "BNS সমতুল্য: ধারা {{section}}",
+    "ipcEquivalent": "IPC সমতুল্য: ধারা {{section}}",
+    "categories": "বিভাগসমূহ",
+    "landmarkCaseLaws": "ঐতিহাসিক মামলা আইন",
+    "sectionNotFound": "ধারা পাওয়া যায়নি",
+    "sectionNotFoundDesc": "আপনি যে আইনি ধারাটি খুঁজছেন তা বিদ্যমান নেই বা মুছে ফেলা হয়েছে।",
+    "backToKnowledgeBase": "জ্ঞানভাণ্ডারে ফিরে যান"
+  }
+}

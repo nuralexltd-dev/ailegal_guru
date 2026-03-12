@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "ଓକିଲ ଡିରେକ୍ଟୋରୀ",
+    "subtitle": "ସମଗ୍ର ଭାରତରେ ଯାଞ୍ଚିତ ଓକିଲ ଖୋଜନ୍ତୁ",
+    "searchPlaceholder": "ନାମ, ସହର, କିମ୍ବା ବିଶେଷଜ୍ଞତା ଦ୍ୱାରା ଓକିଲ ଖୋଜନ୍ତୁ...",
+    "search": "ଖୋଜନ୍ତୁ",
+    "specialization": "ବିଶେଷଜ୍ଞତା",
+    "allSpecializations": "ସମସ୍ତ ବିଶେଷଜ୍ଞତା",
+    "city": "ସହର",
+    "allCities": "ସମସ୍ତ ସହର",
+    "experience": "ଅଭିଜ୍ଞତା",
+    "anyExperience": "ଯେକୌଣସି ଅଭିଜ୍ଞତା",
+    "yearsPlus": "{{years}}+ ବର୍ଷ",
+    "noLawyers": "କୌଣସି ଓକିଲ ମିଳିଲେ ନାହିଁ",
+    "noLawyersFiltered": "ଓକିଲ ଖୋଜିବା ପାଇଁ ଆପଣଙ୍କ ଫିଲ୍ଟର୍ କିମ୍ବା ସନ୍ଧାନ ସଜାଡ଼ି ଦେଖନ୍ତୁ।",
+    "noLawyersDefault": "ଉପಲବ୍ଧ ହେବା ପରେ ଓକିଲମାନେ ଏଠାରେ ଦେଖାଯିବେ।",
+    "clearAllFilters": "ସମସ୍ତ ଫିଲ୍ଟର୍ ସଫା କରନ୍ତୁ",
+    "yrs": "ବର୍ଷ"
+  },
+  "profile": {
+    "lawyerNotFound": "ଓକିଲ ମିଳିଲେ ନାହିଁ",
+    "lawyerNotFoundDesc": "ଆପଣ ଖୋଜୁଥିବା ଓକିଲ ପ୍ରୋଫାଇଲ୍ ଅସ୍ତିତ୍ୱରେ ନାହିଁ କିମ୍ବା ହଟାଇ ଦିଆଯାଇଛି।",
+    "browseAll": "ସମସ୍ତ ଓକିଲ ବ୍ରାଉଜ୍ କରନ୍ତୁ",
+    "experienceLabel": "ଅଭିଜ୍ଞତା",
+    "experienceValue": "{{years}} ବର୍ଷ",
+    "feeRange": "ଫି ପରିସର",
+    "email": "ଇମେଲ୍",
+    "phone": "ଫୋନ୍",
+    "barCouncilId": "ବାର୍ କାଉନ୍ସିଲ୍ ID",
+    "languages": "ଭାଷା",
+    "specializations": "ବିଶେଷଜ୍ଞତା",
+    "about": "ବିଷୟରେ"
+  }
+}

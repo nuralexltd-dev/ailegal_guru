@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "ਕਾਨੂੰਨੀ ਗਿਆਨ ਅਧਾਰ",
+    "subtitle": "BNS, IPC ਅਤੇ ਸੰਵਿਧਾਨ ਦੀਆਂ ਧਾਰਾਵਾਂ ਬ੍ਰਾਊਜ਼ ਕਰੋ",
+    "searchPlaceholder": "ਧਾਰਾ ਨੰਬਰ, ਸਿਰਲੇਖ, ਜਾਂ ਕੀਵਰਡ ਨਾਲ ਖੋਜੋ...",
+    "search": "ਖੋਜੋ",
+    "allCodes": "ਸਾਰੀਆਂ ਸੰਹਿਤਾਵਾਂ",
+    "allCategories": "ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ",
+    "lawCode": "ਕਾਨੂੰਨੀ ਸੰਹਿਤਾ",
+    "categories": "ਸ਼੍ਰੇਣੀਆਂ",
+    "noSections": "ਕੋਈ ਧਾਰਾ ਨਹੀਂ ਮਿਲੀ",
+    "noSectionsFiltered": "ਜੋ ਤੁਸੀਂ ਲੱਭ ਰਹੇ ਹੋ ਉਹ ਲੱਭਣ ਲਈ ਆਪਣੇ ਫਿਲਟਰ ਜਾਂ ਖੋਜ ਸਵਾਲ ਨੂੰ ਐਡਜਸਟ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "noSectionsDefault": "ਲੋਡ ਹੋਣ ਤੋਂ ਬਾਅਦ ਕਾਨੂੰਨੀ ਧਾਰਾਵਾਂ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੀਆਂ।",
+    "clearAllFilters": "ਸਾਰੇ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ",
+    "section": "ਧਾਰਾ"
+  },
+  "detail": {
+    "simplifiedExplanation": "ਸਰਲ ਵਿਆਖਿਆ",
+    "fullLegalText": "ਪੂਰਾ ਕਾਨੂੰਨੀ ਪਾਠ",
+    "punishment": "ਸਜ਼ਾ",
+    "equivalentSection": "ਸਮਾਨ ਧਾਰਾ",
+    "bnsEquivalent": "BNS ਸਮਾਨ: ਧਾਰਾ {{section}}",
+    "ipcEquivalent": "IPC ਸਮਾਨ: ਧਾਰਾ {{section}}",
+    "categories": "ਸ਼੍ਰੇਣੀਆਂ",
+    "landmarkCaseLaws": "ਮਹੱਤਵਪੂਰਨ ਕੇਸ ਕਾਨੂੰਨ",
+    "sectionNotFound": "ਧਾਰਾ ਨਹੀਂ ਮਿਲੀ",
+    "sectionNotFoundDesc": "ਜਿਹੜੀ ਕਾਨੂੰਨੀ ਧਾਰਾ ਤੁਸੀਂ ਲੱਭ ਰਹੇ ਹੋ ਉਹ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਜਾਂ ਹਟਾ ਦਿੱਤੀ ਗਈ ਹੈ।",
+    "backToKnowledgeBase": "ਗਿਆਨ ਅਧਾਰ 'ਤੇ ਵਾਪਸ ਜਾਓ"
+  }
+}

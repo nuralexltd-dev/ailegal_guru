@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "વકીલ ડિરેક્ટરી",
+    "subtitle": "સમગ્ર ભારતમાં ચકાસાયેલ વકીલો શોધો",
+    "searchPlaceholder": "નામ, શહેર અથવા વિશેષતા દ્વારા વકીલો શોધો...",
+    "search": "શોધો",
+    "specialization": "વિશેષતા",
+    "allSpecializations": "બધી વિશેષતાઓ",
+    "city": "શહેર",
+    "allCities": "બધા શહેરો",
+    "experience": "અનુભવ",
+    "anyExperience": "કોઈપણ અનુભવ",
+    "yearsPlus": "{{years}}+ વર્ષ",
+    "noLawyers": "કોઈ વકીલો મળ્યા નથી",
+    "noLawyersFiltered": "વકીલો શોધવા માટે તમારા ફિલ્ટર્સ અથવા શોધ એડજસ્ટ કરવાનો પ્રયાસ કરો.",
+    "noLawyersDefault": "વકીલો ઉપલબ્ધ થયા પછી અહીં દેખાશે.",
+    "clearAllFilters": "બધા ફિલ્ટર્સ સાફ કરો",
+    "yrs": "વર્ષ"
+  },
+  "profile": {
+    "lawyerNotFound": "વકીલ મળ્યા નથી",
+    "lawyerNotFoundDesc": "તમે જે વકીલની પ્રોફાઇલ શોધી રહ્યા છો તે અસ્તિત્વમાં નથી અથવા દૂર કરવામાં આવી છે.",
+    "browseAll": "બધા વકીલો બ્રાઉઝ કરો",
+    "experienceLabel": "અનુભવ",
+    "experienceValue": "{{years}} વર્ષ",
+    "feeRange": "ફી શ્રેણી",
+    "email": "ઈમેલ",
+    "phone": "ફોન",
+    "barCouncilId": "બાર કાઉન્સિલ ID",
+    "languages": "ભાષાઓ",
+    "specializations": "વિશેષતાઓ",
+    "about": "વિશે"
+  }
+}

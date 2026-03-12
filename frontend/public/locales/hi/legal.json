@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "कानूनी ज्ञान आधार",
+    "subtitle": "BNS, IPC और संविधान की धाराएं ब्राउज़ करें",
+    "searchPlaceholder": "धारा संख्या, शीर्षक, या कीवर्ड से खोजें...",
+    "search": "खोजें",
+    "allCodes": "सभी संहिताएं",
+    "allCategories": "सभी श्रेणियां",
+    "lawCode": "कानूनी संहिता",
+    "categories": "श्रेणियां",
+    "noSections": "कोई धारा नहीं मिली",
+    "noSectionsFiltered": "जो आप खोज रहे हैं उसे पाने के लिए अपने फ़िल्टर या खोज शब्द बदलकर देखें।",
+    "noSectionsDefault": "कानूनी धाराएं लोड होने पर यहां दिखाई देंगी।",
+    "clearAllFilters": "सभी फ़िल्टर हटाएं",
+    "section": "धारा"
+  },
+  "detail": {
+    "simplifiedExplanation": "सरल व्याख्या",
+    "fullLegalText": "पूर्ण कानूनी पाठ",
+    "punishment": "सज़ा",
+    "equivalentSection": "समतुल्य धारा",
+    "bnsEquivalent": "BNS समतुल्य: धारा {{section}}",
+    "ipcEquivalent": "IPC समतुल्य: धारा {{section}}",
+    "categories": "श्रेणियां",
+    "landmarkCaseLaws": "ऐतिहासिक केस कानून",
+    "sectionNotFound": "धारा नहीं मिली",
+    "sectionNotFoundDesc": "आप जो कानूनी धारा खोज रहे हैं वह मौजूद नहीं है या हटा दी गई है।",
+    "backToKnowledgeBase": "ज्ञान आधार पर वापस जाएं"
+  }
+}

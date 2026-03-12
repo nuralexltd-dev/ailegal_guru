@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "Legal Knowledge Base",
+    "subtitle": "Browse BNS, IPC & Constitution sections",
+    "searchPlaceholder": "Search by section number, title, or keyword...",
+    "search": "Search",
+    "allCodes": "All Codes",
+    "allCategories": "All Categories",
+    "lawCode": "Law Code",
+    "categories": "Categories",
+    "noSections": "No sections found",
+    "noSectionsFiltered": "Try adjusting your filters or search query to find what you're looking for.",
+    "noSectionsDefault": "Legal sections will appear here once loaded.",
+    "clearAllFilters": "Clear all filters",
+    "section": "Section"
+  },
+  "detail": {
+    "simplifiedExplanation": "Simplified Explanation",
+    "fullLegalText": "Full Legal Text",
+    "punishment": "Punishment",
+    "equivalentSection": "Equivalent Section",
+    "bnsEquivalent": "BNS Equivalent: Section {{section}}",
+    "ipcEquivalent": "IPC Equivalent: Section {{section}}",
+    "categories": "Categories",
+    "landmarkCaseLaws": "Landmark Case Laws",
+    "sectionNotFound": "Section not found",
+    "sectionNotFoundDesc": "The legal section you're looking for doesn't exist or has been removed.",
+    "backToKnowledgeBase": "Back to Knowledge Base"
+  }
+}

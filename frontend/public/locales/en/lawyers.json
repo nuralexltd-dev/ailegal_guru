@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "Lawyer Directory",
+    "subtitle": "Find verified lawyers across India",
+    "searchPlaceholder": "Search lawyers by name, city, or specialization...",
+    "search": "Search",
+    "specialization": "Specialization",
+    "allSpecializations": "All Specializations",
+    "city": "City",
+    "allCities": "All Cities",
+    "experience": "Experience",
+    "anyExperience": "Any Experience",
+    "yearsPlus": "{{years}}+ years",
+    "noLawyers": "No lawyers found",
+    "noLawyersFiltered": "Try adjusting your filters or search to find lawyers.",
+    "noLawyersDefault": "Lawyers will appear here once available.",
+    "clearAllFilters": "Clear all filters",
+    "yrs": "yrs"
+  },
+  "profile": {
+    "lawyerNotFound": "Lawyer not found",
+    "lawyerNotFoundDesc": "The lawyer profile you're looking for doesn't exist or has been removed.",
+    "browseAll": "Browse all lawyers",
+    "experienceLabel": "Experience",
+    "experienceValue": "{{years}} years",
+    "feeRange": "Fee Range",
+    "email": "Email",
+    "phone": "Phone",
+    "barCouncilId": "Bar Council ID",
+    "languages": "Languages",
+    "specializations": "Specializations",
+    "about": "About"
+  }
+}

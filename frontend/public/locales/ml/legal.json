@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "നിയമ വിജ്ഞാന ശേഖരം",
+    "subtitle": "BNS, IPC & ഭരണഘടനാ വകുപ്പുകൾ ബ്രൗസ് ചെയ്യുക",
+    "searchPlaceholder": "വകുപ്പ് നമ്പർ, ശീർഷകം, അല്ലെങ്കിൽ കീവേഡ് ഉപയോഗിച്ച് തിരയുക...",
+    "search": "തിരയുക",
+    "allCodes": "എല്ലാ സംഹിതകളും",
+    "allCategories": "എല്ലാ വിഭാഗങ്ങളും",
+    "lawCode": "നിയമ സംഹിത",
+    "categories": "വിഭാഗങ്ങൾ",
+    "noSections": "വകുപ്പുകൾ കണ്ടെത്തിയില്ല",
+    "noSectionsFiltered": "നിങ്ങൾ തിരയുന്നത് കണ്ടെത്താൻ ഫിൽട്ടറുകളോ തിരയൽ ക്വറിയോ ക്രമീകരിച്ച് നോക്കുക.",
+    "noSectionsDefault": "ലോഡ് ചെയ്തുകഴിഞ്ഞാൽ നിയമ വകുപ്പുകൾ ഇവിടെ ദൃശ്യമാകും.",
+    "clearAllFilters": "എല്ലാ ഫിൽട്ടറുകളും മായ്ക്കുക",
+    "section": "വകുപ്പ്"
+  },
+  "detail": {
+    "simplifiedExplanation": "ലളിതമാക്കിയ വിശദീകരണം",
+    "fullLegalText": "പൂർണ്ണ നിയമ പാഠം",
+    "punishment": "ശിക്ഷ",
+    "equivalentSection": "തത്തുല്യ വകുപ്പ്",
+    "bnsEquivalent": "BNS തത്തുല്യം: വകുപ്പ് {{section}}",
+    "ipcEquivalent": "IPC തത്തുല്യം: വകുപ്പ് {{section}}",
+    "categories": "വിഭാഗങ്ങൾ",
+    "landmarkCaseLaws": "സുപ്രധാന കേസ് നിയമങ്ങൾ",
+    "sectionNotFound": "വകുപ്പ് കണ്ടെത്തിയില്ല",
+    "sectionNotFoundDesc": "നിങ്ങൾ തിരയുന്ന നിയമ വകുപ്പ് നിലവിലില്ല അല്ലെങ്കിൽ നീക്കം ചെയ്യപ്പെട്ടിരിക്കുന്നു.",
+    "backToKnowledgeBase": "വിജ്ഞാന ശേഖരത്തിലേക്ക് മടങ്ങുക"
+  }
+}

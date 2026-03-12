@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "আইনজীবী ডিরেক্টরি",
+    "subtitle": "সারা ভারতে যাচাইকৃত আইনজীবী খুঁজুন",
+    "searchPlaceholder": "নাম, শহর, বা বিশেষজ্ঞতা দিয়ে আইনজীবী খুঁজুন...",
+    "search": "খুঁজুন",
+    "specialization": "বিশেষজ্ঞতা",
+    "allSpecializations": "সকল বিশেষজ্ঞতা",
+    "city": "শহর",
+    "allCities": "সকল শহর",
+    "experience": "অভিজ্ঞতা",
+    "anyExperience": "যেকোনো অভিজ্ঞতা",
+    "yearsPlus": "{{years}}+ বছর",
+    "noLawyers": "কোনো আইনজীবী পাওয়া যায়নি",
+    "noLawyersFiltered": "আইনজীবী খুঁজে পেতে ফিল্টার বা অনুসন্ধান পরিবর্তন করে দেখুন।",
+    "noLawyersDefault": "আইনজীবী উপলব্ধ হলে এখানে দেখা যাবে।",
+    "clearAllFilters": "সকল ফিল্টার মুছুন",
+    "yrs": "বছর"
+  },
+  "profile": {
+    "lawyerNotFound": "আইনজীবী পাওয়া যায়নি",
+    "lawyerNotFoundDesc": "আপনি যে আইনজীবীর প্রোফাইল খুঁজছেন তা বিদ্যমান নেই বা মুছে ফেলা হয়েছে।",
+    "browseAll": "সকল আইনজীবী ব্রাউজ করুন",
+    "experienceLabel": "অভিজ্ঞতা",
+    "experienceValue": "{{years}} বছর",
+    "feeRange": "ফি পরিসীমা",
+    "email": "ইমেইল",
+    "phone": "ফোন",
+    "barCouncilId": "বার কাউন্সিল আইডি",
+    "languages": "ভাষাসমূহ",
+    "specializations": "বিশেষজ্ঞতাসমূহ",
+    "about": "সম্পর্কে"
+  }
+}

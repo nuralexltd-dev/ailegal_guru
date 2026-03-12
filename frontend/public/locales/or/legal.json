@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "ଆଇନଗତ ଜ୍ଞାନ ଭଣ୍ଡାର",
+    "subtitle": "BNS, IPC ଏବଂ ସମ୍ବିଧାନ ଧାରାଗୁଡ଼ିକ ବ୍ରାଉଜ୍ କରନ୍ତୁ",
+    "searchPlaceholder": "ଧାରା ନମ୍ବର, ଶୀର୍ଷକ, କିମ୍ବା ଶବ୍ଦ ଦ୍ୱାରା ଖୋଜନ୍ତୁ...",
+    "search": "ଖୋଜନ୍ତୁ",
+    "allCodes": "ସମସ୍ତ ସଂହିତା",
+    "allCategories": "ସମସ୍ତ ଶ୍ରେଣୀ",
+    "lawCode": "ଆଇନ ସଂହିତା",
+    "categories": "ଶ୍ରେଣୀ",
+    "noSections": "କୌଣସି ଧାରା ମିଳିଲା ନାହିଁ",
+    "noSectionsFiltered": "ଆପଣ ଯାହା ଖୋଜୁଛନ୍ତି ତାହା ପାଇବା ପାଇଁ ଆପଣଙ୍କ ଫିଲ୍ଟର୍ କିମ୍ବା ସନ୍ଧାନ ପ୍ରଶ୍ନ ସଜାଡ଼ି ଦେଖନ୍ତୁ।",
+    "noSectionsDefault": "ଲୋଡ୍ ହେବା ପରେ ଆଇନଗତ ଧାରାଗୁଡ଼ିକ ଏଠାରେ ଦେଖାଯିବ।",
+    "clearAllFilters": "ସମସ୍ତ ଫିଲ୍ଟର୍ ସଫା କରନ୍ତୁ",
+    "section": "ଧାରା"
+  },
+  "detail": {
+    "simplifiedExplanation": "ସରଳୀକୃତ ବ୍ୟାଖ୍ୟା",
+    "fullLegalText": "ସମ୍ପୂର୍ଣ୍ଣ ଆଇନଗତ ପାଠ",
+    "punishment": "ଦଣ୍ଡ",
+    "equivalentSection": "ସମାନ ଧାରା",
+    "bnsEquivalent": "BNS ସମାନ: ଧାରା {{section}}",
+    "ipcEquivalent": "IPC ସମାନ: ଧାରା {{section}}",
+    "categories": "ଶ୍ରେଣୀ",
+    "landmarkCaseLaws": "ଐତିହାସିକ ମାମଲା ଆଇନ",
+    "sectionNotFound": "ଧାରା ମିଳିଲା ନାହିଁ",
+    "sectionNotFoundDesc": "ଆପଣ ଖୋଜୁଥିବା ଆଇନଗତ ଧାରା ଅସ୍ତିତ୍ୱରେ ନାହିଁ କିମ୍ବା ହଟାଇ ଦିଆଯାଇଛି।",
+    "backToKnowledgeBase": "ଜ୍ଞାନ ଭଣ୍ଡାରକୁ ଫେରନ୍ତୁ"
+  }
+}

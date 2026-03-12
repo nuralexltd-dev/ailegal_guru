@@ -1,0 +1,19 @@
+{
+  "title": "AI Legal Assistant",
+  "history": "History",
+  "newChat": "New Chat",
+  "conversations": "Conversations",
+  "noConversations": "No conversations yet",
+  "askAboutLaw": "Ask me about Indian law",
+  "helpText": "I can help with BNS, IPC, Constitution, legal procedures, rights, and more. Every response includes relevant section references.",
+  "inputPlaceholder": "Ask about Indian law...",
+  "suggestedQuestions": {
+    "q1": "What is the punishment for theft under BNS?",
+    "q2": "Explain the right to equality under the Constitution",
+    "q3": "What is the difference between IPC Section 302 and BNS Section 101?",
+    "q4": "How do I file an FIR in India?",
+    "q5": "What are the fundamental rights in the Indian Constitution?",
+    "q6": "Is cheating a bailable or non-bailable offence?"
+  },
+  "errorMessage": "Sorry, something went wrong. Please try again."
+}

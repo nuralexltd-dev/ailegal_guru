@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "वकील निर्देशिका",
+    "subtitle": "पूरे भारत में सत्यापित वकील खोजें",
+    "searchPlaceholder": "नाम, शहर, या विशेषज्ञता से वकील खोजें...",
+    "search": "खोजें",
+    "specialization": "विशेषज्ञता",
+    "allSpecializations": "सभी विशेषज्ञताएं",
+    "city": "शहर",
+    "allCities": "सभी शहर",
+    "experience": "अनुभव",
+    "anyExperience": "कोई भी अनुभव",
+    "yearsPlus": "{{years}}+ वर्ष",
+    "noLawyers": "कोई वकील नहीं मिला",
+    "noLawyersFiltered": "वकील खोजने के लिए अपने फ़िल्टर या खोज बदलकर देखें।",
+    "noLawyersDefault": "उपलब्ध होने पर वकील यहां दिखाई देंगे।",
+    "clearAllFilters": "सभी फ़िल्टर हटाएं",
+    "yrs": "वर्ष"
+  },
+  "profile": {
+    "lawyerNotFound": "वकील नहीं मिला",
+    "lawyerNotFoundDesc": "आप जिस वकील की प्रोफ़ाइल खोज रहे हैं वह मौजूद नहीं है या हटा दी गई है।",
+    "browseAll": "सभी वकील देखें",
+    "experienceLabel": "अनुभव",
+    "experienceValue": "{{years}} वर्ष",
+    "feeRange": "शुल्क सीमा",
+    "email": "ईमेल",
+    "phone": "फ़ोन",
+    "barCouncilId": "Bar Council ID",
+    "languages": "भाषाएं",
+    "specializations": "विशेषज्ञताएं",
+    "about": "परिचय"
+  }
+}

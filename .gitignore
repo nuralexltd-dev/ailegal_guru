@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+
+# Alembic
+alembic/versions/__pycache__/
+
+# Claude
+.claude/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/*.iml
+android/captures/
+
+# iOS
+ios/*/DerivedData/
+ios/*/*.xcworkspace/xcuserdata/
+ios/*/*.xcodeproj/xcuserdata/
+*.xcuserstate
+
+# MCP
+.mcp.json
+
+# Secrets / credentials
+voicebot_local_LiveKit/.env
+voicebot_local_LiveKit/admin_auth.json
+voicebot_local_LiveKit/sessions.json
+voicebot_local_LiveKit/.claude/
+
+# Heap dumps
+*.hprof
+
+# Kotlin build errors
+.kotlin/errors/
+
+# Env files (all variants)
+.env.*
+!.env.example
+
+# Debug keystores
+debug.keystore

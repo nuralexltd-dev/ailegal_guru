@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "சட்ட அறிவுத் தளம்",
+    "subtitle": "BNS, IPC & அரசியலமைப்பு பிரிவுகளை உலாவுங்கள்",
+    "searchPlaceholder": "பிரிவு எண், தலைப்பு அல்லது முக்கிய சொல் மூலம் தேடுங்கள்...",
+    "search": "தேடு",
+    "allCodes": "அனைத்து குறியீடுகள்",
+    "allCategories": "அனைத்து வகைகள்",
+    "lawCode": "சட்டக் குறியீடு",
+    "categories": "வகைகள்",
+    "noSections": "பிரிவுகள் எதுவும் கிடைக்கவில்லை",
+    "noSectionsFiltered": "நீங்கள் தேடுவதைக் கண்டறிய உங்கள் வடிகட்டிகளை அல்லது தேடல் வினவலை மாற்றி முயற்சிக்கவும்.",
+    "noSectionsDefault": "சட்டப் பிரிவுகள் ஏற்றப்பட்டதும் இங்கே தோன்றும்.",
+    "clearAllFilters": "அனைத்து வடிகட்டிகளையும் அழி",
+    "section": "பிரிவு"
+  },
+  "detail": {
+    "simplifiedExplanation": "எளிமையான விளக்கம்",
+    "fullLegalText": "முழு சட்ட உரை",
+    "punishment": "தண்டனை",
+    "equivalentSection": "இணையான பிரிவு",
+    "bnsEquivalent": "BNS இணையான பிரிவு: பிரிவு {{section}}",
+    "ipcEquivalent": "IPC இணையான பிரிவு: பிரிவு {{section}}",
+    "categories": "வகைகள்",
+    "landmarkCaseLaws": "முக்கிய வழக்குச் சட்டங்கள்",
+    "sectionNotFound": "பிரிவு கிடைக்கவில்லை",
+    "sectionNotFoundDesc": "நீங்கள் தேடும் சட்டப் பிரிவு இல்லை அல்லது நீக்கப்பட்டுள்ளது.",
+    "backToKnowledgeBase": "அறிவுத் தளத்திற்குத் திரும்பு"
+  }
+}

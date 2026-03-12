@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "చట్టపరమైన జ్ఞాన భాండాగారం",
+    "subtitle": "BNS, IPC & రాజ్యాంగ సెక్షన్లను బ్రౌజ్ చేయండి",
+    "searchPlaceholder": "సెక్షన్ నంబర్, శీర్షిక లేదా కీవర్డ్ ద్వారా శోధించండి...",
+    "search": "శోధించండి",
+    "allCodes": "అన్ని సంహితలు",
+    "allCategories": "అన్ని వర్గాలు",
+    "lawCode": "చట్ట సంహిత",
+    "categories": "వర్గాలు",
+    "noSections": "సెక్షన్లు కనుగొనబడలేదు",
+    "noSectionsFiltered": "మీరు వెతుకుతున్నదాన్ని కనుగొనడానికి మీ ఫిల్టర్లు లేదా శోధన ప్రశ్నను సర్దుబాటు చేయడం ప్రయత్నించండి.",
+    "noSectionsDefault": "చట్టపరమైన సెక్షన్లు లోడ్ అయిన తర్వాత ఇక్కడ కనిపిస్తాయి.",
+    "clearAllFilters": "అన్ని ఫిల్టర్లు తొలగించండి",
+    "section": "సెక్షన్"
+  },
+  "detail": {
+    "simplifiedExplanation": "సరళీకృత వివరణ",
+    "fullLegalText": "పూర్తి చట్టపరమైన వచనం",
+    "punishment": "శిక్ష",
+    "equivalentSection": "సమానమైన సెక్షన్",
+    "bnsEquivalent": "BNS సమానం: సెక్షన్ {{section}}",
+    "ipcEquivalent": "IPC సమానం: సెక్షన్ {{section}}",
+    "categories": "వర్గాలు",
+    "landmarkCaseLaws": "ప్రముఖ కేసు చట్టాలు",
+    "sectionNotFound": "సెక్షన్ కనుగొనబడలేదు",
+    "sectionNotFoundDesc": "మీరు వెతుకుతున్న చట్టపరమైన సెక్షన్ ఉనికిలో లేదు లేదా తొలగించబడింది.",
+    "backToKnowledgeBase": "జ్ఞాన భాండాగారానికి తిరిగి వెళ్ళండి"
+  }
+}

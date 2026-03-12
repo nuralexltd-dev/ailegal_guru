@@ -1,0 +1,74 @@
+{
+  "appName": "AI Legal Guru",
+  "nav": {
+    "laws": "Laws",
+    "aiChat": "AI Chat",
+    "lawyers": "Lawyers",
+    "documents": "Documents"
+  },
+  "search": {
+    "placeholder": "Search laws, lawyers, templates...",
+    "noResults": "No results found for \"{{query}}\"",
+    "section": "section",
+    "lawyer": "lawyer",
+    "template": "template"
+  },
+  "auth": {
+    "login": "Login",
+    "loginRegister": "Login / Register",
+    "logout": "Logout"
+  },
+  "disclaimer": {
+    "banner": "This platform provides <strong>legal information only</strong>, not legal advice. Always consult a qualified lawyer.",
+    "dismiss": "Dismiss disclaimer",
+    "aiDisclaimer": "\u2696\ufe0f This is AI-generated legal information, not legal advice. Please consult a qualified lawyer for your specific situation.",
+    "lawyerDisclaimer": "AI Legal Guru does not endorse any lawyer listed in the directory. Please verify credentials independently.",
+    "platformDisclaimer": "AI Legal Guru provides legal information only, not legal advice. Always consult a qualified lawyer for your specific situation."
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "legalKnowledgeBase": "Legal Knowledge Base",
+    "aiLegalChat": "AI Legal Chat",
+    "findLawyer": "Find a Lawyer",
+    "documentTemplates": "Document Templates",
+    "legalCodes": "Legal Codes",
+    "bns2023": "BNS 2023",
+    "ipc1860": "IPC 1860",
+    "constitution": "Constitution",
+    "copyright": "\u00a9 {{year}} AI Legal Guru. All rights reserved.",
+    "itRules": "AI content labeled per IT Rules 2026"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try refreshing the page.",
+    "refresh": "Refresh Page"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go Home",
+    "goBack": "Go Back"
+  },
+  "lawCodes": {
+    "bns": "Bharatiya Nyaya Sanhita (BNS)",
+    "ipc": "Indian Penal Code (IPC)",
+    "constitution": "Constitution of India"
+  },
+  "pagination": {
+    "previous": "Previous page",
+    "next": "Next page",
+    "showing": "Showing {{from}}-{{to}} of {{total}}"
+  },
+  "filters": {
+    "title": "Filters",
+    "clearAll": "Clear All Filters"
+  },
+  "bailable": "Bailable",
+  "nonBailable": "Non-Bailable",
+  "cognizable": "Cognizable",
+  "nonCognizable": "Non-Cognizable",
+  "explore": "Explore",
+  "all": "All",
+  "aiGenerated": "AI Generated"
+}

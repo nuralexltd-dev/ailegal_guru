@@ -1,0 +1,562 @@
+[
+  {
+    "section_number": "3",
+    "title": "Prior Registration of Real Estate Project with RERA",
+    "description": "No promoter shall advertise, market, book, sell or offer for sale, or invite persons to purchase in any manner any plot, apartment or building, as the case may be, in any real estate project or part of it, in any planning area, without registering the real estate project with the Real Estate Regulatory Authority established under this Act. Provided that projects where the area of land proposed to be developed does not exceed five hundred square metres or the number of apartments proposed to be developed does not exceed eight inclusive of all phases, shall not require registration. Provided further that the promoter shall make an application to the Authority for registration within a period of three months from the commencement of the Act if the project is ongoing.",
+    "simplified_text": "Before buying any flat, plot, or apartment, always verify that the project is RERA-registered. Under Section 3, no builder or developer can advertise, sell, or even invite buyers to purchase any property without first registering the project with RERA. Only very small projects (less than 500 sq metres or fewer than 8 apartments) are exempt. If a builder is selling you a property in an unregistered project, it is illegal and you can file a complaint with RERA. Always ask for the RERA registration number before making any payment.",
+    "punishment": "Penalty up to 10% of the estimated cost of the real estate project under Section 59",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "4",
+    "title": "Application for Registration of Real Estate Projects",
+    "description": "Every promoter shall make an application to the Authority for registration of the real estate project in such form, manner, within such time and accompanied by such fee as may be prescribed. The application shall be accompanied by: (a) details of the enterprise including name, registered address, type of enterprise; (b) a brief detail of the projects launched by him in the past five years, whether completed or otherwise with status; (c) authenticated copy of approvals and commencement certificate; (d) the sanctioned plan, layout plan and specifications; (e) the plan of development works to be executed; (f) the location details of the project with clear demarcation of land; (g) proforma of the allottees including carpet area; (h) number, type and carpet area of apartments along with garage area; (i) names and addresses of real estate agents; (j) names and addresses of contractors, architects, structural engineers; (k) a declaration supported by an affidavit with various undertakings including that seventy percent of the amounts realized for the real estate project from the allottees shall be deposited in a separate account to be maintained in a scheduled bank to cover the cost of construction and the land cost.",
+    "simplified_text": "When applying for RERA registration, a builder must submit complete details about the project including sanctioned plans, layout, carpet area of each apartment, past project track record, and approvals. Most importantly, the builder must declare that 70% of the money collected from buyers will be kept in a separate escrow bank account to be used only for construction of that specific project. This protects your money from being diverted to other projects. When checking RERA registration, verify that these details are available on the RERA website for your state.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "5",
+    "title": "Grant or Rejection of Registration",
+    "description": "On receipt of the application under section 4, the Authority shall within a period of thirty days from the date of receipt of such application, grant registration and provide a registration number including a Login Id and password to the applicant for accessing the website of the Authority, or reject the application. If the Authority fails to grant or reject the application within the period of thirty days, the project shall be deemed to have been registered. The Authority may reject an application if the applicant has been convicted under any law or the applicant has a history of failing to complete projects.",
+    "simplified_text": "RERA must process a builder's registration application within 30 days. If RERA does not respond within 30 days, the project is automatically considered registered (deemed registration). Once registered, the builder gets a unique registration number, login ID, and password to upload project details on the RERA website. RERA can reject registration if the builder has a criminal record or a history of failing to complete projects. As a buyer, you can check the registration status and all project details on your state's RERA website using the registration number.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "6",
+    "title": "Extension of Registration",
+    "description": "The registration granted under section 5 shall be valid for a period declared by the promoter under clause (c) of sub-section (2) of section 4 for completion of the project. On the expiry of the registration granted, the Authority may on application made by the promoter, in such form and on payment of such fee, extend the registration for such period as the Authority may consider fit. Provided that the Authority may in reasonable circumstances, on an application made by the promoter, extend the registration granted to a project for such time as it may consider expedient, which shall not exceed one year in aggregate. Explanation: For the purposes of this section, the expression 'force majeure' shall mean a case of war, flood, drought, fire, cyclone, earthquake or any other calamity caused by nature affecting the regular development of the real estate project.",
+    "simplified_text": "A RERA registration is valid only until the project completion date declared by the builder. If the builder cannot finish on time, they can apply for an extension, but RERA will grant only a reasonable extension, typically not exceeding one year. Extensions are mainly allowed for genuine reasons like natural disasters (war, flood, earthquake, cyclone, etc.) called 'force majeure'. This means builders cannot indefinitely delay your project. If the builder does not complete within the registered timeline plus any approved extension, you have the right to seek a refund with interest under Section 18.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "7",
+    "title": "Revocation of Registration",
+    "description": "The Authority may, on receipt of a complaint or suo motu, on the basis of material evidence or on the recommendation of the competent authority, revoke the registration granted under section 5 in the following cases: (a) the promoter makes default in doing anything required by or under this Act or the rules or regulations; (b) the promoter violates any of the terms or conditions of the approval given by the competent authority; (c) the promoter is involved in any kind of unfair practice or irregularities; (d) the promoter indulges in any fraudulent practices. Upon revocation, the Authority may debar the promoter from accessing the website in relation to that project and specify the remaining development works to be carried out by the association of allottees or competent authority.",
+    "simplified_text": "RERA can cancel (revoke) a builder's registration if the builder: defaults on obligations, violates approval conditions, engages in unfair practices, or commits fraud. Once registration is revoked, the builder is banned from the RERA website for that project. The remaining construction work can be handed over to the homebuyers' association or a competent authority. This is a powerful provision to protect buyers from dishonest builders. If you notice any fraud or irregularity in your project, you can file a complaint with RERA and request revocation of the builder's registration.",
+    "punishment": "Revocation of registration; project may be handed over to allottees' association or competent authority",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "8",
+    "title": "Obligation of Authority Consequent upon Lapse of or on Revocation of Registration",
+    "description": "Upon lapse of or on revocation of the registration under this Act, the Authority being satisfied that sufficient cause exists, may consult the appropriate Government to take such action as it may deem fit including carrying out of the remaining development works by a competent authority or by the association of allottees or in any other manner as may be prescribed. The Authority shall facilitate the remaining development work to be carried out in accordance with the provisions of section 7 and ensure that the interest of the allottees and the general public is protected.",
+    "simplified_text": "If a builder's registration is cancelled or lapses, RERA will step in to protect your interests. RERA can consult the state government and arrange for the remaining construction work to be completed either by another competent authority, the homebuyers' association, or through other appropriate means. The key takeaway for homebuyers is that even if your builder's registration is revoked, the law ensures that your investment is protected and the project completion mechanism continues. You will not be left stranded.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "9",
+    "title": "Registration of Real Estate Agents",
+    "description": "No real estate agent shall facilitate the sale or purchase of or act on behalf of any person to facilitate the sale or purchase of any plot, apartment or building, as the case may be, in a real estate project or part of it, being the part of the real estate project registered under section 3, being sold by the promoter in any planning area, without obtaining registration under this section. Every real estate agent shall make an application to the Authority for registration in such form, manner within such time and accompanied by such fee and documents as may be prescribed.",
+    "simplified_text": "Property brokers and agents must also be registered with RERA before they can help sell or buy properties in RERA-registered projects. If a broker is not RERA-registered, they cannot legally facilitate any property transaction in a registered project. Before engaging a broker, always ask for their RERA registration number. Dealing with unregistered agents puts you at risk. RERA-registered agents are accountable and can be penalized for any wrongdoing. You can verify an agent's registration on your state RERA website.",
+    "punishment": "Penalty of Rs 10,000 per day during default, up to 5% of the cost of apartment/plot under Section 62",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "10",
+    "title": "Functions of Real Estate Agents",
+    "description": "Every real estate agent registered under section 9 shall: (a) not facilitate the sale or purchase of any plot, apartment or building that is not registered with the Authority; (b) maintain and preserve books of account, records and documents as prescribed; (c) not involve himself in any unfair trade practices; (d) facilitate the possession of all the information and documents as the allottee is entitled to; (e) discharge such other functions as may be prescribed.",
+    "simplified_text": "A RERA-registered property agent must: only deal in RERA-registered projects, maintain proper records, avoid unfair trade practices, and provide all relevant information and documents to the buyer. If your agent is pushing you to buy in an unregistered project or withholding information, they are violating RERA. You can file a complaint against such agents. Always insist on seeing the RERA registration of both the project and the agent before proceeding with any transaction.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "II - Registration of Real Estate Projects and Registration of Real Estate Agents",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "11",
+    "title": "Functions and Duties of Promoter",
+    "description": "The promoter shall: (a) upon receiving his login Id and password, create his web page on the website of the Authority and enter all details of the registered project including quarterly up-to-date list of number and types of apartments booked, status of the project, status of approvals and proposed date of completion; (b) disclose the information specified under section 4 at the time of registration and on a regular basis; (c) upload the details of the registered project on the website of the Authority regularly with such frequency and in such manner as may be prescribed; (d) ensure that the advertisement or prospectus issued includes the website address of the Authority and the RERA registration number; (e) enter into a registered agreement for sale with the allottee.",
+    "simplified_text": "The builder must create and regularly update a web page on the RERA website with all project details including: number of apartments booked, construction status, approval status, and expected completion date. Every advertisement must display the RERA registration number and Authority's website. The builder must also sign a registered agreement for sale with every buyer. As a homebuyer, always check the builder's RERA web page for the latest project updates. If the builder is not updating the RERA website regularly, it could be a red flag.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "12",
+    "title": "Obligations of Promoter Regarding Veracity of Advertisement or Prospectus",
+    "description": "Where any person makes an advance or a deposit on the basis of the information contained in the notice, advertisement or prospectus, or on the basis of any model apartment, plot or building, and sustains any loss or damage by reason of any incorrect, false statement included therein, he shall be compensated by the promoter in the manner as provided under this Act. If the person affected by such incorrect, false statement wishes to withdraw from the proposed project, he shall be returned his entire investment along with interest at such rate as may be prescribed including compensation in the manner as provided under this Act.",
+    "simplified_text": "If a builder makes any false or misleading claims in advertisements, brochures, or model apartments, and you suffer a loss because of it, the builder must compensate you. If the builder showed you a fancy model flat but delivered something completely different, or if the brochure promised amenities that were never built, you have the right to either get compensation or withdraw from the project entirely with a full refund plus interest. Always keep copies of all brochures, advertisements, and promotional material as evidence.",
+    "punishment": "Compensation to allottee; full refund with interest if allottee wishes to withdraw",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "13",
+    "title": "No Deposit or Advance Without Agreement for Sale",
+    "description": "A promoter shall not accept a sum more than ten percent of the cost of the apartment, plot, or building as the case may be, as an advance payment or an application fee, from a person without first entering into a written agreement for sale with such person and register the said agreement for sale, under any law for the time being in force.",
+    "simplified_text": "A builder cannot take more than 10% of the property cost as advance or booking amount without first signing a registered agreement for sale with you. This is a critical protection for homebuyers. If a builder demands a large advance payment without giving you a proper sale agreement, refuse and report it to RERA. The agreement for sale must be registered and should contain all key terms including possession date, carpet area, price, payment schedule, and penalty clauses. Never pay more than 10% without a registered agreement.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "14",
+    "title": "Adherence to Sanctioned Plans and Project Specifications by Promoter",
+    "description": "The proposed project shall be developed and completed by the promoter in accordance with the sanctioned plans, layout plans and specifications as approved by the competent authorities. The promoter shall not make any additions, alterations or modifications in the sanctioned plans, layout plans and specifications of the building or the common areas without the previous consent of at least two-thirds of the allottees. The promoter shall not make any other alterations or additions in the sanctioned plans, layout plans and specifications of the apartments, plots or buildings without the previous written consent of the allottee concerned.",
+    "simplified_text": "The builder must complete the project exactly as per the approved plans and specifications. No changes to common areas can be made without the consent of at least two-thirds (67%) of the buyers. No changes to your individual apartment can be made without your written consent. This means the builder cannot reduce your balcony size, change the layout, remove promised amenities, or alter common areas without getting proper consent. If your builder has made unauthorized changes, you can complain to RERA. Always compare the sanctioned plan (available on RERA website) with what is actually being constructed.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "14A",
+    "title": "Structural Defect Liability of Promoter",
+    "description": "Under Section 14(3), if the promoter fails to rectify structural defects or any other defect in workmanship, quality or provision of services, or any other obligations of the promoter as per the agreement for sale within thirty days of receiving the complaint from the allottee, the allottee shall be entitled to receive appropriate compensation. The structural defect and quality liability extends for a period of five years from the date of handing over possession to the allottee. The promoter is obligated to rectify such defects without further charge within 30 days.",
+    "simplified_text": "After you receive possession of your flat, the builder is responsible for any structural defects or poor workmanship for 5 years. If you find cracks in walls, water leakage, plumbing issues, electrical faults, or any construction quality problem within 5 years of possession, the builder must fix it free of charge within 30 days of your complaint. If the builder fails to fix it within 30 days, you are entitled to compensation. Always document defects with photos and written complaints. Send complaints via registered post or email to create a paper trail. This 5-year structural warranty is one of the strongest homebuyer protections under RERA.",
+    "punishment": "Builder must rectify defects within 30 days at no extra cost, or pay appropriate compensation",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "15",
+    "title": "Obligations of Promoter Regarding Insurance of Real Estate Project",
+    "description": "Every promoter shall obtain all such insurances as may be notified by the appropriate Government, including but not limited to insurance in respect of title of the land and building, construction of the real estate project. The promoter shall immediately on obtaining insurance pay the premium and all charges in respect thereof and keep the insurance renewed so long as the allottees are in possession of the apartment.",
+    "simplified_text": "The builder must obtain insurance for the land title and construction of the project, as specified by the government. The builder must pay all premiums and keep the insurance active as long as buyers are in possession. This protects you if there are title disputes or construction-related incidents. While many states are still formulating specific rules for this provision, it is an important safeguard. Ask your builder about the insurance coverage for the project.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "16",
+    "title": "Obligations of Promoter Regarding Transfer of Title",
+    "description": "The promoter shall execute a registered conveyance deed in favour of the allottee along with the undivided proportionate title in the common areas to the association of the allottees or the competent authority, as the case may be, and hand over the physical possession of the plot, apartment, or building, as the case may be, to the allottees and the common areas to the association of allottees or the competent authority. The promoter shall hand over the necessary documents and plans including common areas to the association of allottees.",
+    "simplified_text": "The builder must give you a registered conveyance deed (sale deed) for your apartment along with your proportionate share in common areas. The builder must also hand over physical possession, all necessary documents, and plans. Common areas must be transferred to the homebuyers' association. Many builders delay executing conveyance deeds. Under RERA, this is mandatory. If your builder is not giving you the conveyance deed after you have paid the full amount and received possession, file a complaint with RERA. Without a conveyance deed, you do not have full legal ownership.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "17",
+    "title": "Obligations of Promoter Regarding Transfer of Title in Cases of Default",
+    "description": "The promoter shall compensate the allottees in case of any loss caused to him due to defective title of the land, on which the project is being developed or has been developed, in the manner as provided under this Act, and the claim for compensation under this section shall not be barred by limitation provided under any law for the time being in force.",
+    "simplified_text": "If there are any problems with the land title (ownership disputes, encumbrances, government claims) on which your property is built, the builder must compensate you for all losses. Importantly, there is no time limit (limitation period) for filing such claims. This means even if you discover a title defect years later, you can still claim compensation from the builder. Before buying any property, always do a title search. But even if something slips through, this section ensures the builder remains liable indefinitely for title defects.",
+    "punishment": "Compensation to allottee for loss due to defective title; no limitation period applies",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "18",
+    "title": "Return of Amount and Compensation on Failure of Promoter to Give Possession",
+    "description": "If the promoter fails to complete or is unable to give possession of an apartment, plot, or building in accordance with the terms of the agreement for sale or, as the case may be, duly completed by the date specified therein: (a) the allottee may withdraw from the project and the promoter shall return the amount received by him in respect of that apartment with interest at such rate as may be prescribed including compensation; or (b) the allottee may choose not to withdraw and the promoter shall pay the allottee interest for every month of delay, till the handing over of the possession, at such rate as may be prescribed.",
+    "simplified_text": "This is one of the most important sections for homebuyers. If the builder fails to give you possession by the promised date in the agreement: Option A - You can withdraw from the project and get a FULL REFUND of all money paid, PLUS interest at the prescribed rate (usually SBI MCLR + 2%), PLUS compensation. Option B - You can choose to wait for possession but the builder must pay you interest for every month of delay until you get possession. The choice is entirely yours. Many RERA orders have awarded substantial refunds and compensation under this section. Keep your agreement for sale safe as the possession date mentioned in it is crucial evidence.",
+    "punishment": "Full refund with interest and compensation; or monthly interest for delayed possession",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "III - Functions and Duties of Promoter",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "19",
+    "title": "Rights and Duties of Allottees",
+    "description": "The allottee shall be entitled to: (1) obtain the information relating to sanctioned plans, layout plans along with the specifications approved by the competent authority and such other information as may be prescribed; (2) know stage-wise time schedule of completion of the project; (3) claim the possession of apartment, plot or building, as the case may be, and the association of allottees shall be entitled to claim the possession of the common areas; (4) claim the refund of amount paid along with interest at such rate as may be prescribed if the promoter fails to comply or is unable to give possession; (5) have the necessary documents and plans for the apartment handed over by the promoter; (6) the allottee shall make necessary payments in the manner and within the time as specified in the agreement for sale and shall pay the registration charges, municipal taxes, maintenance charges and other incidental charges.",
+    "simplified_text": "As a homebuyer under RERA, you have the right to: (1) Access all project plans, sanctioned layouts, and specifications; (2) Know the exact stage-wise timeline for project completion; (3) Claim possession of your apartment and common areas; (4) Get a full refund with interest if the builder fails to deliver on time; (5) Receive all documents and plans related to your apartment. However, you also have duties: you must make timely payments as per the agreement, pay registration charges, municipal taxes, and maintenance charges. If you default on payments without valid reason, the builder can charge you interest. RERA protects both parties but you must fulfill your obligations too.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IV - Rights and Duties of Allottees",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "20",
+    "title": "Establishment of Real Estate Regulatory Authority",
+    "description": "The appropriate Government shall, within a period of one year from the date of coming into force of this Act, by notification, establish an Authority to be known as the Real Estate Regulatory Authority to exercise the powers conferred on it and to perform the functions assigned to it under this Act. The Authority shall be a body corporate by the name aforesaid, having perpetual succession and a common seal.",
+    "simplified_text": "Every state government must set up a Real Estate Regulatory Authority (RERA). This authority is responsible for regulating the real estate sector and protecting homebuyers in that state. Most states in India have set up their RERA authorities. You can find your state's RERA website online to check project registrations, file complaints, and access project information. Some key state RERA websites include: MahaRERA (Maharashtra), UP-RERA (Uttar Pradesh), HRERA (Haryana), KRERA (Karnataka), and TNRERA (Tamil Nadu).",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "V - The Real Estate Regulatory Authority",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "29",
+    "title": "Powers of Authority to Call for Information and Conduct Investigations",
+    "description": "The Authority may, at any time, by order in writing, direct any promoter or allottee or real estate agent to furnish in writing such information or explanation relating to its affairs as the Authority may require. The Authority may, at any time by order in writing, call upon any promoter, allottee or real estate agent to produce such books, accounts, and other documents as the Authority may require. The Authority may authorize any person to investigate the affairs of any promoter, allottee or real estate agent.",
+    "simplified_text": "RERA has the power to demand information, documents, and explanations from builders, agents, and even buyers. RERA can order investigations into a builder's affairs. This means RERA can look into a builder's financial records, construction progress, and compliance status. If you have evidence that a builder is misusing funds or not complying with RERA rules, file a complaint and RERA can use these investigative powers to uncover the truth. RERA's investigation powers are similar to a civil court.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "V - The Real Estate Regulatory Authority",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "31",
+    "title": "Filing of Complaints with the Authority",
+    "description": "Any aggrieved person may file a complaint with the Authority or the adjudicating officer, as the case may be, for any violation or contravention of the provisions of this Act or the rules and regulations made thereunder against any promoter, allottee or real estate agent. The Authority or the adjudicating officer shall on receipt of such complaint deal with the complaint in such manner and within such time as may be prescribed.",
+    "simplified_text": "Any person who is aggrieved (harmed) can file a complaint with RERA against a builder, another buyer, or a real estate agent for any violation of RERA provisions. You do not need a lawyer to file a RERA complaint. Most state RERA authorities allow online complaint filing through their websites. The complaint should include details of the violation, supporting documents, and the relief sought. RERA must deal with complaints in a time-bound manner. Filing a RERA complaint is much faster and cheaper than going to civil court for property disputes.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VI - Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "32",
+    "title": "Powers of Authority to Issue Directions",
+    "description": "The Authority may, for the purpose of discharging its functions under this Act, issue such directions from time to time, to the promoters or allottees or real estate agents, as it may consider necessary and such directions shall be binding on all concerned. Provided that the Authority shall give reasonable opportunity of being heard to the person before issuing any direction.",
+    "simplified_text": "RERA has the power to issue binding directions to builders, buyers, and agents. These directions are legally enforceable. RERA uses this power to order builders to complete projects, refund money, pay compensation, or take corrective action. However, before issuing any direction, RERA must give the person concerned an opportunity to be heard (principles of natural justice). RERA directions carry the force of law and non-compliance can result in penalties.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "V - The Real Estate Regulatory Authority",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "34",
+    "title": "Functions of the Authority",
+    "description": "The Authority shall have the following functions: (a) to register and regulate real estate projects and real estate agents registered under this Act; (b) to publish and maintain a website of records of all real estate projects with details for public viewing; (c) to maintain a database of all registered projects; (d) to ensure compliance of obligations cast upon promoters, allottees, and real estate agents; (e) to ensure that the rights and interests of allottees are protected; (f) to recommend the appropriate Government for intervention to protect the interest of consumers; (g) to render advice to the appropriate Government in the implementation of this Act; (h) to facilitate amicable conciliation of disputes between the promoters and the allottees.",
+    "simplified_text": "RERA's main functions include: registering and regulating real estate projects and agents, maintaining a public website with all project details, ensuring compliance by builders and agents, protecting homebuyer rights, advising the government, and facilitating dispute resolution between builders and buyers. RERA also promotes amicable settlement of disputes before formal adjudication. When you have a dispute with your builder, RERA first tries to resolve it through conciliation. If that fails, RERA can pass binding orders. RERA websites are a valuable resource for checking project status and builder track records.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "V - The Real Estate Regulatory Authority",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "35",
+    "title": "Powers of Authority to Issue Interim Orders",
+    "description": "The Authority shall have the power to impose penalty or interest, in regard to any contravention of obligations cast upon the promoters, the allottees and the real estate agents, under this Act or the rules and the regulations made thereunder. The Authority, after giving the person concerned a reasonable opportunity of being heard and after giving reasons in writing, may issue interim orders in any proceeding, pending any investigation or inquiry before it.",
+    "simplified_text": "RERA can impose penalties and interest on builders, buyers, or agents who violate RERA rules. Importantly, RERA can also issue interim (temporary) orders during ongoing proceedings. This means if you file a complaint, RERA can pass an immediate interim order to protect your interests while the full case is being heard. For example, RERA can pass an interim order restraining a builder from selling your allotted unit to someone else, or ordering the builder to stop construction changes. Interim orders provide quick relief while the main complaint is being decided.",
+    "punishment": "Penalty or interest as determined by Authority; interim orders during proceedings",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "V - The Real Estate Regulatory Authority",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "36",
+    "title": "Power of Authority to Refer Matters to Adjudicating Officer for Determination of Compensation",
+    "description": "For the purpose of adjudging compensation under sections 12, 14, 18 and section 19, the Authority shall appoint in consultation with the appropriate Government one or more judicial officers as deemed necessary, who is or has been a District Judge to be an adjudicating officer for holding an inquiry in the prescribed manner.",
+    "simplified_text": "When a homebuyer seeks compensation (not just refund) under RERA, the matter is referred to an Adjudicating Officer who must be a current or former District Judge. This officer holds a formal inquiry and determines the amount of compensation. This is separate from the main RERA authority. The Adjudicating Officer handles compensation claims under Sections 12 (false advertisement), 14 (unauthorized changes), 18 (delayed possession), and 19 (buyer rights violations). If you want compensation beyond just a refund, your case will be heard by this judicial officer.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VI - Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "37",
+    "title": "Powers of Adjudicating Officer",
+    "description": "The adjudicating officer shall have powers to determine the quantum of compensation or interest, as the case may be, under sections 12, 14, 18 and section 19. While adjudging compensation, the adjudicating officer shall have due regard to: (a) the amount of disproportionate gain or unfair advantage made as a result of the default; (b) the amount of loss inflicted on the complainant; (c) the repetitive nature of the default.",
+    "simplified_text": "The Adjudicating Officer decides how much compensation a buyer should receive based on three factors: (1) How much unfair profit did the builder make from the default, (2) How much loss did the buyer suffer, and (3) Whether the builder has a pattern of repeated defaults. This means if a builder has a history of cheating multiple buyers, the compensation can be higher. The officer considers the actual financial impact on you. Document all your losses including rent paid due to delayed possession, loan interest paid, mental distress, and any other financial impact to maximize your compensation claim.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VI - Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "40",
+    "title": "Recovery of Interest, Penalty or Compensation",
+    "description": "If a promoter or an allottee or a real estate agent, as the case may be, fails to pay any interest or penalty or compensation imposed on him, by the adjudicating officer or the Regulatory Authority or the Appellate Tribunal, it shall be recoverable from such promoter or allottee or real estate agent, in such manner as may be prescribed as an arrears of land revenue.",
+    "simplified_text": "If a builder refuses to pay the penalty, interest, or compensation ordered by RERA, the amount can be recovered as 'arrears of land revenue'. This is a very powerful recovery mechanism where the government's revenue department can attach and sell the builder's property to recover the money owed to you. This is the same method used for recovering unpaid taxes. So even if a builder ignores the RERA order, the government machinery can enforce it by seizing the builder's assets. If the builder is not paying despite a RERA order, approach the district collector for revenue recovery.",
+    "punishment": "Recovery as arrears of land revenue through attachment and sale of property",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VI - Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "43",
+    "title": "Establishment of Real Estate Appellate Tribunal",
+    "description": "The appropriate Government shall, within a period of one year from the date of coming into force of this Act, by notification, establish an Appellate Tribunal to be known as the Real Estate Appellate Tribunal to hear appeals from the orders, directions or decisions of the Authority or the adjudicating officer. The Appellate Tribunal shall consist of a Chairperson and not less than two whole time Members, of whom one shall be a judicial member and the other shall be a technical or administrative member.",
+    "simplified_text": "Every state must set up a Real Estate Appellate Tribunal (REAT) to hear appeals against RERA orders. If you are not satisfied with RERA's decision, you can appeal to the Appellate Tribunal. Similarly, if a builder is not happy with a RERA order, they can also appeal. The Tribunal has a Chairperson, a judicial member (with legal background), and a technical/administrative member. The Appellate Tribunal provides a higher level of review to ensure fairness for both parties.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VIII - The Real Estate Appellate Tribunal",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Appeal to Appellate Tribunal",
+    "description": "Any person aggrieved by any direction or order or decision of the Authority or the adjudicating officer may prefer an appeal to the Appellate Tribunal having jurisdiction over the matter. Every appeal shall be filed within a period of sixty days from the date on which a copy of the direction or order or decision made by the Authority or the adjudicating officer is received by the person aggrieved. Provided that the Appellate Tribunal may entertain an appeal after the expiry of sixty days if it is satisfied that there was sufficient cause for not filing it within that period. Provided further that no appeal shall lie against an interim order of the Authority.",
+    "simplified_text": "You must file an appeal within 60 days of receiving the RERA order. The Tribunal may accept late appeals if you have a valid reason for the delay. Important: you cannot appeal against interim (temporary) orders of RERA. The appeal must be filed before the Appellate Tribunal that has jurisdiction over the area where the RERA Authority is located. When filing an appeal, you need to submit the RERA order, your grounds of appeal, and pay the prescribed fee. The appeal process is generally faster and simpler than going to a civil court.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VIII - The Real Estate Appellate Tribunal",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "58",
+    "title": "Appeal to High Court",
+    "description": "Any person aggrieved by any decision or order of the Appellate Tribunal, may file an appeal to the High Court within a period of sixty days from the date of communication of the decision or order of the Appellate Tribunal to him on any question of fact or law arising out of such order. Provided that the High Court may, if it is satisfied that the applicant was prevented by sufficient cause from filing the appeal within the said period, allow it to be filed within a further period not exceeding sixty days.",
+    "simplified_text": "If you are not satisfied with the Appellate Tribunal's decision, you can appeal to the High Court within 60 days. The High Court may allow late filing if you have a good reason. The appeal can be on questions of both fact and law. This provides an additional layer of judicial review. However, most disputes get resolved at the RERA Authority or Appellate Tribunal level. Going to High Court should be considered as a last resort as it involves higher costs and longer timelines. Many landmark RERA judgments by High Courts have strengthened homebuyer protections.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "VIII - The Real Estate Appellate Tribunal",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "59",
+    "title": "Penalty for Non-Registration of Real Estate Project",
+    "description": "If any promoter contravenes the provisions of section 3, he shall be liable to a penalty which may extend up to ten percent of the estimated cost of the real estate project. If after being penalised, the promoter continues to violate section 3, he shall be punishable with imprisonment for a term which may extend up to three years or with fine which may extend up to a further ten percent of the estimated cost of the real estate project, or with both.",
+    "simplified_text": "If a builder sells property without RERA registration, the penalty is up to 10% of the total estimated project cost. If the builder continues to sell without registration even after being penalized, they face imprisonment up to 3 years or an additional fine up to 10% of the project cost, or both. For a project worth Rs 100 crore, the fine alone can be up to Rs 10 crore and then Rs 20 crore for continued violation. This is a very serious penalty. If you know of a builder selling in an unregistered project, report them to RERA immediately.",
+    "punishment": "Penalty up to 10% of estimated project cost; continued violation: imprisonment up to 3 years or additional fine up to 10%, or both",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "60",
+    "title": "Penalty for Non-Registration of Real Estate Agent",
+    "description": "If any real estate agent contravenes the provisions of section 9, he shall be liable to a penalty of ten thousand rupees for every day during which such default continues, which may cumulatively extend up to five percent of the cost of the apartment, plot or building, as the case may be, of the real estate project, for which the sale or purchase has been facilitated. If after being penalised, the agent continues to violate section 9, he shall be punishable with imprisonment for a term which may extend up to one year or with fine for every day during which such default continues, which may cumulatively extend up to further ten percent of the cost, or with both.",
+    "simplified_text": "If a property broker operates without RERA registration, they face a penalty of Rs 10,000 per day of default, which can go up to 5% of the apartment cost. For continued violation after penalty, the agent faces imprisonment up to 1 year or additional fine up to 10% of the property cost, or both. For example, if the apartment costs Rs 1 crore, the initial penalty can be up to Rs 5 lakh, and for continued default, up to Rs 10 lakh plus possible jail time. Always verify your broker's RERA registration before engaging their services.",
+    "punishment": "Rs 10,000 per day of default up to 5% of property cost; continued violation: imprisonment up to 1 year or fine up to 10% of cost, or both",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "61",
+    "title": "Penalty for Contravention of Section 4 (False Information in Application)",
+    "description": "If any promoter provides false information or contravenes the provisions of section 4, he shall be liable to a penalty which may extend up to five percent of the estimated cost of the real estate project, as determined by the Authority.",
+    "simplified_text": "If a builder provides false or incorrect information in the RERA registration application (such as wrong project details, fake approvals, or incorrect land title information), the penalty is up to 5% of the estimated project cost. For a Rs 200 crore project, this could be up to Rs 10 crore. Builders must provide truthful information about past projects, approvals, land title, and all other details. If you discover that a builder has provided false information on the RERA website, you should file a complaint.",
+    "punishment": "Penalty up to 5% of estimated project cost",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "62",
+    "title": "Penalty for Contravention of Other Provisions of the Act by Promoter",
+    "description": "If any promoter contravenes any other provisions of this Act, other than that provided under section 3 or section 4, he shall be liable to a penalty which may extend up to five percent of the estimated cost of the real estate project as determined by the Authority. If after being penalised, the promoter continues to contravene the provisions, he shall be punishable with imprisonment for a term which may extend up to three years or with fine which may extend up to a further ten percent of the estimated cost of the real estate project, or with both.",
+    "simplified_text": "For any other RERA violation by a builder (such as not maintaining the 70% escrow account, not updating the RERA website, unauthorized changes to plans, not handing over conveyance deed, etc.), the penalty is up to 5% of the estimated project cost. If the builder continues to violate even after being penalized, they face imprisonment up to 3 years or an additional fine up to 10% of the project cost, or both. This is a catch-all penalty provision that covers all builder obligations under RERA.",
+    "punishment": "Penalty up to 5% of estimated project cost; continued violation: imprisonment up to 3 years or additional fine up to 10%, or both",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "65",
+    "title": "Penalty for Failure to Comply with Orders of Authority",
+    "description": "If any promoter, who fails to comply with, or contravenes any of the orders or directions of the Authority, shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to ten percent of the estimated cost of the real estate project, or with both.",
+    "simplified_text": "If a builder defies or fails to comply with RERA's orders or directions, they face imprisonment up to 3 years or fine up to 10% of the estimated project cost, or both. This is one of the strongest enforcement provisions in RERA. If RERA orders a builder to refund your money or complete the project, and the builder ignores the order, they can be sent to jail. This provision gives RERA real teeth to enforce its decisions. If a builder is ignoring a RERA order in your favour, file a fresh complaint for non-compliance under this section.",
+    "punishment": "Imprisonment up to 3 years or fine up to 10% of estimated project cost, or both",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "69",
+    "title": "Offences by Companies",
+    "description": "Where an offence under this Act has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly. If the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such persons shall also be deemed to be guilty.",
+    "simplified_text": "When a builder company commits a RERA offence, not just the company but also every person in charge of the company (directors, managers, officers) can be held personally liable and punished. If the offence happened with the knowledge or consent of any director or officer, they too are personally guilty. This 'lifting of the corporate veil' prevents builders from hiding behind their company structure. Directors and key officials of builder companies can face personal imprisonment and fines for RERA violations. This is a strong deterrent against corporate fraud in real estate.",
+    "punishment": "Personal liability of directors, managers, and officers of the company; same punishment as for the company",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "70",
+    "title": "Cognizance of Offences",
+    "description": "No court shall take cognizance of any offence punishable under this Act or the rules or regulations made thereunder, save on a complaint in writing made by the Authority or any officer authorised by the Authority in this behalf. No court inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of the First Class shall try any offence punishable under this Act.",
+    "simplified_text": "Criminal prosecution under RERA can only be initiated by the RERA Authority itself or an officer authorized by RERA. You cannot directly file a criminal case under RERA in a regular court. The complaint must go through RERA first. The case must be tried by a Metropolitan Magistrate or Judicial Magistrate First Class (not lower courts). This means the criminal prosecution process is controlled by RERA, which ensures that only genuine cases proceed to criminal trial. First file your complaint with RERA, and if criminal action is warranted, RERA will initiate prosecution.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "71",
+    "title": "Compounding of Offences",
+    "description": "Any offence punishable under this Act, may either before or after the institution of prosecution, be compounded by the Authority on such terms and conditions and on payment of such sum as may be prescribed. Provided that such sum shall not be less than the minimum penalty and not exceed the maximum penalty prescribed for the offence. The Authority shall not compound any offence unless the allottee, promoter or the real estate agent, as the case may be, has made good the loss or damage so caused to the other party.",
+    "simplified_text": "RERA offences can be 'compounded' (settled by paying a sum) either before or after prosecution begins. However, the amount paid for compounding must be between the minimum and maximum penalty prescribed for that offence. Most importantly, the offender must first compensate the affected party for all losses before the offence can be compounded. This means a builder cannot just pay a fine and escape. They must first make good on your losses (refund, compensation, interest) before seeking to compound the offence. This protects homebuyer interests even in the settlement process.",
+    "punishment": "Compounding sum between minimum and maximum penalty; loss must be made good first",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "72",
+    "title": "Authority to Be Deemed Civil Court for Certain Purposes",
+    "description": "The Authority and the adjudicating officer shall, for the purposes of this Act, have the same powers as are vested in a civil court under the Code of Civil Procedure, 1908, while trying a suit, in respect of the following matters: (a) summoning and enforcing the attendance of any person and examining him on oath; (b) requiring the discovery and production of documents; (c) receiving evidence on affidavits; (d) issuing commissions for examination of witnesses or documents; (e) reviewing its decisions; (f) any other matter which may be prescribed.",
+    "simplified_text": "RERA has the same powers as a civil court for: summoning witnesses, requiring production of documents, receiving evidence, examining witnesses, and reviewing its own decisions. This means RERA can compel builders to appear, produce financial records, and give testimony under oath. If a builder tries to avoid RERA proceedings, they can be summoned just like in a civil court. RERA proceedings are quasi-judicial in nature and carry the same legal weight as civil court proceedings. This is why RERA orders are enforceable and binding.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "IX - Offences, Penalties and Adjudication",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  },
+  {
+    "section_number": "79",
+    "title": "Bar of Jurisdiction of Civil Courts",
+    "description": "No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which the Authority or the adjudicating officer or the Appellate Tribunal is empowered by or under this Act to determine and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.",
+    "simplified_text": "Once RERA has jurisdiction over a matter, no civil court can entertain a case on the same subject. This means if your dispute falls under RERA, you must approach RERA and not the civil court. No court can grant an injunction against RERA proceedings. This provision ensures that RERA is the primary forum for real estate disputes and builders cannot drag cases to civil courts to delay proceedings. However, High Courts retain their constitutional powers under Articles 226 and 227 of the Constitution. Consumer courts may also have concurrent jurisdiction in some cases.",
+    "punishment": null,
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "chapter": "X - Miscellaneous",
+    "categories": [
+      "real-estate-regulation"
+    ]
+  }
+]

@@ -1,0 +1,800 @@
+[
+  {
+    "section_number": "5",
+    "title": "Transfer of Property Defined",
+    "description": "In the following sections 'transfer of property' means an act by which a living person conveys property, in present or in future, to one or more other living persons, or to himself and one or more other living persons; and 'to transfer property' is to perform such act. 'Living person' includes a company or association or body of individuals, whether incorporated or not, but nothing herein contained shall affect any law for the time being in force relating to transfer of property by act of parties or by operation of law.",
+    "simplified_text": "Transfer of property means a living person (including companies and associations) passing property rights to another living person, either now or in the future. This covers voluntary transfers between parties, not transfers by court orders or inheritance. If you are buying, selling, gifting, leasing, or mortgaging property, this definition applies to your transaction. Key point: both transferor and transferee must be 'living persons' at the time of transfer.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "6",
+    "title": "What May Be Transferred",
+    "description": "Property of any kind may be transferred, except as otherwise provided by this Act or by any other law for the time being in force. The following cannot be transferred: (a) The chance of an heir-apparent succeeding to an estate (spes successionis); (b) A mere right of re-entry for breach of a condition subsequent; (c) An easement apart from the dominant heritage; (d) An interest in property restricted in its enjoyment to the owner personally (e.g. service tenure); (dd) A right to future maintenance; (e) A mere right to sue; (f) A public office or the salary of a public officer; (g) Stipends allowed to military and civil pensioners; (h) No transfer can be made to defeat or delay creditors; (i) A tenant having an untransferable right of occupancy shall not transfer it.",
+    "simplified_text": "Almost any property can be transferred, but there are important exceptions. You CANNOT transfer: (1) Your expected inheritance before someone dies -- a son cannot sell his father's property while the father is alive; (2) The right to re-enter land for breach of conditions; (3) Easement rights separately from the property they benefit; (4) Rights personal to you like service tenures; (5) Future maintenance rights; (6) A bare right to file a lawsuit; (7) Government pensions or salaries; (8) You cannot transfer property to cheat your creditors -- such transfers are voidable. If you are a tenant with non-transferable occupancy rights, you cannot sublet or assign your tenancy.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "7",
+    "title": "Persons Competent to Transfer",
+    "description": "Every person competent to contract and entitled to transferable property, or authorised to dispose of transferable property not his own, is competent to transfer such property either wholly or in part, and either absolutely or conditionally, in the circumstances, to the extent and in the manner allowed and prescribed by any law for the time being in force.",
+    "simplified_text": "To transfer property, you must meet two conditions: (1) You must be competent to contract -- meaning you are an adult (18+ years), of sound mind, and not disqualified by any law; (2) You must own the property or be legally authorised to dispose of it (like a power of attorney holder or legal guardian). Minors cannot transfer property -- any such transfer is void. A person of unsound mind also cannot transfer property. If you hold a power of attorney, check that it specifically authorises you to sell/transfer the property in question.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "8",
+    "title": "Operation of Transfer",
+    "description": "Unless a different intention is expressed or necessarily implied, a transfer of property passes forthwith to the transferee all the interest which the transferor is then capable of passing in the property, and in the legal incidents thereof. Such incidents include, where the property is land, the easements annexed thereto, the rents and profits thereof accruing after the transfer, and all things attached to the earth.",
+    "simplified_text": "When you transfer property, the buyer/transferee gets everything that comes with it unless you specifically exclude something. For land, this automatically includes: (1) All easement rights attached to the land (like right of way); (2) Rents and profits earned after the transfer date; (3) All things attached to the earth -- trees, buildings, fixtures. So if you sell land with a house and trees, the buyer gets all of it unless the sale deed specifically excludes certain items. Practical tip: If you want to retain mineral rights, timber rights, or any specific benefit, you must expressly mention it in the transfer deed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "9",
+    "title": "Oral Transfer",
+    "description": "A transfer of property may be made without writing in every case in which a writing is not expressly required by law.",
+    "simplified_text": "Property can be transferred orally (without a written document) unless the law specifically requires writing. However, in practice, writing IS required for: (1) Sale of immovable property worth more than Rs. 100 (Section 54) -- effectively all immovable property sales need a registered sale deed; (2) Mortgages (Section 59); (3) Leases for more than 1 year (Section 107); (4) Gifts of immovable property (Section 123). Movable property like furniture, jewellery, or vehicles can be transferred orally by delivery of possession. Practical advice: Always get a written and registered document for any significant property transfer to avoid disputes.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "10",
+    "title": "Condition Restraining Alienation",
+    "description": "Where property is transferred subject to a condition or limitation absolutely restraining the transferee or any person claiming under him from parting with or disposing of his interest in the property, the condition or limitation is void, except in the case of a lease where the condition is for the benefit of the lessor or those claiming under him. Property may be transferred to or for the benefit of a woman (not being a Hindu, Muhammadan or Buddhist) so that she shall not have power during her marriage to transfer or charge the same or her beneficial interest therein.",
+    "simplified_text": "If you transfer property with a condition that the buyer can NEVER sell or dispose of it, that condition is void and unenforceable. A person who receives property has the right to further transfer it -- you cannot permanently prevent this. Exception: In a lease agreement, the landlord CAN restrict the tenant from subletting or assigning the lease. Practical example: If a father gifts property to his son with the condition 'you can never sell this property', the gift is valid but the condition is void -- the son can sell it. However, reasonable restrictions (like not selling for a specified period) may be upheld by courts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "11",
+    "title": "Restriction Repugnant to Interest Created",
+    "description": "Where, on a transfer of property, an interest therein is created absolutely in favour of any person, but the terms of the transfer direct that such interest shall be applied or enjoyed in a particular manner, he shall be entitled to enjoy the property in any manner he chooses. Where any such direction has been made in respect of one piece of immovable property for the purpose of securing the beneficial enjoyment of another piece of such property, nothing in this section shall be deemed to affect any right which the transferee of the latter piece may have to enforce such direction.",
+    "simplified_text": "If you transfer property to someone absolutely (as full owner) but also add conditions on how they must use or enjoy it, those conditions are void. The new owner can use the property however they wish. Example: If you sell a house to someone but say 'you must only use it as a residence, not a shop', the buyer becomes full owner and can use it as a shop. However, if the restriction is to protect the beneficial enjoyment of another property (like a mutual easement arrangement), it can be enforced. Practical tip: If you want to impose lasting use restrictions, consider a lease rather than an outright sale.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "I - Preliminary",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "54",
+    "title": "Sale Defined",
+    "description": "'Sale' is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised. Such transfer, in the case of tangible immovable property of the value of one hundred rupees and upwards, or in the case of a reversion or other intangible thing, can be made only by a registered instrument. In the case of tangible immovable property of a value less than one hundred rupees, such transfer may be made either by a registered instrument or by delivery of the property. Delivery of tangible immovable property takes place when the seller places the buyer, or such person as he directs, in possession of the property. Contract for sale: A contract for the sale of immovable property is a contract that a sale of such property shall take place on terms settled between the parties. It does not, of itself, create any interest in or charge on such property.",
+    "simplified_text": "A sale is the transfer of ownership of property in exchange for a price (money). For immovable property (land, house, flat), a registered sale deed is mandatory. Without registration, no ownership transfers -- even if you have paid the full price. A mere agreement to sell (even if notarized) does NOT transfer ownership; it only gives you the right to sue for specific performance. Practical advice for buyers: (1) Always insist on a registered sale deed; (2) An agreement to sell does not make you the owner; (3) Get the sale deed registered at the Sub-Registrar's office; (4) Pay stamp duty as per your state's rates. For sellers: Ownership passes only upon registration, not upon receiving payment.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Sale of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "55",
+    "title": "Rights and Liabilities of Buyer and Seller",
+    "description": "In the absence of a contract to the contrary, the buyer and seller of immovable property respectively are subject to the following liabilities and have the following rights: The seller is bound (a) to disclose to the buyer any material defect in the property or in the seller's title thereto of which the seller is aware and the buyer is not aware; (b) to produce to the buyer on his request for examination all documents of title relating to the property; (c) to answer all relevant questions put to him by the buyer; (d) on payment of purchase money, to execute a proper conveyance; (e) to take reasonable care of the property between the date of contract and delivery; (f) to give possession of the property; (g) to pay all public charges and rent accrued due till the date of sale. The buyer is bound (a) to disclose to the seller any fact materially increasing the value of the property of which the buyer is aware and the seller is not; (b) to pay the purchase money; (c) to bear loss to the property after ownership passes to him.",
+    "simplified_text": "Seller's duties: (1) Disclose all material defects in the property and title -- hiding defects can lead to the sale being set aside; (2) Show all title documents to the buyer on request; (3) Answer all questions truthfully; (4) Execute and register the sale deed after receiving payment; (5) Take care of the property until handing over possession; (6) Hand over possession; (7) Pay all pending taxes, utility bills, and charges up to the sale date. Buyer's duties: (1) Disclose any fact that increases the property's value if the seller is unaware; (2) Pay the agreed price; (3) Bear any loss or damage to the property after ownership passes. Practical advice: Always do a thorough title search, get an encumbrance certificate, verify property tax receipts, and check for any pending litigation before buying property.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Sale of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "56",
+    "title": "Marshalling by Subsequent Purchaser",
+    "description": "If the owner of two or more properties mortgages them to one person and then sells one or more of the properties to another person, the buyer is, in the absence of a contract to the contrary, entitled to have the mortgage-debt satisfied out of the property or properties not sold to him, so far as the same will extend, but not so as to prejudice the rights of the mortgagee or persons claiming under him or of any other person who has for consideration acquired an interest in any of the properties.",
+    "simplified_text": "This protects buyers of mortgaged property. If a person owns Properties A and B, mortgages both to a bank, and then sells Property A to you, you have the right to ask that the mortgage debt be recovered first from Property B (the unsold property). This is called 'marshalling'. However, this right cannot harm the mortgagee (bank) or other buyers. Practical advice: Before buying any property, always check for existing mortgages by getting an encumbrance certificate from the Sub-Registrar's office. If the property is mortgaged, ensure the seller clears the mortgage or you obtain a no-objection certificate from the lender.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Sale of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "57",
+    "title": "Provision by Court for Encumbrances and Sale Price",
+    "description": "Where immovable property subject to any encumbrances, whether secured by the deposit of title-deeds or otherwise, is sold by the court or in execution of a decree, the court may, if it thinks fit, direct or allow payment into court of the amount needed to meet the encumbrance and the amount of the purchase money. The court may then make proper provision for clearing the property from the encumbrance and distributing the balance of the purchase money.",
+    "simplified_text": "When a court orders the sale of property (like in an execution proceeding or partition suit) and the property has existing encumbrances (mortgages, charges, liens), the court can manage the sale proceeds to first clear those encumbrances and then distribute the remaining money. This protects both the buyer (who gets clear title) and the creditors (who get paid from the sale proceeds). Practical relevance: If you are buying property through a court auction, the court ensures you receive the property free of encumbrances by directing payment to the mortgage holder first.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Sale of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "58",
+    "title": "Mortgage, Mortgagor, Mortgagee, Mortgage-Money and Mortgage-Deed Defined",
+    "description": "A mortgage is the transfer of an interest in specific immovable property for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability. The transferor is called a mortgagor, the transferee a mortgagee; the principal money and interest of which payment is secured for the time being are called the mortgage-money; and the instrument by which the transfer is effected is called a mortgage-deed. (a) Simple mortgage: where the mortgagor binds himself personally to pay and agrees that if he fails, the mortgagee shall have right to sell the property. (b) Mortgage by conditional sale: where the mortgagor ostensibly sells the property on condition that the sale becomes absolute on default. (c) Usufructuary mortgage: where the mortgagor delivers possession and authorises the mortgagee to retain it and receive rents and profits in lieu of interest. (d) English mortgage: where the mortgagor transfers the property absolutely to the mortgagee and binds himself to repay on a certain date, upon which the mortgagee shall re-transfer. (e) Mortgage by deposit of title deeds (equitable mortgage): where a person delivers title deeds to a creditor in specified towns. (f) Anomalous mortgage: a mortgage which is not any of the above or is a combination.",
+    "simplified_text": "A mortgage is when you use your immovable property (land, house, flat) as security for a loan. You remain the owner but give the lender certain rights over the property until the loan is repaid. Types of mortgages: (1) SIMPLE MORTGAGE -- Most common for home loans; you promise to repay and if you default, the bank can sell your property through court; (2) MORTGAGE BY CONDITIONAL SALE -- You 'sell' the property to the lender with a condition that the sale will be cancelled once you repay; if you default, the sale becomes final; (3) USUFRUCTUARY MORTGAGE -- You hand over possession; the lender collects rent/income from the property instead of charging interest; (4) ENGLISH MORTGAGE -- You transfer full ownership to the lender with a promise that they will return it once you repay by a fixed date; (5) EQUITABLE MORTGAGE (Deposit of Title Deeds) -- You simply deposit your property documents with the lender (common with banks); (6) ANOMALOUS MORTGAGE -- Any combination of the above. Practical tip: Banks typically use simple mortgage or equitable mortgage for home loans.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "59",
+    "title": "Mortgage When to Be by Assurance",
+    "description": "Where the principal money secured is one hundred rupees or upwards, a mortgage other than a mortgage by deposit of title-deeds can be effected only by a registered instrument signed by the mortgagor and attested by at least two witnesses. Where the principal money secured is less than one hundred rupees, a mortgage may be effected either by a registered instrument or (except in the case of a simple mortgage) by delivery of the property.",
+    "simplified_text": "For all practical purposes (since almost every mortgage involves more than Rs. 100), a mortgage MUST be created by a registered mortgage deed signed by the mortgagor and witnessed by at least two people. The one important exception is an EQUITABLE MORTGAGE (mortgage by deposit of title deeds) -- this does NOT require a registered document; you just deposit your original title deeds with the bank/lender. This is why banks often take your original property documents when giving a home loan without requiring a separate registered mortgage deed. Practical advice: (1) Keep copies of all documents you deposit with the lender; (2) After repaying the loan, immediately collect your original documents; (3) Get a release/satisfaction certificate from the lender.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "60",
+    "title": "Right of Mortgagor to Redeem",
+    "description": "At any time after the principal money has become due, the mortgagor has a right, on payment or tender at a proper time and place of the mortgage-money, to require the mortgagee (a) to deliver to the mortgagor the mortgage-deed and all documents relating to the mortgaged property which are in the possession or power of the mortgagee, (b) where the mortgagee is in possession of the mortgaged property, to deliver possession thereof to the mortgagor, and (c) at the cost of the mortgagor, either to re-transfer the mortgaged property to him or to such third person as he may direct, or to execute and have registered an acknowledgment in writing that any right in derogation of his interest transferred to the mortgagee has been extinguished. This right is called the right to redeem and a suit to enforce it is called a suit for redemption.",
+    "simplified_text": "The RIGHT TO REDEEM is the most important right of any borrower/mortgagor. Once the loan becomes due, you have the right to repay the full amount and get back: (1) Your original property documents; (2) Possession of your property (if the lender had it); (3) A re-transfer of the property or a release certificate. This right cannot be taken away by any agreement -- even if your mortgage deed says otherwise. This is called 'once a mortgage, always a mortgage'. Practical advice: (1) Even if you have defaulted on EMIs, you can still redeem the property by paying the entire outstanding amount; (2) The lender must return your documents within a reasonable time after full repayment; (3) If the lender refuses, file a suit for redemption in civil court; (4) After redemption, get the mortgage release registered.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "60A",
+    "title": "Obligation of Mortgagor to Transfer to Third Party Instead of Re-transference to Mortgagor",
+    "description": "Where a mortgagor is entitled to redemption, then on the fulfilment of any conditions on the fulfilment of which he would be entitled to require a re-transfer, he may require the mortgagee, instead of re-transferring the property, to assign the mortgage-debt and transfer the mortgaged property to such third person as the mortgagor may direct; and the mortgagee shall be bound to assign and transfer accordingly.",
+    "simplified_text": "When redeeming your property, you have the right to direct the mortgagee (lender) to transfer the mortgage to a third party instead of transferring the property back to you. This is useful when you are refinancing -- for example, if you want to switch your home loan from Bank A to Bank B at a lower interest rate, you can ask Bank A to transfer the mortgage directly to Bank B. Practical advice: This section is the legal basis for home loan balance transfers. If another bank offers better interest rates, you can use this right to transfer your loan without first getting the property re-transferred to you.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "61",
+    "title": "Right to Redeem Separately or Simultaneously",
+    "description": "A mortgagor who has executed two or more mortgages in favour of the same mortgagee shall, in the absence of a contract to the contrary, when the principal money of any two or more of the mortgages has become due, be entitled to redeem any one such mortgage separately, or any two or more of such mortgages together.",
+    "simplified_text": "If you have taken multiple loans from the same lender secured by different properties, you have the right to repay and redeem any one property separately without being forced to repay all loans simultaneously. Example: If you have mortgaged Property A and Property B to the same bank for two different loans, you can repay the loan on Property A and get it released while continuing the loan on Property B. The bank cannot insist that you repay both loans together. However, if your mortgage agreement says otherwise, that contract prevails.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "67",
+    "title": "Right to Foreclosure or Sale",
+    "description": "In the absence of a contract to the contrary, the mortgagee has, at any time after the mortgage-money has become due to him, and before a decree has been made for the redemption of the mortgaged property, or the mortgage-money has been paid or deposited as hereinafter provided, a right to obtain from the court a decree that the mortgagor shall be absolutely debarred of his right to redeem the property, or a decree that the property be sold. A suit to obtain a decree that a mortgagor shall be absolutely debarred of his right to redeem the mortgaged property is called a suit for foreclosure. Nothing in this section shall be deemed to authorise any mortgagee other than a mortgagee by conditional sale or a mortgagee under an anomalous mortgage to institute a suit for foreclosure.",
+    "simplified_text": "When a borrower defaults on the mortgage, the lender has two remedies: (1) FORECLOSURE -- The lender can ask the court to permanently take away the borrower's right to redeem the property. The property then becomes the lender's absolutely. This is only available for mortgage by conditional sale and anomalous mortgages; (2) SALE -- The lender can ask the court to order the sale of the property and recover the loan amount from the sale proceeds. This is available for all types of mortgages. Important: Banks and financial institutions today mostly use the SARFAESI Act 2002 for recovery, which allows them to sell the property without going to court. However, for private lenders and older mortgages, these TPA provisions still apply. Practical advice: If you receive a notice of foreclosure or sale, immediately consult a lawyer and explore options to repay or negotiate with the lender.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "67A",
+    "title": "Mortgagee When Bound to Bring One Suit on Several Mortgages",
+    "description": "A mortgagee who holds two or more mortgages executed by the same mortgagor in respect of each of which he has a right to obtain the same kind of decree under section 67, and who sues to obtain such decree on any one of such mortgages, shall, in the absence of a contract to the contrary, be bound to sue on all the mortgages in respect of which the mortgage-money has become due.",
+    "simplified_text": "If a lender holds multiple mortgages from the same borrower and wants to sue for recovery on one, they must sue on ALL the mortgages where money has become due. The lender cannot selectively enforce only one mortgage and ignore others -- they must consolidate all claims into a single lawsuit. This protects borrowers from being harassed by multiple lawsuits. Practical relevance: If your bank holds mortgages on two of your properties and both loans are in default, the bank must file one combined suit, not two separate suits.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "68",
+    "title": "Right to Sue for Mortgage-Money",
+    "description": "The mortgagee has a right to sue for the mortgage-money in the following cases and no others: (a) where the mortgagor binds himself to repay the same (i.e., simple mortgage and English mortgage); (b) where, by any cause other than the wrongful act or default of the mortgagor or mortgagee, the mortgaged property is wholly or partially destroyed or the security is rendered insufficient, and the mortgagor has not given additional security; (c) where the mortgagee is deprived of the whole or part of his security by or in consequence of the wrongful act or default of the mortgagor; (d) where the mortgagee being entitled to possession, the mortgagor fails to deliver the same.",
+    "simplified_text": "The lender can file a personal money suit (not just against the property, but against the borrower personally) in these cases: (1) In a simple mortgage or English mortgage where the borrower has personally promised to repay; (2) If the mortgaged property gets destroyed (like by fire, flood, or earthquake) and the borrower refuses to provide alternative security; (3) If the borrower deliberately damages or reduces the value of the mortgaged property; (4) If the borrower refuses to hand over possession when the lender is entitled to it. In a usufructuary mortgage, the lender generally cannot sue the borrower personally for the money -- recovery is limited to the property income. Practical tip: Always check your mortgage deed to see if you have given a personal guarantee/covenant to repay.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "69",
+    "title": "Power of Sale When Valid",
+    "description": "No mortgagee has power to sell the mortgaged property otherwise than by institution of a suit, except where: (a) the mortgage-deed expressly confers a power of sale on the mortgagee without court intervention; (b) the mortgage is an English mortgage and the mortgagee is the Government; (c) the mortgage is an English mortgage and the mortgaged property or any part thereof was on the date of the mortgage situate within the towns of Calcutta, Madras, Bombay, or in any other town which the State Government may specify. Where such a power is conferred, the mortgagee may sell the property only after serving notice and following specified procedures.",
+    "simplified_text": "Normally, a mortgagee (lender) CANNOT sell the mortgaged property without filing a court case. But there are exceptions where they can sell without going to court: (1) The mortgage deed specifically gives the lender this power (power of sale clause); (2) The mortgage is an English mortgage with the Government; (3) The mortgage is an English mortgage and the property is in specified cities. Even with a power of sale clause, the lender must serve proper notice to the borrower before selling. Note: For banks and financial institutions, the SARFAESI Act 2002 now provides a much more commonly used mechanism for selling mortgaged property without court intervention. Practical advice: Read your loan agreement carefully to check if it contains a power of sale clause. If you receive a sale notice, act immediately -- you still have the right to redeem by paying the full amount before the sale.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "76",
+    "title": "Liabilities of Mortgagee in Possession",
+    "description": "When, during the subsistence of the mortgage, the mortgagee takes possession of the mortgaged property: (a) he must manage the property as a person of ordinary prudence would manage it if it were his own; (b) he must use his best endeavours to collect the rents and profits thereof; (c) he must pay the Government revenue, all rents, and all public charges accruing due in respect of the property; (d) he must make necessary repairs from the income; (e) he must not commit any act which is destructive or permanently injurious to the property; (f) he must keep clear, full, and accurate accounts of all sums received and spent.",
+    "simplified_text": "If the lender (mortgagee) takes possession of your property during the mortgage period, they have strict legal duties: (1) They must manage the property like a careful owner -- not neglect it; (2) They must try to collect rent/income from the property; (3) They must pay property taxes and government charges from the income; (4) They must make necessary repairs; (5) They must NOT damage or permanently harm the property; (6) They must maintain proper accounts of all income received and expenses incurred. If the lender mismanages the property, you can hold them accountable. Practical tip: If your lender has taken possession, demand regular account statements showing rental income and expenses. Any surplus income after deducting the lender's dues must be credited toward your loan repayment.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "81",
+    "title": "Priority of Mortgages",
+    "description": "Where immovable property has been successively mortgaged to two or more persons, each subsequent mortgagee has, subject to the prior mortgage, the same rights against the mortgagor as an only mortgagee. Each subsequent mortgagee shall have the same rights against the mortgagor as if the prior mortgage did not exist.",
+    "simplified_text": "When the same property is mortgaged to multiple lenders at different times, the first mortgagee has priority over the second, the second over the third, and so on. This is called 'priority of mortgages'. The first lender's dues must be satisfied first from the sale proceeds. Example: If you mortgage your house first to Bank A (Rs. 50 lakhs) and then to Bank B (Rs. 20 lakhs), and the house is sold for Rs. 60 lakhs, Bank A gets Rs. 50 lakhs first, and Bank B gets only Rs. 10 lakhs. Practical advice: (1) Always check the encumbrance certificate before lending against property; (2) If you are a second mortgagee, ensure the property value is sufficient to cover both mortgages; (3) Mortgage priority depends on the date of registration, not the date of execution.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "91",
+    "title": "Persons Who May Sue for Redemption",
+    "description": "Besides the mortgagor, any of the following persons may redeem, or institute a suit for redemption of, the mortgaged property: (a) any person (other than the mortgagee of the interest sought to be redeemed) who has any interest in, or charge upon, the property mortgaged or in or upon the right to redeem the same; (b) any surety for the payment of the mortgage-debt or any part thereof; (c) any creditor of the mortgagor who has in a suit for the administration of his estate obtained a decree for sale of the mortgaged property.",
+    "simplified_text": "The right to redeem mortgaged property is not limited to just the borrower. The following people can also redeem: (1) Any person with an interest in the property -- such as a second mortgagee, a co-owner, a lessee, or a buyer of the equity of redemption; (2) A guarantor/surety who guaranteed the loan; (3) A creditor of the borrower who has obtained a court decree. Practical example: If your father mortgaged family property and is unable to repay, you (as a co-owner or legal heir with an interest) can step in and repay the mortgage to save the property. Similarly, if you are a tenant in a mortgaged property, you can redeem to protect your tenancy rights.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "92",
+    "title": "Subrogation",
+    "description": "Any of the persons referred to in section 91 (other than the mortgagor) who redeems the mortgaged property shall, on paying the mortgage-money, be subrogated to the rights of the mortgagee against the mortgagor to the extent necessary to give effect to his claim against the mortgagor or against the mortgaged property. A person who has advanced to a mortgagor money with which the mortgage has been redeemed shall be subrogated to the rights of the mortgagee whose mortgage has been redeemed, if the mortgagor has by a registered instrument agreed that such person shall be so subrogated.",
+    "simplified_text": "When a third party (not the original borrower) repays the mortgage, they step into the shoes of the original lender and get all the lender's rights against the borrower. This is called 'subrogation'. Example: If you are a guarantor and you repay the borrower's home loan to save the property from auction, you get the bank's rights against the borrower -- you can now recover the money from the borrower or even enforce the mortgage yourself. Similarly, if a new lender provides money to pay off an existing mortgage (loan refinancing), and there is a registered agreement for subrogation, the new lender gets the same security rights as the old lender. Practical tip: If you pay off someone else's mortgage, always ensure subrogation is documented in a registered instrument.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "96",
+    "title": "Mortgage by Deposit of Title Deeds",
+    "description": "In the towns of Calcutta, Madras and Bombay, and in any other town which the State Government may, by notification in the Official Gazette, specify in this behalf, a person desirous of creating a mortgage may do so by delivering title deeds to the creditor or his agent. Such a mortgage is called a mortgage by deposit of title deeds.",
+    "simplified_text": "An equitable mortgage (mortgage by deposit of title deeds) can be created simply by depositing your original property documents with the lender. This is the most common form of mortgage used by banks for home loans. Originally limited to Calcutta, Madras, and Bombay, state governments have now extended this to almost all major towns and cities across India. No registered mortgage deed is required -- just the deposit of title deeds with the intent to create security. Practical advice: (1) When you take a home loan, the bank will typically ask for original title deeds -- this creates an equitable mortgage; (2) Always get a receipt listing all documents deposited; (3) After full repayment, collect all original documents immediately; (4) If the bank loses your documents, they are liable to compensate you.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "100",
+    "title": "Charge",
+    "description": "Where immovable property of one person is by act of parties or operation of law made security for the payment of money to another, and the transaction does not amount to a mortgage, the latter person is said to have a charge on the property; and all the provisions hereinbefore contained which apply to a simple mortgage shall, so far as may be, apply to such charge. Nothing in this section applies to the charge of a trustee on the trust-property for expenses properly incurred in the execution of his trust.",
+    "simplified_text": "A charge is like a mortgage but without all the formalities. When property is made security for payment of money but the transaction does not technically qualify as a mortgage, it creates a charge. The same rules that apply to a simple mortgage apply to a charge. Example: If a court orders that certain property be used to secure payment of a debt, it creates a charge. Similarly, unpaid vendor's lien (seller's right over property until full payment is received) is a form of charge. Practical relevance: Charges are common in family settlements, court decrees, and partition suits. If property is subject to a charge in your favour, you have rights similar to a simple mortgagee -- including the right to have the property sold to recover your money.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "III - Mortgage of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "105",
+    "title": "Lease Defined",
+    "description": "A lease of immovable property is a transfer of a right to enjoy such property, made for a certain time, express or implied, or in perpetuity, in consideration of a price paid or promised, or of money, a share of crops, service or any other thing of value, to be rendered periodically or on specified occasions to the transferor by the transferee, who accepts the transfer on such terms. The transferor is called the lessor, the transferee is called the lessee, the price is called the premium, and the money, share, service or other thing so rendered is called the rent.",
+    "simplified_text": "A lease is when the property owner (lessor/landlord) gives someone else (lessee/tenant) the right to use and enjoy the property for a specified period in exchange for rent. The rent can be money, a share of crops (common in agricultural leases), or even services. Key elements of a valid lease: (1) There must be an identifiable property; (2) Transfer of the right to enjoy/possess the property; (3) The transfer must be for a definite period or in perpetuity; (4) There must be rent or consideration. A lease is different from a licence -- a lease creates an interest in the property, while a licence merely permits use. Practical tip: Always have a written lease agreement specifying the term, rent amount, maintenance responsibilities, security deposit terms, and notice period for termination.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "106",
+    "title": "Duration of Certain Leases in Absence of Written Contract or Local Usage",
+    "description": "In the absence of a contract or local law or usage to the contrary, a lease of immovable property for agricultural or manufacturing purposes shall be deemed to be a lease from year to year, terminable by six months' notice; and a lease of immovable property for any other purpose shall be deemed to be a lease from month to month, terminable by fifteen days' notice. Every such notice must be in writing, signed by or on behalf of the person giving it, and either be sent by post to the party who is intended to be bound by it or be tendered or delivered personally to such party.",
+    "simplified_text": "If your lease agreement does not specify a duration: (1) Agricultural or manufacturing lease -- it is a year-to-year lease, and either party must give 6 months' written notice to terminate, expiring at the end of a year of tenancy; (2) Residential or commercial lease -- it is a month-to-month lease, and either party must give 15 days' written notice to terminate, expiring at the end of a month of tenancy. The notice MUST be in writing (oral notice is not valid) and must be served by post or delivered in person. Practical advice: (1) If you are a tenant without a written lease, you still have protection -- the landlord must give 15 days' notice; (2) If you are a landlord, always send notice by registered post with acknowledgement for proof; (3) State-specific Rent Control Acts may override these provisions with longer notice periods and additional tenant protections.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "107",
+    "title": "Leases How Made",
+    "description": "A lease of immovable property from year to year, or for any term exceeding one year, or reserving a yearly rent, can be made only by a registered instrument. All other leases of immovable property may be made either by a registered instrument or by oral agreement accompanied by delivery of possession.",
+    "simplified_text": "How to create a valid lease: (1) Leases for MORE than 1 year, or year-to-year leases, or leases with yearly rent MUST be in writing and REGISTERED at the Sub-Registrar's office; (2) Leases for 1 year or less CAN be oral or unregistered, provided possession is given. Practical consequences: An unregistered lease for more than 1 year is not admissible as evidence in court for proving the lease terms. Many people sign 11-month lease agreements to avoid registration -- this is legally valid because it is for less than 1 year, but it must be renewed or a new agreement must be executed upon expiry. Practical advice: (1) For long-term leases, always register the lease deed; (2) Even for short-term leases, a written agreement is advisable for clarity; (3) Both landlord and tenant should keep original/copies of the lease.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "108",
+    "title": "Rights and Liabilities of Lessor and Lessee",
+    "description": "In the absence of a contract or local usage to the contrary: The lessor is bound (a) to disclose any material defect in the property, (b) on the lessee's request, to put him in possession, (c) to let the lessee peacefully possess and enjoy the property during the lease. The lessee is bound (a) to disclose to the lessor any fact regarding the property of which the lessee is aware and the lessor is not, and which materially increases the value; (b) to pay the rent; (c) to keep the property in as good condition as when delivered, reasonable wear and tear excepted; (d) not to use the property for purposes other than what it was leased for; (e) to allow the lessor to enter and inspect; (f) if the lessee discovers unauthorized encroachment, to inform the lessor; (g) at the end of the lease, to put the lessor into possession.",
+    "simplified_text": "Landlord's duties: (1) Disclose any hidden defects in the property (leaking roof, pest infestation, structural issues); (2) Give the tenant actual possession; (3) Ensure the tenant can peacefully enjoy the property without disturbance (covenant of quiet enjoyment). Tenant's duties: (1) Pay rent on time as agreed; (2) Maintain the property in good condition (normal wear and tear is acceptable); (3) Use the property only for the agreed purpose -- if leased as residence, don't run a business; (4) Allow the landlord to inspect the property with reasonable notice; (5) Inform the landlord if anyone encroaches on the property; (6) Not build permanent structures without permission; (7) Return the property in good condition when the lease ends. Practical advice: Put all these terms explicitly in your lease agreement to avoid disputes. State Rent Control Acts provide additional protections for tenants.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "109",
+    "title": "Rights of Lessor's Transferee",
+    "description": "If the lessor transfers the property leased, or any part thereof, or any part of his interest therein, the transferee, in the absence of a contract to the contrary, shall possess all the rights and, subject to the obligations, if any, of the lessor as to the property or part transferred so long as he is the owner of it.",
+    "simplified_text": "If your landlord sells the property to someone else while your lease is still running, the new owner steps into the shoes of the old landlord. The new owner: (1) Must honour your existing lease -- they cannot evict you simply because they bought the property; (2) Gets the right to collect rent from you; (3) Must fulfil all the landlord's obligations under the lease. Your lease continues on the same terms with the new owner. Practical advice for tenants: (1) If your landlord sells, continue paying rent to the new owner after receiving proper notice; (2) Your lease terms remain the same; (3) Get the new owner's details for communication. For buyers: Always check if the property has existing tenants and review their lease agreements before purchasing.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "111",
+    "title": "Determination of Lease",
+    "description": "A lease of immovable property determines: (a) by efflux of time; (b) where the lease has been made terminable on the happening of a specified event, by the happening of that event; (c) where the lessee's interest is dependent on the life of a person, by the death of that person; (d) if the lessee's interest becomes merged with the lessor's interest; (e) by express surrender; (f) by implied surrender; (g) by forfeiture -- by breach of condition, by denial of title; (h) by expiry of notice to quit.",
+    "simplified_text": "A lease can end in these ways: (1) EXPIRY -- The lease period agreed upon ends; (2) SPECIFIED EVENT -- If the lease says it ends on a certain event (like completion of a construction project), it ends when that event occurs; (3) DEATH -- If the lease is for someone's lifetime, it ends on their death; (4) MERGER -- If the tenant buys the property from the landlord, the lease merges with ownership; (5) SURRENDER -- The tenant voluntarily gives up the lease (must be by registered instrument for leases over 1 year); (6) FORFEITURE -- If the tenant breaches conditions (like subletting without permission, not paying rent, or denying the landlord's ownership); (7) NOTICE TO QUIT -- Either party gives proper written notice as required by Section 106. Practical advice: (1) A landlord cannot simply lock out a tenant -- proper legal process must be followed; (2) Non-payment of rent is a ground for forfeiture, but the landlord must give the tenant a chance to pay before forfeiting the lease.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "112",
+    "title": "Waiver of Forfeiture",
+    "description": "A forfeiture under section 111, clause (g) is waived by acceptance of rent which has become due since the forfeiture, or by distress for such rent, or by any other act on the part of the lessor showing an intention to treat the lease as subsisting. The lessor shall not be deemed to have waived the forfeiture by reason of his having accepted or distrained for rent due prior to the forfeiture.",
+    "simplified_text": "If the landlord accepts rent from the tenant AFTER a ground for forfeiture has arisen, the landlord is deemed to have waived (given up) the right to forfeit the lease. For example: if the tenant sublets without permission (a ground for forfeiture) but the landlord continues to accept rent after knowing about the subletting, the landlord loses the right to forfeit. However, accepting rent that was due BEFORE the forfeiture event does not count as waiver. Practical advice for landlords: If you discover a breach by your tenant and want to forfeit the lease, STOP accepting rent immediately. Continuing to accept rent after the breach means you have waived your right. Send a legal notice about the breach and demand possession.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "116",
+    "title": "Effect of Holding Over",
+    "description": "If a lessee or under-lessee of property remains in possession after the determination of the lease granted to him, and the lessor or his legal representative accepts rent from the lessee or under-lessee, or otherwise assents to his continuing in possession, the lease is, in the absence of an agreement to the contrary, renewed from year to year, or from month to month, according to the purpose for which the property is leased as specified in section 106.",
+    "simplified_text": "If a tenant continues to stay in the property after the lease expires and the landlord accepts rent or allows them to stay, a NEW lease is automatically created on the same terms. This is called 'holding over' or 'tenancy by holding over'. For residential/commercial property, this new tenancy is month-to-month; for agricultural property, it is year-to-year. All terms of the old lease apply to this new implied tenancy. Practical advice for landlords: (1) If you want the tenant to vacate after lease expiry, do NOT accept rent after the lease ends; (2) Send a written notice asking the tenant to vacate before or at the time the lease expires; (3) If you accept even one month's rent after expiry, a new tenancy is created. For tenants: Holding over gives you legal protection to stay as long as you continue paying rent and the landlord accepts it.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "117",
+    "title": "Exemption of Leases for Agricultural Purposes",
+    "description": "None of the provisions of this Chapter apply to leases for agricultural purposes, except in so far as the State Government may by notification published in the Official Gazette declare all or any of such provisions to be applicable to such leases, together with, or subject to those of the local law, if any, for the time being in force.",
+    "simplified_text": "Agricultural leases are largely exempt from the general lease provisions of the Transfer of Property Act. Each state has its own tenancy and land reform laws that govern agricultural leases. For example, states like Maharashtra (Bombay Tenancy Act), West Bengal (Bargadars Act), Kerala (Land Reforms Act) have their own rules for agricultural tenancies. The state government can choose to apply TPA lease provisions to agricultural leases through notification. Practical advice: If you are involved in an agricultural lease, check your state's specific tenancy laws rather than relying on TPA provisions. Agricultural tenants often have stronger protections (like rights against eviction, right to purchase) under state laws.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Lease of Immovable Property",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "118",
+    "title": "Exchange Defined",
+    "description": "When two persons mutually transfer the ownership of one thing for the ownership of another, neither thing or both things being money only, the transaction is called an 'exchange'. A transfer of property in completion of an exchange can be made only in the manner provided for the transfer of such property by sale.",
+    "simplified_text": "An exchange is when two people swap properties -- each transfers ownership of their property to the other. This is different from a sale because there is no (or only partial) money involved. Example: Person A owns a flat in Mumbai and Person B owns a plot in Pune. They agree to exchange their properties. The exchange deed must follow the same legal requirements as a sale -- so for immovable property, a registered exchange deed is required. If there is a price difference, one party may pay 'equality money' to compensate. Practical advice: (1) An exchange deed must be registered and stamp duty paid; (2) Both properties must be properly valued; (3) Each party must have clear title to their property; (4) Stamp duty is usually calculated on the higher-value property.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "V - Exchange",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "119",
+    "title": "Right of Party Deprived of Thing Received in Exchange",
+    "description": "If any party to an exchange or any person claiming through such party is by reason of any defect in the title of the other party deprived of the thing or any part of the thing received by him in exchange, then, unless a contrary intention appears from the terms of the exchange, such other party is liable to him or any person claiming through him for loss caused thereby, or at the option of the person so deprived, the return of the thing transferred, if still in the possession of the other party or his legal representative or a transferee from him without consideration.",
+    "simplified_text": "If you exchange properties and later lose your property (or part of it) because the other party did not have a good title, you have two remedies: (1) Claim compensation for the loss from the other party; OR (2) Get back your original property if the other party (or their heir, or someone who received it as a gift) still has it. Example: If A and B exchange houses and later A is evicted from B's house because B did not actually own it, A can either sue B for damages or take back his original house from B. Practical advice: Before any property exchange, do a thorough title verification of the property you are receiving. Get an encumbrance certificate, check for litigation, and verify ownership documents.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "V - Exchange",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "120",
+    "title": "Rights and Liabilities of Parties to an Exchange",
+    "description": "Save as otherwise provided in this Chapter, each party has the rights and is subject to the liabilities of a seller as to that which he gives, and has the rights and is subject to the liabilities of a buyer as to that which he takes.",
+    "simplified_text": "In a property exchange, each party wears two hats -- they are simultaneously a seller (for the property they give) and a buyer (for the property they receive). This means each party must: (1) As a 'seller': disclose defects, provide title documents, deliver possession, and pay charges up to the exchange date for their property; (2) As a 'buyer': they get the right to inspect, ask questions, and receive a clean title for the property they receive. All the rights and duties of buyers and sellers under Section 55 apply. Practical tip: Treat an exchange exactly like two simultaneous sales and take all the same precautions.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "V - Exchange",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "121",
+    "title": "Exchange of Money",
+    "description": "On an exchange of money, each party thereby warrants the genuineness of the money given by him.",
+    "simplified_text": "If an exchange involves money as part of the transaction (equality money to make up the difference in property values), each party guarantees that the money they give is genuine. If counterfeit or invalid currency is given, the giving party is liable. While this section specifically deals with genuineness of money, in modern transactions the practical equivalent is ensuring that cheques clear, bank transfers are valid, and demand drafts are genuine. Practical advice: Always use banking channels (cheque, NEFT, RTGS) for any money component in a property exchange to maintain a proper trail and avoid disputes.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "V - Exchange",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "122",
+    "title": "Gift Defined",
+    "description": "'Gift' is the transfer of certain existing movable or immovable property made voluntarily and without consideration, by one person, called the donor, to another, called the donee, and accepted by or on behalf of the donee. Acceptance must be made during the lifetime of the donor and while he is still capable of giving. If the donee dies before acceptance, the gift is void.",
+    "simplified_text": "A gift is a free transfer of property -- no price or consideration is involved. Essential conditions for a valid gift: (1) The property must exist at the time of the gift (you cannot gift future property); (2) The transfer must be voluntary -- no force, fraud, or undue influence; (3) There must be NO consideration (payment) -- if there is payment, it is a sale, not a gift; (4) The donee (receiver) must ACCEPT the gift during the donor's lifetime. If the donee refuses or dies before accepting, the gift fails. Practical advice: (1) For immovable property gifts, a registered gift deed is mandatory (Section 123); (2) Gifts can be challenged if made under undue influence or when the donor was not of sound mind; (3) Gift tax may apply depending on the relationship between donor and donee -- gifts from close relatives are exempt from income tax.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "123",
+    "title": "Transfer How Effected",
+    "description": "For the purpose of making a gift of immovable property, the transfer must be effected by a registered instrument signed by or on behalf of the donor, and attested by at least two witnesses. For the purpose of making a gift of movable property, the transfer may be effected either by a registered instrument signed as aforesaid or by delivery. Such delivery may be made in the same way as goods sold may be delivered.",
+    "simplified_text": "How to legally make a gift: (1) IMMOVABLE PROPERTY (land, house, flat) -- A registered gift deed is MANDATORY. The deed must be signed by the donor and attested by at least two witnesses. An unregistered gift of immovable property is VOID and transfers no title. Stamp duty must be paid as per state laws. (2) MOVABLE PROPERTY (jewellery, cash, vehicles, shares) -- Can be gifted either by a registered deed OR by simple delivery/handing over. No document is required for movable property gifts if delivery is made. Practical advice: (1) Always register a gift deed for immovable property at the Sub-Registrar's office; (2) Stamp duty on gifts varies by state -- some states offer concessions for gifts between family members; (3) For valuable movable property, it is advisable to have a written gift deed even though not legally required; (4) Keep proof of acceptance by the donee.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "124",
+    "title": "Gift of Existing and Future Property",
+    "description": "A gift comprising both existing and future property is void as to the future property.",
+    "simplified_text": "You can only gift property that you currently own. If you try to gift both existing property and property you might acquire in the future (in the same deed), the gift of the existing property is valid but the gift of the future property is void. Example: If you gift your current house AND the house you will inherit from your father (who is still alive) in one deed, the gift of your current house is valid but the gift of the expected inheritance is void. Practical advice: Only include property you currently own in a gift deed. Wait until you actually acquire future property before gifting it.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "125",
+    "title": "Gift to Several of Whom One Does Not Accept",
+    "description": "A gift of a thing to two or more donees, of whom one does not accept it, is void as to the interest which he would have taken had he accepted.",
+    "simplified_text": "If you gift a property to multiple people and one of them refuses to accept, the gift fails only for that person's share. The gift remains valid for the others who accepted. Example: If a father gifts a house equally to his three children and one child refuses the gift, the gift is void for that child's one-third share. The other two children receive their shares. Practical advice: (1) Ensure all donees accept the gift; (2) Record acceptance in the gift deed itself; (3) If one donee refuses, the donor retains that portion.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "126",
+    "title": "When Gift May Be Suspended or Revoked",
+    "description": "The donor and donee may agree that on the happening of any specified event which does not depend on the will of the donor, a gift shall be suspended or revoked; but a gift which the parties agree shall be revocable wholly or in part, at the mere will of the donor, is void wholly or in part, as the case may be. A gift may also be revoked in any of the cases (save want or failure of consideration) in which, if it were a contract, it might be rescinded. Save as aforesaid, a gift cannot be revoked.",
+    "simplified_text": "General rule: Once a gift is made and accepted, it CANNOT be revoked (taken back) by the donor. However, there are exceptions: (1) The gift deed can include a condition that the gift will be revoked on a specific event (NOT dependent on the donor's will). Example: 'This gift will be revoked if the donee gets divorced' -- this is valid. But 'I can take this back whenever I want' -- this makes the gift void. (2) A gift can be revoked on the same grounds that a contract can be cancelled -- fraud, misrepresentation, undue influence, or coercion. (3) Under Muslim law, gifts (hiba) can generally be revoked before delivery of possession, except in certain cases. Practical advice: (1) Once you gift property, you generally lose all rights over it; (2) If you want the ability to revoke, include a specific condition (not dependent on your will) in the gift deed; (3) Challenging a gift in court requires proving fraud, undue influence, or unsound mind of the donor.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "127",
+    "title": "Onerous Gifts",
+    "description": "Where a gift is in the form of a single transfer to the same person of several things of which one is, and the others are not, burdened by an obligation, the donee can take nothing by the gift unless he accepts it fully. Where a gift is in the form of two or more separate and independent transfers to the same person of several things, the donee is at liberty to accept some of them and reject the rest.",
+    "simplified_text": "An onerous gift is one where some of the gifted property comes with obligations or liabilities. Rules: (1) If the gift is a SINGLE transfer of multiple items (some with obligations, some without), the donee must accept ALL or NONE -- they cannot cherry-pick the good parts and reject the burdensome parts. Example: If someone gifts you a house AND a debt-ridden business in one deed, you must take both or reject both. (2) If the gift is in SEPARATE transfers, the donee can accept some and reject others. Practical advice: Before accepting a gift, verify if any of the gifted property has encumbrances, debts, or legal obligations attached. If the gift comes as a package, accepting any part means accepting all obligations.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "128",
+    "title": "Universal Donee",
+    "description": "Subject to the provisions of section 127, where a gift consists of the donor's whole property, the donee is personally liable for all the debts due by and liabilities of the donor at the time of the gift to the extent of the property comprised therein.",
+    "simplified_text": "If someone gifts you ALL their property (their entire estate), you become personally liable for all the donor's debts and liabilities that existed at the time of the gift, up to the value of the property received. This prevents people from gifting away all their property to escape creditors. Example: If a person with Rs. 50 lakhs in debts gifts all their property worth Rs. 80 lakhs to their son, the son becomes liable to pay the Rs. 50 lakhs in debts. Practical advice: (1) Before accepting a gift of someone's entire estate, investigate their outstanding debts and liabilities; (2) Creditors can challenge such gifts if made to defraud them; (3) Partial gifts do not automatically attract this liability.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "129",
+    "title": "Saving of Donations Mortis Causa and Muhammadan Law",
+    "description": "Nothing in this Chapter relates to gifts of movable property made in contemplation of death, or shall be deemed to affect any rule of Muhammadan law.",
+    "simplified_text": "This section preserves two special categories: (1) DONATIONS MORTIS CAUSA (deathbed gifts) -- Gifts of movable property made when the donor believes they are about to die are governed by separate rules, not this chapter. Such gifts are conditional on the donor's death and can be revoked if the donor recovers. (2) MUHAMMADAN LAW gifts (Hiba) -- Gifts under Islamic personal law follow their own rules which are different from TPA. Under Muslim law, a gift (hiba) requires declaration, acceptance, and delivery of possession. Oral gifts of immovable property are valid under Muslim law even without registration (though registration is advisable). Muslim law also allows revocation of gifts in certain circumstances. Practical advice: If you follow Muslim personal law, consult a lawyer familiar with Islamic jurisprudence for gift-related matters as the rules differ significantly from the TPA.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Gift",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "130",
+    "title": "Transfer of Actionable Claims",
+    "description": "The transfer of an actionable claim whether with or without consideration shall be effected only by the execution of an instrument in writing signed by the transferor or his duly authorized agent, shall be complete and effectual upon the execution of such instrument, and thereupon all the rights and remedies of the transferor, whether by way of damages or otherwise, shall vest in the transferee, whether such notice of the transfer as is hereinafter provided be given or not. Every dealing with the debt or other actionable claim by the debtor after notice of the transfer shall be void as against the transferee.",
+    "simplified_text": "An actionable claim is a debt or a claim that can be enforced in court (like an unsecured debt, insurance claim, or right to receive money). To transfer an actionable claim, you need a written instrument signed by the transferor. Once executed, ALL rights pass to the transferee immediately -- even before the debtor is notified. However, giving notice to the debtor is crucial because: any payment made by the debtor to the original creditor AFTER receiving notice is void against the new creditor. Example: If A owes B Rs. 5 lakhs and B transfers this debt to C by a written assignment, C can now collect from A. Once A is notified, A must pay C, not B. Practical applications: This is widely used in banking (loan assignments), insurance (assignment of policies), factoring, and debt recovery. Always serve a written notice on the debtor after acquiring an actionable claim.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "131",
+    "title": "Notice of Transfer of Actionable Claim",
+    "description": "Every notice of transfer of an actionable claim shall be in writing, signed by the transferor or his agent duly authorized in this behalf, or, in case the transferor refuses to sign, by the transferee or his agent, and shall state the name and address of the transferee.",
+    "simplified_text": "When you transfer an actionable claim (debt assignment), notice to the debtor must be: (1) In writing; (2) Signed by the transferor (original creditor) or their authorized agent; (3) If the transferor refuses to sign, the transferee (new creditor) can sign it; (4) Must include the name and address of the transferee so the debtor knows whom to pay. Practical advice: (1) Always send the notice by registered post with acknowledgement due; (2) Keep proof of delivery of the notice; (3) Until the debtor receives notice, payments to the original creditor remain valid; (4) After receiving notice, the debtor must pay only the new creditor.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "132",
+    "title": "Liability of Transferee of Actionable Claim",
+    "description": "The transferee of an actionable claim may sue or institute proceedings for the same in his own name without obtaining the transferor's consent to such suit or proceedings, and without making him a party thereto. Save where the transfer is made in good faith and for valuable consideration, the transfer may be impeached on any ground on which the original creditor or transferor could have been impeached.",
+    "simplified_text": "The person who receives an actionable claim (transferee) can sue the debtor directly in their own name without needing the original creditor's permission or making them a party. However, the debtor can raise the same defences against the transferee as they could have raised against the original creditor. Example: If A owed B money but had a valid defence (say the underlying contract was fraudulent), and B transfers the claim to C, A can use the same fraud defence against C -- unless C bought the claim in good faith and for valuable consideration. Practical advice: Before buying/acquiring debts or actionable claims, investigate the underlying transaction thoroughly. The debtor retains all original defences unless you are a bona fide purchaser for value.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "135",
+    "title": "Assignment of Rights Under Policy of Insurance Against Fire",
+    "description": "The provisions of sections 130 to 134 shall not apply to the transfer of a right to recover on a policy of insurance against fire.",
+    "simplified_text": "The transfer/assignment of fire insurance policy claims is excluded from the general actionable claims provisions of TPA. Fire insurance policies are governed by the Insurance Act 1938 and the specific terms of the insurance contract. This means fire insurance claims follow their own separate rules for assignment and transfer. Practical relevance: If you are buying a property and it has an existing fire insurance policy, the assignment of that policy to you (the new owner) must be done as per the insurance company's procedures and the Insurance Act, not under TPA.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "136",
+    "title": "Incapacity of Officers Connected with Courts of Justice",
+    "description": "No Judge, legal practitioner, or officer connected with any Court of Justice shall buy or traffic in, or stipulate for, or agree to receive any share of, or interest in, any actionable claim and no Court of Justice shall enforce, at his instance, any actionable claim so dealt with by him.",
+    "simplified_text": "Judges, lawyers, and court officers are PROHIBITED from buying or dealing in actionable claims (debts or rights to sue). If they do, no court will enforce such claims on their behalf. This prevents legal professionals from exploiting their position by buying up debts and lawsuits for profit. The prohibition covers: buying actionable claims, trading in them, or agreeing to receive a share of proceeds from such claims. Practical relevance: This is an ethical safeguard in the legal system. Lawyers cannot buy their client's claims or debts, and court officials cannot speculate in litigation. Champerty and maintenance (funding or buying into another person's lawsuit) are restricted in India through this provision.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "137",
+    "title": "Saving of Negotiable Instruments",
+    "description": "Nothing in the foregoing sections of this Chapter applies to stocks, shares or debentures, or to instruments which are for the time being, by law or custom, negotiable, or to any mercantile document of title to goods.",
+    "simplified_text": "The actionable claims provisions of TPA do NOT apply to: (1) Stocks and shares; (2) Debentures; (3) Negotiable instruments (cheques, promissory notes, bills of exchange); (4) Mercantile documents of title to goods (bills of lading, warehouse receipts). These are governed by their own specific laws -- the Negotiable Instruments Act 1881, the Indian Contract Act 1872, the Companies Act 2013, and the Sale of Goods Act 1930. Practical relevance: If you are transferring shares, negotiable instruments, or trade documents, follow the procedures under the relevant specific laws, not the TPA. For example, share transfers follow SEBI regulations and the Companies Act.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Actionable Claims",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "41",
+    "title": "Transfer by Ostensible Owner",
+    "description": "Where, with the consent, express or implied, of the persons interested in immovable property, a person is the ostensible owner of such property and transfers the same for consideration, the transfer shall not be voidable on the ground that the transferor was not authorised to make it: provided that the transferee, after taking reasonable care to ascertain that the transferor had power to make the transfer, has acted in good faith.",
+    "simplified_text": "An 'ostensible owner' is someone who appears to be the owner of the property with the real owner's consent, even though they are not the actual owner. If such a person sells the property to an innocent buyer who (1) pays consideration, (2) acts in good faith, and (3) takes reasonable care to verify ownership, the sale is VALID and cannot be cancelled by the real owner. This protects innocent buyers. Example: A property is in a wife's name (benami) but the husband is the real owner. The wife sells it to a buyer who checks the records and finds the wife's name. The husband cannot later claim the sale is invalid. Practical advice: (1) Always verify actual ownership beyond just checking whose name is on the records; (2) Check for benami transactions; (3) This protection only applies if you paid real consideration and acted in good faith.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Transfer of Property by Act of Parties",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "43",
+    "title": "Transfer by Unauthorized Person Who Subsequently Acquires Interest in Property Transferred",
+    "description": "Where a person fraudulently or erroneously represents that he is authorised to transfer certain immovable property and professes to transfer such property for consideration, such transfer shall, at the option of the transferee, operate on any interest which the transferor may acquire in such property at any time during which the contract of transfer subsists. Nothing in this section shall impair the right of transferees in good faith for consideration without notice of the existence of the said option.",
+    "simplified_text": "If someone sells property they don't own yet, and later actually acquires that property, the earlier buyer can enforce the sale. This is the doctrine of 'feeding the grant by estoppel'. Example: A's father is alive but A sells his father's property to B claiming it is his own. Later, A's father dies and A inherits the property. B can now enforce the sale and claim the property from A. The rule is: the seller cannot benefit from their own wrong -- having falsely claimed ownership and sold the property, they cannot later keep it when they actually get it. Practical advice: (1) If you bought property from someone who later acquired it, you have a right to claim it; (2) However, if the seller sells it again to someone else who buys in good faith without knowing about your earlier purchase, that person's rights may prevail.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Transfer of Property by Act of Parties",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "52",
+    "title": "Transfer of Property Pending Suit (Lis Pendens)",
+    "description": "During the pendency in any Court having authority within the limits of India excluding the State of Jammu and Kashmir or established beyond such limits by the Central Government of any suit or proceeding which is not collusive and in which any right to immovable property is directly and specifically in question, the property cannot be transferred or otherwise dealt with by any party to the suit or proceeding so as to affect the rights of any other party thereto under any decree or order which may be made therein, except under the authority of the Court and on such terms as it may impose.",
+    "simplified_text": "LIS PENDENS (pending litigation) is a critical doctrine for property buyers. If there is a court case pending about a property, any transfer of that property during the case CANNOT affect the rights of the other party in the lawsuit. In simple terms: if you buy a property that is under litigation, you buy it at your own risk -- the court's final order will bind you even though you were not a party to the case. You step into the shoes of the seller. Example: If A and B are fighting over a property in court and A sells it to C during the case, C gets no better rights than A. If the court rules in B's favour, C loses the property. Practical advice: (1) ALWAYS search for pending litigation before buying property; (2) Check court records and ask the seller for a no-litigation certificate; (3) If a property is under litigation, the transfer requires court permission.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Transfer of Property by Act of Parties",
+    "categories": [
+      "land-property"
+    ]
+  },
+  {
+    "section_number": "53",
+    "title": "Fraudulent Transfer",
+    "description": "Every transfer of immovable property made with intent to defeat or delay the creditors of the transferor shall be voidable at the option of any creditor so defeated or delayed. Nothing in this sub-section shall impair the rights of a transferee in good faith and for consideration. Nothing in this section applies to a transfer with intent to defraud which is not made for consideration.",
+    "simplified_text": "If you transfer property with the intention of cheating your creditors (to prevent them from recovering their money), the transfer is VOIDABLE -- meaning your creditors can get it cancelled by the court. Example: If you owe Rs. 1 crore to a bank and you gift or sell your property cheaply to a relative to prevent the bank from seizing it, the bank can ask the court to set aside the transfer. However, if the buyer purchased the property in good faith, paying fair value, and without knowing about the fraud, their purchase is protected. Practical advice: (1) If you are a creditor, monitor your debtor's property transactions and act quickly if you suspect fraudulent transfers; (2) If you are buying property, verify that the seller is not facing insolvency or heavy debts; (3) Courts look at factors like inadequacy of consideration, relationship between parties, and timing of transfer relative to debts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Transfer of Property by Act of Parties",
+    "categories": [
+      "land-property"
+    ]
+  }
+]

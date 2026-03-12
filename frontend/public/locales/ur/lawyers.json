@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "وکلاء ڈائریکٹری",
+    "subtitle": "پورے ہندوستان میں تصدیق شدہ وکلاء تلاش کریں",
+    "searchPlaceholder": "نام، شہر، یا تخصص سے وکلاء تلاش کریں...",
+    "search": "تلاش",
+    "specialization": "تخصص",
+    "allSpecializations": "تمام تخصصات",
+    "city": "شہر",
+    "allCities": "تمام شہر",
+    "experience": "تجربہ",
+    "anyExperience": "کوئی بھی تجربہ",
+    "yearsPlus": "{{years}}+ سال",
+    "noLawyers": "کوئی وکلاء نہیں ملے",
+    "noLawyersFiltered": "وکلاء تلاش کرنے کے لیے اپنے فلٹرز یا تلاش کو ایڈجسٹ کریں۔",
+    "noLawyersDefault": "وکلاء دستیاب ہونے پر یہاں ظاہر ہوں گے۔",
+    "clearAllFilters": "تمام فلٹرز صاف کریں",
+    "yrs": "سال"
+  },
+  "profile": {
+    "lawyerNotFound": "وکیل نہیں ملا",
+    "lawyerNotFoundDesc": "آپ جو وکیل پروفائل تلاش کر رہے ہیں وہ موجود نہیں ہے یا ہٹا دیا گیا ہے۔",
+    "browseAll": "تمام وکلاء دیکھیں",
+    "experienceLabel": "تجربہ",
+    "experienceValue": "{{years}} سال",
+    "feeRange": "فیس کی حد",
+    "email": "ای میل",
+    "phone": "فون",
+    "barCouncilId": "بار کونسل آئی ڈی",
+    "languages": "زبانیں",
+    "specializations": "تخصصات",
+    "about": "تعارف"
+  }
+}

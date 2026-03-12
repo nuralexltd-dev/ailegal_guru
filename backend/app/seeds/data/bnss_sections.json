@@ -1,0 +1,1064 @@
+[
+  {
+    "section_number": "35",
+    "title": "When Police May Arrest Without Warrant",
+    "description": "Any police officer may, without an order from a Magistrate and without a warrant, arrest any person who has been concerned in any cognizable offence, or against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists of his having been so concerned. The officer must record reasons for arrest in writing.",
+    "simplified_text": "Under BNSS Section 35 (replacing CrPC Section 41), a police officer can arrest without a warrant in cognizable offences. Key BNSS change: The officer MUST now record reasons for arrest in writing and produce the arrested person before a Magistrate within 24 hours. For offences punishable with less than 3 years, arrest should be avoided unless necessary -- the officer must be satisfied that the arrest is required to prevent the person from committing further offences, tampering with evidence, or influencing witnesses. This provision aims to reduce unnecessary arrests.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "41",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "36",
+    "title": "Arrest by Private Person and Procedure",
+    "description": "Any private person may arrest or cause to be arrested any person who in his presence commits a non-bailable and cognizable offence, or any proclaimed offender, and without unnecessary delay shall make over any person so arrested to a police officer, or in the absence of a police officer, take such person to the nearest police station.",
+    "simplified_text": "A private citizen (any ordinary person, not a police officer) can arrest someone if they see the person committing a non-bailable and cognizable offence right in front of them, or if the person is a proclaimed offender. After arresting, you must hand over the person to a police officer or take them to the nearest police station without unnecessary delay. This is similar to the old CrPC Section 43. You cannot detain the person yourself for a long time.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "43",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "37",
+    "title": "Arrest -- How Made",
+    "description": "In making an arrest the police officer or other person making the same shall actually touch or confine the body of the person to be arrested, unless there be a submission to the custody by word or action. If such person forcibly resists the endeavour to arrest him, the police officer may use all means necessary to effect the arrest.",
+    "simplified_text": "Under BNSS Section 37 (replacing CrPC Section 46), an arrest is made by physically touching or confining the person, unless the person surrenders voluntarily by words or actions. If the person resists arrest, the police officer can use necessary force to make the arrest. However, unnecessary force or violence is not permitted. Important: The right to cause death does NOT extend to offences that are not punishable with death or life imprisonment. A woman cannot be arrested after sunset and before sunrise except in exceptional circumstances and with the prior permission of a Magistrate.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "46",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "38",
+    "title": "No Unnecessary Restraint -- Restrictions on Handcuffing",
+    "description": "The person arrested shall not be subjected to more restraint than is necessary to prevent his escape. Use of handcuffs is permitted only in specified circumstances such as habitual offenders, offences involving organised crime, terrorism, drug trafficking, illegal arms possession, murder, rape, acid attacks, counterfeiting, human trafficking, or offences against the State.",
+    "simplified_text": "BNSS Section 38 is a NEW provision with no direct CrPC equivalent. It explicitly restricts the use of handcuffs. Handcuffs can ONLY be used on arrested persons in specific cases: (1) habitual, repeat, or proclaimed offenders, (2) persons accused of organised crime, terrorist acts, drug trafficking, (3) persons accused of illegal arms possession, murder, rape, acid attack, counterfeiting, human trafficking, or offences against the State. In all other cases, handcuffing is prohibited. This codifies the Supreme Court's guidelines from previous judgments on humane treatment of arrested persons.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "39",
+    "title": "Search of Arrested Person",
+    "description": "Whenever a person is arrested by a police officer under a warrant which does not provide for the taking of bail, or under a warrant which provides for the taking of bail but the person arrested cannot furnish bail, the officer may search such person and place in safe custody all articles found upon him.",
+    "simplified_text": "When a person is arrested under a warrant (without bail provision, or where the person cannot furnish bail), the police officer can search the arrested person and safely keep all articles found on them. The search must be conducted in the presence of a respectable person of the locality. Any items found can be used as evidence. A list of all seized items must be prepared and signed by the witnesses. This corresponds to CrPC Section 51.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "51",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "40",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "description": "Every police officer making an arrest shall bear an accurate, visible and clear identification of his name and designation; prepare a memorandum of arrest signed by at least one witness from the arrested person's family or a respectable member of the locality; inform the arrested person of his right to inform a person of his choice about the arrest; and within twelve hours make an entry of the arrest in a register maintained at the police station.",
+    "simplified_text": "BNSS Section 40 (replacing CrPC Section 41B/C/D) mandates strict procedures during arrest: (1) The police officer MUST wear a visible name tag/identification. (2) An arrest memo must be prepared, signed by a witness (family member or local respectable person). (3) The arrested person has the RIGHT to inform anyone of their choice about their arrest. (4) The arrest MUST be entered in the police station register within 12 hours. (5) Information about the arrest must be displayed on the police station notice board and the district/state police website. These are safeguards against illegal detention.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "41B",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "43",
+    "title": "Arrest on Refusal to Give Name and Residence",
+    "description": "When any person who, in the presence of a police officer, has committed or has been accused of committing a non-cognizable offence, and refuses on the demand of such officer to give his name and residence, or gives a name or residence which such officer has reason to believe to be false, he may be arrested by such officer in order that his name or residence may be ascertained.",
+    "simplified_text": "If a person commits or is accused of a non-cognizable offence in front of a police officer and refuses to give their name and address (or gives a false name/address), the officer can arrest them to verify their identity. Once the true name and address are ascertained, the person must be released on bond. If the correct name and address cannot be determined within 24 hours, the person must be produced before a Magistrate. This replaces CrPC Section 42.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "42",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Pursuit of Offenders into Other Jurisdictions",
+    "description": "A police officer may, for the purpose of arresting without warrant any person whom he is authorised to arrest, pursue such person into any place in India.",
+    "simplified_text": "A police officer who is authorized to arrest a person without a warrant can chase and pursue that person across jurisdictions -- meaning into any place in India, regardless of police station or state boundaries. This ensures that an accused cannot escape arrest simply by crossing into a different police jurisdiction. This replaces CrPC Section 48.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "48",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "47",
+    "title": "Person Arrested to be Taken Before Magistrate Without Delay",
+    "description": "A police officer making an arrest without warrant shall, without unnecessary delay and subject to the provisions of bail, take or send the person arrested before a Magistrate having jurisdiction in the case, or before the officer in charge of a police station. No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable.",
+    "simplified_text": "Under BNSS Section 47 (replacing CrPC Section 56/57), every person arrested without a warrant MUST be produced before a Magistrate within 24 hours (excluding travel time). This is a fundamental constitutional right under Article 22 of the Constitution. The police cannot detain anyone beyond 24 hours without a Magistrate's order. If the police fail to produce the arrested person within 24 hours, the detention becomes illegal, and the person is entitled to be released. This protects citizens from arbitrary police detention.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "56",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "51",
+    "title": "Medical Examination of Arrested Person",
+    "description": "When any person is arrested on a charge of committing an offence of such a nature and alleged to have been committed under such circumstances that there are reasonable grounds for believing that an examination of his person will afford evidence as to the commission of an offence, a registered medical practitioner shall make such examination at the request of a police officer not below the rank of sub-inspector. The medical officer shall examine the arrested person and prepare a record of examination.",
+    "simplified_text": "Under BNSS Section 51 (replacing CrPC Section 53), when an arrested person's body may contain evidence of a crime (like injuries, blood stains, DNA evidence), a registered medical practitioner can examine the person at the request of a police officer (sub-inspector or above). The medical examination report must be prepared and given to the police and the arrested person. New in BNSS: For sexual offences, the examination of the accused must be done by a registered medical practitioner within 24 hours of arrest. The examination must be done with due regard to the dignity of the person.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "53",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "55",
+    "title": "Health and Safety of Arrested Person",
+    "description": "It shall be the duty of the person having the custody of an accused person to take reasonable care of the health and safety of the accused.",
+    "simplified_text": "The person who has custody of the accused (whether police officer or jail authority) is legally responsible for the health and safety of the accused. This means the accused must receive proper food, water, medical care, and humane treatment while in custody. Any death or injury in custody can result in serious consequences for the custodial authority. This replaces CrPC Section 55A and reinforces protection against custodial violence and torture.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "55A",
+    "chapter": "IV - Arrest of Persons",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "68",
+    "title": "Form of Summons",
+    "description": "Every summons issued by a Court shall be in writing, in duplicate, signed by the presiding officer of such Court or by such other officer as the High Court may, from time to time, direct, and shall bear the seal of the Court. The summons may also be issued in electronic form.",
+    "simplified_text": "Under BNSS Section 68 (replacing CrPC Section 61), a court summons must be in writing, in duplicate, signed by the presiding officer, and must bear the court's seal. NEW in BNSS: Summons can now also be issued in ELECTRONIC form -- via email, SMS, or other electronic means. This is a significant modernization. The summons must specify the details of the case and the date on which the person must appear. Ignoring a court summons is a punishable offence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "61",
+    "chapter": "VII - Processes to Compel Appearance",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "72",
+    "title": "Service of Summons by Electronic Means",
+    "description": "A Court may, in addition to the service of summons in ordinary manner, also direct service of summons to be effected through electronic means such as Short Message Service, Electronic Mail, or any other electronic mode as may be prescribed.",
+    "simplified_text": "BNSS Section 72 is a NEW provision (no CrPC equivalent). Courts can now serve summons through electronic means including SMS, email, or any other prescribed electronic mode. This is in addition to traditional physical service. This modernizes the criminal justice system, making it faster and more efficient. The electronic service is considered valid service under law, and failure to appear after electronic service has the same consequences as ignoring a physically served summons.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Processes to Compel Appearance",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "84",
+    "title": "Proclamation for Person Absconding",
+    "description": "If a Court has reason to believe, whether after taking evidence or not, that any person against whom a warrant has been issued by it has absconded or is concealing himself so that such warrant cannot be executed, the Court may publish a written proclamation requiring him to appear at a specified place and at a specified time.",
+    "simplified_text": "Under BNSS Section 84 (replacing CrPC Section 82), if a person against whom an arrest warrant has been issued absconds or hides so the warrant cannot be executed, the Court can issue a proclamation requiring the person to appear at a specific place and time (not less than 30 days from the date of publication). The proclamation is published: (1) publicly at a conspicuous place in the person's town/village, (2) at a conspicuous place of the court, and (3) on the police or court website. If the person fails to appear, they can be declared a proclaimed offender, and their property can be attached.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "82",
+    "chapter": "VII - Processes to Compel Appearance",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "94",
+    "title": "When Search Warrant May Be Issued",
+    "description": "Where any Court has reason to believe that a person to whom a summons or order under section 93 has been addressed will not or would not produce the document or thing as required, or where such document or thing is not known to the Court to be in the possession of any person, or where the Court considers that the purposes of any inquiry, trial or other proceeding will be served by a general search or inspection, it may issue a search warrant.",
+    "simplified_text": "Under BNSS Section 94 (replacing CrPC Section 93), a Court can issue a search warrant when: (1) a person who was ordered to produce a document/thing is not expected to comply, (2) the court does not know who possesses the document/thing, or (3) a general search is needed for the purposes of an inquiry or trial. The search warrant authorizes a police officer to search a specified place and seize the items mentioned. NEW in BNSS: Every search under this section must be videographed, and the electronic record must be preserved.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "93",
+    "chapter": "VIII - Search and Seizure",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "97",
+    "title": "Search of Place Suspected to Contain Stolen Property",
+    "description": "If a District Magistrate, Sub-Divisional Magistrate or Magistrate of the first class, upon information obtained and after such inquiry as he thinks necessary, has reason to believe that any place is used for the deposit or sale of stolen property, he may by warrant authorise any police officer above the rank of a constable to enter and search the place.",
+    "simplified_text": "Under BNSS Section 97 (replacing CrPC Section 94), if a Magistrate (District, Sub-Divisional, or First Class) has reason to believe that stolen property is being stored or sold at a location, the Magistrate can issue a warrant authorizing a police officer (above constable rank) to enter and search that place. Any property found during the search that the officer suspects to be stolen must be seized and brought before the Magistrate. The search must follow all procedural safeguards including videography.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "94",
+    "chapter": "VIII - Search and Seizure",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "100",
+    "title": "Procedure for Search -- Videography Mandatory",
+    "description": "Whenever any place liable to search or inspection under this Chapter is closed, any person residing in, or being in charge of, such place, shall, on demand of the officer or other person executing the warrant, and on production of the warrant, allow him free ingress thereto, and afford all reasonable facilities for a search therein. The search shall be conducted in the presence of two or more independent and respectable inhabitants of the locality, and a video recording of the process of such search shall be made.",
+    "simplified_text": "BNSS Section 100 (replacing CrPC Section 100) sets out the procedure for conducting searches. Key requirements: (1) The person in charge of the premises must allow entry on production of the warrant. (2) The search must be conducted in presence of two or more independent witnesses from the locality. (3) NEW AND MANDATORY in BNSS: The entire search process MUST be video-recorded. This is a major change from CrPC -- videography of searches is now legally mandatory, not optional. (4) A list of all seized items must be prepared and signed by the witnesses. (5) The occupant has the right to be present during the search.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "100",
+    "chapter": "VIII - Search and Seizure",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "105",
+    "title": "Disposal of Property Pending Trial",
+    "description": "The order for the custody and disposal of property pending trial by a Criminal Court may be made by such Court. The property may be entrusted to the person from whom it was seized if the Court is satisfied about their claim.",
+    "simplified_text": "Under BNSS Section 105 (replacing CrPC Section 104/451), during the pendency of a trial, the Court has the power to decide the custody and disposal of seized property. The Court can: (1) keep the property in court custody, (2) return it to the rightful owner on a bond, (3) order its sale if it is perishable. The Court must consider competing claims and ensure evidence is preserved. For vehicles seized in cases, the BNSS now enables faster release procedures by providing the vehicle to the registered owner on a superdari bond.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "451",
+    "chapter": "VIII - Search and Seizure",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "144",
+    "title": "Order for Maintenance of Wives, Children and Parents",
+    "description": "If any person having sufficient means neglects or refuses to maintain his wife, unable to maintain herself, or his legitimate or illegitimate minor child, whether married or not, unable to maintain itself, or his legitimate or illegitimate child (not being a married daughter) who has attained majority where such child is, by reason of any physical or mental abnormality or injury, unable to maintain itself, or his father or mother, unable to maintain himself or herself, a Magistrate of the first class may, upon proof of such neglect or refusal, order such person to make a monthly allowance.",
+    "simplified_text": "BNSS Section 144 (replacing CrPC Section 125) provides the right to maintenance (financial support). A Magistrate can order a person with sufficient means to pay monthly maintenance to: (1) their wife who cannot maintain herself (this includes a divorced wife until she remarries), (2) their legitimate or illegitimate minor children, (3) their adult children who are physically or mentally unable to maintain themselves (excluding married daughters), and (4) their father or mother who cannot maintain themselves. NEW in BNSS: The Magistrate must try to dispose of the maintenance application within 60 days of service of notice. The interim maintenance must be awarded within 60 days and final order within 90 days. This addresses the issue of long delays in maintenance cases under CrPC.",
+    "punishment": "Failure to pay can lead to imprisonment up to one month or until payment, whichever is earlier. Warrant for levy of the amount as a fine may also be issued.",
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "125",
+    "chapter": "XI - Maintenance of Wife, Children and Parents",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "173",
+    "title": "Information Regarding Commission of Cognizable Offences (FIR)",
+    "description": "Every information relating to the commission of a cognizable offence, if given orally to an officer in charge of a police station, shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing as aforesaid, shall be signed by the person giving it, and the substance thereof shall be entered in a book to be kept by such officer in such form as the State Government may prescribe. Information may also be given by electronic communication.",
+    "simplified_text": "BNSS Section 173 (replacing CrPC Section 154) governs the First Information Report (FIR). Any person can file an FIR about a cognizable offence at a police station. If given orally, the police must write it down, read it back to the informant, and get their signature. The FIR is entered into the police station's register. MAJOR BNSS CHANGES: (1) e-FIR: Information can now be given through ELECTRONIC COMMUNICATION -- meaning you can file an FIR online or via electronic means. (2) Zero FIR: The FIR must be registered regardless of the police station's jurisdiction -- it will later be transferred to the appropriate police station. (3) The informant must receive a free copy of the FIR. (4) If the police refuse to register an FIR, the informant can send the information to the Superintendent of Police who must investigate or order an investigation.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "154",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "174",
+    "title": "Information in Non-Cognizable Cases",
+    "description": "When information is given to an officer in charge of a police station of the commission within the limits of such station of a non-cognizable offence, he shall enter or cause to be entered the substance of the information in a book to be kept by him and refer the informant to the Magistrate.",
+    "simplified_text": "Under BNSS Section 174 (replacing CrPC Section 155), if someone reports a non-cognizable offence (minor offences where police cannot arrest without a warrant, like defamation, cheating, etc.), the Station House Officer (SHO) must: (1) record the substance of the information in the register (known as the Non-Cognizable Report or NCR), and (2) direct the informant to the Magistrate. The police cannot investigate a non-cognizable case without the Magistrate's written order. If two or more non-cognizable offences are linked to a cognizable offence, the entire case can be investigated as cognizable.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "155",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "175",
+    "title": "Police Officer's Power to Investigate Cognizable Cases",
+    "description": "Any officer in charge of a police station may, without the order of a Magistrate, investigate any cognizable case which a Court having jurisdiction over the local area within the limits of such station would have power to inquire into or try. No proceeding of a police officer in any such case shall at any stage be called in question on the ground that the case was one which such officer was not empowered under this section to investigate.",
+    "simplified_text": "Under BNSS Section 175 (replacing CrPC Section 156), the officer in charge of a police station (SHO) has the power to investigate any cognizable case within their jurisdiction WITHOUT needing a Magistrate's order. The investigation cannot be questioned later on the ground that the officer had no power to investigate. A Magistrate can also order such an investigation under Section 175(3). KEY BNSS CHANGE: A preliminary inquiry may be conducted within 14 days to determine whether a prima facie case exists before starting a full investigation. This applies to offences punishable with 3-7 years imprisonment.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "156",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "176",
+    "title": "Procedure for Investigation",
+    "description": "Any police officer investigating a cognizable case shall proceed to the spot and conduct investigation including examination of various persons, search of places, and seizure of things considered necessary for the investigation. The investigation shall be completed expeditiously.",
+    "simplified_text": "Under BNSS Section 176 (replacing CrPC Section 157), when a cognizable offence is reported, the investigating officer must: (1) proceed to the spot of the offence, (2) investigate the facts and circumstances of the case, (3) take measures to discover and arrest the offender. NEW in BNSS: The investigation must be completed expeditiously. For offences punishable with imprisonment of 7 years or more, the scene of crime MUST be visited by a forensic expert, and the forensic report must be filed within 7 days. This makes forensic evidence collection mandatory for serious offences.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "157",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "177",
+    "title": "Power to Require Attendance of Witnesses",
+    "description": "Any police officer making an investigation may, by order in writing, require the attendance before himself of any person being within the limits of his own or any adjoining station who, from the information given or otherwise, appears to be acquainted with the facts and circumstances of the case.",
+    "simplified_text": "Under BNSS Section 177 (replacing CrPC Section 160), the investigating police officer can issue a written order requiring any person who has knowledge about the case to appear before them for questioning. The person must be within the limits of the officer's own station or an adjoining station. Important safeguards: (1) No male person under 15 or woman shall be required to attend at any place other than their residence. (2) The police officer can visit their residence for examination. (3) The State Government may allow the use of audio-video electronic means for such examination.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "160",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "178",
+    "title": "Examination of Witnesses by Police",
+    "description": "Any police officer making an investigation may examine orally any person supposed to be acquainted with the facts and circumstances of the case. Such person shall be bound to answer truly all questions relating to such case put to him by such officer, other than questions the answers to which would have a tendency to expose him to a criminal charge or to a penalty or forfeiture.",
+    "simplified_text": "Under BNSS Section 178 (replacing CrPC Section 161), during investigation, the police officer can orally examine any person who may know about the case. The person examined is legally bound to answer all questions truthfully, EXCEPT questions that could incriminate them (right against self-incrimination under Article 20(3) of the Constitution). The police officer must reduce the statement to writing. KEY BNSS CHANGE: Statements may now be recorded through audio-video electronic means. The statement is not a confession and cannot be used as direct evidence in court, but can be used for contradicting the witness.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "161",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "180",
+    "title": "Statements to Police Not to Be Signed -- Use of Statements",
+    "description": "No statement made by any person to a police officer in the course of an investigation shall, if reduced to writing, be signed by the person making it; nor shall any such statement or any record thereof be used for any purpose at any inquiry or trial except to contradict the witness.",
+    "simplified_text": "Under BNSS Section 180 (replacing CrPC Section 162), statements made to the police during investigation must NOT be signed by the person making them. These statements cannot be used as evidence in court EXCEPT for one purpose: to contradict the witness if they change their story during trial. This is a vital safeguard because police statements are often given under pressure. However, a dying declaration or a statement under Section 179 (similar to old Section 164 CrPC -- statements before a Magistrate) CAN be used as evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "162",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "183",
+    "title": "Investigation into Cause of Death -- Inquest",
+    "description": "When the officer in charge of a police station or some other police officer receives information that a person has committed suicide, or has been killed by another or by an animal or by machinery or by an accident, or has died under circumstances raising a reasonable suspicion that some other person has committed an offence, he shall immediately give information to the nearest Executive Magistrate and proceed to the place where the body lies and make an investigation.",
+    "simplified_text": "Under BNSS Section 183 (replacing CrPC Section 174), when police receive information about a death that is suspicious, suicidal, or caused by murder, accident, animal attack, or machinery, the officer must: (1) immediately inform the nearest Executive Magistrate, (2) go to the place where the body is found, (3) conduct an inquest (investigation into the cause of death). NEW in BNSS: The inquest must be videographed. The body must be sent for post-mortem examination. In cases of dowry death (death within 7 years of marriage), the inquest must be conducted by an Executive Magistrate. A post-mortem report must include photographs and/or videography of the body.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "174",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "184",
+    "title": "Police to Inquire and Report on Suicide",
+    "description": "When any person employed in any premises where labour is employed dies or is injured under such circumstances that an inquest or investigation is necessary, the officer in charge of the police station shall investigate or cause to be investigated the cause and circumstances of the death or injury.",
+    "simplified_text": "Under BNSS Section 184 (replacing CrPC Section 175/176), when a death or serious injury occurs in a workplace or labour premises, the police must investigate the cause and circumstances. This is particularly relevant for deaths in factories, construction sites, mines, etc. The police officer must prepare a report about the circumstances of the death/injury. If the death appears to be unnatural, a full investigation under Section 175 must be initiated.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "176",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "187",
+    "title": "Report of Police Officer -- Chargesheet",
+    "description": "Every investigation shall be completed without unnecessary delay and the report under this section shall be forwarded to the Magistrate. In cases where the investigation relates to an offence punishable with imprisonment of not less than ten years, the investigation shall be completed within sixty days; in all other cases within ninety days.",
+    "simplified_text": "BNSS Section 187 (replacing CrPC Section 173) governs the police report (chargesheet/final report). After completing investigation, the police must file a report before the Magistrate. MAJOR BNSS CHANGES: (1) STRICT TIMELINES: Investigation must be completed within 60 days for offences punishable with 10+ years imprisonment, and within 90 days for all other offences. (2) If investigation is not completed within the prescribed time, the Magistrate may extend the period after recording reasons. (3) The chargesheet must include all documents, statements, forensic reports, and electronic evidence collected. (4) The report must be filed along with all evidence in electronic/digital form where possible. These timelines are meant to prevent indefinite investigation delays.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "173",
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "193",
+    "title": "Forensic Evidence Collection Mandatory for Serious Offences",
+    "description": "In respect of offences punishable with imprisonment for a term of seven years or more, the investigating officer shall cause forensic evidence to be collected from the scene of offence and such evidence shall be sent to the forensic science laboratory within seven days.",
+    "simplified_text": "BNSS Section 193 is a groundbreaking NEW provision (no CrPC equivalent). For all offences punishable with 7 years or more imprisonment (like murder, robbery, rape, dacoity, kidnapping), it is MANDATORY for the investigating officer to: (1) Visit the crime scene with a forensic expert, (2) Collect forensic evidence (DNA, fingerprints, blood samples, digital evidence, etc.), (3) Send the evidence to a forensic science laboratory within 7 days, (4) The forensic lab must provide its report within 30 days (extendable to 45 days with reasons). This provision significantly strengthens evidence-based investigation and reduces reliance on confessions and eyewitness testimony alone.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XIII - Information to Police and Powers to Investigate",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "246",
+    "title": "Framing of Charge in Sessions Trial",
+    "description": "When the accused appears or is brought before the Court of Session, the Judge shall consider the record of the case, the documents submitted, and hear submissions of the accused and the prosecution. If the Judge considers that there is ground for presuming that the accused has committed the offence, the Judge shall frame a charge against the accused.",
+    "simplified_text": "Under BNSS Section 246 (replacing CrPC Section 228), in a Sessions Trial (for serious offences triable by a Sessions Judge), after the accused appears before the Court, the Judge reviews the police report, evidence, and hears both sides. If there is sufficient ground to presume the accused committed the offence, the Judge frames a formal charge. The charge must specify the exact offence, the law violated, and the time/place of the offence. If there is no sufficient ground, the accused is discharged under Section 247. Framing of charge is NOT equivalent to conviction -- it only means there is enough material to proceed with the trial.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "228",
+    "chapter": "XIX - Trial Before Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "247",
+    "title": "Discharge of Accused in Sessions Trial",
+    "description": "If, upon considering the record of the case and the documents submitted, and after hearing the submissions of the accused and the prosecution, the Judge considers that there is not sufficient ground for proceeding against the accused, he shall discharge the accused and record his reasons for so doing.",
+    "simplified_text": "Under BNSS Section 247 (replacing CrPC Section 227), if the Sessions Judge, after reviewing all the material on record and hearing both sides, finds that there is NOT sufficient ground to proceed against the accused, the Judge must discharge (release) the accused. The Judge must record the reasons for discharge in writing. Discharge at this stage means the prosecution has failed to make out even a prima facie case. The prosecution can challenge a discharge order by filing a revision or appeal before the High Court.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "227",
+    "chapter": "XIX - Trial Before Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "251",
+    "title": "Evidence for Prosecution in Sessions Trial",
+    "description": "The prosecution shall produce its evidence before the Court. The Judge may permit the cross-examination of any witness to be deferred until any other witness or witnesses have been examined. The prosecution shall examine its witnesses within thirty days of framing of charge.",
+    "simplified_text": "Under BNSS Section 251 (replacing CrPC Section 231), after the charge is framed in a Sessions Trial, the prosecution must present its evidence by examining witnesses. NEW in BNSS: The prosecution must examine its witnesses within 30 days of the charge being framed. The Judge can allow cross-examination to be deferred. Each witness is first examined-in-chief by the prosecution, then cross-examined by the defence, and may be re-examined by the prosecution. This timeline provision aims to speed up criminal trials which previously dragged on for years.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "231",
+    "chapter": "XIX - Trial Before Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "254",
+    "title": "Acquittal",
+    "description": "If after taking evidence for the prosecution, examining the accused and hearing the prosecution and the defence, the Judge considers that there is no evidence that the accused committed the offence, the Judge shall record an order of acquittal.",
+    "simplified_text": "Under BNSS Section 254 (replacing CrPC Section 232/248), if after hearing all the prosecution evidence and the defence, the Judge finds that there is no evidence that the accused committed the offence, the Judge must acquit the accused. An acquittal means the accused is found not guilty and is released. An acquittal order can be challenged by the prosecution or the victim through an appeal to the High Court. The principle of 'innocent until proven guilty' underlies this provision -- the prosecution must prove guilt beyond reasonable doubt.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "232",
+    "chapter": "XIX - Trial Before Court of Session",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "260",
+    "title": "Warrant Trial -- Framing of Charge",
+    "description": "In every trial of warrant cases by Magistrates, if the Magistrate is of opinion that there is ground for presuming that the accused has committed an offence, the charge shall be framed and read over and explained to the accused.",
+    "simplified_text": "Under BNSS Section 260 (replacing CrPC Section 240), in a Warrant Trial before a Magistrate (for offences punishable with more than 2 years imprisonment), after hearing the prosecution and examining the evidence, if the Magistrate is of opinion that there is ground for presuming the accused committed the offence, the Magistrate frames a charge. The charge is read and explained to the accused. The accused is asked whether they plead guilty or claim trial (wish to be tried). If the accused pleads guilty, the Magistrate can convict. If the accused claims trial, the prosecution presents its evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "240",
+    "chapter": "XIX - Trial of Warrant Cases",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "265",
+    "title": "Trial of Warrant Cases on Police Report",
+    "description": "In a warrant case instituted on a police report, when the accused appears or is brought before the Magistrate, the Magistrate shall supply the accused with a copy of the police report, the FIR, statements, confessions, and other documents. The Magistrate shall then hear the prosecution and the accused and decide whether to discharge or frame a charge.",
+    "simplified_text": "Under BNSS Section 265 (replacing CrPC Section 238), in warrant cases based on a police chargesheet, when the accused appears before the Magistrate, the Magistrate must supply the accused with copies of: (1) the police report (chargesheet), (2) the FIR, (3) statements of witnesses recorded during investigation, (4) confessions/statements recorded under Section 179, and (5) all other documents relied upon by the prosecution. After reviewing these documents and hearing both sides, the Magistrate decides whether to frame a charge or discharge the accused. Supplying these copies is mandatory for a fair trial.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "238",
+    "chapter": "XIX - Trial of Warrant Cases",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "271",
+    "title": "Summons Trial Procedure",
+    "description": "When in a summons case the accused appears or is brought before the Magistrate, the particulars of the offence of which he is accused shall be stated to him, and he shall be asked whether he pleads guilty or has any defence to make.",
+    "simplified_text": "Under BNSS Section 271 (replacing CrPC Section 251), in Summons Trial cases (for less serious offences punishable with up to 2 years imprisonment), the procedure is simpler and faster. When the accused appears, the Magistrate states the particulars of the offence and asks if the accused pleads guilty or wants to defend. If the accused pleads guilty, the Magistrate records the plea and may convict. If the accused wants to defend, the Magistrate hears the prosecution evidence, then the defence. The trial must be concluded as speedily as possible -- NEW in BNSS: Summary disposal is encouraged for petty offences.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "251",
+    "chapter": "XIX - Trial of Summons Cases",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "283",
+    "title": "Summary Trial Procedure",
+    "description": "In summary trials, no sentence of imprisonment for a term exceeding three months shall be passed in the case of any conviction under this Chapter. The Magistrate shall record the substance of the evidence and a brief statement of the reasons for the finding.",
+    "simplified_text": "Under BNSS Section 283 (replacing CrPC Section 262/263), summary trials are designed for quick disposal of minor offences. Key features: (1) Maximum sentence is 3 months imprisonment (1 month for Section 2(w) offences). (2) The Magistrate records only the substance (summary) of evidence, not detailed depositions. (3) A brief statement of reasons is recorded with the finding. (4) Summary trials can be conducted for: theft under Rs. 20,000, receiving stolen property under Rs. 20,000, assault not causing grievous hurt, insult with intent to provoke breach of peace, and other petty offences. This enables faster disposal of minor cases.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "262",
+    "chapter": "XIX - Summary Trials",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "285",
+    "title": "Record in Summary Trials and Appeal",
+    "description": "In every case tried summarily, the Magistrate shall enter in such form as the State Government may direct, the following particulars: serial number of the case, date of commission of the offence, date of report, name of the complainant, name and parentage of the accused, offence complained of, plea of the accused and his examination, finding, sentence, and date of termination of the case.",
+    "simplified_text": "Under BNSS Section 285 (replacing CrPC Section 264), in summary trials, the Magistrate must maintain a proper record including: case serial number, dates, names of complainant and accused, offence details, plea, finding, and sentence. Although the procedure is summary (simplified), proper documentation is still required. An appeal against a summary trial conviction lies to the Sessions Court. If the accused is sentenced to imprisonment exceeding one month, the case cannot be tried summarily -- it must be tried as a regular summons or warrant case.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "264",
+    "chapter": "XIX - Summary Trials",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "290",
+    "title": "Application for Plea Bargaining",
+    "description": "A person accused of an offence may file an application for plea bargaining in the Court in which such offence is pending for trial. The application shall contain a brief description of the case and the offence to which the application relates. Plea bargaining is available for offences punishable with imprisonment up to seven years, other than offences affecting socio-economic conditions or committed against a woman or a child below fourteen years.",
+    "simplified_text": "Under BNSS Section 290 (replacing CrPC Section 265B), an accused person can apply for plea bargaining -- a process where the accused agrees to plead guilty in exchange for a lesser punishment. Conditions: (1) Available only for offences with imprisonment up to 7 years. (2) NOT available for offences affecting socio-economic conditions (like corruption, food adulteration), offences against women, or offences against children below 14 years. (3) The accused must file a voluntary application. (4) The Court must be satisfied that the application is voluntary. NEW in BNSS: The scope and process remains largely the same as CrPC, but with enhanced provisions for victim compensation.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "265B",
+    "chapter": "XXIII - Plea Bargaining",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "354",
+    "title": "Judgment of Acquittal or Conviction",
+    "description": "The judgment in every trial in any Criminal Court of original jurisdiction shall be pronounced in open Court by the presiding officer. The judgment shall be written in the language of the Court and shall contain the point or points for determination, the decision thereon and the reasons for the decision. If the accused is convicted, the judgment shall specify the offence and the section of the law under which the accused is convicted and the punishment to which he is sentenced. The judgment shall be delivered within thirty days of completion of arguments.",
+    "simplified_text": "Under BNSS Section 354 (replacing CrPC Section 353/354), the judgment in every criminal trial must be: (1) pronounced in open court, (2) written in the court's language, (3) contain the issues, the decision, and the reasons. If convicted, the judgment must specify the exact offence and the law section. KEY BNSS CHANGE: The judgment MUST be delivered within 30 days of the completion of arguments. Previously under CrPC, there was no such time limit, leading to long delays. If the accused is acquitted, the judgment must explain why the prosecution failed to prove the case beyond reasonable doubt. The judgment must also be uploaded on the court's website.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "353",
+    "chapter": "XXV - Judgment",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "356",
+    "title": "Order to Pay Compensation to Victim",
+    "description": "When a Court imposes a sentence of fine or a sentence of which fine forms a part, the Court may, when passing judgment, order the whole or any part of the fine recovered to be applied in the payment to any person of compensation for any loss or injury caused by the offence, when compensation is, in the opinion of the Court, recoverable by such person in a Civil Court. The Court shall give reasons for not ordering compensation where it chooses not to do so.",
+    "simplified_text": "Under BNSS Section 356 (replacing CrPC Section 357), when the Court convicts an accused and imposes a fine, the Court can order that the fine (whole or part) be paid as compensation to the victim for the loss or injury caused by the offence. KEY BNSS CHANGES: (1) The Court MUST give reasons if it chooses NOT to order compensation. (2) Victim compensation is now given greater emphasis. (3) Every State Government must prepare a Victim Compensation Scheme. (4) Even if the accused is acquitted but the victim needs rehabilitation, the Court can recommend compensation from the State scheme. This provision significantly strengthens victims' rights in the criminal justice system.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "357",
+    "chapter": "XXV - Judgment",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "360",
+    "title": "Release on Probation or After Admonition",
+    "description": "When any person not under twenty-one years of age is convicted of an offence punishable with fine only or with imprisonment for a term of seven years or less, and no previous conviction is proved against him, the Court may instead of sentencing him, release him after due admonition, or on his executing a bond with or without sureties for his good behaviour.",
+    "simplified_text": "Under BNSS Section 360 (replacing CrPC Section 360), the Court has the power to release a convicted person on probation (conditional release) instead of sentencing them to prison, if: (1) The person is 21 years or older, (2) The offence is punishable with fine only or up to 7 years imprisonment, (3) The person has no previous conviction. For persons under 21, the Court can release them after admonition (a stern warning). The Court considers the character, age, health, and circumstances of the accused. This promotes reformation over punishment for first-time offenders in less serious cases.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "360",
+    "chapter": "XXV - Judgment",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "373",
+    "title": "Appeal from Orders Requiring Security or Refusal of Bail",
+    "description": "Any person aggrieved by an order requiring him to give security for keeping the peace or for good behaviour, or an order refusing to accept or rejecting a surety, may appeal against such order to the Court of Session. Any person who has been ordered to give security or denied bail may appeal.",
+    "simplified_text": "Under BNSS Section 373 (replacing CrPC Section 374/397), any person who is aggrieved by: (1) an order to give security for keeping peace or good behaviour, (2) an order refusing bail, or (3) an order rejecting a surety, can file an appeal to the Sessions Court. This provides a remedy for persons who feel the Magistrate's order was unjust. The appeal must be filed without unnecessary delay. The appellate court can confirm, reverse, or modify the order. This is an important safeguard for personal liberty, especially in bail refusal cases.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "374",
+    "chapter": "XXVI - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "380",
+    "title": "Appeal Against Conviction",
+    "description": "Any person convicted on a trial held by a High Court in its extraordinary original criminal jurisdiction may appeal to the Supreme Court. Any person convicted on a trial held by a Sessions Judge or an Additional Sessions Judge may appeal to the High Court. Any person convicted on a trial held by a Magistrate may appeal to the Sessions Court.",
+    "simplified_text": "Under BNSS Section 380 (replacing CrPC Section 374), a person convicted in a criminal trial has the right to appeal: (1) Conviction by a Magistrate -- appeal to the Sessions Court. (2) Conviction by a Sessions/Additional Sessions Judge -- appeal to the High Court. (3) Conviction by a High Court (extraordinary jurisdiction) -- appeal to the Supreme Court. There is generally no appeal against acquittal except by the State/complainant (with leave of the Court). The appellate court can: confirm the conviction, acquit the accused, reduce the sentence, or order a retrial. This right of appeal is a fundamental safeguard against miscarriage of justice.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "374",
+    "chapter": "XXVI - Appeals",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "478",
+    "title": "When Bail May Be Taken in Case of Non-Bailable Offence",
+    "description": "When any person accused of, or suspected of, the commission of any non-bailable offence is arrested or detained without warrant by an officer in charge of a police station or appears or is brought before a Court other than the High Court or Court of Session, he may be released on bail. Provided that such person shall not be released on bail if there appear reasonable grounds for believing that he has been guilty of an offence punishable with death or imprisonment for life.",
+    "simplified_text": "BNSS Section 478 (replacing CrPC Section 437) governs bail in non-bailable offences. A person accused of a non-bailable offence can be granted bail by a Magistrate unless: (1) there are reasonable grounds to believe the person is guilty of an offence punishable with death or life imprisonment, (2) the person is likely to abscond, tamper with evidence, or threaten witnesses. Special provisions: (a) A person under 16 years, a woman, or a sick/infirm person may be granted bail even in serious offences. (b) If investigation is not completed within 60 days (for offences with 10+ years punishment) or 90 days (for other offences), the person gets DEFAULT BAIL (mandatory release). This 60/90 day default bail rule is a crucial protection under BNSS.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "437",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "479",
+    "title": "Bail in Case of Bailable Offence",
+    "description": "When any person other than a person accused of a non-bailable offence is arrested or detained without warrant by an officer in charge of a police station, or appears or is brought before a Court, and is prepared at any time while in the custody of such officer or at any stage of the proceeding before such Court to give bail, such person shall be released on bail.",
+    "simplified_text": "Under BNSS Section 479 (replacing CrPC Section 436), bail in bailable offences is a MATTER OF RIGHT -- the police or Court MUST grant bail if the accused is ready to furnish bail. No discretion is involved. If the accused is indigent (too poor) and cannot furnish bail, the Court must release them on a personal bond without sureties. If the person is unable to furnish bail within a week, they must be deemed to have been released on bail. The police officer/Court cannot refuse bail in bailable offences under any circumstances -- this is an absolute right of the accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "436",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "480",
+    "title": "Maximum Period for Which Undertrial Prisoner Can Be Detained",
+    "description": "Where a person has, during the period of investigation, inquiry or trial under this Sanhita of an offence under any law (not being an offence for which the punishment of death has been specified as one of the punishments under that law) undergone detention for a period extending up to one-half of the maximum period of imprisonment specified for that offence under that law, he shall be released by the Court on his personal bond with or without sureties.",
+    "simplified_text": "BNSS Section 480 (replacing CrPC Section 436A) provides a crucial safeguard for undertrial prisoners. If an undertrial has been in jail for HALF the maximum sentence prescribed for the offence (e.g., if maximum is 10 years, then after 5 years in jail as undertrial), the Court MUST release them on personal bond. Exceptions: This does not apply to offences punishable with death. NEW in BNSS: For first-time offenders accused of offences with up to 7 years imprisonment, if they have served ONE-THIRD of the maximum sentence as undertrial, they must be released on bail. This provision addresses the crisis of prolonged undertrial incarceration in India.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "436A",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "482",
+    "title": "Anticipatory Bail -- Direction for Grant of Bail",
+    "description": "Where any person has reason to believe that he may be arrested on accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction that in the event of such arrest he shall be released on bail; and that Court may, after taking into consideration the nature and gravity of the accusation, the antecedents of the applicant, the possibility of the applicant to flee from justice, and whether the accusation has been made with the object of injuring or humiliating the applicant, either reject the application or issue an interim order granting anticipatory bail.",
+    "simplified_text": "BNSS Section 482 (replacing CrPC Section 438) provides for ANTICIPATORY BAIL -- pre-arrest bail. If a person reasonably believes they may be arrested for a non-bailable offence, they can apply to the High Court or Sessions Court for anticipatory bail BEFORE arrest. The Court considers: (1) nature and gravity of the accusation, (2) the applicant's background, (3) possibility of fleeing, (4) whether the accusation is motivated by malice. BNSS CHANGES: The anticipatory bail application must be disposed of within 30 days. The Court may impose conditions such as: cooperating with investigation, not leaving India without permission, not tampering with evidence, and not making inducements to witnesses. Anticipatory bail protects against malicious and politically motivated arrests.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "438",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "483",
+    "title": "Bail After Conviction -- Bail Pending Appeal",
+    "description": "When any person has been convicted of an offence and sentenced to imprisonment and an appeal has been preferred, the appellate Court may order that pending the appeal the appellant be released on bail. The Court shall have regard to the nature of the offence, the length of sentence, the grounds of appeal, the likelihood of the appeal being heard expeditiously.",
+    "simplified_text": "Under BNSS Section 483 (replacing CrPC Section 389), a person who has been convicted and sentenced to imprisonment can apply for bail pending appeal (suspension of sentence). The appellate Court considers: (1) the nature of the offence, (2) the length of sentence imposed, (3) the grounds of appeal and their prima facie merit, (4) the likelihood of the appeal being heard soon. The Court can grant bail with conditions. Generally, if the sentence is 3 years or less and the appeal has merit, bail is granted. For longer sentences, the Court exercises greater scrutiny. Bail pending appeal is not a matter of right -- it is at the Court's discretion.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "389",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "486",
+    "title": "Bond of Accused and Sureties",
+    "description": "Before any person is released on bail or released on his own bond, a bond for such sum of money as the police officer or Court thinks sufficient shall be executed by such person, and when he is released on bail, by one or more sufficient sureties conditioned that such person shall attend at the time and place mentioned in the bond, and shall continue to so attend until otherwise directed by the police officer or Court.",
+    "simplified_text": "Under BNSS Section 486 (replacing CrPC Section 441), when a person is granted bail, they must execute a bond (a written undertaking) for a specified sum of money, promising to: (1) appear before the Court/police on all dates, (2) continue attending until directed otherwise. If bail is granted with sureties, one or more sureties must also sign bonds. The surety must be a person of means (able to pay the bond amount if the accused absconds). If the bond amount is excessive, the accused can apply to the Court to reduce it. The Court should not set bail amounts so high as to make it impossible for the accused to get out of jail -- bail should not become a tool of punishment.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "441",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "487",
+    "title": "Cancellation of Bail",
+    "description": "A Court which has granted bail may, if it considers it necessary to do so, cancel the bail. Where a person released on bail is accused of or suspected of the commission of an offence punishable with imprisonment for life or imprisonment for a term of not less than ten years, and the Court finds reasonable grounds for believing that the person is guilty, bail may be cancelled.",
+    "simplified_text": "Under BNSS Section 487 (replacing CrPC Section 437(5)/439(2)), a Court that granted bail can also cancel it. Bail may be cancelled when: (1) the accused misuses bail to tamper with evidence, threaten witnesses, or obstruct justice, (2) the accused is likely to abscond, (3) the accused commits another offence while on bail, (4) the accused does not appear in Court on dates, (5) in cases of serious offences (10+ years or life), if new material shows the accused is likely guilty. Bail cancellation is not automatic -- the prosecution must file an application showing valid grounds. The accused must be given a hearing before bail is cancelled.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "437(5)",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "488",
+    "title": "Power of High Court or Sessions Court to Grant Bail",
+    "description": "A High Court or Court of Session may direct that any person accused of an offence and in custody be released on bail, and if the offence is bailable, on the execution of a bond without sureties for his appearance as it may direct. A High Court or Court of Session may also direct that the bail required by a police officer or Magistrate be reduced.",
+    "simplified_text": "Under BNSS Section 488 (replacing CrPC Section 439), the High Court and Sessions Court have wide powers to grant bail even in non-bailable offences. They can: (1) grant bail to any accused in custody, (2) reduce the bail amount set by lower courts/police, (3) impose conditions on bail, (4) cancel bail already granted. The High Court and Sessions Court exercise this power as a constitutional safeguard of personal liberty under Article 21. Generally, 'bail is the rule, jail is the exception' -- courts should lean towards granting bail unless there are compelling reasons not to. The Supreme Court's guidelines in Siddharth v. State of UP (2021) and Satender Kumar Antil v. CBI (2022) on bail reform are relevant here.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "439",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "491",
+    "title": "Bond to Comply with Conditions of Bail",
+    "description": "When bail is granted under this Chapter, the Court or officer granting the bail may impose any condition which such Court or officer considers necessary for the purposes of ensuring the presence of the person released on bail, preventing the commission of a further offence, or ensuring cooperation with investigation.",
+    "simplified_text": "Under BNSS Section 491 (replacing CrPC Section 437/438 conditions), when bail is granted, the Court can impose conditions including: (1) regular attendance before the Court, (2) not leaving the jurisdiction without permission, (3) surrendering passport, (4) not contacting or intimidating witnesses, (5) not committing any offence, (6) reporting to the police station at specified intervals, (7) cooperating with the investigation, (8) any other condition the Court deems fit. Violation of bail conditions can lead to cancellation of bail. NEW in BNSS: Electronic monitoring as a bail condition is contemplated -- such as wearing an ankle monitor or location tracking via mobile phone.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "437",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "492",
+    "title": "Default Bail -- Release on Expiry of Investigation Period",
+    "description": "Where the investigation is not completed within the period of sixty days in respect of offences punishable with death, life imprisonment, or imprisonment for not less than ten years, and within the period of ninety days in respect of all other offences, the accused person shall be released on bail if he is prepared to and does furnish bail.",
+    "simplified_text": "BNSS Section 492 (replacing the proviso to CrPC Section 167(2)) codifies the right to DEFAULT BAIL (also called statutory bail or compulsive bail). If the police do not file a chargesheet within: (1) 60 DAYS for offences punishable with death, life imprisonment, or 10+ years imprisonment, or (2) 90 DAYS for all other offences, then the accused MUST be released on bail if they apply. This is an INDEFEASIBLE RIGHT -- the Court cannot refuse it. The right arises on the expiry of the period and must be exercised before the chargesheet is filed. Once the chargesheet is filed (even after the period), the default bail right is lost. This is one of the most important safeguards against indefinite police custody without charge.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "167(2)",
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  },
+  {
+    "section_number": "472",
+    "title": "Mercy Petition -- Procedure and Timeline",
+    "description": "In cases where a sentence of death has been passed and confirmed by the High Court, the convict or any person on his behalf may submit a mercy petition to the Governor of the State or the President of India. The mercy petition to the Governor shall be disposed of within thirty days of receipt, and if rejected, the mercy petition to the President shall be disposed of within sixty days of receipt.",
+    "simplified_text": "BNSS Section 472 is a LANDMARK NEW provision with no direct CrPC equivalent. It provides STRICT TIMELINES for mercy petitions in death sentence cases. Previously, mercy petitions could remain pending for years (even decades), causing extreme mental agony to death row convicts. Now: (1) A mercy petition to the Governor must be disposed of within 30 DAYS. (2) If rejected by the Governor, a petition to the President must be disposed of within 60 DAYS. (3) This timeline ensures that death row convicts are not subjected to prolonged uncertainty. The Supreme Court has previously held that inordinate delay in deciding mercy petitions itself constitutes a ground for commuting death sentence to life imprisonment. BNSS now codifies this by mandating timelines.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XXXV - Mercy Petition",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "528",
+    "title": "Inherent Powers of High Court",
+    "description": "Nothing in this Sanhita shall be deemed to limit or affect the inherent powers of the High Court to make such orders as may be necessary to give effect to any order under this Sanhita, or to prevent abuse of the process of any Court or otherwise to secure the ends of justice.",
+    "simplified_text": "BNSS Section 528 (replacing CrPC Section 482) preserves the INHERENT POWERS of the High Court. These are extraordinary powers that exist independently of any specific statutory provision. The High Court can use inherent powers to: (1) give effect to any order under BNSS, (2) prevent abuse of the process of any Court, (3) secure the ends of justice. Common uses: quashing FIRs (e.g., in matrimonial disputes settled between parties), quashing criminal proceedings that are frivolous or vexatious, and transferring cases. The Supreme Court has held that these powers must be exercised sparingly and with caution. The landmark case of State of Haryana v. Bhajan Lal (1992) laid down guidelines for when FIRs can be quashed under this section.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "482",
+    "chapter": "XXXVI - Miscellaneous",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "530",
+    "title": "Electronic Evidence and Communication",
+    "description": "All trials, inquiries and proceedings, including service of summons, warrants, and notices, may be carried out in electronic mode. Any communication between the Court, prosecution, police officers, accused, and witnesses may be through electronic means as prescribed. Electronic records shall be deemed to be documents for the purposes of this Sanhita.",
+    "simplified_text": "BNSS Section 530 is a TRANSFORMATIVE NEW provision (no CrPC equivalent). It comprehensively enables the use of electronic/digital means throughout the criminal justice process. Key features: (1) All trials, inquiries, and proceedings can be conducted electronically. (2) Summons, warrants, and notices can be served electronically (via email, SMS, etc.). (3) Communication between Court, prosecution, police, accused, and witnesses can be through electronic means. (4) Electronic records are treated as documents under BNSS. (5) FIRs can be filed electronically. (6) Chargesheets can be filed in digital format. (7) Evidence can be presented in electronic form. This provision modernizes India's criminal justice system and was partly inspired by the digital practices adopted during the COVID-19 pandemic.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XXXVI - Miscellaneous",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "532",
+    "title": "Audio-Video Recording of Trial Proceedings",
+    "description": "All trial proceedings in respect of offences punishable with imprisonment for seven years or more, and examination of witnesses, recording of evidence, and arguments, shall preferably be recorded through audio-video electronic means. The State Government may extend this requirement to other proceedings as well.",
+    "simplified_text": "BNSS Section 532 is a SIGNIFICANT NEW provision (no CrPC equivalent). It mandates that for offences punishable with 7 years or more imprisonment, ALL trial proceedings -- including witness examination, evidence recording, and arguments -- should PREFERABLY be recorded through audio-video electronic means. KEY IMPLICATIONS: (1) This creates a verifiable record of what happened in court, reducing disputes about court proceedings. (2) It enhances transparency and accountability in the judicial process. (3) It helps appellate courts review trial proceedings more effectively. (4) State Governments can extend this to all proceedings. (5) This provision complements the mandatory videography of searches (Section 100) and forensic evidence collection (Section 193). Together, these provisions push India's criminal justice system toward comprehensive digital documentation.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XXXVI - Miscellaneous",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "152",
+    "title": "Police to Prevent Cognizable Offences",
+    "description": "Every police officer may interpose for the purpose of preventing, and shall, to the best of his ability, prevent, the commission of any cognizable offence.",
+    "simplified_text": "Under BNSS Section 152 (replacing CrPC Section 149), every police officer has a DUTY to prevent cognizable offences. This is not merely a power but a legal obligation. If a police officer knows that a cognizable offence is about to be committed and fails to take preventive action, the officer can be held liable. This section empowers and obligates police officers to intervene before a crime occurs, rather than only reacting after a crime has been committed. Preventive policing is a cornerstone of the criminal justice system.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "149",
+    "chapter": "XII - Prevention of Offences",
+    "categories": [
+      "criminal-procedure",
+      "investigation-police"
+    ]
+  },
+  {
+    "section_number": "163",
+    "title": "Power to Issue Order in Urgent Cases of Nuisance or Apprehended Danger",
+    "description": "In cases where, in the opinion of a District Magistrate, a Sub-Divisional Magistrate, or any other Executive Magistrate specially empowered by the State Government in this behalf, there is sufficient ground for proceeding under this section and immediate prevention or speedy remedy is desirable, such Magistrate may, by a written order stating the material facts of the case, direct any person to abstain from a certain act or to take certain order with respect to certain property.",
+    "simplified_text": "BNSS Section 163 (replacing CrPC Section 144) gives Magistrates the power to issue orders in urgent situations to prevent danger, nuisance, or disturbance of public tranquillity. This is commonly known as 'Section 144 orders' (now Section 163 under BNSS). The Magistrate can: (1) prohibit gatherings of people, (2) restrict movement in certain areas, (3) order any preventive measure. These orders are used during riots, communal tensions, elections, epidemics, and natural disasters. The order can be in force for up to 2 months (extendable to 6 months). No order can remain in force for more than 6 months. Internet shutdowns under this provision have been controversial -- the Supreme Court in Anuradha Bhasin v. Union of India held that such orders must be proportionate and subject to review.",
+    "punishment": "Violation can lead to prosecution under BNS Section 223 (disobedience to order by public servant).",
+    "is_bailable": null,
+    "is_cognizable": true,
+    "ipc_equivalent": "144",
+    "chapter": "XII - Prevention of Offences",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "164",
+    "title": "Power to Prohibit Carrying Arms in Procession or Mass Drill",
+    "description": "The District Magistrate may, whenever he considers it necessary so to do for the preservation of the public peace, by public notice or by order, prohibit in any area within the local limits of his jurisdiction, the carrying of arms in any procession, or the organising of, or taking part in, any mass drill or mass training with arms.",
+    "simplified_text": "Under BNSS Section 164 (replacing CrPC Section 144A), the District Magistrate can prohibit: (1) carrying arms (weapons) in processions, and (2) organizing or participating in mass drill or mass training with arms, when necessary for public peace. This provision is used to prevent communal and political violence, especially during processions, protests, and rallies. Violation of such orders is a punishable offence. The prohibition is a preventive measure and does not require that an actual breach of peace has occurred -- the apprehension of such breach is sufficient.",
+    "punishment": "Violation punishable under BNS provisions for disobedience of public orders.",
+    "is_bailable": null,
+    "is_cognizable": true,
+    "ipc_equivalent": "144A",
+    "chapter": "XII - Prevention of Offences",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "195",
+    "title": "Prosecution for Contempt of Lawful Authority of Public Servants",
+    "description": "No Court shall take cognizance of any offence punishable under sections 194 to 200 of the Bharatiya Nyaya Sanhita or of any abetment of, or attempt to commit, such offence, except on the complaint in writing of the public servant concerned or of some other public servant to whom he is administratively subordinate.",
+    "simplified_text": "Under BNSS Section 195 (replacing CrPC Section 195), for certain offences against public servants (contempt, false evidence, offences against public justice), the Court can take cognizance ONLY on a written complaint by the concerned public servant or their administrative superior. This means a private person cannot directly file a case for these offences -- only the public servant can initiate prosecution. This provision protects against frivolous cases while ensuring that genuine offences against public servants are properly prosecuted through official channels.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "195",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "210",
+    "title": "Complaint to Magistrate",
+    "description": "Any person aggrieved by an offence may make a complaint to a Magistrate having jurisdiction. The complaint may be made orally or in writing and may also be sent in electronic form.",
+    "simplified_text": "Under BNSS Section 210 (replacing CrPC Section 200), any person can file a criminal complaint before a Magistrate. The complaint can be: (1) written, (2) oral (the Magistrate will reduce it to writing), or (3) NEW in BNSS -- sent in electronic form (email, online portal, etc.). The Magistrate examines the complainant on oath to verify the complaint. If the Magistrate finds sufficient ground, they can: (a) issue process (summons/warrant) to the accused, (b) direct investigation under Section 175(3), or (c) dismiss the complaint if no prima facie case exists. This is the private complaint route -- an alternative to filing an FIR with the police.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "200",
+    "chapter": "XVI - Complaints to Magistrates",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "223",
+    "title": "Charge -- What Must Be Stated",
+    "description": "Every charge shall state the offence with which the accused is charged. If the law which creates the offence gives it any specific name, the offence may be described in the charge by that name only. If the law which creates the offence does not give it any specific name, so much of the definition of the offence must be stated as to give the accused notice of the matter with which he is charged.",
+    "simplified_text": "Under BNSS Section 223 (replacing CrPC Section 211), every criminal charge framed against an accused must clearly state: (1) the specific offence, (2) the section of law violated, (3) the time and place of the offence, (4) the person against whom the offence was committed, and (5) the property involved (if any). The charge must give the accused clear and sufficient notice of what they are accused of, so they can prepare their defence. If the charge is defective (vague or unclear), it can prejudice the accused's right to a fair trial. However, a conviction is not invalidated merely because of a defective charge, unless the accused was actually misled or prejudiced by it.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "211",
+    "chapter": "XVIII - Charge",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "227",
+    "title": "Joinder of Charges",
+    "description": "Where a person is accused of more offences than one of the same kind committed within the space of twelve months from the first to the last of such offences, whether in respect of the same person or not, the accused may be charged with, and tried at one trial for, any number of them not exceeding three.",
+    "simplified_text": "Under BNSS Section 227 (replacing CrPC Section 219), when a person commits multiple similar offences within 12 months, up to 3 such offences can be clubbed together in one charge and tried in a single trial. This prevents multiplicity of trials and saves judicial time. For example, if a person committed 3 thefts in 12 months, all 3 can be tried together. However, offences of different kinds generally cannot be joined in one trial unless they arise from the same transaction or facts. Misjoinder of charges can be raised as a ground for appeal, but only if it causes actual prejudice to the accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "219",
+    "chapter": "XVIII - Charge",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "349",
+    "title": "Procedure for Compounding of Offences",
+    "description": "The offences punishable under the sections of the Bharatiya Nyaya Sanhita specified in the first two columns of the table next following may be compounded by the persons mentioned in the third column of that table. When any offence is compoundable, the abetment of such offence or an attempt to commit such offence is also compoundable.",
+    "simplified_text": "Under BNSS Section 349 (replacing CrPC Section 320), certain criminal offences can be COMPOUNDED (settled between parties). Compounding means the complainant/victim agrees to drop the case, usually because they have been compensated or reconciled with the accused. Two categories: (1) Offences compoundable WITHOUT Court permission (less serious offences like causing simple hurt, defamation, criminal trespass, mischief), (2) Offences compoundable WITH Court permission (more serious offences like voluntarily causing grievous hurt, theft, cheating, dishonest misappropriation). Once compounded, the accused is acquitted. Offences against the State, sexual offences, and serious violent offences generally CANNOT be compounded. Compounding promotes settlement and reduces the burden on courts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "320",
+    "chapter": "XXIV - Compounding of Offences",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "398",
+    "title": "Revision by High Court",
+    "description": "The High Court may call for and examine the record of any proceeding before any Criminal Court within its jurisdiction for the purpose of satisfying itself as to the correctness, legality or propriety of any finding, sentence or order, recorded or passed, and as to the regularity of any proceedings of such Court.",
+    "simplified_text": "Under BNSS Section 398 (replacing CrPC Section 397), the High Court has REVISIONAL JURISDICTION -- the power to examine records of any criminal court within its jurisdiction to check if the finding, sentence, or order is correct, legal, and proper. The High Court can: (1) confirm, reverse, or modify the order, (2) order a retrial, (3) enhance or reduce the sentence. Revision is different from appeal -- in revision, the High Court examines the legality and propriety, not the merits of the case in detail. A revision petition is typically filed when an appeal is not available or when there is a clear illegality or impropriety in the lower court's order.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "397",
+    "chapter": "XXVII - Revision",
+    "categories": [
+      "criminal-procedure",
+      "trial-appeals"
+    ]
+  },
+  {
+    "section_number": "448",
+    "title": "Protection of Members of Armed Forces from Arrest",
+    "description": "When any person subject to military, naval or air force law, or any person subject to the provisions of the Coast Guard Act, is accused of a criminal offence committed while acting or purporting to act in the discharge of his official duty, no Court shall take cognizance of such offence except with the previous sanction of the Central Government.",
+    "simplified_text": "Under BNSS Section 448 (replacing CrPC Section 197), members of the Armed Forces (Army, Navy, Air Force, Coast Guard) and public servants acting in their official capacity are protected from prosecution without prior sanction (permission) from the appropriate government. The Central Government's sanction is required before any Court can take cognizance of a criminal offence allegedly committed by an Armed Forces member while on duty. Similarly, for other public servants (like police officers, government officials), the State or Central Government's sanction is needed. This protection prevents frivolous prosecution of public servants for bona fide actions in discharge of duty, but has been criticized as sometimes shielding genuine offenders.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "197",
+    "chapter": "XXXI - Miscellaneous",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "449",
+    "title": "Prosecution of Judges and Public Servants",
+    "description": "When any person who is or was a Judge or Magistrate or a public servant not removable from his office save by or with the sanction of the Government is accused of any offence alleged to have been committed by him while acting or purporting to act in the discharge of his official duty, no Court shall take cognizance of such offence except with the previous sanction of the Government.",
+    "simplified_text": "Under BNSS Section 449 (replacing CrPC Section 197), Judges, Magistrates, and public servants who can only be removed with Government sanction are protected from criminal prosecution for acts done in the discharge of official duty, unless the Government grants prior sanction. This means before a criminal case can proceed against a Judge or senior public servant for official acts, the appropriate Government must give permission. Purpose: Protect officials from harassment through frivolous cases. However, this protection does NOT extend to acts that have no connection with official duty, or to acts done with corrupt or malicious intent.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "197",
+    "chapter": "XXXI - Miscellaneous",
+    "categories": [
+      "criminal-procedure"
+    ]
+  },
+  {
+    "section_number": "479A",
+    "title": "Conditions for Grant of Bail in Certain Cases",
+    "description": "Notwithstanding anything contained in this Sanhita, no person accused of an offence punishable with life imprisonment or death shall be granted bail unless the Public Prosecutor has been given an opportunity of being heard. The Court shall consider the criminal antecedents of the accused, the possibility of the accused absconding, and the possibility of tampering with evidence.",
+    "simplified_text": "BNSS Section 479A imposes additional conditions for bail in serious cases (life imprisonment or death penalty offences). The Court MUST: (1) give the Public Prosecutor (government lawyer) an opportunity to be heard before granting bail, (2) consider the criminal history of the accused, (3) assess the risk of absconding, (4) evaluate the possibility of evidence tampering. For offences involving organized crime, terrorism, NDPS Act, PMLA (money laundering), and similar serious offences, the bail conditions are even more stringent. This provision balances the accused's right to liberty with society's interest in ensuring justice is not defeated.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XXXIII - Bail and Bonds",
+    "categories": [
+      "criminal-procedure",
+      "bail-arrest"
+    ]
+  }
+]

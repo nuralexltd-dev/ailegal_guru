@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "कायदेशीर ज्ञान भांडार",
+    "subtitle": "BNS, IPC आणि संविधान कलमे पहा",
+    "searchPlaceholder": "कलम क्रमांक, शीर्षक किंवा कीवर्डने शोधा...",
+    "search": "शोधा",
+    "allCodes": "सर्व संहिता",
+    "allCategories": "सर्व वर्ग",
+    "lawCode": "कायदेशीर संहिता",
+    "categories": "वर्ग",
+    "noSections": "कोणतीही कलमे सापडली नाहीत",
+    "noSectionsFiltered": "तुम्ही शोधत असलेले शोधण्यासाठी तुमचे फिल्टर किंवा शोध क्वेरी बदलून पहा.",
+    "noSectionsDefault": "कायदेशीर कलमे लोड झाल्यावर येथे दिसतील.",
+    "clearAllFilters": "सर्व फिल्टर साफ करा",
+    "section": "कलम"
+  },
+  "detail": {
+    "simplifiedExplanation": "सोपे स्पष्टीकरण",
+    "fullLegalText": "पूर्ण कायदेशीर मजकूर",
+    "punishment": "शिक्षा",
+    "equivalentSection": "समतुल्य कलम",
+    "bnsEquivalent": "BNS समतुल्य: कलम {{section}}",
+    "ipcEquivalent": "IPC समतुल्य: कलम {{section}}",
+    "categories": "वर्ग",
+    "landmarkCaseLaws": "ऐतिहासिक न्यायनिर्णय",
+    "sectionNotFound": "कलम सापडले नाही",
+    "sectionNotFoundDesc": "आपण शोधत असलेले कायदेशीर कलम अस्तित्वात नाही किंवा काढून टाकले गेले आहे.",
+    "backToKnowledgeBase": "ज्ञान भांडारावर परत जा"
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "case_name": "K.M. Nanavati v. State of Maharashtra",
+    "citation": "AIR 1962 SC 605",
+    "year": 1962,
+    "court": "Supreme Court of India",
+    "summary": "A landmark case on murder and the abolition of jury trials. Naval Commander Nanavati shot his wife's lover. The jury acquitted him but the Bombay High Court overturned it, leading to abolition of jury system in India.",
+    "related_section": {"law_code": "IPC", "section_number": "302"}
+  },
+  {
+    "case_name": "State of Maharashtra v. Suresh",
+    "citation": "(2000) 1 SCC 471",
+    "year": 2000,
+    "court": "Supreme Court of India",
+    "summary": "Important case defining the scope of culpable homicide not amounting to murder. The court laid down criteria for distinguishing between murder and culpable homicide.",
+    "related_section": {"law_code": "IPC", "section_number": "304"}
+  },
+  {
+    "case_name": "Vishaka v. State of Rajasthan",
+    "citation": "AIR 1997 SC 3011",
+    "year": 1997,
+    "court": "Supreme Court of India",
+    "summary": "Landmark case that laid down guidelines to prevent sexual harassment at the workplace. These guidelines were later codified into the Sexual Harassment of Women at Workplace Act, 2013.",
+    "related_section": {"law_code": "IPC", "section_number": "354A"}
+  },
+  {
+    "case_name": "Tukaram v. State of Maharashtra (Mathura Case)",
+    "citation": "AIR 1979 SC 185",
+    "year": 1979,
+    "court": "Supreme Court of India",
+    "summary": "A controversial rape case where the acquittal of two policemen led to widespread protests and eventually to amendments in rape laws. It highlighted the issue of consent and custodial rape.",
+    "related_section": {"law_code": "IPC", "section_number": "376"}
+  },
+  {
+    "case_name": "Arnesh Kumar v. State of Bihar",
+    "citation": "(2014) 8 SCC 273",
+    "year": 2014,
+    "court": "Supreme Court of India",
+    "summary": "The Supreme Court laid down guidelines to prevent misuse of Section 498A (cruelty by husband), mandating that police should not automatically arrest the accused and must follow proper procedure.",
+    "related_section": {"law_code": "IPC", "section_number": "498A"}
+  },
+  {
+    "case_name": "Subramanian Swamy v. Union of India",
+    "citation": "(2016) 7 SCC 221",
+    "year": 2016,
+    "court": "Supreme Court of India",
+    "summary": "The Supreme Court upheld the constitutional validity of criminal defamation (Section 499-500 IPC), ruling that the right to reputation is a fundamental right under Article 21.",
+    "related_section": {"law_code": "IPC", "section_number": "499"}
+  },
+  {
+    "case_name": "Kedar Nath v. State of Bihar",
+    "citation": "AIR 1962 SC 955",
+    "year": 1962,
+    "court": "Supreme Court of India",
+    "summary": "Landmark case on sedition law. The Supreme Court upheld the constitutionality of the sedition provision but narrowed its scope to acts involving incitement to violence or tendency to create public disorder.",
+    "related_section": {"law_code": "IPC", "section_number": "124A"}
+  },
+  {
+    "case_name": "Maneka Gandhi v. Union of India",
+    "citation": "AIR 1978 SC 597",
+    "year": 1978,
+    "court": "Supreme Court of India",
+    "summary": "Expanded the scope of Article 21 (Right to Life and Personal Liberty). The Court held that the right to life is not merely about physical existence but includes the right to live with dignity.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "21"}
+  },
+  {
+    "case_name": "Kesavananda Bharati v. State of Kerala",
+    "citation": "AIR 1973 SC 1461",
+    "year": 1973,
+    "court": "Supreme Court of India",
+    "summary": "One of the most important cases in Indian constitutional law. Established the 'Basic Structure Doctrine' which limits Parliament's power to amend the Constitution.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "368"}
+  },
+  {
+    "case_name": "S.R. Bommai v. Union of India",
+    "citation": "(1994) 3 SCC 1",
+    "year": 1994,
+    "court": "Supreme Court of India",
+    "summary": "Landmark case on the scope and limits of the President's power to impose President's Rule under Article 356. The court held that the power is not absolute and is subject to judicial review.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "356"}
+  },
+  {
+    "case_name": "Navtej Singh Johar v. Union of India",
+    "citation": "(2018) 10 SCC 1",
+    "year": 2018,
+    "court": "Supreme Court of India",
+    "summary": "Decriminalized consensual homosexual acts between adults by reading down Section 377 IPC. The court held that sexual orientation is a natural aspect of identity protected under Article 14, 15, 19, and 21.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "14"}
+  },
+  {
+    "case_name": "Indian Young Lawyers Association v. State of Kerala (Sabarimala Case)",
+    "citation": "(2019) 11 SCC 1",
+    "year": 2019,
+    "court": "Supreme Court of India",
+    "summary": "The Court ruled that prohibiting women of menstruating age from entering Sabarimala temple violated their fundamental rights under Articles 14, 15, 25 and 26 of the Constitution.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "25"}
+  },
+  {
+    "case_name": "K.S. Puttaswamy v. Union of India",
+    "citation": "(2017) 10 SCC 1",
+    "year": 2017,
+    "court": "Supreme Court of India",
+    "summary": "The right to privacy was declared a fundamental right under Article 21. A nine-judge bench unanimously held that the right to privacy is intrinsic to the right to life and personal liberty.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "21"}
+  },
+  {
+    "case_name": "Mohd. Ahmed Khan v. Shah Bano Begum",
+    "citation": "AIR 1985 SC 945",
+    "year": 1985,
+    "court": "Supreme Court of India",
+    "summary": "A landmark judgment on Muslim women's right to maintenance after divorce. The Court held that Section 125 CrPC applies to all women regardless of religion, sparking a major debate on uniform civil code.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "44"}
+  },
+  {
+    "case_name": "Om Kumar v. Union of India",
+    "citation": "(2001) 2 SCC 386",
+    "year": 2001,
+    "court": "Supreme Court of India",
+    "summary": "The court discussed the doctrine of proportionality in the context of Article 14 and administrative law, establishing that state action must be proportionate to the objective sought to be achieved.",
+    "related_section": {"law_code": "CONSTITUTION", "section_number": "14"}
+  }
+]

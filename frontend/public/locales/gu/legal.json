@@ -1,0 +1,30 @@
+{
+  "knowledgeBase": {
+    "title": "કાનૂની જ્ઞાન ભંડાર",
+    "subtitle": "BNS, IPC અને બંધારણ કલમો બ્રાઉઝ કરો",
+    "searchPlaceholder": "કલમ નંબર, શીર્ષક અથવા કીવર્ડ દ્વારા શોધો...",
+    "search": "શોધો",
+    "allCodes": "બધી સંહિતાઓ",
+    "allCategories": "બધી શ્રેણીઓ",
+    "lawCode": "કાયદા સંહિતા",
+    "categories": "શ્રેણીઓ",
+    "noSections": "કોઈ કલમો મળી નથી",
+    "noSectionsFiltered": "તમે જે શોધી રહ્યા છો તે શોધવા માટે તમારા ફિલ્ટર્સ અથવા શોધ ક્વેરી એડજસ્ટ કરવાનો પ્રયાસ કરો.",
+    "noSectionsDefault": "કાનૂની કલમો લોડ થયા પછી અહીં દેખાશે.",
+    "clearAllFilters": "બધા ફિલ્ટર્સ સાફ કરો",
+    "section": "કલમ"
+  },
+  "detail": {
+    "simplifiedExplanation": "સરળ સમજૂતી",
+    "fullLegalText": "સંપૂર્ણ કાનૂની લખાણ",
+    "punishment": "સજા",
+    "equivalentSection": "સમકક્ષ કલમ",
+    "bnsEquivalent": "BNS સમકક્ષ: કલમ {{section}}",
+    "ipcEquivalent": "IPC સમકક્ષ: કલમ {{section}}",
+    "categories": "શ્રેણીઓ",
+    "landmarkCaseLaws": "મહત્વપૂર્ણ કેસ કાયદાઓ",
+    "sectionNotFound": "કલમ મળી નથી",
+    "sectionNotFoundDesc": "તમે જે કાનૂની કલમ શોધી રહ્યા છો તે અસ્તિત્વમાં નથી અથવા દૂર કરવામાં આવી છે.",
+    "backToKnowledgeBase": "જ્ઞાન ભંડાર પર પાછા જાઓ"
+  }
+}

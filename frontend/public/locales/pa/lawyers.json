@@ -1,0 +1,34 @@
+{
+  "directory": {
+    "title": "ਵਕੀਲ ਡਾਇਰੈਕਟਰੀ",
+    "subtitle": "ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਪ੍ਰਮਾਣਿਤ ਵਕੀਲ ਲੱਭੋ",
+    "searchPlaceholder": "ਨਾਮ, ਸ਼ਹਿਰ, ਜਾਂ ਮੁਹਾਰਤ ਨਾਲ ਵਕੀਲ ਖੋਜੋ...",
+    "search": "ਖੋਜੋ",
+    "specialization": "ਮੁਹਾਰਤ",
+    "allSpecializations": "ਸਾਰੀਆਂ ਮੁਹਾਰਤਾਂ",
+    "city": "ਸ਼ਹਿਰ",
+    "allCities": "ਸਾਰੇ ਸ਼ਹਿਰ",
+    "experience": "ਤਜ਼ਰਬਾ",
+    "anyExperience": "ਕੋਈ ਵੀ ਤਜ਼ਰਬਾ",
+    "yearsPlus": "{{years}}+ ਸਾਲ",
+    "noLawyers": "ਕੋਈ ਵਕੀਲ ਨਹੀਂ ਮਿਲੇ",
+    "noLawyersFiltered": "ਵਕੀਲ ਲੱਭਣ ਲਈ ਆਪਣੇ ਫਿਲਟਰ ਜਾਂ ਖੋਜ ਨੂੰ ਐਡਜਸਟ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "noLawyersDefault": "ਉਪਲਬਧ ਹੋਣ 'ਤੇ ਵਕੀਲ ਇੱਥੇ ਦਿਖਾਈ ਦੇਣਗੇ।",
+    "clearAllFilters": "ਸਾਰੇ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ",
+    "yrs": "ਸਾਲ"
+  },
+  "profile": {
+    "lawyerNotFound": "ਵਕੀਲ ਨਹੀਂ ਮਿਲਿਆ",
+    "lawyerNotFoundDesc": "ਜਿਹੜਾ ਵਕੀਲ ਪ੍ਰੋਫਾਈਲ ਤੁਸੀਂ ਲੱਭ ਰਹੇ ਹੋ ਉਹ ਮੌਜੂਦ ਨਹੀਂ ਹੈ ਜਾਂ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ।",
+    "browseAll": "ਸਾਰੇ ਵਕੀਲ ਬ੍ਰਾਊਜ਼ ਕਰੋ",
+    "experienceLabel": "ਤਜ਼ਰਬਾ",
+    "experienceValue": "{{years}} ਸਾਲ",
+    "feeRange": "ਫ਼ੀਸ ਰੇਂਜ",
+    "email": "ਈਮੇਲ",
+    "phone": "ਫ਼ੋਨ",
+    "barCouncilId": "ਬਾਰ ਕੌਂਸਲ ID",
+    "languages": "ਭਾਸ਼ਾਵਾਂ",
+    "specializations": "ਮੁਹਾਰਤਾਂ",
+    "about": "ਬਾਰੇ"
+  }
+}

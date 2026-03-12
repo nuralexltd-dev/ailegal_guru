@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "badge": "Powered by AI \u00b7 Updated for BNS 2023",
+    "title": "Your AI-Powered Guide to <span>Indian Law</span>",
+    "titlePlain": "Your AI-Powered Guide to Indian Law",
+    "titleHighlight": "Indian Law",
+    "subtitle": "Understand BNS, IPC & Constitution in simple language. Get AI-powered legal information, find lawyers, and generate legal documents.",
+    "exploreLaws": "Explore Laws",
+    "chatWithAI": "Chat with AI"
+  },
+  "stats": {
+    "legalSections": "Legal Sections",
+    "lawCodes": "Law Codes",
+    "languages": "Languages",
+    "translations": "Translations"
+  },
+  "features": {
+    "heading": "Everything you need to understand Indian law",
+    "subheading": "Access comprehensive legal information, AI assistance, lawyer connections, and document tools \u2014 all in one platform.",
+    "legalKnowledgeBase": {
+      "title": "Legal Knowledge Base",
+      "desc": "Browse 1,239 sections across 8 Indian law codes with simplified explanations and case laws"
+    },
+    "aiChatbot": {
+      "title": "AI Legal Chatbot",
+      "desc": "Ask questions about Indian law and get instant AI-powered answers with legal references"
+    },
+    "lawyerDirectory": {
+      "title": "Lawyer Directory",
+      "desc": "Find 35+ lawyers across 12 Indian cities filtered by specialization, experience & language"
+    },
+    "documentTemplates": {
+      "title": "Document Templates",
+      "desc": "Generate RTI applications, FIRs, legal notices, rent agreements and more instantly"
+    }
+  },
+  "howItWorks": {
+    "badge": "Simple & Fast",
+    "heading": "How It Works",
+    "subheading": "Get legal answers in 3 simple steps",
+    "step1Title": "Search or Ask",
+    "step1Desc": "Type your legal question or search for any law section across 8 Indian law codes",
+    "step2Title": "AI Analyzes",
+    "step2Desc": "Our AI retrieves relevant sections, cross-references laws, and generates a clear explanation",
+    "step3Title": "Get Answer in Your Language",
+    "step3Desc": "Receive simplified legal information in any of 11 Indian languages with section references"
+  },
+  "lawCodes": {
+    "badge": "Comprehensive Coverage",
+    "heading": "8 Major Indian Law Codes",
+    "subheading": "1,239 sections simplified and available in 11 languages",
+    "bns": "Bharatiya Nyaya Sanhita",
+    "ipc": "Indian Penal Code",
+    "constitution": "Constitution of India",
+    "crpc": "Criminal Procedure Code",
+    "bnss": "Bharatiya Nagarik Suraksha Sanhita",
+    "mva": "Motor Vehicles Act",
+    "tpa": "Transfer of Property Act",
+    "rera": "Real Estate Regulation Act"
+  },
+  "counterStats": {
+    "sections": "Legal Sections",
+    "lawCodes": "Law Codes",
+    "languages": "Languages",
+    "translations": "Translations"
+  },
+  "multilingual": {
+    "badge": "11 Indian Languages",
+    "heading": "Understand law in your language",
+    "desc": "Every legal section is pre-translated into 11 Indian languages. No waiting \u2014 instant results in Hindi, Bengali, Telugu, Tamil, and more.",
+    "cta": "Try in your language"
+  },
+  "quickLinks": {
+    "heading": "Popular Searches",
+    "q1": "What is BNS Section 101 (Murder)?",
+    "q2": "Right to Equality - Article 14",
+    "q3": "How to file an FIR?",
+    "q4": "Find criminal lawyers in Delhi"
+  },
+  "compliance": {
+    "heading": "Legal Information, Not Legal Advice",
+    "description": "AI Legal Guru provides educational legal information only. All AI-generated content is clearly labeled as per IT Rules 2026. For legal advice specific to your situation, always consult a qualified advocate registered with the Bar Council of India."
+  }
+}
