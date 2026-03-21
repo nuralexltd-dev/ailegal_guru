@@ -49,6 +49,7 @@ android/captures/
 
 # iOS
 ios/*/DerivedData/
+ios/*/build/
 ios/*/*.xcworkspace/xcuserdata/
 ios/*/*.xcodeproj/xcuserdata/
 *.xcuserstate
