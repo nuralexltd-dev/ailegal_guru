@@ -1,0 +1,91 @@
+[
+  {
+    "test": 1,
+    "lang": "bn",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 2,
+    "lang": "bn",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 3,
+    "lang": "bn",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "FAIL",
+    "elapsed": 310.8,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 958,
+    "script_ratio": 0.0,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "NOT_TRANSLATED",
+      "SLOW(311s)"
+    ],
+    "answer_preview": "**Theft Provisions under BNS**\n\nTheft is defined under BNS Section 300. It involves dishonestly taking someone's movable property without their consent. Key points:\n\n*   Something attached to the earth (like a tree) is not movable property, but once severed (like cutting a tree), it can be stolen.\n*"
+  },
+  {
+    "test": 4,
+    "lang": "bn",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 191.3,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 5,
+    "lang": "bn",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "FAIL",
+    "elapsed": 118.2,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 590,
+    "script_ratio": 0.0,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "NOT_TRANSLATED"
+    ],
+    "answer_preview": "**BNS Section 137: Punishment for Kidnapping or Abducting in Order to Murder**\n\nThe punishment for kidnapping or abducting someone with the intent to murder them is very severe. According to BNS Section 137, the punishment is:\n\n* Imprisonment for life\n* Rigorous imprisonment up to 10 years\n* Fine\n\nT"
+  }
+]

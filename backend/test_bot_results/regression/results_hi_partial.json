@@ -1,0 +1,242 @@
+[
+  {
+    "test": 1,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 2,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 3,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 5,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 6,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is the BNS provision for causing death by negligence?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 7,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "My neighbour threatened to kill me. Which BNS section applies?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 8,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is sexual harassment punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 9,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is the punishment for robbery under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 10,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "How does BNS handle organized crime?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 11,
+    "lang": "hi",
+    "law_code": "BNS",
+    "question": "What is mob lynching punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 12,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is Section 420 IPC and what is the punishment for cheating?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 13,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is the punishment for attempt to murder under IPC 307?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 14,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is Section 498A IPC about dowry harassment?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 15,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is the punishment for defamation under IPC Section 499?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 16,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "Explain IPC Section 376 regarding rape and its punishment",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 17,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is criminal breach of trust under IPC Section 405?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 18,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is the punishment for forgery under IPC Section 463?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 19,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What is rioting under IPC Section 146 and its punishment?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 20,
+    "lang": "hi",
+    "law_code": "IPC",
+    "question": "What constitutes criminal conspiracy under IPC Section 120B?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  }
+]

@@ -1,0 +1,1622 @@
+[
+  {
+    "test": 1,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 2,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 3,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 5,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 6,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is the BNS provision for causing death by negligence?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 7,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "My neighbour threatened to kill me. Which BNS section applies?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 8,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is sexual harassment punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 9,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is the punishment for robbery under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 10,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "How does BNS handle organized crime?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 11,
+    "lang": "or",
+    "law_code": "BNS",
+    "question": "What is mob lynching punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 12,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is Section 420 IPC and what is the punishment for cheating?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 13,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is the punishment for attempt to murder under IPC 307?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 14,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is Section 498A IPC about dowry harassment?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 15,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is the punishment for defamation under IPC Section 499?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 16,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "Explain IPC Section 376 regarding rape and its punishment",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 17,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is criminal breach of trust under IPC Section 405?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 18,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is the punishment for forgery under IPC Section 463?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 19,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is rioting under IPC Section 146 and its punishment?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 20,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What constitutes criminal conspiracy under IPC Section 120B?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 21,
+    "lang": "or",
+    "law_code": "IPC",
+    "question": "What is the punishment for house trespass under IPC?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 22,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What are my fundamental rights under Article 21 of the Indian Constitution?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 23,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right to equality under Article 14?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 24,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "Explain the right to freedom of speech under Article 19",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 25,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right against exploitation under Article 23 and 24?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 26,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What are Directive Principles of State Policy?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 27,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right to constitutional remedies under Article 32?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 28,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "Explain the emergency provisions in the Indian Constitution",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 29,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What is the power of judicial review in India?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 30,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "What are fundamental duties under Article 51A?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 31,
+    "lang": "or",
+    "law_code": "CONSTITUTION",
+    "question": "How does Article 370 abrogation affect Jammu and Kashmir?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 32,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is the procedure for filing an FIR under CrPC Section 154?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 33,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is anticipatory bail under CrPC Section 438?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 34,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is the process for a search warrant under CrPC?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 35,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "How does CrPC handle maintenance of wife, children and parents under Section 125?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 36,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is the procedure for recording confessions under CrPC?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 37,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "Explain the process of charge framing under CrPC",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 38,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is Section 41 CrPC about arrest without warrant?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 39,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What are the rights of arrested person under CrPC Section 50?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 40,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "What is the procedure for bail in non-bailable offences?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 41,
+    "lang": "or",
+    "law_code": "CrPC",
+    "question": "How can I file a private complaint under CrPC Section 200?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 42,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What is the process for Zero FIR under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 43,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle electronic evidence differently from CrPC?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 44,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What are the new provisions for bail under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 45,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "How has BNSS changed the arrest procedure?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 46,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What is the provision for victim's rights under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 47,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle witness protection?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 48,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What is the timeline for filing chargesheet under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 49,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What is community service as punishment under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 50,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle forensic investigation?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 51,
+    "lang": "or",
+    "law_code": "BNSS",
+    "question": "What are the new provisions for mercy petitions under BNSS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 52,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What is the penalty for drunk driving under Motor Vehicles Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 53,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What is the fine for driving without license under MVA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 54,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What are the penalties for overspeeding under MVA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 55,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "How to claim insurance after a road accident under MVA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 56,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What is the penalty for hit and run under Motor Vehicles Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 57,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What is the fine for driving without insurance?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 58,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "How to file a claim before Motor Accident Claims Tribunal?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 59,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What is the penalty for using mobile phone while driving?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 60,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "What are the rules for juvenile driving under MVA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 61,
+    "lang": "or",
+    "law_code": "MVA",
+    "question": "How does MVA handle death in road accident compensation?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 62,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is a sale deed under Transfer of Property Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 63,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is the difference between sale and agreement to sell under TPA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 64,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is a gift deed under TPA Section 122?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 65,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is mortgage under TPA and its types?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 66,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is the doctrine of lis pendens under TPA Section 52?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 67,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "How does TPA define transfer of property by person other than owner?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 68,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is lease under TPA Section 105?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 69,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is the rule against perpetuity under TPA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 70,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "What is the doctrine of part performance under TPA Section 53A?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 71,
+    "lang": "or",
+    "law_code": "TPA",
+    "question": "How is property transferred to an unborn person under TPA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 72,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "Builder has delayed my flat by 2 years. What can I do under RERA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 73,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "How to file a complaint in RERA against builder?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 74,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "What is the builder's obligation to register project under RERA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 75,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "What compensation can homebuyer get under RERA for delayed possession?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 76,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "Can I get refund with interest under RERA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 77,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "What are the penalties for builders under RERA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 78,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "How does RERA protect homebuyers from structural defects?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 79,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "What is the role of RERA appellate tribunal?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 80,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "Can I withdraw from a RERA registered project?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 81,
+    "lang": "or",
+    "law_code": "RERA",
+    "question": "What documents should builder provide under RERA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 82,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "How is electronic evidence admissible under Bharatiya Sakshya Adhiniyam?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 83,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "What is the difference between primary and secondary evidence under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 84,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "How does BSA handle digital signatures as evidence?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 85,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "What is the burden of proof under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 86,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "How are dying declarations treated under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 87,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "What is the relevance of character evidence under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 88,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "How does BSA handle expert opinion evidence?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 89,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "What is the admissibility of confession under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 90,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "How are documents proved under BSA?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 91,
+    "lang": "or",
+    "law_code": "BSA",
+    "question": "What changes did BSA bring compared to Indian Evidence Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 92,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "Someone hacked my social media account. What sections of IT Act apply?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 93,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is the punishment for cyber bullying under IT Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 94,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is Section 66A IT Act and its current status?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 95,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "How to report cyber crime under IT Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 96,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is the punishment for identity theft under IT Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 97,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is the penalty for sending offensive messages under IT Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 98,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "How does IT Act handle data privacy and protection?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 99,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is the punishment for publishing obscene content online?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 100,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "What is the liability of intermediaries under IT Act Section 79?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 101,
+    "lang": "or",
+    "law_code": "IT_ACT",
+    "question": "How to deal with online financial fraud under IT Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 102,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "How to file a consumer complaint for defective product?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 103,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What is the jurisdiction of consumer courts in India?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 104,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "How to file complaint on consumer helpline portal?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 105,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What compensation can I get for medical negligence as consumer?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 106,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What is unfair trade practice under Consumer Protection Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 107,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "How does the Consumer Protection Act handle e-commerce disputes?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 108,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What is product liability under Consumer Protection Act 2019?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 109,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What is the time limit to file consumer complaint?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 110,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "Can I file consumer complaint for banking service deficiency?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 111,
+    "lang": "or",
+    "law_code": "CONSUMER_PROTECTION",
+    "question": "What is the role of Central Consumer Protection Authority?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 112,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What protection can I get under Domestic Violence Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 113,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "How to file a domestic violence complaint?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 114,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What is the definition of domestic violence under the Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 115,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "Can a man file complaint under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 116,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What is a protection order under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 117,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What monetary relief is available under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 118,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What is the role of Protection Officer under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 119,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "Can live-in partner file DV complaint?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 120,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "What is residence order under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 121,
+    "lang": "or",
+    "law_code": "DV_ACT",
+    "question": "How to get emergency protection under DV Act?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 122,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the procedure for cheque bounce case under Section 138?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 123,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the time limit to file cheque bounce case?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 124,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "How to send legal notice for cheque bounce?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 125,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the punishment for cheque bounce?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 126,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "Can cheque bounce case be settled out of court?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 127,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the defence available in cheque bounce case?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 128,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the difference between Section 138 and Section 420 IPC?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 129,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "How to file cheque bounce complaint in court?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 130,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What happens if the drawer has no money in account?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 131,
+    "lang": "or",
+    "law_code": "NI_ACT",
+    "question": "What is the limitation period for cheque bounce case?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 132,
+    "lang": "or",
+    "law_code": "ARBITRATION",
+    "question": "How to challenge an arbitral award under Section 34?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 133,
+    "lang": "or",
+    "law_code": "ARBITRATION",
+    "question": "What is the process of appointing an arbitrator?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 134,
+    "lang": "or",
+    "law_code": "ARBITRATION",
+    "question": "What is the difference between domestic and international arbitration?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 135,
+    "lang": "or",
+    "law_code": "ARBITRATION",
+    "question": "How long does arbitration take in India?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  }
+]

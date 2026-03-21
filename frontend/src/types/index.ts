@@ -79,10 +79,96 @@ export interface PlaceholderDef {
   required: boolean;
 }
 
+export interface HelplineInfo {
+  name: string;
+  number: string;
+  description?: string;
+}
+
+export interface DeadlineInfo {
+  action: string;
+  time_limit: string;
+  details?: string;
+}
+
+export interface DocumentSuggestion {
+  template_id?: string;
+  template_title: string;
+  description?: string;
+}
+
+export interface BnsIpcMapping {
+  bns_section: string;
+  ipc_section: string;
+  title?: string;
+}
+
+export interface UsefulLink {
+  title: string;
+  url: string;
+  description?: string;
+}
+
+export interface DocumentAnalysis {
+  document_type?: string;
+  validity_status?: string;
+  issues_found: string[];
+  missing_clauses: string[];
+  recommendations: string[];
+  relevant_laws: string[];
+  summary?: string;
+}
+
 export interface ReferencedSection {
+  id?: string;
   law_code: string;
   section_number: string;
   title: string;
+}
+
+export interface FIRDraft {
+  title?: string;
+  draft_text?: string;
+  applicable_sections: string[];
+  filing_instructions: string[];
+  authority?: string;
+}
+
+export interface DiagnosisFlow {
+  category?: string;
+  severity?: string;
+  next_questions: string[];
+  preliminary_assessment?: string;
+  recommended_actions: string[];
+}
+
+export interface CostEstimate {
+  court_fees?: string;
+  lawyer_fees?: string;
+  stamp_duty?: string;
+  other_costs: Array<{item: string; estimate: string}>;
+  total_estimate?: string;
+  legal_aid_eligible?: boolean;
+  notes?: string;
+}
+
+export interface LimitationPeriod {
+  applicable_law?: string;
+  time_limit?: string;
+  start_date_description?: string;
+  exceptions: string[];
+  consequences?: string;
+  urgent?: boolean;
+}
+
+export interface CaseStrength {
+  strength_score?: number;
+  strength_label?: string;
+  favorable_factors: string[];
+  unfavorable_factors: string[];
+  evidence_needed: string[];
+  success_likelihood?: string;
+  recommendation?: string;
 }
 
 export interface ChatMessage {
@@ -91,6 +177,23 @@ export interface ChatMessage {
   content: string;
   created_at: string;
   referenced_sections?: ReferencedSection[];
+  action_steps?: string[];
+  helplines?: HelplineInfo[];
+  confidence_score?: number;
+  bail_status?: string;
+  is_cognizable?: boolean;
+  punishment_summary?: string;
+  deadlines?: DeadlineInfo[];
+  bns_ipc_mapping?: BnsIpcMapping[];
+  document_suggestion?: DocumentSuggestion;
+  useful_links?: UsefulLink[];
+  follow_up_questions?: string[];
+  document_analysis?: DocumentAnalysis;
+  fir_draft?: FIRDraft;
+  diagnosis_flow?: DiagnosisFlow;
+  cost_estimate?: CostEstimate;
+  limitation_period?: LimitationPeriod;
+  case_strength?: CaseStrength;
 }
 
 export interface ChatSession {
@@ -100,6 +203,8 @@ export interface ChatSession {
   updated_at: string;
   messages?: ChatMessage[];
 }
+
+export type FeedbackReason = 'too_long' | 'incorrect' | 'not_relevant' | 'missing_info' | 'outdated' | 'helpful' | 'accurate' | 'clear';
 
 export interface User {
   id: string;

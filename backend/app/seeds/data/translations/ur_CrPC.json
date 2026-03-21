@@ -1,0 +1,3930 @@
+[
+  {
+    "section_number": "41",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Police May Arrest Without Warrant",
+    "simplified_text": "Police can arrest you without a warrant if: (1) you committed a cognizable جرم, (2) a credible complaint exists against you, (3) you are a proclaimed offender, (4) you possess stolen جائیداد, (5) you obstruct a police officer, or (6) you are a deserter from armed forces. For offences with less than 7 years قید, police should normally issue a notice under 41A instead of arresting.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41A",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Notice of Appearance Before Police Officer",
+    "simplified_text": "If an جرم carries less than 7 years قید, police MUST first issue a notice asking you to appear at the station instead of arresting you directly. If you comply with the notice, you cannot be arrested. This is a critical safeguard against unnecessary arrests. Non-compliance with this notice allows police to then arrest.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "46",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "How Arrest Is Made",
+    "simplified_text": "Arrest is made by physically touching or confining the person, or by the person voluntarily surrendering. IMPORTANT: A woman CANNOT be arrested between sunset and sunrise except in exceptional cases, and only with written permission from a female officer and a Judicial میجسٹریٹ of first class.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "49",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "No Unnecessary Restraint",
+    "simplified_text": "Police cannot use excessive force or unnecessary handcuffs. The arrested person should only be restrained to the minimum extent needed to prevent escape. Handcuffing is generally not allowed unless the person is a dangerous criminal or likely to escape.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "50",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Person Arrested to Be Informed of Grounds of Arrest",
+    "simplified_text": "When you are arrested, the police MUST immediately tell you WHY you are being arrested and the specific جرم. If arrested for a bailable جرم, they must also tell you that you have the right to be released on bail. This is a fundamental constitutional right under آرٹیکل 22(1).",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "50A",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Obligation to Inform Family of Arrest",
+    "simplified_text": "When someone is arrested, police MUST immediately inform a family member, friend, or any person nominated by the arrested person about: (1) the fact of arrest, and (2) the place where they are being held. This information must also be displayed at the police station. This prevents secret/illegal detention.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "55A",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Health and Safety of Arrested Person",
+    "simplified_text": "The police or any custodian is legally bound to take care of the health and safety of the arrested person. Any custodial torture, injury, or neglect leading to harm is a violation of this duty and can lead to action against the officers responsible.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "57",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Person Arrested Not to Be Detained More Than 24 Hours",
+    "simplified_text": "Police CANNOT keep an arrested person in custody for more than 24 hours without producing them before a میجسٹریٹ. This 24-hour limit excludes travel time to the عدالت. If not produced before a میجسٹریٹ within 24 hours, the detention becomes illegal and the person must be released.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "125",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Application of Maintenance Provisions to Certain Cases",
+    "simplified_text": "Maintenance laws apply broadly to all cases of financial dependence.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order Not Excluded by Custody Order",
+    "simplified_text": "Even if the mother has custody, the father can be ordered to pay maintenance.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Effect of Change in Circumstances",
+    "simplified_text": "If your situation changes (job loss), you can ask عدالت to reduce maintenance.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "154",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "FIR to Be Recorded",
+    "simplified_text": "When you report a serious crime, police must file an FIR (First Information Report).",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "155",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Contents of FIR",
+    "simplified_text": "An FIR must contain basic details about the crime, مقدمہ علیہ, and witnesses.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "156",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Police Officer's Power to Investigate",
+    "simplified_text": "Police can start investigating serious crimes immediately without میجسٹریٹ's permission.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "157",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Non-Cognizable Offences",
+    "simplified_text": "For minor offences, police must get میجسٹریٹ's permission to investigate.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "160",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of مقدمہ علیہ",
+    "simplified_text": "Police can question the مقدمہ علیہ during investigation about the crime.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "161",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Recording Statements",
+    "simplified_text": "Police must accurately record all statements made by witnesses and مقدمہ علیہ.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "164",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination by میجسٹریٹ",
+    "simplified_text": "Magistrates can examine people during or after police investigation.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "165",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ's Power to Direct Investigation",
+    "simplified_text": "Magistrates can ask police to investigate specific aspects of a crime.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "167",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ's Power on Closing Report",
+    "simplified_text": "میجسٹریٹ can tell police to investigate more or close the case.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "169",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Charge Sheet to Be Submitted",
+    "simplified_text": "When police have enough ثبوت, they file a charge sheet recommending پروسیکیوشن.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "173",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Preliminary Examination",
+    "simplified_text": "میجسٹریٹ can examine the charge sheet and ثبوت before starting ٹرائل.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "177",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Cognizance of Offences",
+    "simplified_text": "Courts can only take cases authorized under this Code or other laws.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditions for Initiation of Proceedings",
+    "simplified_text": "Criminal cases must be started following the procedures in this Code.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "197",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Private Complaint",
+    "simplified_text": "Private citizens can file complaints about crimes.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Complaints to Magistrates",
+    "simplified_text": "Complaints must go to a میجسٹریٹ with jurisdiction over the area.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "ٹرائل to Be Conducted by Public Prosecutor",
+    "simplified_text": "In Sessions عدالت (which tries serious offences like قتل, مسلح ڈاکہ زنی), only the Public Prosecutor (حکومت lawyer) can conduct the پروسیکیوشن. The victim's private lawyer can assist but cannot conduct the پروسیکیوشن independently.",
+    "chapter": "XVIII - ٹرائل Before a عدالت of Session"
+  },
+  {
+    "section_number": "227",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Discharge of مقدمہ علیہ in Sessions ٹرائل",
+    "simplified_text": "In a Sessions ٹرائل, after considering the police chargesheet and ثبوت, if the جج finds no sufficient grounds to proceed, the مقدمہ علیہ is DISCHARGED (case dropped against them). Discharge means there was not enough ثبوت even to frame charges. The مقدمہ علیہ can apply for discharge at this stage.",
+    "chapter": "XVIII - ٹرائل Before a عدالت of Session"
+  },
+  {
+    "section_number": "228",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Framing of Charge in Sessions ٹرائل",
+    "simplified_text": "If the جج finds sufficient grounds to believe the مقدمہ علیہ committed the جرم, charges are formally framed (written out) and read to the مقدمہ علیہ. The مقدمہ علیہ is then asked whether they plead guilty or wish to be tried. This is a crucial stage - once charges are framed, the ٹرائل proper begins.",
+    "chapter": "XVIII - ٹرائل Before a عدالت of Session"
+  },
+  {
+    "section_number": "232",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Acquittal in Sessions ٹرائل",
+    "simplified_text": "After hearing all پروسیکیوشن ثبوت, if the جج finds no ثبوت of guilt, the مقدمہ علیہ is ACQUITTED (declared not guilty). An acquittal at this stage means the پروسیکیوشن completely failed to prove its case.",
+    "chapter": "XVIII - ٹرائل Before a عدالت of Session"
+  },
+  {
+    "section_number": "238",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Compliance with دفعہ 207 in Warrant Trials on Police Report",
+    "simplified_text": "At the start of a warrant ٹرائل based on a police chargesheet, the میجسٹریٹ must ensure the مقدمہ علیہ has received copies of: (1) the FIR, (2) police report/chargesheet, (3) statements of witnesses recorded under دفعہ 161, (4) confessions recorded under دفعہ 164, and (5) all other documents sent with the chargesheet. This is the مقدمہ علیہ's right.",
+    "chapter": "XIX - ٹرائل of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Discharge in Warrant ٹرائل",
+    "simplified_text": "In a warrant ٹرائل (for offences punishable with more than 2 years), if after reviewing the chargesheet and ثبوت the میجسٹریٹ finds the charges groundless, the مقدمہ علیہ is discharged. The مقدمہ علیہ's lawyer can argue for discharge at this stage.",
+    "chapter": "XIX - ٹرائل of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "ثبوت for پروسیکیوشن in Warrant ٹرائل on Complaint",
+    "simplified_text": "In warrant ٹرائل cases started by private complaint (not police FIR), the میجسٹریٹ hears the پروسیکیوشن ثبوت first. This is the stage where the complainant's witnesses are examined and cross-examined by the defence.",
+    "chapter": "XIX - ٹرائل of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "251",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Substance of Accusation to Be Stated in Summons ٹرائل",
+    "simplified_text": "In a summons ٹرائل (for lighter offences with up to 2 years سزا), the میجسٹریٹ reads out the accusation and asks whether the مقدمہ علیہ pleads guilty. If the مقدمہ علیہ pleads guilty, the میجسٹریٹ can convict directly. If not, the ٹرائل proceeds with ثبوت.",
+    "chapter": "XX - ٹرائل of Summons Cases by Magistrates"
+  },
+  {
+    "section_number": "260",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Try Summarily",
+    "simplified_text": "Minor offences (punishable up to 2 years قید) can be tried in a SUMMARY manner - a faster, simplified ٹرائل procedure. This includes offences like petty چوری (under Rs 2000), receiving stolen جائیداد, lurking house-trespass, etc. The maximum sentence in summary ٹرائل is 3 months قید.",
+    "chapter": "XXI - Summary Trials"
+  },
+  {
+    "section_number": "313",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Examine the مقدمہ علیہ",
+    "simplified_text": "The عدالت can question the مقدمہ علیہ at any stage to give them a chance to explain ثبوت against them. VERY IMPORTANT: The مقدمہ علیہ CANNOT be punished for refusing to answer or even for giving false answers under this دفعہ. This is different from witnesses who must tell the truth. This is حصہ of the right against self-incrimination.",
+    "chapter": "XXIII - ثبوت in Inquiries and Trials"
+  },
+  {
+    "section_number": "320",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Compounding of Offences",
+    "simplified_text": "Certain offences can be COMPOUNDED (settled between parties, leading to acquittal). Some offences like simple hurt, defamation, criminal trespass can be compounded by the victim without عدالت permission. Some other offences like voluntarily causing grievous hurt, چوری, cheating can be compounded only with the عدالت's permission. Serious offences like قتل, زیادتی, مسلح ڈاکہ زنی CANNOT be compounded.",
+    "chapter": "XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Language and Contents of Judgment",
+    "simplified_text": "Every criminal judgment must contain: (1) the issues/charges considered, (2) the decision (guilty/not guilty), and (3) reasons for the decision. For موت کی سزا penalty, the عدالت must give SPECIAL REASONS why عمر قید is not sufficient. This ensures judicial accountability and allows meaningful appeals.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "When the عدالت convicts someone, it can order compensation to be paid to the victim from the جرمانہ amount. Even when no جرمانہ is imposed, the عدالت can order the convicted person to pay compensation to the victim for the loss suffered. This provides immediate relief to victims without needing a separate civil suit.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "372",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "No Appeal Against Acquittal Except by ریاست حکومت",
+    "simplified_text": "Generally, the ریاست حکومت (through the Public Prosecutor) can appeal against an acquittal. The victim/complainant has a limited right to challenge acquittals. This was amended to give victims some appeal rights. The High عدالت can also be approached under دفعہ 378 for leave to appeal against acquittal.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appeals from Convictions",
+    "simplified_text": "Right to appeal against conviction: (1) Convicted by Sessions عدالت - appeal to High عدالت, (2) Convicted by میجسٹریٹ - appeal to Sessions عدالت, (3) Convicted by High عدالت - appeal to Supreme عدالت. If you plead guilty, appeal is limited to the extent of sentence only. First appeal is a matter of RIGHT - the appellate عدالت re-examines all ثبوت.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "378",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appeal Against Acquittal",
+    "simplified_text": "The ریاست حکومت can appeal against acquittals in the High عدالت through the Public Prosecutor. A private complainant can also seek special leave from the High عدالت to appeal against acquittal. The High عدالت will grant leave only if the acquittal appears perverse or based on wrong appreciation of ثبوت.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Suspension of Sentence Pending Appeal (Stay of Sentence)",
+    "simplified_text": "While your appeal is pending, the appellate عدالت can: (1) SUSPEND the sentence (so you don't serve it during the appeal), and (2) grant you BAIL during the appeal. This is commonly used to get convicted persons released while their appeal is being heard, especially when the appeal has good prospects of success.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Calling for Records to Exercise Powers of Revision",
+    "simplified_text": "The High عدالت or Sessions عدالت can call for records of any lower عدالت case to check if the order was correct, legal, and proper. This is the REVISION power - used when appeal is not available or when there is a patent illegality. Revision is not a substitute for appeal and has a narrower scope.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "401",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "High عدالت's Powers of Revision",
+    "simplified_text": "The High عدالت in revision can: (1) acquit the مقدمہ علیہ, (2) reduce the sentence, (3) enhance the sentence (after notice to مقدمہ علیہ), (4) alter the finding, or (5) order retrial. However, it cannot convert an acquittal into a conviction in revision. Revision petitions are useful when there is a miscarriage of justice.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "436",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "In What Cases Bail Is to Be Taken (Bailable Offences)",
+    "simplified_text": "For BAILABLE offences, bail is a matter of RIGHT. The police station or عدالت MUST release you on bail if you can furnish the bail bond. Neither police nor the میجسٹریٹ has discretion to refuse bail in bailable offences. If you cannot afford a surety, you can be released on personal bond. This is an absolute right.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Bail May Be Taken in Case of Non-Bailable جرم",
+    "simplified_text": "For NON-BAILABLE offences, bail is at the عدالت's discretion (not a right). The عدالت considers: (1) nature and gravity of جرم, (2) ثبوت against the مقدمہ علیہ, (3) likelihood of fleeing justice, (4) criminal history, (5) possibility of tampering with ثبوت/witnesses. Bail is generally NOT granted for offences punishable with موت کی سزا or عمر قید, except for women, children under 16, or sick/infirm persons.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Direction for Grant of Bail to Person Apprehending Arrest (Anticipatory Bail)",
+    "simplified_text": "ANTICIPATORY BAIL can be sought BEFORE actual arrest when you have reason to believe you may be arrested in a non-bailable case. Apply to Sessions عدالت or High عدالت. The عدالت considers: (1) nature of accusation, (2) background of applicant, (3) possibility of fleeing, (4) whether accusation is to injure/humiliate. If granted, upon arrest you will be released immediately on bail. The عدالت can impose conditions like cooperating with investigation, not leaving India, etc.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Special Powers of High عدالت or عدالت of Session Regarding Bail",
+    "simplified_text": "The High عدالت and Sessions عدالت have WIDE powers to grant bail even in serious offences where the میجسٹریٹ cannot grant bail. They can also cancel bail already granted. If bail is rejected by a lower عدالت, you can approach the Sessions عدالت and then the High عدالت. The Supreme عدالت can also grant bail under آرٹیکل 136 of the آئین in exceptional cases.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Amount of Bond and Reduction Thereof",
+    "simplified_text": "The bail bond amount must be REASONABLE and not excessive. The عدالت must consider the financial condition of the مقدمہ علیہ. If the bail amount is too high for the مقدمہ علیہ to afford, they can apply for reduction. The Supreme عدالت has repeatedly held that imposing unreasonably high bail amounts defeats the purpose of bail and amounts to denial of bail.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Bond of مقدمہ علیہ and Sureties",
+    "simplified_text": "When granted bail, you must sign a bail bond (a written promise to appear in عدالت). The عدالت may also require sureties (people who guarantee your appearance). If you cannot find sureties, you can request release on PERSONAL BOND (without sureties). Courts should not insist on local sureties if it causes hardship, especially for persons from other states.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "460",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Irregularities Which Do Not Vitiate Proceedings",
+    "simplified_text": "Minor procedural errors by a میجسٹریٹ done in good faith do not automatically invalidate the proceedings. This prevents cases from being dismissed on technicalities when substantial justice has been done.",
+    "chapter": "XXXV - Irregular Proceedings"
+  },
+  {
+    "section_number": "468",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Bar to Taking Cognizance After Lapse of Period of Limitation",
+    "simplified_text": "There is a time limit to file criminal cases: (1) 6 months for offences punishable with جرمانہ only, (2) 1 year for offences up to 1 year قید, (3) 3 years for offences between 1-3 years قید. For offences punishable with more than 3 years, there is NO limitation period. The period runs from the date of جرم.",
+    "chapter": "XXXVI - Limitation for Taking Cognizance of Certain Offences"
+  },
+  {
+    "section_number": "482",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Saving of Inherent Powers of High عدالت",
+    "simplified_text": "دفعہ 482 gives the High عدالت INHERENT POWERS to: (1) give effect to orders under CrPC, (2) prevent ABUSE OF PROCESS of عدالت, and (3) secure the ENDS OF JUSTICE. This is most commonly used to QUASH FIRs and criminal proceedings when they are frivolous, malicious, or where the allegations do not make out any جرم. This is one of the most frequently invoked provisions in criminal قانون practice. Typical cases: matrimonial disputes where criminal cases are filed for harassment, commercial disputes wrongly given criminal color, and cases where parties have settled.",
+    "chapter": "XXXVII - Miscellaneous"
+  },
+  {
+    "section_number": "91",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Report of Certain Offences",
+    "simplified_text": "If police think someone might commit a serious crime, they can report to میجسٹریٹ who may take preventive action.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "93",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Definition of Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime or cause panic is illegal.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Cognizable and Non-Cognizable Breach",
+    "simplified_text": "If you violate a peace bond, police need a میجسٹریٹ's permission to arrest you.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "41B",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "simplified_text": "When making an arrest, the police officer MUST: (1) wear visible name tag and designation, (2) prepare a memo of arrest signed by a family member or local گواہ, (3) inform the arrested person of the right to have someone informed. These are D.K. Basu guidelines made statutory to prevent custodial abuse.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41C",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Control Room at Districts",
+    "simplified_text": "Every district must have a police control room that displays details of all arrested persons including their names, addresses, and offences charged. This ensures transparency in arrests and helps families track arrested persons. The information must be prominently displayed.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41D",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Right of Arrested Person to Meet an Advocate",
+    "simplified_text": "Every arrested person has the RIGHT to consult a lawyer during police interrogation. While the lawyer need not be present throughout the entire interrogation, the arrested person must be given opportunity to meet their lawyer. This is a fundamental right under آرٹیکل 22(1) of the آئین.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "44",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Persons Not to Be Arrested Without Warrant in Certain Cases",
+    "simplified_text": "For minor offences, police must first issue a notice asking you to appear. They can only arrest if you ignore it.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "437A",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Bail on Conclusion of ٹرائل and Pending Appeal",
+    "simplified_text": "When a ٹرائل ends, the عدالت must take a bail bond from the مقدمہ علیہ to ensure they appear before the appellate عدالت if an appeal is filed. This applies even if the مقدمہ علیہ is acquitted, to ensure their availability if the پروسیکیوشن appeals.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "204",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The میجسٹریٹ can question witnesses brought by the complainant.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "207",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure After Complaint",
+    "simplified_text": "After recording, the میجسٹریٹ follows the procedures in this Code.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "1",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Title and Extent",
+    "simplified_text": "This قانون applies to all of India except Jammu and Kashmir. It governs how criminal cases are investigated, tried, and decided.",
+    "chapter": "باب I - Preliminary"
+  },
+  {
+    "section_number": "2",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Application of the Code",
+    "simplified_text": "This Code applies to all criminal proceedings in all courts in India, unless another قانون provides otherwise.",
+    "chapter": "باب I - Preliminary"
+  },
+  {
+    "section_number": "3",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Definitions",
+    "simplified_text": "This دفعہ defines key terms used throughout the Code. Important definitions include cognizable جرم and bailable جرم.",
+    "chapter": "باب I - Preliminary"
+  },
+  {
+    "section_number": "4",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Construction of References to Acts",
+    "simplified_text": "When this Code refers to other laws, it means the current version of those laws.",
+    "chapter": "باب I - Preliminary"
+  },
+  {
+    "section_number": "5",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Saving for Powers of Courts",
+    "simplified_text": "This Code does not restrict powers given to courts by other laws.",
+    "chapter": "باب I - Preliminary"
+  },
+  {
+    "section_number": "6",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Criminal Courts",
+    "simplified_text": "Criminal cases are heard in a hierarchy: Supreme عدالت (highest), High Courts, District Courts, and lower courts.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "High عدالت",
+    "simplified_text": "Each ریاست has a High عدالت that handles major cases and hears appeals from lower courts.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "District عدالت",
+    "simplified_text": "Each district has a District عدالت for trying serious criminal cases, sitting above میجسٹریٹ courts.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "عدالت of Session",
+    "simplified_text": "The Sessions عدالت hears serious cases. The جج sits alone, trying felonies.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ",
+    "simplified_text": "Magistrates are judicial officers who handle minor cases, conduct preliminary inquiries, and issue warrants.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 11 - آئین of Criminal Courts",
+    "simplified_text": "This دفعہ contains provisions governing آئین of criminal courts in criminal proceedings.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 12 - آئین of Criminal Courts",
+    "simplified_text": "This دفعہ contains provisions governing آئین of criminal courts in criminal proceedings.",
+    "chapter": "باب II - آئین of Criminal Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 13 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 14 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 15 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 16 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 17 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 18 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 19 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 20 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 21 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 22 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 23 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 24 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 25 - Powers of Courts",
+    "simplified_text": "This دفعہ contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "باب III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Police Officer May Require Aid",
+    "simplified_text": "Police can request help from civil authorities and citizens to maintain قانون and order in emergency situations.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "27",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty of Public to Aid Police Officer",
+    "simplified_text": "Citizens can be legally required to help police officers. Refusing to help without valid reason is an جرم.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "28",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Police Officer May Require Military Aid",
+    "simplified_text": "In serious situations like riots or large-scale crime, police can ask the military for help.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "29",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duties of Military When Called Out",
+    "simplified_text": "When the military is called to help maintain order, their commanding officer has the same powers as the senior police officer.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "30",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appointment and Powers of Conservators of Peace",
+    "simplified_text": "The حکومت can appoint special peace officers with police powers.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "31",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Removal of Obstruction",
+    "simplified_text": "If you deliberately interfere with a police officer, they can use reasonable force. Using excess force is illegal.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "32",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Providing Offenders with Food, Clothing and Bedding",
+    "simplified_text": "Police must provide basics (food, clothes, bedding) to arrested persons. Withholding these violates rights.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "33",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Make Rules",
+    "simplified_text": "The حکومت can create rules about police organization, equipment, and training.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "34",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ's Power to Aid Police",
+    "simplified_text": "When necessary, magistrates can order officials and citizens to help police.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "35",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Calling Out of Guard or Posse",
+    "simplified_text": "Magistrates can call on military or armed guards to prevent serious crimes.",
+    "chapter": "باب IV - Aid to Police/میجسٹریٹ"
+  },
+  {
+    "section_number": "36",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty of Police to Prevent Commission of Cognizable Offences",
+    "simplified_text": "Police must try to prevent serious crimes when they know they might happen.",
+    "chapter": "باب V - Arrest"
+  },
+  {
+    "section_number": "37",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Cognizable Offences In Which Police May Interfere",
+    "simplified_text": "To prevent serious crimes, police can temporarily restrict public freedom in limited ways allowed by قانون.",
+    "chapter": "باب V - Arrest"
+  },
+  {
+    "section_number": "38",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Police Officer Shall Not Interfere",
+    "simplified_text": "Police cannot stop people or goods without legal authority. Random checking without reason is illegal.",
+    "chapter": "باب V - Arrest"
+  },
+  {
+    "section_number": "39",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty to Prevent Affray",
+    "simplified_text": "Police must try to stop fights and violence. They can use reasonable force to separate fighting people.",
+    "chapter": "باب V - Arrest"
+  },
+  {
+    "section_number": "40",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Interfering With Religious Observances",
+    "simplified_text": "Police cannot interrupt religious ceremonies without good reason.",
+    "chapter": "باب V - Arrest"
+  },
+  {
+    "section_number": "42",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty of Police Officer Making Arrest",
+    "simplified_text": "When arrested, you must be told immediately what crime and whether you can get bail.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "43",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty to Inform of Right to Consult Lawyer",
+    "simplified_text": "When arrested, you have the right to consult a lawyer and be defended. Police must inform you of this right.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "45",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditional Release of Persons Arrested",
+    "simplified_text": "For serious crimes, police can release you on your promise to appear without bail if they trust you.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "47",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Person Not to Be Detained More Than 24 Hours",
+    "simplified_text": "CRITICAL: You cannot be in police custody for more than 24 hours. After that, you must appear before a میجسٹریٹ.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "48",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Right to Be Brought Before میجسٹریٹ",
+    "simplified_text": "Within 24 hours of arrest, you must appear before a میجسٹریٹ. This prevents long-term secret detention.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "51",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Search of Person Arrested",
+    "simplified_text": "Police can search your body when arrested to find weapons or stolen goods. They must treat you with dignity.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "52",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Inspection of Genital Organ, etc.",
+    "simplified_text": "Genital inspection of women can ONLY be done by female officers with senior officer permission. This protects dignity.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "53",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of مقدمہ علیہ by Medical Practitioner",
+    "simplified_text": "Medical examination for DNA, blood tests can only be done with your consent or with Sub-Inspector's written permission.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "54",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of مقدمہ علیہ in Sexual جرم Cases",
+    "simplified_text": "For جنسی حملہ cases, medical examination can be done (with consent or عدالت order) to collect ثبوت.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "55",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure for Conducting Examination",
+    "simplified_text": "Medical examinations must be done by qualified doctors with respect for dignity and privacy.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "56",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Record of Examination",
+    "simplified_text": "The doctor must make detailed notes about examination which can be used as عدالت ثبوت.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "58",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditions Under Which a Warrant May Be Granted",
+    "simplified_text": "A میجسٹریٹ can only issue an arrest warrant if there's good reason to believe someone committed a crime.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "59",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Form and Contents of Warrant",
+    "simplified_text": "An arrest warrant must be a written document signed by میجسٹریٹ, naming you and the specific crime.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Execution of Warrant",
+    "simplified_text": "Police can execute an arrest warrant. Sometimes courts may authorize others to arrest.",
+    "chapter": "باب VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Summons",
+    "simplified_text": "A summons is a legal notice telling you to appear in عدالت. You must obey it.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Warrant",
+    "simplified_text": "A warrant is an official written order from a میجسٹریٹ ordering police to do something like arrest.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditions Under Which Summons May Be Issued",
+    "simplified_text": "Courts can issue a summons when they need a person's presence in عدالت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditions Under Which Warrant of Arrest May Be Issued",
+    "simplified_text": "If you don't appear after getting a summons, the عدالت issues an arrest warrant.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Mode of Service of Summons",
+    "simplified_text": "A summons must be delivered to you personally, given to an adult family member, or sent by registered mail.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Mode of Service of Warrant",
+    "simplified_text": "An arrest warrant is executed by police who must identify themselves and tell you why.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Return of Summons",
+    "simplified_text": "After delivering a summons, the process server must report back to the عدالت confirming delivery.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Substituted Service of Summons",
+    "simplified_text": "If you cannot be found, the عدالت can serve the summons on your agent or publish in newspaper.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Effect of Non-Service of Summons",
+    "simplified_text": "If you're never properly served, the عدالت must send another summons before proceeding.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Attendance in Pursuance of Summons",
+    "simplified_text": "Once legally served with a summons, you must appear in عدالت. Ignoring it leads to arrest.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Process for Compelling Appearance",
+    "simplified_text": "If you don't appear after being summoned, the عدالت issues an arrest warrant.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditional Summons",
+    "simplified_text": "For minor matters, a میجسٹریٹ may issue a notice instead of a formal summons.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Service of Processes on Dismissed Officials",
+    "simplified_text": "حکومت officials can still be summoned and arrested for crimes like other citizens.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "74",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Issue of Process for Compelling Production of Thing",
+    "simplified_text": "Courts can order you to bring documents or ثبوت to عدالت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "75",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Search and Seize",
+    "simplified_text": "Police can search places to find crime ثبوت. They must follow proper procedures.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "76",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Search Warrant",
+    "simplified_text": "For most searches, police need a written warrant from a میجسٹریٹ.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "77",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "When Warrant May Be Issued",
+    "simplified_text": "A میجسٹریٹ can issue a search warrant if there's reason to believe ثبوت is hidden.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "78",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure for Execution of Search Warrant",
+    "simplified_text": "Search warrants are normally executed during the day. Night searches need special permission.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "79",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Search of Person",
+    "simplified_text": "When searching a person, police must follow proper procedures. A female can only be searched by a female officer.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "80",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Seizure of Things Discovered During Search",
+    "simplified_text": "During a lawful search, police can take anything that appears to be crime ثبوت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "81",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Receipt for Things Seized",
+    "simplified_text": "When police take ثبوت, they must give you a receipt listing everything. This prevents police from keeping your جائیداد.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "82",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Return of جائیداد Seized",
+    "simplified_text": "After the case is over, police must return seized جائیداد. They cannot keep your belongings as سزا.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "83",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Custody of جائیداد Seized",
+    "simplified_text": "Police must properly protect seized ثبوت. Loss or damage is their responsibility.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "84",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of Registers",
+    "simplified_text": "Police can examine books and records in banks and shops to find ثبوت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Examine Records",
+    "simplified_text": "Police can access حکومت records to gather ثبوت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "86",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Summon گواہ",
+    "simplified_text": "During investigation, police can call witnesses to give statements.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "87",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Record of Examination",
+    "simplified_text": "Police must write down or record گواہ statements. These can be used in عدالت.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "88",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Examine the مقدمہ علیہ",
+    "simplified_text": "Police can question you during investigation. You have the right to remain silent and right to a lawyer.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "89",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Statement by the مقدمہ علیہ",
+    "simplified_text": "Your statements to police can be recorded and used in عدالت. You have the right to a lawyer.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "90",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Seize Passport and Travel Documents",
+    "simplified_text": "Courts can take your passport to prevent you from fleeing the country.",
+    "chapter": "باب VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "92",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Issue Notice",
+    "simplified_text": "A میجسٹریٹ can summon you and ask you to explain why you shouldn't promise to keep peace.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "94",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power of Police to Disperse",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up if they don't obey.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "95",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Bound to Maintain Peace and Good Behaviour",
+    "simplified_text": "You promise in writing to keep peace. Breaking this bond results in forfeiture of the security amount.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "96",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Security for Keeping Peace",
+    "simplified_text": "A میجسٹریٹ can order you to deposit money (up to Rs. 10,000) as security that you'll keep peace.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "97",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duration of Bond",
+    "simplified_text": "A peace bond can last up to 3 years. After that, you're released unless renewed.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "98",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Discharge on Compliance",
+    "simplified_text": "If you post the required security and promise to keep peace, you're released.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Arrest for Breach of Bond",
+    "simplified_text": "If you break your peace bond, police can arrest you without a warrant.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "101",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Impose Conditions",
+    "simplified_text": "A میجسٹریٹ can add conditions to your bond, like staying away from specific people.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure After Arrest",
+    "simplified_text": "When arrested for breaking a peace bond, میجسٹریٹ hears ثبوت and decides.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Forfeiture of Bond",
+    "simplified_text": "If you violated the peace bond, the میجسٹریٹ can take your money as سزا.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "If you don't pay the forfeited amount, حکومت can recover it like unpaid taxes.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Definition of Good Behaviour",
+    "simplified_text": "Good behaviour means: no violence, no threats, no intimidation. Peaceful conduct required.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "106",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the peace bond order, you can appeal to the Sessions عدالت.",
+    "chapter": "باب VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order for Maintenance of Wife, Children, and Parents",
+    "simplified_text": "If you're not supporting your wife, kids, or parents, courts can order you to pay money monthly.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "108",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duty of Persons to Maintain",
+    "simplified_text": "You're legally obligated to support dependents if you have income and جائیداد.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "109",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Amount of Maintenance",
+    "simplified_text": "The عدالت decides maintenance amount based on your income.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duration of Maintenance",
+    "simplified_text": "You must pay maintenance until your spouse remarries or child becomes adult.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Recovery of Maintenance",
+    "simplified_text": "If you don't pay maintenance, حکومت collects it like unpaid taxes.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Modify Order",
+    "simplified_text": "If your income changes, you can ask عدالت to increase or decrease maintenance.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Enforcement of Order",
+    "simplified_text": "If you don't pay maintenance, your spouse/child can ask police to recover it.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Contravention of Order",
+    "simplified_text": "Not paying maintenance is a crime. You can be jailed for 3 months or fined Rs. 1000.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order to Refund Maintenance",
+    "simplified_text": "If you paid more maintenance than ordered, you can get the extra amount back.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure for Obtaining Maintenance Order",
+    "simplified_text": "To get maintenance from your spouse/parent, you apply to میجسٹریٹ with proof of need.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction of میجسٹریٹ",
+    "simplified_text": "The میجسٹریٹ where you or your spouse lives can order maintenance.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The عدالت can call witnesses to prove your spouse's income and ability to pay.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Affidavit as ثبوت",
+    "simplified_text": "You can give sworn statements about income instead of appearing every time.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order Continued During Appeal",
+    "simplified_text": "Even if your spouse appeals the order, you must keep paying.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order Applicable to Divorced Persons",
+    "simplified_text": "After divorce, you can still be ordered to maintain your ex-wife if she's without means.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order for Maintenance of Illegitimate Children",
+    "simplified_text": "Children born outside marriage have same maintenance rights as legitimate children.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order Based on Presumption of Paternity",
+    "simplified_text": "If you lived with a woman as her husband, عدالت presumes you're the father.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Summon and Compel ثبوت",
+    "simplified_text": "عدالت can force your employer or bank to reveal your income details.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Interim Order for Maintenance",
+    "simplified_text": "While a maintenance case is pending, عدالت can order temporary maintenance immediately.",
+    "chapter": "باب IX - Order for Maintenance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "A public nuisance is anything that harms or bothers the general public. Examples: blocking roads, pollution, loud noise.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "130",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "سزا for Public Nuisance",
+    "simplified_text": "Creating a public nuisance can get you 3 months jail and Rs. 250 جرمانہ.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "131",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power of میجسٹریٹ to Suppress Nuisance",
+    "simplified_text": "A میجسٹریٹ can order you to stop creating a nuisance, like to remove encroachments.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "132",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure for Suppressing Nuisance",
+    "simplified_text": "Before taking action, میجسٹریٹ must tell you about the complaint and give you a chance.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "133",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of Complainant",
+    "simplified_text": "The میجسٹریٹ hears from the person complaining and can call witnesses.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "134",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Order on Completion of Inquiry",
+    "simplified_text": "Based on inquiry, میجسٹریٹ orders you to stop the nuisance or pay جرمانہ.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "135",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Conditional Orders",
+    "simplified_text": "The میجسٹریٹ may order you to deposit money as security to stop the nuisance.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "136",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Compliance with Order",
+    "simplified_text": "If you obey the order and stop the nuisance, the case is closed.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "137",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Breach of Order",
+    "simplified_text": "If you break the میجسٹریٹ's nuisance order, you face 6 months jail and Rs. 500 جرمانہ.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "138",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the nuisance order, you can appeal to the Sessions عدالت.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "139",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Issue Warrant",
+    "simplified_text": "If you ignore the nuisance order, the میجسٹریٹ can issue an arrest warrant.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "140",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Recovery of Cost",
+    "simplified_text": "If حکومت has to spend money to stop your nuisance, you pay for it.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "141",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime is illegal.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "142",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Dispersal of Unlawful Assembly",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "143",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Notice of Dispersal",
+    "simplified_text": "Police must warn the crowd to leave and give them time before using force.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "144",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Impose Curfew",
+    "simplified_text": "In emergencies, a میجسٹریٹ can ban gatherings or movement in an area.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "145",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Definition of Curfew Order",
+    "simplified_text": "A curfew bans people from going out between certain hours.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "146",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Duration of Curfew Order",
+    "simplified_text": "Curfews can last days or weeks depending on the emergency.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "147",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Breach of Curfew Order",
+    "simplified_text": "Breaking curfew leads to 3 months jail and Rs. 250 جرمانہ.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "148",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power of Police During Curfew",
+    "simplified_text": "During curfew, police can stop you on the street and ask where you're going.",
+    "chapter": "باب X - Public Nuisances"
+  },
+  {
+    "section_number": "149",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power of Police to Prevent Commission of جرم",
+    "simplified_text": "Police can patrol, watch suspects, and take preventive measures to stop crimes.",
+    "chapter": "باب XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "150",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Police Power in Respect of Suspicious Persons",
+    "simplified_text": "Police can stop and question suspicious people. You must give your name and address.",
+    "chapter": "باب XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "151",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Detain",
+    "simplified_text": "Police can temporarily hold a suspicious person, but not for more than 24 hours.",
+    "chapter": "باب XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "152",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Information to Police Officer",
+    "simplified_text": "You can report any serious crime to police. They must file an FIR.",
+    "chapter": "باب XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "153",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Exercise of Powers at Night",
+    "simplified_text": "Police can question suspicious persons and patrol at any time day or night.",
+    "chapter": "باب XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "158",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Scope of Investigation",
+    "simplified_text": "Investigation must cover all areas reasonably suspected to be related to the crime.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "159",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Statements During Investigation",
+    "simplified_text": "Police can record گواہ statements during investigation for عدالت use.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "162",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Procedure of Recording Statements",
+    "simplified_text": "Statements must be recorded following the prescribed procedure and format.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "163",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Access to Statements",
+    "simplified_text": "Investigation statements are not directly read in عدالت but help prove lying witnesses.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "166",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Closing Report",
+    "simplified_text": "When police find no ثبوت, they file a closing report and the case is closed.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "168",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Investigation to Be Completed Within Specified Period",
+    "simplified_text": "Police must complete investigation within 60/90 days or get میجسٹریٹ's permission.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "170",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Charge Sheet Contents",
+    "simplified_text": "Charge sheet must list facts, circumstances, and ثبوت against the مقدمہ علیہ.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "171",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Charge Sheet Submission",
+    "simplified_text": "After filing charge sheet, the case goes to the میجسٹریٹ for ٹرائل decision.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "172",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ's Powers on Receiving Charge Sheet",
+    "simplified_text": "میجسٹریٹ reviews charge sheet and decides whether to start ٹرائل.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "174",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Chargesheet Filing",
+    "simplified_text": "Chargesheet must be filed within the specified time period from arrest.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "175",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Closure Report",
+    "simplified_text": "When no ثبوت found, police file A Form closing the investigation.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "176",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ's Inquiry",
+    "simplified_text": "میجسٹریٹ can inquire about the case before deciding on charges.",
+    "chapter": "باب XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "178",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction of Criminal Courts",
+    "simplified_text": "Different courts have jurisdiction based on the type and seriousness of crime.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "179",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Territorial Jurisdiction",
+    "simplified_text": "Courts can only try crimes committed within their geographical area.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Where جرم Committed on Boundary",
+    "simplified_text": "When crime is on boundary between areas, either عدالت can try it.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "181",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction in Maritime Offences",
+    "simplified_text": "For crimes at sea, the nearest coastal عدالت has jurisdiction.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction in Railway Offences",
+    "simplified_text": "For crimes on trains, the عدالت at the nearest station has jurisdiction.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction of Various Courts",
+    "simplified_text": "Various courts have jurisdiction based on جرم type and سزا.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "184",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Subject Matter Jurisdiction",
+    "simplified_text": "Courts can only try offences under their power under this Code.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "185",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Personal Jurisdiction",
+    "simplified_text": "Courts have power over people properly brought before them.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Some courts can only try specific types of crimes.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "Some crimes can be tried by multiple courts having concurrent power.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "188",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Changing Jurisdiction",
+    "simplified_text": "When a case is transferred, the receiving عدالت gets jurisdiction.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Jurisdiction in Transferred Cases",
+    "simplified_text": "Transferred cases retain jurisdiction in the receiving عدالت.",
+    "chapter": "باب XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Who Can Initiate Proceedings",
+    "simplified_text": "Police, victims, or magistrates can start criminal cases.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "192",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Police Initiation",
+    "simplified_text": "Police start cases by filing a charge sheet (if ثبوت) or closure report.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "193",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Complaint Initiation",
+    "simplified_text": "Victims can file complaints directly with magistrates.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "194",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "میجسٹریٹ Initiation",
+    "simplified_text": "Magistrates can start cases on their own motion in certain circumstances.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "195",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Direction to Police",
+    "simplified_text": "Magistrates can order police to investigate specific matters.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Sanction for پروسیکیوشن",
+    "simplified_text": "Certain crimes need permission from حکومت before پروسیکیوشن.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Public Servant پروسیکیوشن",
+    "simplified_text": "Public employee crimes need special حکومت permission to prosecute.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Military Personnel",
+    "simplified_text": "Military crimes have special پروسیکیوشن procedures.",
+    "chapter": "باب XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Form of Complaint",
+    "simplified_text": "Complaints can be oral or written, but must be recorded formally.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "202",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Recording Complaint",
+    "simplified_text": "The میجسٹریٹ must write down the complaint in official form.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "203",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Examination of Complainant",
+    "simplified_text": "The میجسٹریٹ questions the complainant under oath.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "205",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Dismiss Complaint",
+    "simplified_text": "If the میجسٹریٹ finds no basis, they can dismiss the complaint.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "206",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Power to Direct Investigation",
+    "simplified_text": "The میجسٹریٹ can order police to investigate the complaint.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "208",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Complaints Against Public Officers",
+    "simplified_text": "Public officer complaints have special procedures under this Code.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "209",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Frivolous Complaints",
+    "simplified_text": "Frivolous complaints can be dismissed by the میجسٹریٹ.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "210",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "Appeal Against Dismissal",
+    "simplified_text": "If a complaint is dismissed, you can appeal to a higher عدالت.",
+    "chapter": "باب XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 211 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 212 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 213 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 214 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 215 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 216 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 217 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 218 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 219 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 220 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 221 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 222 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 223 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "224",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 224 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 226 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 229 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 230 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 231 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 233 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 234 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 235 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This دفعہ contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "باب XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 236 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "237",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 237 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "240",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 240 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "241",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 241 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "242",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 242 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "243",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 243 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "245",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 245 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "246",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 246 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "247",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 247 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "248",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 248 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "249",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 249 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "250",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 250 - Charge",
+    "simplified_text": "This دفعہ contains provisions governing charge in criminal proceedings.",
+    "chapter": "باب XVII - Charge"
+  },
+  {
+    "section_number": "252",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 252 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 253 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 254 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 255 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 256 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 257 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 258 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 259 - ٹرائل before عدالت of Session",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل before عدالت of session in criminal proceedings.",
+    "chapter": "باب XVIII - ٹرائل before عدالت of Session"
+  },
+  {
+    "section_number": "261",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 261 - ٹرائل of Warrant Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of warrant cases in criminal proceedings.",
+    "chapter": "باب XIX - ٹرائل of Warrant Cases"
+  },
+  {
+    "section_number": "262",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 262 - ٹرائل of Warrant Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of warrant cases in criminal proceedings.",
+    "chapter": "باب XIX - ٹرائل of Warrant Cases"
+  },
+  {
+    "section_number": "263",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 263 - ٹرائل of Warrant Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of warrant cases in criminal proceedings.",
+    "chapter": "باب XIX - ٹرائل of Warrant Cases"
+  },
+  {
+    "section_number": "264",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 264 - ٹرائل of Warrant Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of warrant cases in criminal proceedings.",
+    "chapter": "باب XIX - ٹرائل of Warrant Cases"
+  },
+  {
+    "section_number": "265",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 265 - ٹرائل of Warrant Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of warrant cases in criminal proceedings.",
+    "chapter": "باب XIX - ٹرائل of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 266 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "267",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 267 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "268",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 268 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "269",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 269 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "270",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 270 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "271",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 271 - ٹرائل of Summons Cases",
+    "simplified_text": "This دفعہ contains provisions governing ٹرائل of summons cases in criminal proceedings.",
+    "chapter": "باب XX - ٹرائل of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 272 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "273",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 273 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "274",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 274 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "275",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 275 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "276",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 276 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "277",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 277 - Summary Trials",
+    "simplified_text": "This دفعہ contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "باب XXI - Summary Trials"
+  },
+  {
+    "section_number": "278",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 278 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "279",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 279 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "280",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 280 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "281",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 281 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "282",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 282 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "283",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 283 - Judgment",
+    "simplified_text": "This دفعہ contains provisions governing judgment in criminal proceedings.",
+    "chapter": "باب XXII - Judgment"
+  },
+  {
+    "section_number": "284",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 284 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "285",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 285 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "286",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 286 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "287",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 287 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "288",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 288 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "289",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 289 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "290",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 290 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "291",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 291 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "292",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 292 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "293",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 293 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "294",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 294 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "295",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 295 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "296",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 296 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "297",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 297 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "298",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 298 - Sentence",
+    "simplified_text": "This دفعہ contains provisions governing sentence in criminal proceedings.",
+    "chapter": "باب XXIII - Sentence"
+  },
+  {
+    "section_number": "299",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 299 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "300",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 300 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "301",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 301 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "302",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 302 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "303",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 303 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "304",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 304 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "305",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 305 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "306",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 306 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "307",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 307 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "308",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 308 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "309",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 309 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "310",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 310 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "311",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 311 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This دفعہ contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "باب XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "312",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 312 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "314",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 314 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "315",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 315 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "316",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 316 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "317",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 317 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "318",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 318 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "319",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 319 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "321",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 321 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "322",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 322 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "323",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 323 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "324",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 324 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "325",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 325 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "326",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 326 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "327",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 327 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "328",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 328 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "329",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 329 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "330",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 330 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "331",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 331 - Provisions as to مقدمہ علیہ Persons of Unsound Mind",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to مقدمہ علیہ persons of unsound mind in criminal proceedings.",
+    "chapter": "باب XXV - Provisions as to مقدمہ علیہ Persons of Unsound Mind"
+  },
+  {
+    "section_number": "332",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 332 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "333",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 333 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "334",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 334 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "335",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 335 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "336",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 336 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "337",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 337 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "338",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 338 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "339",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 339 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "340",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 340 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "341",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 341 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "342",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 342 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "343",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 343 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "344",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 344 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "345",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 345 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "346",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 346 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "347",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 347 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "348",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 348 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "349",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 349 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "350",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 350 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "351",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 351 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "352",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 352 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "353",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 353 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "355",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 355 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "356",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 356 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "358",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 358 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "359",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 359 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "360",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 360 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "361",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 361 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "362",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 362 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "363",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 363 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "364",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 364 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "365",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 365 - Provisions as to Bail and Bonds",
+    "simplified_text": "This دفعہ contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "باب XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "366",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 366 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "367",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 367 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "368",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 368 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "369",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 369 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "370",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 370 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "371",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 371 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "373",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 373 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "375",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 375 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "376",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 376 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "377",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 377 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "379",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 379 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "380",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 380 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "381",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 381 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "382",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 382 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "383",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 383 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "384",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 384 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "385",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 385 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "386",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 386 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "387",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 387 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "388",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 388 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "390",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 390 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "391",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 391 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "392",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 392 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "393",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 393 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "394",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 394 - Judgment and Appeal",
+    "simplified_text": "This دفعہ contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "باب XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "395",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 395 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "396",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 396 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "398",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 398 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "399",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 399 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "400",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 400 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "402",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 402 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "403",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 403 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "404",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 404 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "405",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 405 - Reference and Revision",
+    "simplified_text": "This دفعہ contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "باب XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "406",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 406 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "407",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 407 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "408",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 408 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "409",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 409 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "410",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 410 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "411",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 411 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "412",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 412 - Transfer of Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "باب XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "413",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 413 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "414",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 414 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "415",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 415 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "416",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 416 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "417",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 417 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "418",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 418 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "419",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 419 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "420",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 420 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "421",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 421 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "422",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 422 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "423",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 423 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "424",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 424 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "425",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 425 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "426",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 426 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "427",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 427 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "428",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 428 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "429",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 429 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "430",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 430 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "431",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 431 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "432",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 432 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "433",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 433 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "434",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 434 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "435",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 435 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This دفعہ contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "باب XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "442",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 442 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "443",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 443 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "444",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 444 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "445",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 445 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "446",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 446 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "447",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 447 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "448",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 448 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "449",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 449 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "450",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 450 - Bail and Bonds (Additional)",
+    "simplified_text": "This دفعہ contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "باب XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "451",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 451 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "452",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 452 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "453",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 453 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "454",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 454 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "455",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 455 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "456",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 456 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "457",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 457 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "458",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 458 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "459",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 459 - Execution of Sentences",
+    "simplified_text": "This دفعہ contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "باب XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "461",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 461 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "462",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 462 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "463",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 463 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "464",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 464 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "465",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 465 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "466",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 466 - Disposal of جائیداد",
+    "simplified_text": "This دفعہ contains provisions governing disposal of جائیداد in criminal proceedings.",
+    "chapter": "باب XXXIII - Disposal of جائیداد"
+  },
+  {
+    "section_number": "467",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 467 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "469",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 469 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "470",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 470 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "471",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 471 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "472",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 472 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "473",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 473 - Transfer of Criminal Cases",
+    "simplified_text": "This دفعہ contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "باب XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "474",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 474 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "475",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 475 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "476",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 476 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "477",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 477 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "478",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 478 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "479",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 479 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "480",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 480 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "481",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 481 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "483",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 483 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "484",
+    "law_code": "CrPC",
+    "language": "ur",
+    "title": "دفعہ 484 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This دفعہ contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "باب XXXV - Irregular Proceedings / Miscellaneous"
+  }
+]

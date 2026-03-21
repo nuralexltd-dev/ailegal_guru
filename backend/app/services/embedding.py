@@ -1,5 +1,6 @@
 """OpenAI embedding generation for semantic search."""
 import re
+from openai import AsyncOpenAI
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.openai_client import get_openai_client
@@ -57,26 +58,81 @@ async def translate_to_english(text: str) -> str:
     if not _is_non_english(text):
         return text
     try:
+        import asyncio
+        import logging
+        logger = logging.getLogger(__name__)
         settings = get_settings()
         client = get_openai_client()
-        response = await client.chat.completions.create(
-            model=settings.OPENAI_MODEL,
-            max_tokens=150,
-            temperature=0,
-            messages=[
-                {"role": "system", "content": "Translate the following text to English. It may be in Hindi, Hinglish (Hindi in Roman script), or another Indian language. Return ONLY the English translation, nothing else. Use proper legal terminology where applicable. Keep section numbers and act names (IPC, BNS, CrPC) as-is."},
-                {"role": "user", "content": text},
-            ],
+        logger.info(f"[translate_to_english] Translating: {text[:80]}...")
+        response = await asyncio.wait_for(
+            client.chat.completions.create(
+                model=settings.OPENAI_MODEL,
+                max_tokens=150,
+                temperature=0,
+                messages=[
+                    {"role": "system", "content": "Translate the following text to English. It may be in Hindi, Hinglish (Hindi in Roman script), or another Indian language. Return ONLY the English translation, nothing else. Use proper legal terminology where applicable. Keep section numbers and act names (IPC, BNS, CrPC) as-is."},
+                    {"role": "user", "content": text},
+                ],
+            ),
+            timeout=30.0,
+        )
+        translated = response.choices[0].message.content.strip()
+        logger.info(f"[translate_to_english] Result: {translated[:80]}")
+        return translated
+    except Exception as e:
+        import logging
+        logging.getLogger(__name__).warning(f"[translate_to_english] Failed ({type(e).__name__}): {e}, falling back to original")
+        return text
+
+
+LANGUAGE_NAMES = {
+    "hi": "Hindi", "bn": "Bengali", "te": "Telugu", "mr": "Marathi",
+    "ta": "Tamil", "gu": "Gujarati", "kn": "Kannada", "ml": "Malayalam",
+    "pa": "Punjabi", "or": "Odia", "ur": "Urdu",
+}
+
+
+async def translate_to_language(text: str, language: str) -> str:
+    """Translate English text to target language at runtime."""
+    if not text or language == "en":
+        return text
+    lang_name = LANGUAGE_NAMES.get(language)
+    if not lang_name:
+        return text
+    try:
+        import asyncio
+        settings = get_settings()
+        client = get_openai_client()
+        response = await asyncio.wait_for(
+            client.chat.completions.create(
+                model=settings.OPENAI_MODEL,
+                max_tokens=2000,
+                temperature=0.1,
+                messages=[
+                    {"role": "system", "content": f"Translate the following legal text to {lang_name}. Keep section numbers, law code names (IPC, BNS, CrPC, BNSS, MVA, RERA, TPA, Constitution), and technical legal terms in English. Translate everything else naturally to {lang_name}. Return ONLY the translation."},
+                    {"role": "user", "content": text},
+                ],
+            ),
+            timeout=30.0,
         )
         return response.choices[0].message.content.strip()
     except Exception:
         return text
 
 
-async def generate_embedding(text: str) -> list[float]:
-    """Generate embedding for a single text via OpenAI."""
+def _get_embedding_client() -> AsyncOpenAI:
+    """Get an OpenAI-compatible client for embeddings (uses Ollama or OpenAI based on config)."""
     settings = get_settings()
-    client = get_openai_client()
+    kwargs: dict = {"api_key": settings.OPENAI_API_KEY or "ollama"}
+    if settings.OPENAI_BASE_URL:
+        kwargs["base_url"] = settings.OPENAI_BASE_URL
+    return AsyncOpenAI(**kwargs)
+
+
+async def generate_embedding(text: str) -> list[float]:
+    """Generate embedding for a single text."""
+    settings = get_settings()
+    client = _get_embedding_client()
     response = await client.embeddings.create(
         model=settings.OPENAI_EMBEDDING_MODEL,
         input=text,
@@ -101,19 +157,19 @@ async def generate_section_embeddings(db: AsyncSession) -> None:
         return
 
     print(f"  Generating embeddings for {len(sections)} sections...")
-    client = get_openai_client()
+    client = _get_embedding_client()
 
     for i in range(0, len(sections), BATCH_SIZE):
         batch = sections[i : i + BATCH_SIZE]
         texts = [_build_embedding_text(s) for s in batch]
 
-        response = await client.embeddings.create(
-            model=settings.OPENAI_EMBEDDING_MODEL,
-            input=texts,
-        )
-
-        for section, embedding_data in zip(batch, response.data):
-            section.embedding = embedding_data.embedding
+        # Ollama doesn't support batch embeddings well, send one at a time
+        for j, (section, text) in enumerate(zip(batch, texts)):
+            response = await client.embeddings.create(
+                model=settings.OPENAI_EMBEDDING_MODEL,
+                input=text,
+            )
+            section.embedding = response.data[0].embedding
 
         await db.flush()
         print(f"    Embedded {min(i + BATCH_SIZE, len(sections))}/{len(sections)}")

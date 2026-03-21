@@ -8,11 +8,42 @@ export function useChat() {
 
   const handleSend = useCallback(async (message: string) => {
     if (!message.trim()) return;
-    if (!store.currentSession) {
-      await store.createSession();
+    try {
+      if (!useChatStore.getState().currentSession) {
+        await useChatStore.getState().createSession();
+      }
+      await useChatStore.getState().sendMessage(message, language);
+    } catch {
+      // Error handled inside store
     }
-    await store.sendMessage(message, language);
-  }, [store, language]);
+  }, [language]);
 
-  return { ...store, handleSend };
+  const handleRetry = useCallback(async () => {
+    try {
+      await useChatStore.getState().retryLastMessage(language);
+    } catch {
+      // Error handled inside store
+    }
+  }, [language]);
+
+  const handleSendWithDocument = useCallback(async (file: File, message: string) => {
+    try {
+      if (!useChatStore.getState().currentSession) {
+        await useChatStore.getState().createSession();
+      }
+      await useChatStore.getState().sendMessageWithDocument(file, message, language);
+    } catch {
+      // Error handled inside store
+    }
+  }, [language]);
+
+  const handleRegenerate = useCallback(async (userMsgIndex: number) => {
+    try {
+      await useChatStore.getState().regenerateResponse(userMsgIndex, language);
+    } catch {
+      // Error handled inside store
+    }
+  }, [language]);
+
+  return { ...store, handleSend, handleSendWithDocument, handleRetry, handleRegenerate };
 }

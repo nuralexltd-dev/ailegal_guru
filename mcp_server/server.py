@@ -106,7 +106,7 @@ async def search_legal_sections(query: str, language: str = "en") -> str:
     try:
         data = await api.get_rag_context(query, language)
     except Exception as e:
-        return f"Error searching legal sections: {e}"
+        return f"Error searching legal sections: {type(e).__name__}: {e}"
 
     sections = data.get("sections", [])
     context = data.get("context", "")
@@ -144,7 +144,7 @@ async def get_legal_section(section_id: str, language: str = "en") -> str:
     try:
         data = await api.get_section(section_id, language)
     except Exception as e:
-        return f"Error fetching section: {e}"
+        return f"Error fetching section: {type(e).__name__}: {e}"
     return _fmt_section_detail(data)
 
 
@@ -188,7 +188,7 @@ async def list_legal_sections(
             size=size,
         )
     except Exception as e:
-        return f"Error listing sections: {e}"
+        return f"Error listing sections: {type(e).__name__}: {e}"
 
     items = data.get("items", [])
     total = data.get("total", 0)
@@ -217,7 +217,7 @@ async def list_categories() -> str:
     try:
         data = await api.list_categories()
     except Exception as e:
-        return f"Error fetching categories: {e}"
+        return f"Error fetching categories: {type(e).__name__}: {e}"
 
     if not data:
         return "No categories found."
@@ -243,7 +243,7 @@ async def get_bns_ipc_mapping() -> str:
     try:
         data = await api.get_bns_ipc_map()
     except Exception as e:
-        return f"Error fetching BNS-IPC mapping: {e}"
+        return f"Error fetching BNS-IPC mapping: {type(e).__name__}: {e}"
 
     if not data:
         return "No BNS-IPC mapping data available."
@@ -275,7 +275,7 @@ async def search_all(query: str) -> str:
     try:
         data = await api.search_all(query)
     except Exception as e:
-        return f"Error performing search: {e}"
+        return f"Error performing search: {type(e).__name__}: {e}"
 
     if not data:
         return f"No results found for: {query}"

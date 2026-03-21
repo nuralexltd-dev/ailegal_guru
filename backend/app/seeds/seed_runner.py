@@ -257,6 +257,26 @@ async def run_seeds():
                 await seed_legal_sections(db, cat_map, "tpa_sections.json", "TPA")
             if (DATA_DIR / "rera_sections.json").exists():
                 await seed_legal_sections(db, cat_map, "rera_sections.json", "RERA")
+            if (DATA_DIR / "bsa_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "bsa_sections.json", "BSA")
+            if (DATA_DIR / "it_act_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "it_act_sections.json", "IT_ACT")
+            if (DATA_DIR / "consumer_protection_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "consumer_protection_sections.json", "CONSUMER_PROTECTION")
+            if (DATA_DIR / "dv_act_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "dv_act_sections.json", "DV_ACT")
+            if (DATA_DIR / "ni_act_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "ni_act_sections.json", "NI_ACT")
+            if (DATA_DIR / "arbitration_act_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "arbitration_act_sections.json", "ARBITRATION")
+            if (DATA_DIR / "labour_codes_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "labour_codes_sections.json", "LABOUR_CODES")
+            if (DATA_DIR / "pocso_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "pocso_sections.json", "POCSO")
+            if (DATA_DIR / "sc_st_act_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "sc_st_act_sections.json", "SC_ST_ACT")
+            if (DATA_DIR / "hindu_marriage_sections.json").exists():
+                await seed_legal_sections(db, cat_map, "hindu_marriage_sections.json", "HINDU_MARRIAGE")
             await seed_case_laws(db)
             await seed_lawyers(db)
             await seed_document_templates(db)

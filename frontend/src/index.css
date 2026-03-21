@@ -17,16 +17,61 @@
   --color-brand-950: #451a03;
 }
 
+/* Dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Base layer styles */
 body {
   font-family: var(--font-sans);
   background-color: #f8f9fa;
   color: #1a1a2e;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark body {
+  background-color: #0f172a;
+  color: #e2e8f0;
 }
 
 /* Smooth scroll */
 html {
   scroll-behavior: smooth;
+}
+
+/* ── Dark mode overrides ── */
+.dark header {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border-color: rgba(51, 65, 85, 0.6) !important;
+}
+
+.dark .glass {
+  background: rgba(30, 41, 59, 0.7);
+}
+
+.dark .glass-dark {
+  background: rgba(30, 41, 59, 0.85);
+}
+
+/* Dark mode chat area */
+.dark .chat-markdown strong { color: #e2e8f0; }
+.dark .chat-markdown .chat-h3 { color: #fbbf24; }
+.dark .chat-markdown .chat-h4 { color: #cbd5e1; }
+.dark .chat-markdown code {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
+.dark .chat-markdown .chat-hr { border-color: #334155; }
+.dark .prose-legal strong { color: #e2e8f0; }
+
+/* Dark scrollbar */
+.dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #475569; }
+.dark .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* Dark skeleton */
+.dark .skeleton {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 37%, #1e293b 63%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
 }
 
 /* Skeleton animation */

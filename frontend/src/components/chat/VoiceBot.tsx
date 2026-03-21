@@ -13,7 +13,7 @@ export default function VoiceBot() {
   const [duration, setDuration] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const roomRef = useRef<Room | null>(null);
-  const timerRef = useRef<ReturnType<typeof setInterval>>();
+  const timerRef = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   // Duration timer

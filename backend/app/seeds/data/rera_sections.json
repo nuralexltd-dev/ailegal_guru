@@ -558,5 +558,747 @@
     "categories": [
       "real-estate-regulation"
     ]
+  },
+  {
+    "section_number": "1",
+    "title": "Short Title and Commencement",
+    "description": "This Act may be called the Real Estate (Regulation and Development) Act, 2016. It came into force on May 1, 2017.",
+    "simplified_text": "RERA is a law that regulates real estate projects and protects property buyers from fraudulent builders.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "2",
+    "title": "Definitions",
+    "description": "In this Act, 'allottee' means person to whom a unit is allotted or transferred; 'promoter' means person who undertakes real estate project; 'real estate project' means any land development.",
+    "simplified_text": "Key terms defined for consistent application throughout RERA.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "21",
+    "title": "Maintenance of Records",
+    "description": "Promoter shall maintain records of all project details and payments.",
+    "simplified_text": "Builders must keep proper records of all transactions.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "22",
+    "title": "Appointment of Structural Engineer",
+    "description": "Promoter shall appoint independent structural engineer for construction supervision.",
+    "simplified_text": "Builder must hire independent engineer to supervise quality of construction.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "23",
+    "title": "Insurance of Project",
+    "description": "Promoter shall obtain insurance for the building during construction.",
+    "simplified_text": "Builder must insure the building against risks during construction.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "24",
+    "title": "Obligations of Promoter During Construction",
+    "description": "Promoter shall ensure construction proceeds according to approved plan.",
+    "simplified_text": "Builder must follow approved plans and quality standards.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "25",
+    "title": "Completion Certificate",
+    "description": "Promoter shall obtain completion certificate from competent authority before occupation.",
+    "simplified_text": "Builder must get official completion certificate before handing over flats.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "26",
+    "title": "Handing Over of Possession",
+    "description": "Promoter shall hand over possession as per timeline in sale deed.",
+    "simplified_text": "Builder must give possession on the promised date as per agreement.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "27",
+    "title": "Warranty and Maintenance",
+    "description": "Promoter shall provide 5-year structural warranty and maintenance during defect liability period.",
+    "simplified_text": "Builders guarantee the structure for 5 years after handover.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "28",
+    "title": "Non-Transferability of Project",
+    "description": "Registered project cannot be transferred without RERA permission.",
+    "simplified_text": "Builder cannot sell or transfer registered project without approval.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "30",
+    "title": "Return of Amount for Cancellation",
+    "description": "If promoter cancels allotment, full amount plus interest must be returned.",
+    "simplified_text": "If builder cancels your allotment, you get all money back with interest.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "33",
+    "title": "Alteration in Project or Unit",
+    "description": "No material change in project or unit can be made without buyer consent.",
+    "simplified_text": "Builder cannot alter the flat/plot without your written permission.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "38",
+    "title": "Environmental Clearance",
+    "description": "Project must have environmental clearance as per law.",
+    "simplified_text": "Projects must get environmental approval before construction.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "39",
+    "title": "Restrictions on Promoter Power",
+    "description": "Promoter cannot act in manner prejudicial to buyer interests.",
+    "simplified_text": "Builders cannot exploit or cheat buyers.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "41",
+    "title": "Bye-laws",
+    "description": "Project must comply with municipal bye-laws and regulations.",
+    "simplified_text": "Builders must follow local municipal rules.",
+    "chapter": "III - Regulation of Projects",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "42",
+    "title": "Registration of Deeds",
+    "description": "Sale deeds must be registered within specified time.",
+    "simplified_text": "Property purchase deeds should be registered quickly.",
+    "chapter": "IV - Rights and Obligations of Buyer",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "45",
+    "title": "Damages for Breach",
+    "description": "If promoter breaches agreement, buyer can claim specific damages.",
+    "simplified_text": "You can claim compensation if builder breaks promises.",
+    "chapter": "IV - Rights and Obligations of Buyer",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "46",
+    "title": "Right to Compensation",
+    "description": "Buyer has right to compensation for defective construction.",
+    "simplified_text": "You can claim compensation if flat has defects.",
+    "chapter": "IV - Rights and Obligations of Buyer",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "47",
+    "title": "Limitation Period",
+    "description": "Claims must be filed within specified limitation period.",
+    "simplified_text": "You have time limit to file claims (usually 5 years).",
+    "chapter": "IV - Rights and Obligations of Buyer",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "48",
+    "title": "Grievance Redressal",
+    "description": "Buyer can lodge grievance with RERA for any violation.",
+    "simplified_text": "If builder doesn't comply with RERA rules, file complaint.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "49",
+    "title": "Authority to Hear Complaints",
+    "description": "RERA can hear complaints from allottees and promoters.",
+    "simplified_text": "RERA takes complaints from both buyers and builders.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "50",
+    "title": "Time Limit for Disposal",
+    "description": "RERA shall dispose complaints within 60 days.",
+    "simplified_text": "RERA tries to resolve disputes within 2 months.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "51",
+    "title": "Powers of Authority to Settle Disputes",
+    "description": "RERA can mediate and settle disputes between parties.",
+    "simplified_text": "RERA helps settle disagreements between builders and buyers.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "52",
+    "title": "Compensation for Loss",
+    "description": "RERA can award compensation for losses caused by promoter violations.",
+    "simplified_text": "RERA orders builders to compensate buyers for losses.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "53",
+    "title": "Interest on Refund",
+    "description": "If refund is ordered, interest must be paid from due date.",
+    "simplified_text": "When refund is ordered, builder must pay interest also.",
+    "chapter": "V - Grievance Redressal",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "54",
+    "title": "Penalty for Promoter Violations",
+    "description": "Penalties can be imposed on builders for violations up to 10% of project cost.",
+    "simplified_text": "RERA can fine builders up to 10% of project value for violations.",
+    "chapter": "VI - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "55",
+    "title": "Penalty on Allottee",
+    "description": "Penalties can be imposed on allottees for breach of obligations.",
+    "simplified_text": "Buyers can also face penalties for not following rules.",
+    "chapter": "VI - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "56",
+    "title": "Cancellation of Registration",
+    "description": "RERA can cancel project registration for serious violations.",
+    "simplified_text": "RERA can de-register projects if rules are seriously violated.",
+    "chapter": "VI - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "57",
+    "title": "Suspension of Operations",
+    "description": "RERA can order suspension of project operations.",
+    "simplified_text": "RERA can stop construction if rules are violated.",
+    "chapter": "VI - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "63",
+    "title": "Hearing and Decision",
+    "description": "RERA conducts proper hearing and gives reasoned decision.",
+    "simplified_text": "RERA listens to both sides and gives fair decision.",
+    "chapter": "VII - Adjudication",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "64",
+    "title": "Enforcement of Orders",
+    "description": "RERA orders are enforceable through courts.",
+    "simplified_text": "RERA decisions can be enforced through courts.",
+    "chapter": "VII - Adjudication",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "66",
+    "title": "Model Guidelines",
+    "description": "MCA issues model real estate contracts and guidelines.",
+    "simplified_text": "Government provides sample property agreements.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "67",
+    "title": "Periodic Review",
+    "description": "RERA reviews implementation periodically.",
+    "simplified_text": "RERA regularly checks if rules are being followed.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "68",
+    "title": "International Transactions",
+    "description": "RERA rules apply to foreign buyers also for property in India.",
+    "simplified_text": "Foreign citizens buying property in India must follow RERA.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "73",
+    "title": "Transparency",
+    "description": "All project information must be transparent on RERA website.",
+    "simplified_text": "Project details must be visible to public on RERA portal.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "74",
+    "title": "Public Access to Information",
+    "description": "Public can access project information on RERA website.",
+    "simplified_text": "Anyone can check project details on RERA website.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "75",
+    "title": "Protection of Interim Orders",
+    "description": "Interim relief can be granted during proceedings.",
+    "simplified_text": "RERA can give temporary relief while case is pending.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "76",
+    "title": "Conflict of Laws",
+    "description": "RERA rules supersede conflicting laws.",
+    "simplified_text": "If RERA rule conflicts with other law, RERA rule prevails.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "77",
+    "title": "Application to Association",
+    "description": "Homeowners associations are regulated under RERA.",
+    "simplified_text": "Apartment associations must follow RERA rules.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "78",
+    "title": "Dissolution of Authority",
+    "description": "RERA can be dissolved by State Government if needed.",
+    "simplified_text": "State can close RERA if circumstances require.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "80",
+    "title": "Retrospective Application",
+    "description": "RERA applies to ongoing projects also.",
+    "simplified_text": "RERA applies to projects already started.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "81",
+    "title": "Powers of Government",
+    "description": "State Government has power to amend or add rules.",
+    "simplified_text": "Government can change RERA rules as needed.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "82",
+    "title": "Central Government Powers",
+    "description": "Central Government can issue guidelines on real estate policy.",
+    "simplified_text": "Central Government guides overall real estate policy.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "83",
+    "title": "Conflict with Other Laws",
+    "description": "RERA does not remove rights under other laws.",
+    "simplified_text": "Property laws like Land Acquisition Act still apply.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "84",
+    "title": "Protection of Minority",
+    "description": "RERA protects minority buyers and allottees.",
+    "simplified_text": "RERA protects small buyers from big builders.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "85",
+    "title": "Duty to Inform",
+    "description": "RERA has duty to keep public informed.",
+    "simplified_text": "RERA should educate public about property rights.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "86",
+    "title": "Dispute Resolution Mechanism",
+    "description": "RERA provides forum for quick dispute resolution.",
+    "simplified_text": "Property disputes can be resolved quickly through RERA.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "87",
+    "title": "Representation in RERA",
+    "description": "Parties can be represented through advocates in RERA.",
+    "simplified_text": "You can hire a lawyer to represent you in RERA cases.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "88",
+    "title": "Record Keeping",
+    "description": "RERA maintains records of all proceedings.",
+    "simplified_text": "RERA keeps official records of all cases.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "89",
+    "title": "Transparency in Procurement",
+    "description": "Project procurement must be transparent.",
+    "simplified_text": "Builder's purchases for project must be transparent.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "90",
+    "title": "Environmental Norms",
+    "description": "Projects must follow environmental norms.",
+    "simplified_text": "Real estate projects must protect environment.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "91",
+    "title": "Consumer Protection",
+    "description": "Buyers have full consumer protection rights under RERA.",
+    "simplified_text": "RERA fully protects buyer interests against builders.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "92",
+    "title": "Final Provisions",
+    "description": "RERA provisions are final and binding on all parties.",
+    "simplified_text": "RERA rules are final and everyone must follow them.",
+    "chapter": "VIII - Regulations",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
   }
 ]

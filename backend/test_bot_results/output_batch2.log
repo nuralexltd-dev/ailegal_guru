@@ -1,0 +1,152 @@
+================================================================================
+  AI LEGAL GURU — MULTI-LANGUAGE CHATBOT VALIDATION
+  19 questions × 5 languages = 95 tests
+  Started: 2026-03-17 18:49:15
+================================================================================
+
+── Kannada (kn) ──
+  ✓ [  1/95] BNS                  ( 38.3s)
+  ✓ [  2/95] IPC                  ( 80.0s)
+  ✓ [  3/95] CONSTITUTION         ( 75.2s)
+  ✓ [  4/95] CrPC                 ( 70.3s)
+  ✓ [  5/95] BNSS                 ( 73.2s)
+  ✓ [  6/95] MVA                  ( 73.8s)
+  ✓ [  7/95] TPA                  ( 72.6s)
+  ✓ [  8/95] RERA                 ( 75.8s)
+  ✓ [  9/95] BSA                  ( 78.2s)
+  ✓ [ 10/95] IT_ACT               ( 72.6s)
+  ✓ [ 11/95] CONSUMER_PROTECTION  ( 73.6s)
+  ✓ [ 12/95] DV_ACT               ( 72.3s)
+  ✓ [ 13/95] NI_ACT               ( 75.5s)
+  ✓ [ 14/95] ARBITRATION          ( 72.9s)
+  ✓ [ 15/95] LABOUR_CODES         ( 77.9s)
+  ✓ [ 16/95] POCSO                ( 65.8s)
+  ✓ [ 17/95] SC_ST_ACT            ( 77.2s)
+  ✓ [ 18/95] HINDU_MARRIAGE       (167.3s)
+  ✓ [ 19/95] GENERAL              ( 66.6s)
+
+── Malayalam (ml) ──
+  ✓ [ 20/95] BNS                  ( 36.1s)
+  ✓ [ 21/95] IPC                  ( 69.7s)
+  ✓ [ 22/95] CONSTITUTION         ( 71.1s)
+  ✓ [ 23/95] CrPC                 ( 71.0s)
+  ✓ [ 24/95] BNSS                 ( 57.9s)
+  ✓ [ 25/95] MVA                  ( 72.9s)
+  ✓ [ 26/95] TPA                  ( 71.6s)
+  ✓ [ 27/95] RERA                 ( 71.0s)
+  ✓ [ 28/95] BSA                  ( 50.7s)
+  ✓ [ 29/95] IT_ACT               ( 67.2s)
+  ✓ [ 30/95] CONSUMER_PROTECTION  ( 67.7s)
+  ✓ [ 31/95] DV_ACT               ( 43.8s)
+  ✓ [ 32/95] NI_ACT               ( 69.5s)
+  ✓ [ 33/95] ARBITRATION          ( 51.9s)
+  ✓ [ 34/95] LABOUR_CODES         ( 70.7s)
+  ✓ [ 35/95] POCSO                ( 71.7s)
+  ✓ [ 36/95] SC_ST_ACT            ( 63.7s)
+  ✓ [ 37/95] HINDU_MARRIAGE       ( 73.0s)
+  ✓ [ 38/95] GENERAL              ( 69.6s)
+
+── Punjabi (pa) ──
+  ✓ [ 39/95] BNS                  ( 39.5s)
+  ✓ [ 40/95] IPC                  ( 50.3s)
+  ✓ [ 41/95] CONSTITUTION         ( 71.4s)
+  ✓ [ 42/95] CrPC                 ( 71.0s)
+  ✓ [ 43/95] BNSS                 ( 71.5s)
+  ✓ [ 44/95] MVA                  ( 73.3s)
+  ✓ [ 45/95] TPA                  ( 72.3s)
+  ✓ [ 46/95] RERA                 ( 69.6s)
+  ✓ [ 47/95] BSA                  ( 72.8s)
+  ✓ [ 48/95] IT_ACT               ( 69.2s)
+  ✓ [ 49/95] CONSUMER_PROTECTION  ( 73.2s)
+  ✓ [ 50/95] DV_ACT               ( 71.2s)
+  ✓ [ 51/95] NI_ACT               ( 73.9s)
+  ✓ [ 52/95] ARBITRATION          ( 71.1s)
+  ✓ [ 53/95] LABOUR_CODES         ( 72.8s)
+  ✓ [ 54/95] POCSO                ( 72.8s)
+  ✓ [ 55/95] SC_ST_ACT            ( 71.7s)
+  ✓ [ 56/95] HINDU_MARRIAGE       ( 73.2s)
+  ✓ [ 57/95] GENERAL              ( 61.2s)
+
+── Odia (or) ──
+  ✓ [ 58/95] BNS                  ( 27.5s)
+  ✓ [ 59/95] IPC                  ( 20.8s)
+  ✗ [ 60/95] CONSTITUTION         ( 25.9s) [NOT_TRANSLATED]
+  ✓ [ 61/95] CrPC                 ( 60.4s)
+  ✗ [ 62/95] BNSS                 ( 35.4s) [NOT_TRANSLATED]
+  ✓ [ 63/95] MVA                  ( 62.6s)
+  ✓ [ 64/95] TPA                  ( 70.5s)
+  ✓ [ 65/95] RERA                 ( 72.2s)
+  ✓ [ 66/95] BSA                  ( 37.8s)
+  ✓ [ 67/95] IT_ACT               ( 35.4s)
+  ✓ [ 68/95] CONSUMER_PROTECTION  ( 70.2s)
+  ✓ [ 69/95] DV_ACT               ( 58.7s)
+  ✓ [ 70/95] NI_ACT               ( 71.1s)
+  ✓ [ 71/95] ARBITRATION          ( 35.0s)
+  ✓ [ 72/95] LABOUR_CODES         ( 62.1s)
+  ✓ [ 73/95] POCSO                ( 72.5s)
+  ✓ [ 74/95] SC_ST_ACT            ( 74.3s)
+  ✓ [ 75/95] HINDU_MARRIAGE       ( 64.3s)
+  ✓ [ 76/95] GENERAL              ( 68.7s)
+
+── Urdu (ur) ──
+  ✓ [ 77/95] BNS                  ( 27.9s)
+  ✓ [ 78/95] IPC                  ( 18.6s)
+  ✓ [ 79/95] CONSTITUTION         ( 30.4s)
+  ✓ [ 80/95] CrPC                 ( 72.9s)
+  ✗ [ 81/95] BNSS                 ( 33.5s) [NOT_TRANSLATED]
+  ✓ [ 82/95] MVA                  ( 37.4s)
+  ✓ [ 83/95] TPA                  ( 41.4s)
+  ✓ [ 84/95] RERA                 ( 38.3s)
+  ✓ [ 85/95] BSA                  ( 24.7s)
+  ✓ [ 86/95] IT_ACT               ( 25.0s)
+  ✗ [ 87/95] CONSUMER_PROTECTION  ( 27.9s) [NOT_TRANSLATED]
+  ✓ [ 88/95] DV_ACT               ( 37.4s)
+  ✓ [ 89/95] NI_ACT               ( 35.7s)
+  ✓ [ 90/95] ARBITRATION          ( 31.3s)
+  ✓ [ 91/95] LABOUR_CODES         ( 36.8s)
+  ✗ [ 92/95] POCSO                ( 33.3s) [NOT_TRANSLATED]
+  ✓ [ 93/95] SC_ST_ACT            ( 47.0s)
+  ✓ [ 94/95] HINDU_MARRIAGE       ( 35.4s)
+  ✓ [ 95/95] GENERAL              ( 65.9s)
+
+================================================================================
+  RESULTS BY LANGUAGE
+================================================================================
+  Kannada      (kn): 19/19 ████████████████████ 100.0%
+  Malayalam    (ml): 19/19 ████████████████████ 100.0%
+  Punjabi      (pa): 19/19 ████████████████████ 100.0%
+  Odia         (or): 17/19 █████████████████░░░ 89.5%
+  Urdu         (ur): 16/19 ████████████████░░░░ 84.2%
+
+================================================================================
+  RESULTS BY LAW CODE
+================================================================================
+  BNSS                  :  3/ 5 (60.0%) ✗ 2 FAIL
+  CONSTITUTION          :  4/ 5 (80.0%) ✗ 1 FAIL
+  CONSUMER_PROTECTION   :  4/ 5 (80.0%) ✗ 1 FAIL
+  POCSO                 :  4/ 5 (80.0%) ✗ 1 FAIL
+  BNS                   :  5/ 5 (100.0%) ✓ ALL PASS
+  IPC                   :  5/ 5 (100.0%) ✓ ALL PASS
+  CrPC                  :  5/ 5 (100.0%) ✓ ALL PASS
+  MVA                   :  5/ 5 (100.0%) ✓ ALL PASS
+  TPA                   :  5/ 5 (100.0%) ✓ ALL PASS
+  RERA                  :  5/ 5 (100.0%) ✓ ALL PASS
+  BSA                   :  5/ 5 (100.0%) ✓ ALL PASS
+  IT_ACT                :  5/ 5 (100.0%) ✓ ALL PASS
+  DV_ACT                :  5/ 5 (100.0%) ✓ ALL PASS
+  NI_ACT                :  5/ 5 (100.0%) ✓ ALL PASS
+  ARBITRATION           :  5/ 5 (100.0%) ✓ ALL PASS
+  LABOUR_CODES          :  5/ 5 (100.0%) ✓ ALL PASS
+  SC_ST_ACT             :  5/ 5 (100.0%) ✓ ALL PASS
+  HINDU_MARRIAGE        :  5/ 5 (100.0%) ✓ ALL PASS
+  GENERAL               :  5/ 5 (100.0%) ✓ ALL PASS
+
+================================================================================
+  OVERALL: 90/95 PASSED (94.7%)
+  Finished: 2026-03-17 20:25:58
+================================================================================
+
+  ERROR BREAKDOWN:
+    NOT_TRANSLATED: 5
+
+  Saved to test_bot_results/all_languages_results.json

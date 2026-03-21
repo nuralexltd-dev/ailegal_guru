@@ -1473,5 +1473,1727 @@
     "categories": [
       "motor-vehicle-regulations"
     ]
+  },
+  {
+    "section_number": "1",
+    "title": "Short Title and Commencement",
+    "description": "This Act may be called the Motor Vehicles Act, 1988. It shall come into force on such date as the Central Government may, by notification, appoint.",
+    "simplified_text": "This is the Motor Vehicles Act of 1988, the main law regulating motor vehicles in India. It came into force on July 1, 1989.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "2",
+    "title": "Definitions",
+    "description": "Unless the context otherwise requires, this Act defines terms such as 'motor vehicle', 'driving licence', 'owner', 'goods vehicle', 'transport vehicle', and other relevant terms.",
+    "simplified_text": "Key definitions ensure consistent interpretation of terms throughout the Motor Vehicles Act.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "11",
+    "title": "Grant of Permit to Transport Vehicles",
+    "description": "The Regional Transport Authority may grant a permit to use a transport vehicle for plying for hire or to operate a service vehicle.",
+    "simplified_text": "Before operating a commercial vehicle, you need a permit from the Regional Transport Authority.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "12",
+    "title": "Conditions of Permit",
+    "description": "A permit shall be subject to conditions relating to area of operation, routes, number of trips, fares, freights, and terminals.",
+    "simplified_text": "Your permit comes with conditions about operating area, routes, and fare rates that must be followed.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "13",
+    "title": "Duration of Permit",
+    "description": "A permit shall remain in force for not exceeding five years from the date of issue or renewal.",
+    "simplified_text": "Transport vehicle permits are valid for maximum 5 years. Renewal is required before expiration.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "15",
+    "title": "Suspension or Cancellation of Permit",
+    "description": "A permit may be suspended or cancelled if the holder has contravened conditions or vehicle standards.",
+    "simplified_text": "Permits can be suspended or cancelled for violating conditions or safety standards.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "16",
+    "title": "Appeal Against Suspension or Cancellation",
+    "description": "Any person aggrieved may appeal to the State Transport Authority within prescribed time.",
+    "simplified_text": "You can appeal against permit suspension or cancellation to the State Transport Authority.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "17",
+    "title": "Powers of State Transport Authority",
+    "description": "The State Transport Authority may modify terms and conditions of any permit if in public interest.",
+    "simplified_text": "State Transport Authority can modify permit conditions if necessary for public interest.",
+    "chapter": "III - Permits for Transport Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "19",
+    "title": "Maintenance of Traffic Rules",
+    "description": "No person shall drive rash or negligently so as to endanger human life or damage property.",
+    "simplified_text": "All drivers must follow traffic rules and drive safely. Rash driving is illegal.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "20",
+    "title": "Duty to Report Accident and Give Particulars",
+    "description": "The driver involved in an accident shall report it to police and provide vehicle and personal details.",
+    "simplified_text": "You must immediately report any accident to police and provide all required information.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "21",
+    "title": "Duty of Driver in Case of Accident",
+    "description": "The driver shall remain at or near the place of accident and provide reasonable assistance to injured persons.",
+    "simplified_text": "In an accident, you must stay at the scene and help injured persons. Hit and run is illegal.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "22",
+    "title": "Power to Examine Vehicle",
+    "description": "A police officer may stop and examine any motor vehicle to check compliance with this Act.",
+    "simplified_text": "Police can inspect your vehicle to verify compliance with legal requirements.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "23",
+    "title": "Power to Seize Motor Vehicle",
+    "description": "Police may seize any motor vehicle being driven in contravention of this Act.",
+    "simplified_text": "If you drive in serious violation, police can seize your vehicle.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "24",
+    "title": "Power to Conduct Inspection",
+    "description": "The police may conduct inspection of motor vehicles to check compliance.",
+    "simplified_text": "Police have authority to inspect vehicles for safety and legal compliance.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "25",
+    "title": "Use of Vehicles for Unauthorized Purposes",
+    "description": "No owner shall use or permit use of vehicle for unauthorized purposes.",
+    "simplified_text": "Vehicles can only be used for authorized purposes. Commercial use requires commercial registration.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "26",
+    "title": "Regulation of Motor Vehicles by State Governments",
+    "description": "State Governments may make rules to regulate motor vehicles and prevent nuisance.",
+    "simplified_text": "States can make rules for motor vehicle regulation and road safety.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "27",
+    "title": "Duty to Maintain Vehicles",
+    "description": "Every owner shall maintain vehicles in good mechanical condition and fit for public roads.",
+    "simplified_text": "Vehicle owners must maintain vehicles properly. Defective vehicles cannot be driven.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "28",
+    "title": "Power to Issue Directions",
+    "description": "Police may issue directions in public interest to regulate traffic and ensure safety.",
+    "simplified_text": "Police can issue traffic directions for safety and order.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "29",
+    "title": "Offences and Penalties",
+    "description": "Any person contravening this Act shall be punished with fine or imprisonment as prescribed.",
+    "simplified_text": "Various traffic violations have specific penalties for enforcement.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "30",
+    "title": "Compounding of Offences",
+    "description": "Police or licensing authority may accept fine instead of prosecution for certain offences.",
+    "simplified_text": "Minor traffic violations can be settled by paying compounding fee to police.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "31",
+    "title": "Protection of Officers",
+    "description": "No action shall be taken against officers acting in good faith under this Act.",
+    "simplified_text": "Officers are protected from legal action when acting reasonably under this Act.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "32",
+    "title": "Bar to Prosecution After Compromise",
+    "description": "No prosecution if compromise between parties is recorded with police.",
+    "simplified_text": "If accident parties agree to settle, prosecution may be avoided.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "33",
+    "title": "Power to Make Rules",
+    "description": "State Governments may make rules to carry out provisions of this Act.",
+    "simplified_text": "States have authority to make detailed rules for implementing this Act.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "34",
+    "title": "Removal of Abandoned Vehicles",
+    "description": "Abandoned vehicles on public roads may be removed by police.",
+    "simplified_text": "Abandoned vehicles are removed by police and taken to designated facility.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "35",
+    "title": "Disposal of Seized Vehicles",
+    "description": "Seized vehicles may be disposed according to prescribed procedures.",
+    "simplified_text": "Seized vehicles can be sold or disposed after following legal procedures.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "36",
+    "title": "Exemptions",
+    "description": "Provisions may not apply to exempt categories of vehicles as prescribed.",
+    "simplified_text": "Certain vehicles like ambulances may be exempt from some traffic rules when in emergency.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "37",
+    "title": "Supersession of Previous Acts",
+    "description": "The Motor Vehicles Act, 1939 stands repealed with effect from commencement.",
+    "simplified_text": "This Act replaced the Motor Vehicles Act of 1939.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "38",
+    "title": "Saving Clause",
+    "description": "Rights and liabilities under the repealed Act remain valid and enforceable.",
+    "simplified_text": "Legal rights under the old Motor Vehicles Act 1939 remain valid.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "42",
+    "title": "Examination of Application",
+    "description": "On receipt, the Registering Authority shall examine the application and verify the vehicle.",
+    "simplified_text": "RTO verifies all details and physically inspects the vehicle before registration.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "43",
+    "title": "Grant of Certificate of Registration",
+    "description": "If application is in order, the Authority shall grant Certificate and issue registration number plates.",
+    "simplified_text": "After verification, RTO issues registration certificate and number plates.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Validity of Certificate of Registration",
+    "description": "A Certificate remains valid till vehicle is transferred or destroyed unless suspended/cancelled.",
+    "simplified_text": "Registration certificate is valid as long as you own the vehicle. Transfer needed when selling.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "45",
+    "title": "Damage and Destruction of Identification Marks",
+    "description": "No owner shall remove, deface, or alter registration number or identification marks.",
+    "simplified_text": "Vehicle number plates must not be damaged or altered. Tampering is a serious offense.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "46",
+    "title": "Transfer of Registration",
+    "description": "When a vehicle is sold, new owner must apply for transfer of registration within prescribed time.",
+    "simplified_text": "When selling a vehicle, the buyer must transfer registration to their name.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "49",
+    "title": "Period of Validity of Road Tax",
+    "description": "Road tax shall be valid for the period specified in the receipt.",
+    "simplified_text": "Road tax validity is shown in registration documents. Expired tax must be renewed.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "51",
+    "title": "Inspection of Vehicles",
+    "description": "The Registering Authority may inspect vehicles to verify fitness and compliance.",
+    "simplified_text": "RTO may periodically inspect vehicles for safety and pollution standards.",
+    "chapter": "IV - Registration of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "53",
+    "title": "Application for Fitness Certificate",
+    "description": "Owner of public service vehicle shall apply for Fitness Certificate at prescribed intervals.",
+    "simplified_text": "Owners must apply for fitness certification as per schedule.",
+    "chapter": "VI - Fitness Certificate for Public Service Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "54",
+    "title": "Grant or Refusal of Fitness Certificate",
+    "description": "The Prescribed Authority shall grant or refuse Fitness Certificate based on vehicle condition.",
+    "simplified_text": "Authority grants or refuses certificate depending on whether vehicle meets safety standards.",
+    "chapter": "VI - Fitness Certificate for Public Service Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "56",
+    "title": "Cancellation of Fitness Certificate",
+    "description": "The Prescribed Authority may cancel a Fitness Certificate if vehicle no longer conforms to standards.",
+    "simplified_text": "Fitness certificate can be cancelled if vehicle becomes unsafe or unfit.",
+    "chapter": "VI - Fitness Certificate for Public Service Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "57",
+    "title": "Insurance of Motor Vehicles",
+    "description": "Every motor vehicle must be insured against third-party risks as prescribed by Insurance Act.",
+    "simplified_text": "Third-party insurance is mandatory for all vehicles.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "58",
+    "title": "Rate of Premium for Third-party Insurance",
+    "description": "The rate of premium shall be as prescribed by Insurance Regulatory Authority.",
+    "simplified_text": "Insurance premium rates are fixed by regulator based on vehicle type.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "59",
+    "title": "Grant of Policy and Certificate",
+    "description": "After paying premium, the insurer shall grant policy and issue Insurance Certificate.",
+    "simplified_text": "After paying insurance premium, you receive policy and certificate to carry while driving.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "60",
+    "title": "Validity of Insurance Certificate",
+    "description": "Insurance Certificate remains valid as long as the policy is in force.",
+    "simplified_text": "Insurance certificate is valid only while policy is active. Expired insurance must be renewed.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "61",
+    "title": "Duty of Insurer in Case of Claim",
+    "description": "The insurer shall settle claims arising from accidents covered under policy within prescribed time.",
+    "simplified_text": "Insurance company must investigate and settle valid accident claims quickly.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "62",
+    "title": "No Recovery from Third Party",
+    "description": "The insurer shall not recover from third party any amount paid for damage to insured vehicle.",
+    "simplified_text": "Insurance companies cannot claim back amounts paid to injured third parties.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "63",
+    "title": "Notice of Accident",
+    "description": "In case of accident, notice must be given to insurer within prescribed time.",
+    "simplified_text": "You must inform insurance company about accident within timeframe in policy.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "64",
+    "title": "Investigation by Insurer",
+    "description": "The insurer has right to investigate accident and claim under the policy.",
+    "simplified_text": "Insurance companies investigate accidents to verify claims accuracy.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "65",
+    "title": "Settlement of Claims",
+    "description": "Claims shall be settled as per provisions of Insurance Act and this Act.",
+    "simplified_text": "Insurance claims must be settled following legal procedures and timelines.",
+    "chapter": "VII - Insurance of Motor Vehicles",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "130",
+    "title": "Application of Act to Government Vehicles",
+    "description": "Provisions apply to government vehicles except as modified by notification.",
+    "simplified_text": "Government vehicles are generally subject to this Act with some possible exemptions.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "131",
+    "title": "Power to Grant Exemptions",
+    "description": "Central Government may by notification grant exemptions from provisions to any category of vehicles.",
+    "simplified_text": "Central Government can exempt certain vehicle categories from specific provisions.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "163",
+    "title": "Record of Offences",
+    "description": "The police shall maintain record of traffic offences and persons committing them.",
+    "simplified_text": "Traffic offences are recorded and used for enhanced penalties on repeat offenses.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "211",
+    "title": "Transparency and Accountability",
+    "description": "All decisions shall be made transparently and be accountable to public.",
+    "simplified_text": "RTO decisions must follow law and be open to scrutiny.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "212",
+    "title": "Capacity Building of Officers",
+    "description": "State shall conduct training for motor vehicle enforcement officers.",
+    "simplified_text": "Traffic officers undergo regular training to improve capabilities.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "213",
+    "title": "Technology Implementation",
+    "description": "State may implement technology solutions for vehicle registration and licensing efficiency.",
+    "simplified_text": "States use technology like VAHAN system for vehicle management.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "214",
+    "title": "Public Participation",
+    "description": "Public may participate in traffic safety initiatives and provide information on violations.",
+    "simplified_text": "Citizens can report traffic violations to authorities.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "215",
+    "title": "Periodic Review",
+    "description": "Central Government shall periodically review implementation of this Act.",
+    "simplified_text": "This Act is periodically reviewed with necessary amendments.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "216",
+    "title": "Transitional Provisions",
+    "description": "Vehicles registered under previous law remain valid under this Act.",
+    "simplified_text": "Vehicles registered under old Motor Vehicles Act 1939 continue to be valid.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "217",
+    "title": "Commencement",
+    "description": "Various provisions came into force on different dates as notified by Central Government.",
+    "simplified_text": "Different sections came into force at different times after enactment.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "68",
+    "title": "Driving in Breach of Conditions of Driving Licence",
+    "description": "No person shall drive a vehicle in breach of the conditions of the driving licence held by him.",
+    "simplified_text": "Driving in violation of your license conditions (like not wearing glasses if required) is illegal.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "69",
+    "title": "Disqualification for Driving",
+    "description": "A person convicted of traffic offence may be disqualified from driving for specified period.",
+    "simplified_text": "Court can ban driving for specific period. No legal driving during disqualification.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "70",
+    "title": "Renewal of Driving Licence",
+    "description": "Driving licence may be renewed before expiry by applying to licensing authority.",
+    "simplified_text": "Apply for license renewal before expiry with medical certificate.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "71",
+    "title": "Duplicate Driving Licence",
+    "description": "If driving licence is lost, destroyed, or defaced, duplicate may be obtained on application.",
+    "simplified_text": "Lost or damaged licenses can be replaced by applying to RTO.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "73",
+    "title": "Using Vehicle as Common Carrier Without License",
+    "description": "No person shall use vehicle for carrying passengers/goods for hire without proper license.",
+    "simplified_text": "Operating transport vehicle without license is serious offense.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 5,000",
+    "is_bailable": true,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "75",
+    "title": "Formation of Motor Vehicles Fund",
+    "description": "Each State shall establish a Motor Vehicles Fund from collected fees and fines.",
+    "simplified_text": "Motor Vehicles Fund is created from registration fees and fines.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "76",
+    "title": "Payment of Compensation from Motor Vehicles Fund",
+    "description": "Compensation to victims of hit-and-run accidents paid from Motor Vehicles Fund.",
+    "simplified_text": "Hit and run victims receive compensation from state's Motor Vehicles Fund.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "77",
+    "title": "Amount of Compensation",
+    "description": "Compensation payable shall be as prescribed depending on injury or death.",
+    "simplified_text": "Compensation amounts vary based on extent of injury or fatality.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "78",
+    "title": "Conditions for Compensation",
+    "description": "Compensation is payable only if victim was not guilty of contributing to accident.",
+    "simplified_text": "Victim must not be partially responsible for accident to get compensation.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "79",
+    "title": "Procedure for Claiming Compensation",
+    "description": "Victim or legal representative may claim compensation within prescribed time.",
+    "simplified_text": "Compensation claims must be filed within specified period of accident.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "80",
+    "title": "Recovery of Compensation from Offender",
+    "description": "The government may recover compensation amount from offender later.",
+    "simplified_text": "Hit and run offenders must repay compensation given to victims.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "81",
+    "title": "Contribution of States to Motor Vehicles Fund",
+    "description": "Each State contributes percentage of fines to Motor Vehicles Fund.",
+    "simplified_text": "States contribute to central motor vehicles fund from collected fines.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "82",
+    "title": "Application of Motor Vehicles Fund",
+    "description": "Motor Vehicles Fund is applied for compensation schemes and road safety programs.",
+    "simplified_text": "Fund is used to help accident victims and promote road safety.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "83",
+    "title": "Use of Fund by Central Government",
+    "description": "Central Government may use portion of Motor Vehicles Fund for road safety programs.",
+    "simplified_text": "Central Government uses fund amounts for national road safety initiatives.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "84",
+    "title": "Scheme for Compensation of Hit and Run Victims",
+    "description": "A statutory scheme is established for compensation to hit and run accident victims.",
+    "simplified_text": "Government scheme provides compensation when hit and run perpetrator is not found.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "85",
+    "title": "Rules for Motor Vehicles Fund",
+    "description": "The scheme for Motor Vehicles Fund and compensation shall be as prescribed by rules.",
+    "simplified_text": "Detailed rules govern the Motor Vehicles Fund and compensation procedures.",
+    "chapter": "VII - Insurance",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "86",
+    "title": "Manner of Collection of Road Tax",
+    "description": "Road tax is collected and deposited by licensing authority as prescribed.",
+    "simplified_text": "Road tax collection and deposit procedures follow prescribed methods.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "87",
+    "title": "Exemption from Road Tax",
+    "description": "Certain vehicles like medical ambulances may be exempted from road tax.",
+    "simplified_text": "Some vehicles like ambulances may be exempt from paying road tax.",
+    "chapter": "VIII - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "89",
+    "title": "Rash or Negligent Driving",
+    "description": "Rash or negligent driving causing injury shall be punished.",
+    "simplified_text": "Rash/negligent driving causing injuries results in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Imprisonment up to 6 months",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "90",
+    "title": "Death Due to Rash or Negligent Driving",
+    "description": "Rash/negligent driving causing death punishable with imprisonment up to 6 years.",
+    "simplified_text": "If rash driving causes death, punishment can extend to 6 years imprisonment.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Imprisonment up to 6 years",
+    "is_bailable": false,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "91",
+    "title": "Driving Under Influence",
+    "description": "Driving while intoxicated by alcohol or drugs is punishable offense.",
+    "simplified_text": "Drunk or drug-impaired driving results in penalties and license suspension.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 10,000",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "92",
+    "title": "Test for Alcohol and Drugs",
+    "description": "Police may conduct breathalyzer test to check alcohol levels.",
+    "simplified_text": "Police can test drivers for alcohol and drugs on roads.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "94",
+    "title": "Failure to Provide Particulars",
+    "description": "Failure to provide name, address, and vehicle details after accident is offense.",
+    "simplified_text": "Not providing details after accident is separate punishable offense.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "95",
+    "title": "Dangerous and Defective Vehicles",
+    "description": "Vehicles in dangerous or defective condition shall not be used on roads.",
+    "simplified_text": "Unsafe vehicles cannot be driven on public roads.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 1,000",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "96",
+    "title": "Construction of Heavy Vehicles",
+    "description": "Heavy vehicles must conform to prescribed construction and weight standards.",
+    "simplified_text": "All vehicles must meet prescribed construction and safety standards.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "97",
+    "title": "Use of Defective Vehicles",
+    "description": "Use of vehicle in defective condition is punishable offense.",
+    "simplified_text": "Operating defective vehicles results in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "98",
+    "title": "Improper Driving",
+    "description": "Driving in manner causing inconvenience or danger is improper driving.",
+    "simplified_text": "Improper driving endangering others is punishable.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "99",
+    "title": "Maximum Speed Limit",
+    "description": "Vehicles must not exceed prescribed speed limits on roads.",
+    "simplified_text": "Speed limits must be strictly followed. Exceeding carries penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "100",
+    "title": "Removal of Vehicles from Roads",
+    "description": "Damaged or disabled vehicles may be removed from roads by authorities.",
+    "simplified_text": "Non-functional vehicles are removed from roads by officials.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "101",
+    "title": "Use of Vehicles in Breach of Traffic Rules",
+    "description": "Using vehicles in breach of traffic rules is punishable offense.",
+    "simplified_text": "Traffic rule violations result in fines and penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "102",
+    "title": "Stopping and Parking Rules",
+    "description": "Vehicles must be stopped and parked only in designated areas.",
+    "simplified_text": "Parking and stopping must follow prescribed rules and designated spots.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 100",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "103",
+    "title": "Duty of Driver in Traffic",
+    "description": "Drivers must follow traffic signals and directions of traffic police.",
+    "simplified_text": "All drivers must obey traffic signals and police directions.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "104",
+    "title": "Passing and Overtaking",
+    "description": "Vehicles must pass and overtake only in safe manner at designated places.",
+    "simplified_text": "Passing other vehicles must be done safely and lawfully.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "105",
+    "title": "Right of Way",
+    "description": "Vehicles shall yield right of way as per traffic rules and signals.",
+    "simplified_text": "Vehicles must yield right of way according to traffic rules.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "106",
+    "title": "Operation of Vehicles at Night",
+    "description": "Night driving of vehicles must follow prescribed safety measures and visibility rules.",
+    "simplified_text": "Night driving must follow prescribed safety requirements and lighting rules.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 300",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "107",
+    "title": "Duty of Owner to Ensure Compliance",
+    "description": "Vehicle owners shall ensure their vehicles comply with all legal requirements.",
+    "simplified_text": "Owners are responsible for ensuring vehicle legal compliance.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "108",
+    "title": "Duty of Driver to Maintain Efficiency",
+    "description": "Drivers must maintain themselves in condition to safely operate vehicles.",
+    "simplified_text": "Drivers must be physically and mentally fit to drive.",
+    "chapter": "II - Licensing of Drivers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "109",
+    "title": "Prohibition of Reckless Driving",
+    "description": "Reckless driving endangering public is prohibited.",
+    "simplified_text": "Reckless driving is illegal and dangerous.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "110",
+    "title": "Duty to Render Assistance",
+    "description": "Any person involved in accident shall render assistance to injured persons.",
+    "simplified_text": "Accident-involved persons must help injured people.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "111",
+    "title": "Recovery of Penalties",
+    "description": "Penalties under this Act may be recovered as arrears of land revenue.",
+    "simplified_text": "Unpaid penalties can be recovered like tax arrears.",
+    "chapter": "VIII - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "114",
+    "title": "Prohibition of Alteration of Vehicle Numbers",
+    "description": "Altering vehicle identification numbers is serious offense.",
+    "simplified_text": "Vehicle number alteration is serious crime.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 10,000",
+    "is_bailable": true,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "115",
+    "title": "Sale or Possession of Vehicle with Altered Numbers",
+    "description": "Selling or possessing vehicles with altered numbers is offense.",
+    "simplified_text": "Possessing vehicles with altered numbers is criminal offense.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Imprisonment up to 3 years",
+    "is_bailable": true,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "116",
+    "title": "Duty to Report Vehicle Defects",
+    "description": "Owners shall report serious vehicle defects to authorities.",
+    "simplified_text": "Serious vehicle defects should be reported to RTO.",
+    "chapter": "XI - Traffic and General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "117",
+    "title": "Inspection of Public Service Vehicles",
+    "description": "Public service vehicles must undergo regular inspections by authorities.",
+    "simplified_text": "Buses, taxis must undergo regular inspections.",
+    "chapter": "VI - Fitness Certificate",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "119",
+    "title": "Penalty for Traffic Violations",
+    "description": "Various traffic violations carry penalties as prescribed.",
+    "simplified_text": "Traffic violations have prescribed monetary penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine as prescribed",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "120",
+    "title": "Cancellation of Permit for Repeated Violations",
+    "description": "Permit may be cancelled for repeated violations of permit conditions.",
+    "simplified_text": "Repeated permit violations can lead to permit cancellation.",
+    "chapter": "VIII - Penalties",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "121",
+    "title": "Duty to Display Insurance Certificate",
+    "description": "Insurance certificate must be displayed on vehicle as prescribed.",
+    "simplified_text": "Insurance certificate must be carried and displayed in vehicle.",
+    "chapter": "VII - Insurance",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "122",
+    "title": "Duty to Display Registration Number",
+    "description": "Vehicle registration number must be displayed clearly on vehicle.",
+    "simplified_text": "Registration numbers must be displayed properly on vehicles.",
+    "chapter": "IV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "123",
+    "title": "Duty to Display Permit",
+    "description": "Permit must be displayed on public service vehicles.",
+    "simplified_text": "Commercial vehicles must display valid permit visibly.",
+    "chapter": "III - Permits",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "124",
+    "title": "Duty to Display Fitness Certificate",
+    "description": "Fitness certificate must be displayed on public service vehicles.",
+    "simplified_text": "Public transport vehicles must display fitness certificate.",
+    "chapter": "VI - Fitness Certificate",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "125",
+    "title": "Duty to Display Ownership Proof",
+    "description": "Proof of ownership must be available in vehicle at all times.",
+    "simplified_text": "Vehicle ownership documents must be carried while driving.",
+    "chapter": "IV - Registration",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "126",
+    "title": "Use of Unauthorized Number Plates",
+    "description": "Using unauthorized number plates is serious offense.",
+    "simplified_text": "Illegal number plates can result in heavy penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 5,000",
+    "is_bailable": true,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "127",
+    "title": "Penalty for Unauthorized Permits",
+    "description": "Operating without proper permit is serious offense.",
+    "simplified_text": "Unauthorized commercial operation results in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 5,000",
+    "is_bailable": true,
+    "is_cognizable": true,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "135",
+    "title": "Penalty for Violation of Speed Limits",
+    "description": "Exceeding speed limits in specified zones results in penalties.",
+    "simplified_text": "Speed limit violations in school, hospital zones result in higher fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "137",
+    "title": "Penalty for Vehicle Emitting Excessive Smoke",
+    "description": "Vehicles emitting excessive smoke result in penalties.",
+    "simplified_text": "Highly polluting vehicles are penalized and de-registered.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 10,000",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "139",
+    "title": "Penalty for Driving on Footpaths",
+    "description": "Driving on footpaths or pedestrian areas is serious offense.",
+    "simplified_text": "Driving on pavements and pedestrian areas is illegal.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "141",
+    "title": "Penalty for Blocking Roads",
+    "description": "Blocking roads with vehicles causing inconvenience is offense.",
+    "simplified_text": "Vehicles blocking roads illegally can be towed.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "143",
+    "title": "Penalty for Traffic Signal Violation",
+    "description": "Violating traffic signals results in fines and points.",
+    "simplified_text": "Running red lights carries fines and demerit points.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "144",
+    "title": "Penalty for Dangerous Driving Near Schools",
+    "description": "Dangerous driving near schools or hospitals results in enhanced penalties.",
+    "simplified_text": "Rash driving in sensitive areas results in higher fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 1,000",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "149",
+    "title": "Penalty for Not Maintaining Safe Distance",
+    "description": "Failing to maintain safe distance from other vehicles is offense.",
+    "simplified_text": "Tailgating and not maintaining safe distance results in fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 400",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "151",
+    "title": "Penalty for Honking in Prohibited Areas",
+    "description": "Excessive honking in residential or hospital areas is prohibited.",
+    "simplified_text": "Honking in quiet zones like hospitals results in fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 100",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "153",
+    "title": "Penalty for Improper Lane Discipline",
+    "description": "Improper lane changes and lane violations result in fines.",
+    "simplified_text": "Illegal lane changes and switching result in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 300",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "154",
+    "title": "Penalty for Unsafe Overtaking",
+    "description": "Unsafe or reckless overtaking maneuvers result in fines.",
+    "simplified_text": "Dangerous overtaking results in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "155",
+    "title": "Penalty for Not Yielding Right of Way",
+    "description": "Not yielding right of way to emergency vehicles is offense.",
+    "simplified_text": "Failing to yield to ambulances and police results in fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 1,000",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "156",
+    "title": "Penalty for Turning Without Indication",
+    "description": "Turning without signaling or indicating is traffic violation.",
+    "simplified_text": "Turning without indicating direction results in fines.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 300",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
+  },
+  {
+    "section_number": "157",
+    "title": "Penalty for Driving While Drowsy",
+    "description": "Driving while fatigued or drowsy resulting in dangerous driving is offense.",
+    "simplified_text": "Unsafe drowsy driving can result in penalties.",
+    "chapter": "VIII - Penalties",
+    "punishment": "Fine up to Rs. 500",
+    "is_bailable": true,
+    "is_cognizable": false,
+    "ipc_equivalent": null,
+    "categories": [
+      "motor-vehicle-law"
+    ]
   }
 ]

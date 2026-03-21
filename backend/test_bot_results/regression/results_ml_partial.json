@@ -1,0 +1,88 @@
+[
+  {
+    "test": 1,
+    "lang": "ml",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "PASS",
+    "elapsed": 82.5,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 180,
+    "script_ratio": 1.617,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "**കൊലപാതകത്തിന്റെ ശിക്ഷ** ബിഎൻഎസ് സെക്ഷൻ 103 പ്രകാരം, ജീവിതാവസാനികൾ കൊലപാതകം ചെയ്താൽ അവർക്ക് മരണശിക്ഷയോ ജീവിതാവസാനികൾ വരെ തടവിനോ ശിക്ഷയോ ലഭിക്കും. ശിക്ഷയുടെ അടിസ്ഥാനം മരണശിക്ഷയാണ്."
+  },
+  {
+    "test": 2,
+    "lang": "ml",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "FAIL",
+    "elapsed": 235.7,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 1003,
+    "script_ratio": 1.564,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(236s)"
+    ],
+    "answer_preview": "{\n  \"answer\": \"**കുല്പബിൾ ഹോമൈസൈഡ് മറ്റും മരണം വ്യത്യാസം** ബി.എൻ.എസ് പ്രകാരം, കുല്പബിൾ ഹോമൈസൈഡ് എന്നത് മരണത്തിന് കാരണമാകുന്ന പ്രവർത്തനത്തിന് മുന്നിൽ അവലംബിക്കുന്ന മരണത്തിന് കാരണമാകുന്ന പ്രവർത്തനത്തിന് മുന്നിൽ അവലംബിക്കുന്ന മരണത്തിന് കാരണമാകുന്ന പ്രവർത്തനത്തിന് മുന്നിൽ അവലംബിക്കുന്ന മരണത്തിന് കാരണമാക"
+  },
+  {
+    "test": 3,
+    "lang": "ml",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 4,
+    "lang": "ml",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 5,
+    "lang": "ml",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 360.1,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  }
+]

@@ -796,5 +796,1125 @@
     "categories": [
       "land-property"
     ]
+  },
+  {
+    "section_number": "1",
+    "title": "Transfer of Property Act, 1882",
+    "description": "This Act may be called the Transfer of Property Act, 1882. It applies to the transfer of property in India.",
+    "simplified_text": "This is the main law governing property transfers including buying, selling, leasing, mortgaging of land and buildings.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "2",
+    "title": "Extent",
+    "description": "This Act extends to the whole of India.",
+    "simplified_text": "This law applies to all property transfers in India.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "3",
+    "title": "Definition of 'Transfer'",
+    "description": "Transfer of property means an act by which a living person conveys property to another living person.",
+    "simplified_text": "Transfer means passing of property rights from one living person to another.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "4",
+    "title": "Interpretation of Terms",
+    "description": "In this Act, unless context otherwise requires, certain terms have prescribed meanings.",
+    "simplified_text": "Key terms used in the Act are defined for consistent interpretation.",
+    "chapter": "I - Preliminary",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "12",
+    "title": "Apportionment of Rent and Revenue",
+    "description": "When property with rent is transferred, rent is apportioned between transferor and transferee.",
+    "simplified_text": "If property generates rent, it is split between old and new owner based on transfer date.",
+    "chapter": "II - General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "13",
+    "title": "Apportionment in case of Sale",
+    "description": "On sale of property, buyer gets possession and seller gets purchase price.",
+    "simplified_text": "In a property sale, buyer gets the property and seller gets payment.",
+    "chapter": "II - General Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "14",
+    "title": "Transfer of Property in Consideration of Marriage",
+    "description": "Property can be transferred in consideration of marriage taking place.",
+    "simplified_text": "Property can be given as part of marriage arrangements.",
+    "chapter": "III - Special Cases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "15",
+    "title": "Transfer in Consideration of Fixing Relationship",
+    "description": "Property cannot be transferred in consideration of fixing a relationship.",
+    "simplified_text": "Property transfer cannot be based on establishing relationships.",
+    "chapter": "III - Special Cases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "16",
+    "title": "Doctrine of Election",
+    "description": "Where property is transferred on condition of performing something, transferee must choose to accept terms or refuse.",
+    "simplified_text": "When property comes with conditions, you must accept all conditions or reject the transfer.",
+    "chapter": "III - Special Cases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "17",
+    "title": "Transfer of Reversionary Interest",
+    "description": "A reversionary interest can be transferred if no conditions make it non-transferable.",
+    "simplified_text": "Future property rights can sometimes be transferred if legally allowed.",
+    "chapter": "III - Special Cases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "18",
+    "title": "When Agreement to Sell is Concluded",
+    "description": "An agreement to sell is concluded when the price is certain and parties agree to sell.",
+    "simplified_text": "A contract to sell property is complete when price and terms are agreed.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "19",
+    "title": "Ownership and Rights Pass on Completion",
+    "description": "Ownership and all rights pass to the buyer on completion of the transfer.",
+    "simplified_text": "The buyer becomes owner and gets all rights once the transfer is completed.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "20",
+    "title": "Covenants for Title",
+    "description": "Transferor covenants that he has authority to transfer and that property is free of encumbrances.",
+    "simplified_text": "Seller guarantees they have right to sell and property is not burdened with debts.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "21",
+    "title": "Liability for Breach of Covenant for Title",
+    "description": "If covenant for title is breached, transferor is liable to compensate transferee.",
+    "simplified_text": "If seller doesn't have proper ownership, buyer can claim compensation.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "22",
+    "title": "Notice Before Completion",
+    "description": "Transferor must give notice to transferee before completing the transfer.",
+    "simplified_text": "Seller must inform buyer of all relevant facts before finalizing the sale.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "23",
+    "title": "Transferee's Right to Withhold Completion",
+    "description": "Transferee can refuse to complete if transferor fails to give proper notice.",
+    "simplified_text": "Buyer can stop the sale if seller hasn't disclosed important information.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "24",
+    "title": "Recovery of Possession",
+    "description": "Transferee has right to recover possession of the transferred property.",
+    "simplified_text": "Buyer can take possession and occupation of the property after transfer.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "25",
+    "title": "When Transferee Takes Possession",
+    "description": "Transferee takes possession according to terms of transfer.",
+    "simplified_text": "Possession is handed over as agreed in the transfer deed.",
+    "chapter": "IV - Contracts for Sale",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "26",
+    "title": "Transfer of Easements",
+    "description": "Easements (like rights of way) are transferred with the dominant heritage.",
+    "simplified_text": "Rights like access and water rights pass to the new property owner.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "27",
+    "title": "Creation of Easements",
+    "description": "Easements can be created by transfer for valuable consideration.",
+    "simplified_text": "Easement rights can be created through formal property transfer.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "28",
+    "title": "Easement Must Benefit Dominant Land",
+    "description": "An easement must benefit the dominant land or person.",
+    "simplified_text": "Rights of way and similar easements must serve a practical purpose.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "29",
+    "title": "Easement Must Not Burden Land Beyond Reasonable Use",
+    "description": "Easements cannot place unreasonable burden on the servient land.",
+    "simplified_text": "Easement rights cannot be abused or cause excessive burden.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "30",
+    "title": "Easement Must Not Prevent Transfer of Servient Land",
+    "description": "An easement cannot prevent transfer of the servient land.",
+    "simplified_text": "Easements don't prevent selling the burdened property.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "31",
+    "title": "Right of Access and Watering",
+    "description": "Property owner has right of access and can use water as per norms.",
+    "simplified_text": "Landowners have rights to access their property and use water.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "32",
+    "title": "Right of Light and Air",
+    "description": "Property owner has right to light and air passing over neighboring land.",
+    "simplified_text": "You have rights to natural light and ventilation from outside.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "33",
+    "title": "Right of Way",
+    "description": "Right of way is right to pass through another's land.",
+    "simplified_text": "You can have legal rights to pass through someone else's land to reach your property.",
+    "chapter": "V - Easements",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "34",
+    "title": "Transfer for Consideration and Without Consideration",
+    "description": "Transfers can be for valuable consideration (sale) or without consideration (gift).",
+    "simplified_text": "Property can be transferred for money (sale) or as gift (no payment).",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "35",
+    "title": "Transfer to Unborn Person",
+    "description": "Property cannot be transferred to unborn persons except in certain cases.",
+    "simplified_text": "Generally, unborn children cannot own property directly. Trust may be used.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "36",
+    "title": "Transfer to Companies and Associations",
+    "description": "Property can be transferred to registered companies and associations.",
+    "simplified_text": "Companies and organizations can own property like individuals.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "37",
+    "title": "Conditional Transfers",
+    "description": "Transfers may be subject to conditions to be fulfilled.",
+    "simplified_text": "Property transfer can have conditions the buyer must fulfill.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "38",
+    "title": "Transfers on Trust",
+    "description": "Property can be transferred to someone to hold for benefit of another person.",
+    "simplified_text": "Trustee holds property for benefit of beneficiary in a trust arrangement.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "39",
+    "title": "Transfer for Life",
+    "description": "Property can be transferred for the life of the transferee only.",
+    "simplified_text": "Property ownership can be limited to someone's lifetime only.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "40",
+    "title": "Gift",
+    "description": "A gift is a transfer without consideration made voluntarily by the donor.",
+    "simplified_text": "Gift is voluntary transfer of property without any payment.",
+    "chapter": "VI - Classes of Transfers",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "42",
+    "title": "Nature of Lease",
+    "description": "A lease is a contract whereby lessor grants lessee right to hold and enjoy property.",
+    "simplified_text": "Lease gives the tenant right to use property for agreed period and rent.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Lease Deed Must Define Extent of Property",
+    "description": "Lease deed must clearly describe the property being leased.",
+    "simplified_text": "Lease must clearly identify which property is being rented.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "45",
+    "title": "Lease Deed Must Describe the Term",
+    "description": "Lease must specify the period for which property is leased.",
+    "simplified_text": "Lease must state how long the tenant can occupy the property.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "46",
+    "title": "Rent Must Be Specified",
+    "description": "Lease must specify the rent and when it is payable.",
+    "simplified_text": "Lease must state the rental amount and payment schedule.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "47",
+    "title": "Right of Lessor and Lessee",
+    "description": "Lessor retains ownership. Lessee gets right to occupy and use property.",
+    "simplified_text": "Landlord keeps ownership. Tenant gets right to use for the lease term.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "48",
+    "title": "Covenant to Pay Rent",
+    "description": "Lessee is bound to pay rent at agreed times and in agreed manner.",
+    "simplified_text": "Tenant must pay rent as specified in lease agreement.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "49",
+    "title": "Lessee to Keep Property in Repair",
+    "description": "Lessee is generally responsible for keeping rented property in repair.",
+    "simplified_text": "Tenant must maintain the property in good condition.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "50",
+    "title": "Right of Lessor to Distrain for Rent",
+    "description": "Lessor can seize tenant's goods if rent is not paid.",
+    "simplified_text": "If tenant doesn't pay rent, landlord can seize tenant's property.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "51",
+    "title": "Termination of Lease",
+    "description": "A lease terminates when agreed term ends or as per law.",
+    "simplified_text": "Lease ends when the agreed period finishes or as per legal rules.",
+    "chapter": "VII - Leases",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "62",
+    "title": "Redemption",
+    "description": "Mortgagor can redeem (take back) property by repaying debt.",
+    "simplified_text": "Borrower can take back mortgaged property by repaying full loan.",
+    "chapter": "VIII - Mortgages",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "63",
+    "title": "Time Allowed for Redemption",
+    "description": "Redemption can be done anytime unless mortgagor has lost equity.",
+    "simplified_text": "Borrower can redeem property until foreclosure is completed.",
+    "chapter": "VIII - Mortgages",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "64",
+    "title": "Hypothecation",
+    "description": "Hypothecation is transfer of goods without change of possession.",
+    "simplified_text": "Goods can be pledged as security without changing hands physically.",
+    "chapter": "IX - Pledges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "65",
+    "title": "Pledge",
+    "description": "A pledge is transfer of goods as security for debt.",
+    "simplified_text": "Pledge is giving goods to lender as security for a loan.",
+    "chapter": "IX - Pledges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "70",
+    "title": "Charge",
+    "description": "A charge is transfer of property to secure payment of debt.",
+    "simplified_text": "Charge is a mechanism to secure a debt using property.",
+    "chapter": "X - Charges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "71",
+    "title": "Floating Charge",
+    "description": "A charge on assets of a company that changes from time to time.",
+    "simplified_text": "Floating charge applies to company assets that change regularly.",
+    "chapter": "X - Charges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "72",
+    "title": "Fixed Charge",
+    "description": "A charge on specific identified asset.",
+    "simplified_text": "Fixed charge applies to specific identified property.",
+    "chapter": "X - Charges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "73",
+    "title": "Priority of Charges",
+    "description": "Priority of charges is determined by order of creation or registration.",
+    "simplified_text": "Charges created first have priority over later charges.",
+    "chapter": "X - Charges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "74",
+    "title": "Extinguishment of Charges",
+    "description": "A charge is extinguished when debt is paid or charge is released.",
+    "simplified_text": "Charge ends when debt is fully repaid or lender releases it.",
+    "chapter": "X - Charges",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "75",
+    "title": "Relief Against Transfer for Inadequate Consideration",
+    "description": "Court can set aside transfer for inadequate consideration if fraud is shown.",
+    "simplified_text": "Unfair property transfers can be cancelled if fraud is proved.",
+    "chapter": "XI - Relief",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "77",
+    "title": "Relief in Fraud",
+    "description": "Court can grant relief if transfer is obtained by fraud.",
+    "simplified_text": "Fraudulent transfers can be set aside by court order.",
+    "chapter": "XI - Relief",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "78",
+    "title": "Relief in Undue Influence",
+    "description": "Court can set aside transfer obtained under undue influence.",
+    "simplified_text": "Transfers made under pressure or undue influence can be cancelled.",
+    "chapter": "XI - Relief",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "79",
+    "title": "Relief Against Perpetuities",
+    "description": "Perpetual entails are void. Property must eventually become transferable.",
+    "simplified_text": "Property cannot be held in perpetuity. It must eventually be freely transferable.",
+    "chapter": "XI - Relief",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "80",
+    "title": "Acquisition of Ownership",
+    "description": "Ownership is acquired by transfer and can also be acquired by long possession.",
+    "simplified_text": "Property ownership is acquired by legal transfer or by long-term possession (adverse possession).",
+    "chapter": "XII - Acquisition",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "82",
+    "title": "Acquisition of Easements",
+    "description": "Easements can be acquired by transfer or by prescription.",
+    "simplified_text": "Rights of way can be acquired by legal transfer or by long-time unobstructed use.",
+    "chapter": "XII - Acquisition",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "83",
+    "title": "Persons Who Cannot Transfer",
+    "description": "Minors, persons of unsound mind, and persons without authority cannot transfer property.",
+    "simplified_text": "Children, mentally ill persons, and unauthorized persons cannot legally transfer property.",
+    "chapter": "XIII - Competence",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "84",
+    "title": "Authority to Transfer",
+    "description": "Only persons with legal authority can transfer property.",
+    "simplified_text": "Only owner or authorized agent can transfer property legally.",
+    "chapter": "XIII - Competence",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "85",
+    "title": "Transfer by Agent",
+    "description": "An agent can transfer property if authorized by principal.",
+    "simplified_text": "Authorized agent can transfer property on behalf of the owner.",
+    "chapter": "XIII - Competence",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "86",
+    "title": "Transfer by Trustee",
+    "description": "A trustee can transfer trust property as per terms of trust.",
+    "simplified_text": "Trustee can transfer property if authorized by trust deed.",
+    "chapter": "XIII - Competence",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "87",
+    "title": "Transfer by Guardian",
+    "description": "A guardian can transfer property of minor subject to court permission.",
+    "simplified_text": "Guardian needs court permission to sell a minor's property.",
+    "chapter": "XIII - Competence",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "88",
+    "title": "Transfer of Mortgaged Property",
+    "description": "Mortgaged property can be transferred but subject to the mortgage.",
+    "simplified_text": "Mortgaged property can be sold but the mortgage remains binding.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "89",
+    "title": "Transfer of Leased Property",
+    "description": "Leased property can be transferred subject to the lease.",
+    "simplified_text": "Rented property can be sold but tenant rights continue.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "90",
+    "title": "Transfer of Joint Property",
+    "description": "Joint property can be transferred by all joint owners together.",
+    "simplified_text": "Property owned by multiple persons must be transferred by all together.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "93",
+    "title": "Transfer of Partnership Property",
+    "description": "Partnership property can be transferred subject to partnership rules.",
+    "simplified_text": "Partnership property can be transferred if permitted by partnership agreement.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "94",
+    "title": "Transfer of Government Property",
+    "description": "Government property cannot be transferred except as per law.",
+    "simplified_text": "Government property can only be transferred following legal procedures.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "95",
+    "title": "Transfer of Charitable Property",
+    "description": "Charitable property cannot be transferred except as per charitable law.",
+    "simplified_text": "Charitable property can only be transferred following charitable trust rules.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "97",
+    "title": "Transfer of Sacred Property",
+    "description": "Sacred property cannot be transferred except as per law.",
+    "simplified_text": "Sacred/temple property can only be transferred following special laws.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "98",
+    "title": "Transfer by Court Order",
+    "description": "Property can be transferred by court order in certain cases.",
+    "simplified_text": "Court can order transfer of property in disputes or inheritance cases.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "99",
+    "title": "Transfer by Execution",
+    "description": "Property can be transferred by auction following court execution.",
+    "simplified_text": "Court-ordered auction and transfer of property to satisfy judgments.",
+    "chapter": "XIV - Special Rules",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "101",
+    "title": "Transfer Through Registration",
+    "description": "Transfer of immovable property should be registered.",
+    "simplified_text": "Immovable property transfers must be registered with the Registrar.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "102",
+    "title": "Role of Registrar",
+    "description": "Registrar maintains records of all property transfers.",
+    "simplified_text": "Registrar keeps official records of all property transactions.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "103",
+    "title": "Requirement of Deed",
+    "description": "Transfer of immovable property must be by deed.",
+    "simplified_text": "Immovable property transfer requires a written deed.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "104",
+    "title": "Attestation of Deed",
+    "description": "Deed must be attested by at least two witnesses.",
+    "simplified_text": "Property deed must be witnessed by at least two persons.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "110",
+    "title": "Sealing of Deed",
+    "description": "Deed may be sealed by the parties if required.",
+    "simplified_text": "Sealing of deed is optional but may be used.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "113",
+    "title": "Registration of Deed",
+    "description": "Deed should be registered within time prescribed by Registration Act.",
+    "simplified_text": "Property deed must be registered within specified time period.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "114",
+    "title": "Date of Transfer",
+    "description": "Transfer is complete from the date of execution of deed.",
+    "simplified_text": "Ownership passes from the date the deed is executed.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "115",
+    "title": "Notice of Transfer",
+    "description": "Person acquiring property must give notice of transfer.",
+    "simplified_text": "New owner should formally notify of property acquisition.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
+  },
+  {
+    "section_number": "133",
+    "title": "Effect of Non-Registration of Transfer",
+    "description": "If transfer of immovable property is not registered, it may not be enforceable in law despite valid transfer.",
+    "simplified_text": "If you don't register your property deed, you may face legal problems proving ownership.",
+    "chapter": "XV - Registration",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "categories": [
+      "property-law"
+    ]
   }
 ]

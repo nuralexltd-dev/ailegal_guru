@@ -1,0 +1,2454 @@
+[
+  {
+    "section_number": "1",
+    "title": "Short title, extent and commencement",
+    "description": "(1) This Adhiniyam may be called the Bharatiya Sakshya Adhiniyam, 2023. (2) It extends to the whole of India. (3) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+    "simplified_text": "This law is called the Bharatiya Sakshya Adhiniyam (BSA) 2023. It replaces the Indian Evidence Act 1872. It applies across all of India and comes into force on a date notified by the Central Government.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "1",
+    "chapter": "I - Preliminary",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "2",
+    "title": "Definitions",
+    "description": "In this Adhiniyam, unless the context otherwise requires: (1) 'Court' includes all Judges and Magistrates and all persons, except arbitrators, legally authorised to take evidence; (2) 'document' means any matter expressed or described upon any substance by means of letters, figures or marks, or by more than one of those means, and includes electronic and digital records; (3) 'evidence' means and includes (i) all statements which the Court permits or requires to be made before it by witnesses, in relation to matters of fact under inquiry — such statements are called oral evidence; (ii) all documents including electronic or digital records produced for the inspection of the Court — such documents are called documentary evidence; (4) 'fact' means and includes (i) anything, state of things, or relation of things, capable of being perceived by the senses; (ii) any mental condition of which any person is conscious; (5) 'facts in issue' means and includes any fact from which, either by itself or in connection with other facts, the existence, non-existence, nature or extent of any right, liability or disability, asserted or denied in any suit or proceeding, necessarily follows; (6) 'proved' — a fact is said to be proved when, after considering the matters before it, the Court either believes it to exist, or considers its existence so probable that a prudent man ought to act upon the supposition that it exists; (7) 'disproved' — a fact is said to be disproved when the Court either believes that it does not exist or considers its non-existence so probable that a prudent man ought to act upon the supposition that it does not exist; (8) 'not proved' — a fact is said to be not proved when it is neither proved nor disproved; (9) 'India' means the territory of India as referred to in Article 1 of the Constitution.",
+    "simplified_text": "This section defines key terms used throughout the BSA. Important definitions: 'Court' includes judges, magistrates and persons authorised to take evidence; 'document' now explicitly includes electronic and digital records; 'evidence' is of two types — oral (witness statements) and documentary (documents and electronic records); 'fact' includes anything perceivable by senses or any mental condition; 'proved' means the court believes a fact exists or finds it highly probable; 'disproved' means the court believes a fact does not exist; 'not proved' means neither proved nor disproved.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "3",
+    "chapter": "I - Preliminary",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "3",
+    "title": "Evidence may be given of facts in issue and relevant facts",
+    "description": "Evidence may be given in any suit or proceeding of the existence or non-existence of every fact in issue and of such other facts as are hereinafter declared to be relevant, and of no others. Explanation — This section shall not enable any person to give evidence of a fact which he is disentitled to prove by any provision of the law for the time being in force relating to Civil Procedure.",
+    "simplified_text": "In any court case, evidence can only be given about facts that are directly in issue and facts declared relevant under this law. Evidence about irrelevant matters is not admissible. This section establishes the fundamental rule that evidence must be relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "6",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "4",
+    "title": "Relevancy of facts forming part of same transaction",
+    "description": "Facts which, though not in issue, are so connected with a fact in issue as to form part of the same transaction, are relevant, whether they occurred at the same time and place or at different times and places.",
+    "simplified_text": "Facts closely connected to the main fact in issue and forming part of the same event or transaction are relevant and admissible, even if they happened at different times or places. This is the doctrine of res gestae — the whole story of the transaction is relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "7",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "5",
+    "title": "Facts which are the occasion, cause or effect of facts in issue",
+    "description": "Facts which are the occasion, cause, or effect, immediate or otherwise, of relevant facts, or facts in issue, or which constitute the state of things under which they happened, or which afforded an opportunity for their occurrence or transaction, are relevant.",
+    "simplified_text": "Facts that caused, resulted from, or provided the opportunity for the main facts in issue are relevant. This includes the background circumstances and conditions under which events occurred.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "8",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "6",
+    "title": "Motive, preparation and previous or subsequent conduct",
+    "description": "(1) Any fact which shows or constitutes a motive or preparation for any fact in issue or relevant fact is relevant. (2) The conduct of any party, or of any agent to any party, to any suit or proceeding, in reference to such suit or proceeding, or in reference to any fact in issue therein or relevant thereto, and the conduct of any person an offence against whom is the subject of any proceeding, is relevant, if such conduct influences or is influenced by any fact in issue or relevant fact, and whether it was previous or subsequent thereto. (3) The word 'conduct' does not include statements, unless those statements accompany and explain acts other than statements.",
+    "simplified_text": "Evidence of motive, preparation, and conduct before or after an event is relevant. Buying poison before a poisoning or fleeing after a crime are both relevant. However, 'conduct' here doesn't include mere statements unless they accompany and explain some physical action.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "8-10",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "7",
+    "title": "Facts necessary to explain or introduce relevant facts",
+    "description": "Facts necessary to explain or introduce a fact in issue or relevant fact, or which support or rebut an inference suggested by a fact in issue or relevant fact, or which establish the identity of any thing or person whose identity is relevant, or fix the time or place at which any fact in issue or relevant fact happened, or which show the relation of parties by whom any such fact was transacted, are relevant in so far as they are necessary for that purpose.",
+    "simplified_text": "Facts that help explain, introduce, support, or rebut other relevant facts are themselves relevant. This includes facts establishing identity, fixing time or place, or showing relationships between parties.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "9",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "8",
+    "title": "Things said or done by conspirator in reference to common design",
+    "description": "Where there is reasonable ground to believe that two or more persons have conspired together to commit an offence or an actionable wrong, anything said, done or written by any one of such persons in reference to their common intention, after the time when such intention was first entertained by any one of them, is a relevant fact as against each of the persons believed to be so conspiring, as well for the purpose of proving the existence of the conspiracy as for the purpose of showing that any such person was a party to it.",
+    "simplified_text": "When people conspire together, anything said, done, or written by any conspirator about their common plan is admissible against all conspirators. This applies from the moment the conspiracy began.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "10",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "9",
+    "title": "When facts not otherwise relevant become relevant",
+    "description": "Facts not otherwise relevant are relevant — (1) if they are inconsistent with any fact in issue or relevant fact; (2) if by themselves or in connection with other facts they make the existence or non-existence of any fact in issue or relevant fact highly probable or improbable.",
+    "simplified_text": "Facts that are not directly relevant can become relevant if they contradict a fact in issue, or if they make the existence or non-existence of a relevant fact highly probable or improbable.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "11",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "10",
+    "title": "Facts tending to enable Court to determine amount",
+    "description": "In suits in which damages are claimed, any fact which will enable the Court to determine the amount of damages which ought to be awarded, is relevant.",
+    "simplified_text": "In lawsuits claiming damages, any fact helping the court calculate proper damages is relevant and admissible.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "12",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "11",
+    "title": "When facts not otherwise relevant become relevant by custom or usage",
+    "description": "Where there is a question as to the existence of any right or custom, the following facts are relevant: (a) any transaction by which the right or custom in question was created, claimed, modified, recognised, asserted or denied, or which was inconsistent with its existence; (b) particular instances in which the right or custom was claimed, recognised or exercised, or in which its exercise was disputed, asserted or departed from.",
+    "simplified_text": "When determining if a right or custom exists, past transactions and specific instances where that right or custom was used, claimed, denied, or disputed are relevant evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "13",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "12",
+    "title": "Facts showing existence of course of business when relevant",
+    "description": "When there is a question whether a particular act was done, the existence of any course of business, according to which it naturally would have been done, is a relevant fact.",
+    "simplified_text": "Evidence of regular business practices is relevant when the question is whether a particular act was performed in the ordinary course of business.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "14",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "13",
+    "title": "In suits for damages, facts tending to enable Court to determine damages",
+    "description": "In suits in which damages are claimed, any fact which tends to enable the Court to determine the amount of damages which ought to be awarded is relevant.",
+    "simplified_text": "In lawsuits for damages, facts that help reduce or determine the proper amount of damages are relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "15",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "14",
+    "title": "Facts showing existence of state of mind, or of body or bodily feeling",
+    "description": "Facts showing the existence of any state of mind, such as intention, knowledge, good faith, negligence, rashness, ill-will or good-will towards any particular person, or showing the existence of any state of body or bodily feeling, are relevant, when the existence of any such state of mind or body or bodily feeling, is in issue or relevant. Explanation 1 — A fact relevant as showing the existence of a relevant state of mind must show that the state of mind exists, not generally, but in reference to the particular matter in question. Explanation 2 — But where, upon the trial of a person accused of an offence, the previous commission by the accused of an offence is relevant within the meaning of this section, the previous conviction of such person shall also be a relevant fact.",
+    "simplified_text": "When a person's mental state (intention, knowledge, good faith, negligence, ill-will) or physical condition is relevant, facts showing that state are admissible. The evidence must relate to the specific matter in question. Previous offences and convictions can be admitted to show relevant state of mind.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "16",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "15",
+    "title": "Facts bearing on question whether act was accidental or intentional",
+    "description": "When there is a question whether an act was accidental or intentional, or done with a particular knowledge or intention, the fact that such act formed part of a series of similar occurrences, in each of which the person doing the act was concerned, is relevant.",
+    "simplified_text": "When deciding if an act was accidental or intentional, evidence of similar past incidents involving the same person is relevant. A pattern of similar acts makes it harder to claim something was merely accidental.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "17",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "16",
+    "title": "Existence of course of business when relevant",
+    "description": "When there is a question whether a particular act was done, the existence of any course of business, according to which it naturally would have been done, is a relevant fact.",
+    "simplified_text": "Evidence of established business practices or routines is relevant when the question is whether a particular act was performed in the ordinary course of business.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "18",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "17",
+    "title": "Admission defined",
+    "description": "An admission is a statement, oral or documentary or contained in electronic form, which suggests any inference as to any fact in issue or relevant fact, and which is made by any of the persons, and under the circumstances, hereinafter mentioned.",
+    "simplified_text": "An admission is any statement — spoken, written, or electronic — that suggests something about a fact in issue or relevant fact. The BSA explicitly includes electronic form admissions. Admissions can be used as evidence against the person making them.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "19",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "18",
+    "title": "Admission by party to proceeding or his agent",
+    "description": "Statements made by a party to the proceeding, or by an agent to any such party, whom the Court regards, under the circumstances of the case, as expressly or impliedly authorised by him to make them, are admissions.",
+    "simplified_text": "Admissions can be made by a party to the case or their authorised agent. The court determines whether the agent was properly authorised to make the statement.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "20",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "19",
+    "title": "Admissions by suitor in representative character",
+    "description": "Statements made by persons from whom the parties to the suit have derived their interest in the subject-matter of the suit, are admissions, if they are made during the continuance of the interest of the persons making the statements.",
+    "simplified_text": "Statements by predecessors in interest are admissions if made while they still held that interest. For example, a previous owner's statements about disputed property are admissible against the current owner.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "20",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "20",
+    "title": "Admissions by persons whose position must be proved as against party to suit",
+    "description": "Statements made by persons whose position or liability it is necessary to prove as against any party to the suit, are admissions, if such statements would be relevant as against such persons in relation to such position or liability.",
+    "simplified_text": "When proving a third person's position or liability is necessary, that person's statements are admissions if made while holding that position or being subject to that liability.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "21",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "21",
+    "title": "Proof of admissions against persons making them, and by or on their behalf",
+    "description": "Admissions are relevant and may be proved as against the person who makes them, or his representative in interest; but they cannot be proved by or on behalf of the person who makes them or by his representative in interest, except in the following cases: (1) when it would be relevant as between third persons if the maker were dead; (2) when it consists of a statement of the existence of any state of mind or body, made at or about the time when such state existed, accompanied by conduct rendering its falsehood improbable; (3) when it is relevant otherwise than as an admission.",
+    "simplified_text": "Admissions are generally used against the maker, not in their favour. Exceptions allow a person to use their own admission: when it would be relevant between third parties if the maker were dead; when it describes a contemporaneous state of mind or body supported by conduct; or when relevant for a reason other than being an admission.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "22",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "22",
+    "title": "When oral admissions as to contents of documents are relevant",
+    "description": "Oral admissions as to the contents of a document are not relevant, unless and until the party proposing to prove them shows that he is entitled to give secondary evidence of the contents of such document under the rules hereinafter contained, or unless the genuineness of a document produced is in question.",
+    "simplified_text": "Oral statements about a document's contents are generally inadmissible — produce the document itself. Such oral admissions are only relevant if secondary evidence is permitted or the document's genuineness is questioned.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "23",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "23",
+    "title": "Admissions in civil cases when relevant",
+    "description": "In civil cases no admission is relevant, if it is made either upon an express condition that evidence of it is not to be given, or under circumstances from which the Court can infer that the parties agreed together that evidence of it should not be given.",
+    "simplified_text": "In civil cases, admissions made during without-prejudice negotiations or under conditions of confidentiality are not relevant. This protects settlement discussions from being used as evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "24",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "24",
+    "title": "Confession caused by inducement, threat or promise when irrelevant in criminal proceeding",
+    "description": "A confession made by an accused person is irrelevant in a criminal proceeding, if the making of the confession appears to the Court to have been caused by any inducement, threat or promise having reference to the charge against the accused person, proceeding from a person in authority and sufficient, in the opinion of the Court, to give the accused person grounds which would appear to him reasonable for supposing that by making it he would gain any advantage or avoid any evil of a temporal nature in reference to the proceedings against him.",
+    "simplified_text": "A confession by an accused person is inadmissible if obtained through any inducement, threat, or promise from a person in authority that gave the accused reason to believe confessing would benefit them or help them avoid punishment. The confession must be voluntary.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "24",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "25",
+    "title": "Confession to police officer not to be proved",
+    "description": "No confession made to a police officer shall be proved as against a person accused of any offence.",
+    "simplified_text": "A confession made directly to a police officer cannot be used as evidence against the accused. This is an absolute rule to prevent police from extracting forced confessions.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "25",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "26",
+    "title": "Confession by accused while in custody of police not to be proved against him",
+    "description": "No confession made by any person whilst he is in the custody of a police officer, unless it be made in the immediate presence of a Magistrate, shall be proved as against such person. Explanation — In this section 'Magistrate' does not include the head of a village discharging magisterial functions unless such headman is a Magistrate exercising powers under the Bharatiya Nagarik Suraksha Sanhita, 2023.",
+    "simplified_text": "Any confession made while in police custody is inadmissible unless made in the immediate presence of a Magistrate. This protects accused persons from coerced confessions. The Magistrate must be a proper judicial officer.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "26",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "27",
+    "title": "How much of information received from accused may be proved",
+    "description": "Provided that, when any fact is deposed to as discovered in consequence of information received from a person accused of any offence, in the custody of a police officer, so much of such information, whether it amounts to a confession or not, as relates distinctly to the fact thereby discovered, may be proved.",
+    "simplified_text": "While confessions to police are inadmissible, if information from an accused in police custody leads to discovery of a fact (like recovery of a weapon or stolen property), the portion of the statement directly relating to that discovery can be proved. Only the part leading to discovery is admissible.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(1)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "28",
+    "title": "Confession made after removal of impression caused by inducement, threat or promise relevant",
+    "description": "If such a confession as is referred to in section 24 is made after the impression caused by any such inducement, threat or promise has, in the opinion of the Court, been fully removed, it is relevant.",
+    "simplified_text": "If a confession was initially obtained improperly but the accused later makes a fresh confession after the coercive influence has been completely removed, the later confession is admissible.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(2)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "29",
+    "title": "Confession otherwise relevant not to become irrelevant because of promise of secrecy",
+    "description": "If such a confession is otherwise relevant, it does not become irrelevant merely because it was made under a promise of secrecy, or in consequence of a deception practised on the accused person for the purpose of obtaining it, or when he was drunk, or because it was made in answer to questions which he need not have answered, or because he was not warned that he was not bound to make such confession and that evidence of it might be given against him.",
+    "simplified_text": "A voluntary confession does not become inadmissible because it was made under promise of secrecy, through deception, while drunk, in response to unnecessary questions, or without a warning about the right to remain silent.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(3)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "30",
+    "title": "Consideration of proved confession affecting person making it and others jointly under trial",
+    "description": "When more persons than one are being tried jointly for the same offence, and a confession made by one of such persons affecting himself and some other of such persons is proved, the Court may take into consideration such confession as against such other of the persons as well as against the person who makes such confession.",
+    "simplified_text": "When multiple accused are tried together, a confession by one that implicates co-accused can be considered against the co-accused as well. However, such confession is weak evidence and generally needs corroboration for conviction of co-accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(4)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "31",
+    "title": "Admissions not conclusive proof, but may estop",
+    "description": "Admissions are not conclusive proof of the matters admitted but they may operate as estoppels under the provisions hereinafter contained.",
+    "simplified_text": "Admissions are not final proof — the court can consider other evidence. However, a person may be estopped from denying what they previously admitted.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(5)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "32",
+    "title": "Cases in which statement of relevant fact by person who is dead or cannot be found is relevant",
+    "description": "Statements, written or verbal, of relevant facts made by a person who is dead, or who cannot be found, or who has become incapable of giving evidence, or whose attendance cannot be procured without unreasonable delay or expense, are relevant in the following cases: (a) dying declaration — when the statement is made as to the cause of death or circumstances of the transaction resulting in death; (b) statement made in the ordinary course of business; (c) statement against pecuniary or proprietary interest of the maker; (d) statement giving opinion on public right or custom; (e) statement relating to existence of any relationship; (f) statement in wills, deeds or other documents about relationships; (g) statement by several persons expressing relevant feelings; (h) statement about maker's own mental or physical condition.",
+    "simplified_text": "Statements by unavailable persons (dead, missing, incapable, or unreasonably difficult to locate) are admissible in specific situations: dying declarations, business records, statements against interest, opinions on customs, relationship statements, statements in legal documents about relationships, group expressions of feeling, and statements about one's own condition.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "32(6)-32(7)",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "33",
+    "title": "Relevancy of certain evidence for proving truth of facts in subsequent proceeding",
+    "description": "Evidence given by a witness in a judicial proceeding, or before any person authorised by law to take it, is relevant for proving the truth of facts in a subsequent judicial proceeding, when the witness is dead or cannot be found or is incapable of giving evidence or is kept out of the way by the adverse party, or if his presence cannot be obtained without unreasonable delay or expense; provided the proceeding was between the same parties, the adverse party had right to cross-examine, and the issues were substantially the same.",
+    "simplified_text": "Testimony from an earlier case can be used in a later case if the witness is unavailable, provided the earlier case was between the same parties, the opposing side could cross-examine, and the issues are substantially the same.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "40",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "34",
+    "title": "Entries in books of account including those maintained in electronic form when relevant",
+    "description": "Entries in books of account, including those maintained in an electronic form, regularly kept in the course of business, are relevant whenever they refer to a matter into which the Court has to inquire, but such statements shall not alone be sufficient evidence to charge any person with liability.",
+    "simplified_text": "Entries in account books, whether physical or electronic, regularly maintained as part of business, are relevant evidence. However, they alone cannot establish liability — corroboration is needed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "41",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "35",
+    "title": "Relevancy of entry in public record or electronic record made in performance of duty",
+    "description": "An entry in any public or other official book, register or record or an electronic record, stating a fact in issue or relevant fact, and made by a public servant in the discharge of his official duty, or by any other person in performance of a duty specially enjoined by law, is itself a relevant fact.",
+    "simplified_text": "Entries in public records, official registers, or electronic records made by public servants in the course of duty are relevant facts. This covers government records, official registers, and digital records maintained as part of official duties.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "42",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "36",
+    "title": "Relevancy of statements in maps, charts and plans",
+    "description": "Statements of facts in issue or relevant facts, made in published maps or charts generally offered for public sale, or in maps or plans made under the authority of the Central Government or any State Government, are themselves relevant facts.",
+    "simplified_text": "Facts stated in published maps, charts, or government-authorised plans are relevant evidence regarding matters they typically depict, such as boundaries and geographical features.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "44",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "37",
+    "title": "Relevancy of statement as to fact of public nature contained in certain Acts or notifications",
+    "description": "When the Court has to form an opinion as to the existence of any fact of a public nature, any statement of it, made in a recital contained in any Central Act, State Act, or in a Government notification appearing in the Official Gazette, is a relevant fact.",
+    "simplified_text": "Statements about public facts in legislation and government notifications published in the Official Gazette are relevant evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "45",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "38",
+    "title": "Relevancy of statements as to any law contained in law books",
+    "description": "When the Court has to form an opinion as to a law of any country, any statement of such law contained in a book purporting to be printed or published under the authority of the Government of such country, and any report of a ruling of the Courts of such country contained in a book purporting to be a report of such rulings, is relevant.",
+    "simplified_text": "Authorised law books and court decision reports from any country are relevant evidence when the court needs to determine the law of that country.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "46",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "39",
+    "title": "Admissibility of electronic or digital record",
+    "description": "(1) Any information contained in an electronic record which is printed on paper, stored, recorded or copied in optical or magnetic media or semiconductor memory which is produced by a computer or any communication device or otherwise stored, recorded or copied in any electronic form shall be deemed to be a document and shall be admissible in any proceedings without further proof or production of the original, subject to the conditions mentioned in this section. (2) The conditions are: (a) the electronic record was produced by the computer or communication device during the period it was regularly used to create, store or process information for activities regularly carried on; (b) information of the kind was regularly fed into the device in the ordinary course of activities; (c) the device was operating properly throughout the material period, or any malfunction did not affect the record's accuracy; (d) the information reproduces or is derived from information fed into the device in the ordinary course. (3) A combination of computers or devices shall be treated as a single device; a certificate signed by a responsible official shall be evidence of the stated matters. (4) 'Computer' and 'communication device' include smartphone, laptop, tablet or any other device used for communication, computation or storage of data.",
+    "simplified_text": "This is a key new provision in BSA dealing with electronic evidence. Electronic records from computers, smartphones, laptops, tablets, and communication devices are admissible as documents without producing the original, provided: the device was regularly used; data was regularly fed in during normal activities; the device was functioning properly; and the record accurately reproduces the original information. A responsible official's certificate can prove these conditions. This significantly modernises evidence law for the digital age.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "47",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "40",
+    "title": "What evidence to be given when statement forms part of a conversation, document, electronic record, book or series",
+    "description": "When any statement of which evidence is given forms part of a longer statement, or of a conversation or part of an isolated document, or is contained in a document which forms part of a book, or is contained in part of electronic record or of a connected series of letters or papers, evidence shall be given of so much and no more as the Court considers necessary to the full understanding of the nature and effect of the statement.",
+    "simplified_text": "When a relevant statement is part of a larger document, conversation, electronic record, or series of papers, only as much context as the court considers necessary needs to be presented.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "47A",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "41",
+    "title": "Previous judgments relevant to bar a second suit or trial",
+    "description": "The existence of any judgment, order or decree which by law prevents any Court from taking cognizance of a suit or holding a trial, is a relevant fact when the question is whether such Court ought to take cognizance of such suit or hold such trial.",
+    "simplified_text": "A previous court judgment that legally bars a subsequent case on the same matter is relevant. This relates to the principle of res judicata.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "48",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "42",
+    "title": "Relevancy of certain judgments in probate, matrimonial, admiralty or insolvency jurisdiction",
+    "description": "A final judgment, order or decree of a competent Court, in the exercise of probate, matrimonial, admiralty or insolvency jurisdiction, which confers upon or takes away from any person any legal character, or which declares any person to be entitled to any specific thing absolutely, is relevant when the existence of any such legal character or title is relevant.",
+    "simplified_text": "Final judgments from courts exercising probate, matrimonial, admiralty, or insolvency jurisdiction that grant or remove legal status are relevant evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "49",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "43",
+    "title": "Relevancy and effect of judgments other than those mentioned in section 42",
+    "description": "Judgments, orders or decrees other than those mentioned in section 42, are irrelevant, unless the existence of such judgment, order or decree is a fact in issue, or is relevant under some other provision of this Adhiniyam.",
+    "simplified_text": "Court judgments other than those relating to probate, matrimonial, admiralty, or insolvency matters are generally irrelevant unless the judgment itself is a fact in issue.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "50",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "44",
+    "title": "Fraud or collusion in obtaining judgment, or incompetency of Court, may be proved",
+    "description": "Any party to a suit or other proceeding may show that any judgment, order or decree which is relevant under section 41, 42 or 43, and which has been proved by the adverse party, was delivered by a Court not competent to deliver it, or was obtained by fraud or collusion.",
+    "simplified_text": "A party can challenge a previous judgment by showing the court that delivered it was not competent, or that it was obtained through fraud or collusion.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "51",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "45",
+    "title": "Opinions of experts",
+    "description": "(1) When the Court has to form an opinion upon a point of foreign law or of science or art, or as to identity of handwriting or finger impressions, the opinions of persons specially skilled in such matters are relevant facts. Such persons are called experts. (2) The facts or data upon which an expert bases his opinion, including any examination, experiment or test conducted by him, shall be admissible in evidence. (3) The opinion of an expert expressed in any treatise commonly offered for sale, and the grounds on which such opinion is held, shall be relevant. (4) An expert opinion shall be given in the form of a report in writing and shall be exhibited in evidence.",
+    "simplified_text": "Expert opinions are admissible for foreign law, science, art, handwriting, or fingerprint analysis. BSA now requires expert opinions in written report form and makes the underlying data, experiments, and tests admissible. Expert opinions in published treatises are also relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "52",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "46",
+    "title": "Facts bearing upon opinions of experts",
+    "description": "Facts, not otherwise relevant, are relevant if they support or are inconsistent with the opinions of experts, when such opinions are relevant.",
+    "simplified_text": "Facts that support or contradict an expert's opinion become relevant, even if not otherwise relevant on their own.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "53-54",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "47",
+    "title": "Opinion as to digital signature when relevant",
+    "description": "When the Court has to form an opinion as to the electronic signature of any person, the opinion of the Certifying Authority which has issued the electronic Signature Certificate is a relevant fact.",
+    "simplified_text": "When the authenticity of a digital or electronic signature is in question, the opinion of the Certifying Authority that issued the certificate is relevant evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "55",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "48",
+    "title": "Opinion as to existence of right or custom when relevant",
+    "description": "When the Court has to form an opinion as to the existence of any general custom or right, the opinions, as to the existence of such custom or right, of persons who would be likely to know of its existence if it existed, are relevant.",
+    "simplified_text": "When determining whether a general custom or right exists, opinions of persons who would likely know about it are relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "56",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "49",
+    "title": "Opinions as to usages, tenets, etc., when relevant",
+    "description": "When the Court has to form an opinion as to the usages and tenets of any body of men or family, the constitution and government of any religious or charitable foundation, or the meaning of words or terms used in particular districts or by particular classes of people, the opinions of persons having special means of knowledge thereon are relevant facts.",
+    "simplified_text": "When the court needs to understand community customs, religious body governance, or local meanings of terms, opinions of knowledgeable persons are relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "57",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "50",
+    "title": "Opinion on relationship when relevant",
+    "description": "When the Court has to form an opinion as to the relationship of one person to another, the opinion, expressed by conduct, as to the existence of such relationship, of any person who, as a member of the family or otherwise, has special means of knowledge on the subject, is a relevant fact.",
+    "simplified_text": "When determining whether a relationship exists between persons, the conduct and opinions of family members or others with special knowledge are relevant. For example, evidence that two people were treated as husband and wife by their community is relevant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "58",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "51",
+    "title": "Grounds of opinion when relevant",
+    "description": "Whenever the opinion of any living person is relevant, the grounds on which such opinion is based are also relevant.",
+    "simplified_text": "When a person's opinion is relevant in court, the reasons and basis for that opinion are also relevant and admissible.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "115",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "52",
+    "title": "In civil cases character evidence generally irrelevant",
+    "description": "In civil cases, the fact that the character of any person concerned is such as to render probable or improbable any conduct imputed to him, is irrelevant, except in so far as such character appears from facts otherwise relevant.",
+    "simplified_text": "In civil cases, evidence of a person's general character is not relevant to prove they likely did or did not do something. Character evidence is only admissible if it emerges from otherwise relevant facts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "116",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "53",
+    "title": "In criminal cases previous good character relevant",
+    "description": "In criminal proceedings, the fact that the person accused is of a good character, is relevant.",
+    "simplified_text": "In criminal cases, an accused person can present evidence of their good character to support their defence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "117",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "54",
+    "title": "Previous bad character not relevant except in reply",
+    "description": "In criminal proceedings, the fact that the accused person has a bad character is irrelevant, unless evidence has been given that he has a good character, in which case it becomes relevant. Explanation 1 — This section does not apply where bad character is itself a fact in issue. Explanation 2 — A previous conviction is relevant as evidence of bad character.",
+    "simplified_text": "The prosecution cannot introduce bad character evidence unless the accused first claims good character. If the accused puts their good character in evidence, the prosecution can rebut it. Previous convictions count as bad character evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "60",
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "55",
+    "title": "Character as affecting damages",
+    "description": "In civil cases, the fact that the character of any person is such as to affect the amount of damages which he ought to receive, is relevant.",
+    "simplified_text": "In civil cases involving damages, evidence of character is relevant if it affects the amount of damages to be awarded, such as in defamation cases where existing bad reputation may reduce damages.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "II - Of the Relevancy of Facts",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "56",
+    "title": "Fact judicially noticeable need not be proved",
+    "description": "No fact of which the Court will take judicial notice need be proved.",
+    "simplified_text": "Facts that the court can take judicial notice of do not need formal proof through evidence. Judicial notice means accepting well-known or established facts without requiring proof.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "59",
+    "chapter": "III - Of Facts which need not be Proved",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "57",
+    "title": "Facts of which Court must take judicial notice",
+    "description": "(1) The Court shall take judicial notice of the following facts: (a) All laws in force in India; (b) All public Acts passed by Parliament; (c) Articles of War for the Indian armed forces; (d) Proceedings of Parliament and State legislatures; (e) Seals of all Courts; (f) The existence, title and national flag of every recognised State; (g) Divisions of time, geographical divisions, public festivals, fasts and holidays notified in the Official Gazette; (h) Territories under the Government of India; (i) Commencement, continuance and termination of hostilities; (j) Names of Court members and officers; (k) The rule of the road. (2) The Court may resort to appropriate books or documents of reference. (3) The Court may refuse judicial notice unless supporting reference material is produced.",
+    "simplified_text": "Courts must automatically recognise certain facts without proof, including: all Indian laws, parliamentary proceedings, court seals, recognised nations, time and geography, public holidays, Indian territory, and the rule of the road. Courts may consult reference books and may require supporting materials.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "62-64",
+    "chapter": "III - Of Facts which need not be Proved",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "58",
+    "title": "Facts admitted need not be proved",
+    "description": "No fact need be proved in any proceeding which the parties thereto or their agents agree to admit at the hearing, or which before the hearing they agree to admit by any writing under their hands, or which by any rule of pleading they are deemed to have admitted: Provided that the Court may, in its discretion, require the facts admitted to be proved otherwise than by such admissions.",
+    "simplified_text": "Facts both parties agree to accept as true do not need formal proof. The agreement can be oral at hearing, written before hearing, or through pleadings. The court retains discretion to require independent proof.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "63",
+    "chapter": "III - Of Facts which need not be Proved",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "59",
+    "title": "Proof of facts by oral evidence",
+    "description": "(1) All facts, except the contents of documents or electronic records, may be proved by oral evidence. (2) Oral evidence shall in all cases be direct — if a fact could be seen, the witness must say he saw it; if heard, he must say he heard it; if perceived by any other sense, he must say he perceived it. If it refers to an opinion, it must be the evidence of the person who holds that opinion. Provided that expert opinions in treatises commonly offered for sale may be proved by production of such treatises.",
+    "simplified_text": "All facts except document or electronic record contents can be proved through oral testimony. Oral evidence must be direct — the witness must have personally perceived the fact. Hearsay is generally not allowed. Expert opinions in published treatises can be proved by producing the treatise.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "65",
+    "chapter": "IV - Of Oral Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "60",
+    "title": "Oral evidence to refer to electronic record",
+    "description": "Oral evidence of electronic record shall be admissible and the requirement of direct evidence under section 59 shall not apply to such evidence. Explanation — 'Oral evidence of electronic record' means evidence of a person who has personal knowledge of the contents of an electronic record and who is able to speak to such contents.",
+    "simplified_text": "Oral evidence about electronic records is admissible even without producing the record. A person with personal knowledge of an electronic record's contents can testify about it. This is an important exception recognising digital evidence realities.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "66",
+    "chapter": "IV - Of Oral Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "61",
+    "title": "Proof of contents of documents and electronic records",
+    "description": "The contents of documents or electronic records may be proved either by primary or by secondary evidence.",
+    "simplified_text": "Documents and electronic records can be proved through primary evidence (the original) or secondary evidence (copies or substitutes when the original is unavailable).",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "61",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "62",
+    "title": "Primary evidence",
+    "description": "Primary evidence means the document itself produced for the inspection of the Court. Explanation 1 — Where a document is executed in several parts, each part is primary evidence. Explanation 2 — Where documents are made by a uniform process (printing, lithography, photography), each is primary evidence of the rest; but copies of a common original are not primary evidence of the original. Explanation 3 — Where an electronic or digital record is created, stored and can be accessed in a computer memory, each such record is a primary evidence.",
+    "simplified_text": "Primary evidence is the original document. If executed in several parts, each is primary evidence. Copies from uniform processes are primary evidence of each other. Crucially, BSA provides that each accessible copy of an electronic record in computer memory is primary evidence — a major modernisation.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "65A",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "63",
+    "title": "Secondary evidence",
+    "description": "(1) Secondary evidence means and includes: (a) certified copies; (b) copies made by mechanical processes ensuring accuracy; (c) copies made from or compared with the original; (d) counterparts of documents; (e) oral accounts by someone who has seen the document; (f) oral admissions; (g) written admissions; (h) evidence of a person skilled in examining documents consisting of numerous accounts. (2) The Court shall not admit secondary evidence unless the party seeking to rely on it has previously served notice upon the opposing party.",
+    "simplified_text": "Secondary evidence substitutes for the original and includes certified copies, mechanical copies, compared copies, oral descriptions, and admissions. BSA adds a new notice requirement: secondary evidence is only admissible if prior notice was given to the opposing party.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "65B",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "64",
+    "title": "Proof of documents by primary evidence",
+    "description": "Documents must be proved by primary evidence except in the cases hereinafter mentioned.",
+    "simplified_text": "The general rule is that documents must be proved by presenting the original. Secondary evidence is only allowed in specific exceptional situations.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "85B",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "65",
+    "title": "Cases in which secondary evidence relating to documents may be given",
+    "description": "Secondary evidence may be given of the existence, condition or contents of a document in the following cases: (a) when the original is with the opposing party who does not produce it after notice; (b) when the opposing party has admitted the contents in writing; (c) when the original is destroyed or lost, or cannot be produced without default of the party; (d) when the original is not easily movable; (e) when the original is a public document; (f) when certified copies are permitted by law; (g) when originals are too numerous for court examination; (h) when the evidence is an electronic record under section 39.",
+    "simplified_text": "Secondary evidence is allowed when: the original is with the opponent who won't produce it; contents are admitted in writing; the original is lost or destroyed without fault; it cannot be moved easily; it is a public document; certified copies are legally permitted; there are too many documents; or it involves electronic records under section 39.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "67",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "66",
+    "title": "Rules as to notice to produce",
+    "description": "Secondary evidence of documents under section 65(a) requires prior notice to the party holding the document. Notice is not required when: (1) the document itself is a notice; (2) the adverse party must know it will be needed; (3) the adverse party obtained the original by fraud or force; (4) the original is already in court; (5) the adverse party admits the document is lost; (6) the holder is beyond court's reach.",
+    "simplified_text": "Before giving secondary evidence because the original is with the other party, proper notice must be given. Notice is excused in certain situations including fraud, force, the document being in court already, or the holder being unreachable.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "68",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "67",
+    "title": "Proof of signature and handwriting of person alleged to have signed or written document produced",
+    "description": "If a document is alleged to be signed or to have been written wholly or in part by any person, the signature or the handwriting of so much of the document as is alleged to be in that person's handwriting must be proved to be in his handwriting.",
+    "simplified_text": "When a document is claimed to be signed or written by someone, the party relying on it must prove the signature or handwriting is genuine through witnesses, expert analysis, or comparison.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "69",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "68",
+    "title": "Proof of electronic signature",
+    "description": "Except in the case of a secure electronic signature, if the electronic signature of any person is alleged to have been affixed to an electronic record, the fact that such electronic signature was affixed by that person or any person authorised by him shall be proved.",
+    "simplified_text": "Electronic signatures on electronic records must be proved as genuine unless they are secure electronic signatures (which carry a presumption of validity under the IT Act).",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "70",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "69",
+    "title": "Proof of execution of document required by law to be attested",
+    "description": "If a document is required by law to be attested, it shall not be used as evidence until at least one attesting witness has been called for proving its execution, if there be an attesting witness alive and available: Provided that for registered documents (other than wills), calling an attesting witness is unnecessary unless execution is specifically denied.",
+    "simplified_text": "Documents required by law to be attested must be proved by calling at least one attesting witness if available. For registered documents (except wills), this is unnecessary unless the other side specifically denies execution.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "71",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "70",
+    "title": "Admission of execution by party to attested document",
+    "description": "The admission of a party to an attested document of its execution by himself shall be sufficient proof of its execution as against him, though it be a document required by law to be attested.",
+    "simplified_text": "If a person who signed an attested document admits executing it, this admission is sufficient proof against them, even without calling attesting witnesses.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "72",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "71",
+    "title": "Proof where no attesting witness found",
+    "description": "If no such attesting witness can be found, or if the document purports to have been executed in the United Kingdom, it must be proved that the attestation of one attesting witness at least is in his handwriting, and that the signature of the person executing the document is in the handwriting of that person.",
+    "simplified_text": "If no attesting witness is available, the document must be proved by showing that at least one witness's handwriting is genuine and the executing party's signature is authentic.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "73",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "72",
+    "title": "Comparison of signature, writing or seal with others admitted or proved",
+    "description": "(1) In order to ascertain whether a signature, writing, or seal is genuine, any admitted or proved signature, writing or seal of that person may be compared with the disputed one. (2) The Court may direct any person present in Court to write any words or figures for comparison purposes. This section applies also to finger impressions.",
+    "simplified_text": "Handwriting, signatures, seals, and fingerprints can be compared with known samples to verify authenticity. The court can direct any person present to write words or give fingerprints for comparison.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "74",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "73",
+    "title": "Public documents",
+    "description": "The following documents are public documents: (1) Documents forming the acts or records of the sovereign authority, official bodies and tribunals, and public officers (legislative, judicial and executive); (2) Public records kept in any State of private documents.",
+    "simplified_text": "Public documents include official records of government, official bodies, tribunals, and public officers, as well as public records of private documents such as registered property documents.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "75",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "74",
+    "title": "Private documents",
+    "description": "All other documents are private documents.",
+    "simplified_text": "Any document not falling within the definition of a public document under section 73 is a private document, including personal letters, private contracts, and business records.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "76",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "75",
+    "title": "Certified copies of public documents",
+    "description": "Every public officer having the custody of a public document which any person has a right to inspect shall give that person on demand a copy of it on payment of the legal fees therefor, together with a certificate that it is a true copy, dated and subscribed by such officer with his name and official title, and sealed where authorised by law. Such copies are called certified copies.",
+    "simplified_text": "Public officers must provide certified copies of public documents to entitled persons upon payment of fees. A certified copy includes a certificate of authenticity signed and sealed by the officer.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "77",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "76",
+    "title": "Proof of documents by production of certified copies",
+    "description": "Such certified copies may be produced in proof of the contents of the public documents or parts of the public documents of which they purport to be copies.",
+    "simplified_text": "Certified copies can be presented as proof of the contents of original public documents without needing to produce the originals.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "78",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "77",
+    "title": "Proof of other official documents",
+    "description": "The following public documents may be proved as follows: (1) Acts, orders or notifications of the Central or State Government — by departmental records or documents purporting to be printed by government order, including digital or electronic records; (2) Legislative proceedings — by official journals, published Acts or copies printed by government order; (3) Municipal body proceedings — by certified copies or published books; (4) Foreign public documents — by originals or certified copies with proper authentication.",
+    "simplified_text": "Different types of public documents have specific methods of proof. Government orders can be proved through certified records or gazette publications, including electronic records. Legislative proceedings through official journals. BSA now includes digital records as acceptable proof.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "80",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "78",
+    "title": "Presumption as to genuineness of certified copies",
+    "description": "The Court shall presume every document purporting to be a certificate, certified copy or other document, which is by law admissible as evidence and purports to be duly certified by a government officer, to be genuine, provided it is substantially in the correct form and executed in the manner directed by law.",
+    "simplified_text": "Courts presume that certified copies from government officers are genuine if they are in the correct form. The certifying officer is presumed to hold the claimed official position.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "81",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "79",
+    "title": "Presumption as to documents produced as record of evidence",
+    "description": "Whenever any document is produced before any Court purporting to be a record or memorandum of evidence given in a judicial proceeding, or a statement or confession by a prisoner or accused person taken in accordance with law, and purporting to be signed by any Judge or Magistrate, the Court shall presume that the document is genuine and the evidence was duly taken.",
+    "simplified_text": "Courts presume that records of witness evidence or confessions from judicial proceedings are genuine if signed by a Judge, Magistrate, or authorised officer.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "83",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "80",
+    "title": "Presumption as to Gazettes, newspapers, and other documents",
+    "description": "The Court shall presume the genuineness of every document purporting to be the Official Gazette, or a newspaper or journal, or a document directed by law to be kept by any person, if such document is kept substantially in the form required by law and by the person legally responsible for it.",
+    "simplified_text": "Courts presume that Official Gazettes, newspapers, journals, and documents required by law to be maintained are genuine if they are in the correct form and proper custody.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "84",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "81",
+    "title": "Presumption as to maps or plans made by authority of Government",
+    "description": "The Court shall presume that maps or plans purporting to be made by the authority of the Central Government or any State Government were so made, and are accurate; but maps or plans made for the purposes of any cause must be proved to be accurate.",
+    "simplified_text": "Government-authorised maps and plans are presumed genuine and accurate. Maps or plans made specifically for litigation must be independently proved accurate.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "85",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "82",
+    "title": "Presumption as to collections of laws and reports of decisions",
+    "description": "The Court shall presume the genuineness of every book purporting to be printed or published under the authority of any Government and to contain laws of that country, and of every book purporting to contain reports of court decisions.",
+    "simplified_text": "Courts presume that officially published law books and court decision reports are genuine without requiring separate proof of authenticity.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "86",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "83",
+    "title": "Presumption as to powers-of-attorney",
+    "description": "The Court shall presume that every document purporting to be a power-of-attorney, and to have been executed before, and authenticated by, a Notary Public, or any Court, Judge, Magistrate, or representative of the Central Government, was so executed and authenticated.",
+    "simplified_text": "Courts presume that powers of attorney authenticated by a Notary Public, court, judge, magistrate, or government representative are genuine.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "87",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "84",
+    "title": "Presumption as to electronic messages",
+    "description": "The Court may presume that an electronic message forwarded by the originator through an electronic mail server to the addressee to whom the message purports to be addressed corresponds with the message as fed into the computer or communication device for transmission; but the Court shall not make any presumption as to the person by whom such message was sent.",
+    "simplified_text": "Courts may presume an email or electronic message received matches what was originally sent. However, who actually sent the message must be separately proved — accounts can be compromised or used by others.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "88",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "85",
+    "title": "Presumption as to electronic records and electronic signatures",
+    "description": "(1) The Court may presume that any electronic record purporting to have been generated, recorded, stored, communicated, sent or received, is so, if produced from proper custody. (2) The Court may presume that a secure electronic signature is affixed by the person by whom or on whose behalf it purports to have been affixed. (3) The Court may presume that electronic records made by a person with official duty to make them were so made and their contents are true. (4) The Court may presume that a secure electronic signature is affixed after reading the document's contents.",
+    "simplified_text": "Courts may presume electronic records from proper custody are genuine. Secure electronic signatures are presumed genuine. Official electronic records are presumed true. These presumptions modernise evidence law for the digital era but can be rebutted.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "88A",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "86",
+    "title": "Presumption as to Electronic Signature Certificates",
+    "description": "The Court shall presume, unless the contrary is proved, that the information listed in an Electronic Signature Certificate is correct, except for unverified subscriber information, if the certificate was accepted by the subscriber.",
+    "simplified_text": "Courts presume that Electronic Signature Certificate information is correct unless proved otherwise. Unverified subscriber information is excluded from this presumption.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "90A",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "87",
+    "title": "Presumption as to documents admissible in England without proof of seal or signature",
+    "description": "When any document is produced before any Court, purporting to be a document which by law in force in England or Ireland would be admissible without proof of seal or signature, the Court shall presume that such seal, stamp or signature is genuine and the document is admissible for the same purpose.",
+    "simplified_text": "Documents admissible in English or Irish courts without proving their seal or signature are also presumed genuine in Indian courts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "85A",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "88",
+    "title": "Presumption as to books, maps and charts",
+    "description": "The Court may presume that any book to which it may refer for information on public or general interest, and any published map or chart, was written and published by the person, and at the time and place, by whom or at which it purports to have been written or published.",
+    "simplified_text": "Courts may presume that reference books on public interest matters and published maps and charts are authored as claimed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "85B",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "89",
+    "title": "Presumption as to telegraphic messages",
+    "description": "The Court may presume that a message forwarded from a telegraph office to the addressee corresponds with the message delivered for transmission at the sending office; but the Court shall not presume who delivered the message for transmission.",
+    "simplified_text": "Courts may presume a received telegram matches what was submitted for sending, but who submitted it must be proved separately.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "85C",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "90",
+    "title": "Presumption as to due execution of documents not produced",
+    "description": "The Court shall presume that every document called for and not produced after notice to produce, was attested, stamped and executed in the manner required by law.",
+    "simplified_text": "If a party fails to produce a document after being given notice, the court presumes it was properly attested, stamped, and executed. This discourages withholding documents.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "90",
+    "chapter": "V - Of Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "91",
+    "title": "Evidence of terms of contracts, grants and other dispositions of property reduced to form of document",
+    "description": "When the terms of a contract, or of a grant, or of any other disposition of property, have been reduced to the form of a document, and in all cases in which any matter is required by law to be reduced to the form of a document, no evidence shall be given in proof of the terms of such contract, grant or other disposition of property, or of such matter, except the document itself, or secondary evidence of its contents in cases in which secondary evidence is admissible.",
+    "simplified_text": "When a contract, grant, or property transfer has been put in writing, or when the law requires writing, only the document itself (or permitted secondary evidence) can prove its terms. Oral evidence of the document's contents is not allowed. This is the best evidence rule.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "91 (old)",
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "92",
+    "title": "Exclusion of evidence of oral agreement",
+    "description": "When the terms of any such contract, grant or other disposition of property have been proved as per section 91, no evidence of any oral agreement or statement shall be admitted to contradict, vary, add to, or subtract from its terms. Provisos: (1) facts invalidating the document (fraud, intimidation, illegality, want of execution, incapacity, failure of consideration, mistake) may be proved; (2) separate oral agreements on matters the document is silent about, not inconsistent with its terms, may be proved; (3) oral conditions precedent may be proved.",
+    "simplified_text": "Once a written document's terms are proved, oral evidence cannot contradict, change, add to, or subtract from them (parol evidence rule). Exceptions allow oral evidence of fraud, illegality, incapacity, mistake, failure of consideration, separate consistent agreements, and conditions precedent.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "93",
+    "title": "Exclusion of evidence to explain or amend ambiguous document",
+    "description": "When the language used in a document is, on its face, ambiguous or defective, evidence may not be given of facts which would show its meaning or supply its defects.",
+    "simplified_text": "If a document has patent ambiguity (ambiguous on its face), oral evidence cannot explain its meaning or fill in the gaps. The document must be interpreted as it stands.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "89",
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "94",
+    "title": "Exclusion of evidence against application of document to existing facts",
+    "description": "When language used in a document is plain in itself, and when it applies accurately to existing facts, evidence may not be given to show that it was not meant to apply to such facts.",
+    "simplified_text": "When document language is clear and matches the applicable facts, evidence cannot be given to argue it was not meant to apply to those facts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "95",
+    "title": "Evidence as to document unmeaning in reference to existing facts",
+    "description": "When language used in a document is plain in itself, but is unmeaning in reference to existing facts, evidence may be given to show that it was used in a peculiar sense.",
+    "simplified_text": "If plain language does not make sense in context (latent ambiguity), evidence can be given to show words were used in a special meaning.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "96",
+    "title": "Evidence as to application of language which can apply to one only of several persons",
+    "description": "When the facts are such that the language used might have been meant to apply to any one, and could not have been meant to apply to more than one, of several persons or things, evidence may be given of facts which show which of those persons or things it was intended to apply to.",
+    "simplified_text": "When document language could refer to one of several persons or things but was intended for only one, evidence may identify which person or thing was meant.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "86",
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "97",
+    "title": "Evidence as to application of language to one of two sets of facts",
+    "description": "When the language used applies partly to one set of existing facts, and partly to another set of existing facts, but the whole of it does not apply correctly to either, evidence may be given to show to which of the two it was meant to apply.",
+    "simplified_text": "When document language partially matches two different sets of facts but fully matches neither, evidence can determine which set of facts was intended.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "87",
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "98",
+    "title": "Evidence as to meaning of illegible characters, etc.",
+    "description": "Evidence may be given to show the meaning of illegible or not commonly intelligible characters, of foreign, obsolete, technical, local and provincial expressions, of abbreviations and of words used in a peculiar sense.",
+    "simplified_text": "Evidence can explain illegible writing, foreign words, obsolete language, technical jargon, local expressions, abbreviations, or words used in a special sense.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "114",
+    "chapter": "VI - Of the Exclusion of Oral by Documentary Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "99",
+    "title": "Burden of proof",
+    "description": "Whoever desires any Court to give judgment as to any legal right or liability dependent on the existence of facts which he asserts, must prove that those facts exist. When a person is bound to prove the existence of any fact, it is said that the burden of proof lies on that person.",
+    "simplified_text": "The party who wants the court to rule in their favour must prove the facts they rely on. The burden of proof lies on the person making a claim — if you assert a fact, you must prove it.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "100",
+    "title": "On whom burden of proof lies",
+    "description": "The burden of proof in a suit or proceeding lies on that person who would fail if no evidence at all were given on either side.",
+    "simplified_text": "The burden of proof falls on the party who would lose if neither side presented any evidence. In criminal cases, the prosecution bears this burden. In civil cases, the plaintiff generally bears the initial burden.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "91",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "101",
+    "title": "Burden of proof as to particular fact",
+    "description": "The burden of proof as to any particular fact lies on that person who wishes the Court to believe in its existence, unless it is provided by any law that the proof of that fact shall lie on any particular person. Illustrations: (a) A prosecutes B for theft and wishes the Court to believe that B admitted the theft to C. A must prove the admission. (b) A wishes the Court to believe that at the time in question B was elsewhere. He must prove it.",
+    "simplified_text": "The person who wants the court to believe a specific fact must prove it. This can shift during a trial — each party must prove the facts they assert. For example, if the accused claims an alibi, the burden of proving that alibi lies on the accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "92",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "102",
+    "title": "Burden of proving fact to be proved to make evidence admissible",
+    "description": "The burden of proving any fact necessary to be proved in order to enable any person to give evidence of any other fact, is on the person who wishes to give such evidence.",
+    "simplified_text": "If proving a preliminary fact is needed before certain evidence becomes admissible, the party wanting to present that evidence must prove the preliminary fact first.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "94",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "103",
+    "title": "Burden of proof as to accused in certain cases",
+    "description": "When a person is accused of any offence, the burden of proving the existence of circumstances bringing the case within any of the General Exceptions in the Bharatiya Nyaya Sanhita, 2023, is upon him, and the Court shall presume the absence of such circumstances. Illustration — A, accused of murder, alleges that by reason of unsoundness of mind he did not know the nature of the act. The burden of proof is on A.",
+    "simplified_text": "When an accused claims a general exception (like insanity, self-defence, or intoxication) under the BNS, the burden of proving that exception falls on the accused. The court presumes such exceptions do not apply unless the accused proves them.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "95",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "104",
+    "title": "Burden of proving that case of accused comes within exceptions",
+    "description": "The burden of proving that the case of the accused falls within the provisions of any exception or proviso contained in any part of the Bharatiya Nyaya Sanhita, 2023, or in any law defining the offence, is upon the accused, and the Court shall presume the absence of such circumstances.",
+    "simplified_text": "The accused bears the burden of proving any exception or proviso under the BNS or other criminal law. Courts presume exceptions do not apply until proved by the accused.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "101",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "105",
+    "title": "Burden of proving fact especially within knowledge",
+    "description": "When any fact is especially within the knowledge of any person, the burden of proving that fact is upon him.",
+    "simplified_text": "When a fact is within the special or exclusive knowledge of a person, that person bears the burden of proving it. For example, if a carrier claims goods were damaged before receipt, the carrier must prove this as the goods were in their possession.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "102",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "106",
+    "title": "Burden of proving death of person known to have been alive within thirty years",
+    "description": "When the question is whether a man is alive or dead, and it is shown that he was alive within thirty years, the burden of proving that he is dead is on the person who affirms it. When the question is whether a man is alive or dead, and it is proved that he has not been heard of for seven years by those who would naturally have heard of him if he had been alive, the burden of proving that he is alive is shifted to the person who affirms it.",
+    "simplified_text": "If a person was known to be alive within 30 years, anyone claiming they are dead must prove it. Conversely, if a person has not been heard from for 7 years by those who would naturally have contact, the burden shifts to anyone claiming the person is still alive.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "106",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "107",
+    "title": "Burden of proof as to relationship in the cases of partners, landlord and tenant, principal and agent",
+    "description": "When the question is whether persons are partners, landlord and tenant, or principal and agent, and it is shown that they have been acting as such, the burden of proving that they do not stand, or have ceased to stand, in such relation, is on the person who affirms it.",
+    "simplified_text": "Once it is shown that persons have been acting as partners, landlord and tenant, or principal and agent, the burden of disproving that relationship falls on the person denying it.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "105",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "108",
+    "title": "Burden of proof as to ownership",
+    "description": "When the question is whether any person is owner of anything of which he is shown to be in possession, the burden of proving that he is not the owner is on the person who affirms that he is not the owner.",
+    "simplified_text": "If a person is shown to be in possession of something, they are presumed to be the owner. The burden of proving they are not the owner falls on the person disputing ownership.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "104",
+    "chapter": "VII - Of the Burden of Proof",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "109",
+    "title": "Estoppel",
+    "description": "When one person has, by his declaration, act or omission, intentionally caused or permitted another person to believe a thing to be true and to act upon such belief, neither he nor his representative shall be allowed, in any suit or proceeding between himself and such person or his representative, to deny the truth of that thing. Illustration — A intentionally and falsely leads B to believe that certain land belongs to A, and thereby induces B to buy and pay for it. The land afterwards becomes the property of A, and A seeks to set aside the sale on the ground that, at the time of the sale, he had no title. He must not be allowed to prove his want of title.",
+    "simplified_text": "If a person, through their words or actions, intentionally causes another to believe something is true and act on that belief, the first person cannot later deny it. This is the doctrine of estoppel — you cannot blow hot and cold. For example, if someone falsely claims to own property and sells it, they cannot later deny ownership.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "110",
+    "chapter": "VIII - Estoppel",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "110",
+    "title": "Estoppel of tenant; and of licensee of person in possession",
+    "description": "No tenant of immovable property, or person claiming through such tenant, shall, during the continuance of the tenancy, be permitted to deny that the landlord of such tenant had, at the beginning of the tenancy, a title to such immovable property; and no person who came upon any immovable property by the licence of the person in possession thereof, shall be permitted to deny that such person had a title to such possession at the time when such licence was given.",
+    "simplified_text": "A tenant cannot deny that their landlord had title to the property at the start of the tenancy. Similarly, a licensee cannot deny that the person who gave them the licence had possession at the time. This prevents tenants and licensees from challenging their grantor's title.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "107-108",
+    "chapter": "VIII - Estoppel",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "111",
+    "title": "Estoppel of acceptor of bill of exchange, bailee, or licensee",
+    "description": "No acceptor of a bill of exchange shall be permitted to deny that the drawer had authority to draw such bill or to endorse it; no bailee or licensee shall be permitted to deny that his bailor or licensor had, at the time when the bailment or licence commenced, authority to make such bailment or grant such licence. Explanation 1 — The acceptor of a bill of exchange may deny that the bill was really drawn by the person by whom it purports to have been drawn. Explanation 2 — If a bailee delivers the goods bailed to a person other than the bailor, he may prove that such person had a right to them as against the bailor.",
+    "simplified_text": "The acceptor of a bill of exchange cannot deny the drawer's authority. A bailee or licensee cannot deny their bailor/licensor's authority. However, the acceptor can deny forgery, and a bailee who delivers goods to a third person can prove that person's superior right.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "109",
+    "chapter": "VIII - Estoppel",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "112",
+    "title": "Estoppel of one ordering representation and what one accepts on consideration",
+    "description": "When one person has by his consent, express or implied, caused another to believe a thing to be true and to act upon such belief, he shall not be allowed to deny the truth of that thing in any proceedings between himself and such other person.",
+    "simplified_text": "When consent (express or implied) causes another person to believe something true and act on it, the first person cannot later deny it. This extends estoppel beyond intentional acts to cases of implied consent.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "110",
+    "chapter": "VIII - Estoppel",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "113",
+    "title": "Who may testify",
+    "description": "All persons shall be competent to testify unless the Court considers that they are prevented from understanding the questions put to them, or from giving rational answers to those questions, by tender years, extreme old age, disease, whether of body or mind, or any other cause of the same kind. Explanation — A lunatic is not incompetent to testify, unless he is prevented by his lunacy from understanding the questions put to him and giving rational answers to them.",
+    "simplified_text": "Everyone is competent to testify unless the court finds they cannot understand questions or give rational answers due to young age, extreme old age, illness, mental condition, or similar reasons. A person with mental illness can testify if they can understand and answer rationally.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "111",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "114",
+    "title": "Dumb witnesses",
+    "description": "A witness who is unable to speak may give his evidence in any other manner in which he can make it intelligible, as by writing or by signs; but such writing must be written and the signs made in open Court. Evidence so given shall be deemed to be oral evidence.",
+    "simplified_text": "A mute witness can give evidence through writing or sign language in open court. Such evidence is treated as oral evidence. This ensures that inability to speak does not prevent a person from testifying.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "112",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "115",
+    "title": "Judges and Magistrates",
+    "description": "No Judge or Magistrate shall, except upon the special order of some Court to which he is subordinate, be compelled to answer any questions as to his own conduct in Court as such Judge or Magistrate, or as to anything which came to his knowledge in Court as such Judge or Magistrate; but he may be examined as to other matters which occurred in his presence whilst he was so acting.",
+    "simplified_text": "Judges and Magistrates are generally protected from being compelled to testify about their judicial conduct or matters they learned in court. However, they can be examined about other matters that occurred in their presence while acting judicially, with permission of a superior court.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "115",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "116",
+    "title": "Communication during marriage",
+    "description": "No person who is or has been married, shall be compelled to disclose any communication made to him during marriage by any person to whom he is or has been married; nor shall he be permitted to disclose any such communication, unless the person who made it, or his representative in interest, consents, except in suits between married persons, or proceedings in which one married person is prosecuted for any crime committed against the other.",
+    "simplified_text": "Spousal communications during marriage are privileged — neither spouse can be compelled or permitted to disclose what was communicated during marriage without the other's consent. Exceptions exist for suits between the spouses or when one spouse is prosecuted for a crime against the other.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "116",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "117",
+    "title": "Evidence as to affairs of State",
+    "description": "No one shall be permitted to give any evidence derived from unpublished official records relating to any affairs of State, except with the permission of the officer at the head of the department concerned, who shall give or withhold such permission as he thinks fit.",
+    "simplified_text": "Evidence from unpublished official records relating to State affairs requires permission from the head of the relevant government department. This protects state secrets and sensitive governmental information.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "117",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "118",
+    "title": "Official communications",
+    "description": "No public officer shall be compelled to disclose communications made to him in official confidence, when he considers that the public interests would suffer by the disclosure.",
+    "simplified_text": "Public officers cannot be forced to reveal confidential official communications if disclosure would harm public interests. The officer themselves decides whether disclosure would be harmful.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "119",
+    "title": "Information as to commission of offences",
+    "description": "No Magistrate or police officer shall be compelled to say whence he got any information as to the commission of any offence, and no revenue officer shall be compelled to say whence he got any information as to the commission of any offence against the public revenue.",
+    "simplified_text": "Magistrates, police officers, and revenue officers cannot be forced to reveal their sources of information about crimes or revenue offences. This protects informants and intelligence sources.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "120",
+    "title": "Professional communications",
+    "description": "No advocate, barrister, attorney, pleader or vakil shall at any time be permitted, unless with his client's express consent, to disclose any communication made to him in the course and for the purpose of his employment as such advocate, or to state the contents or condition of any document with which he has become acquainted in the course and for the purpose of his professional employment, or to disclose any advice given by him to his client in the course and for the purpose of such employment: Provided that nothing in this section shall protect from disclosure (1) any such communication made in furtherance of any illegal purpose; (2) any fact observed by any advocate in the course of his employment showing that any crime or fraud has been committed since the commencement of his employment.",
+    "simplified_text": "Lawyer-client communications are privileged and cannot be disclosed without the client's consent. This covers communications made for professional purposes, document contents, and legal advice. Exceptions: communications in furtherance of illegal purposes, and facts showing crime or fraud committed during the engagement.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "118",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "121",
+    "title": "Section 120 to apply to interpreters, etc.",
+    "description": "The provisions of section 120 shall apply to interpreters, and the clerks or servants of advocates, barristers, pleaders, attorneys and vakils.",
+    "simplified_text": "The lawyer-client privilege extends to interpreters, clerks, and servants of lawyers. They also cannot be compelled to disclose privileged communications.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "119",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "122",
+    "title": "Privilege not waived by volunteering evidence",
+    "description": "If any party to a suit gives evidence on his own behalf, or on behalf of any co-plaintiff or co-defendant, he shall not be deemed to have consented thereby to such disclosure as is mentioned in section 120, and, if called as a witness by the adverse party, he may refuse to answer any question which would tend to such disclosure.",
+    "simplified_text": "Testifying in court does not waive lawyer-client privilege. A party who gives evidence does not thereby consent to disclosure of privileged communications, and can refuse to answer questions that would reveal privileged information.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "122",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "123",
+    "title": "Confidential communications with legal advisers",
+    "description": "No one shall be compelled to disclose to the Court any confidential communication which has taken place between him and his legal professional adviser, unless he offers himself as a witness, in which case he may be compelled to disclose any such communications as may appear to the Court necessary to be known in order to explain any evidence which he has given, but no others.",
+    "simplified_text": "Confidential communications with legal advisers are protected. If a person voluntarily testifies, they may be compelled to disclose only those privileged communications necessary to explain their testimony, but not others.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "123",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "124",
+    "title": "Production of title-deeds of witness not a party",
+    "description": "No witness who is not a party to the suit shall be compelled to produce his title-deeds to any property, or any document in virtue of which he holds any property as pledgee or mortgagee, or any document the production of which might tend to criminate him, unless he has agreed in writing to produce them with the person seeking the production of such deeds or some person through whom he claims.",
+    "simplified_text": "A witness who is not a party to the case cannot be forced to produce their property title deeds, pledge/mortgage documents, or documents that might incriminate them, unless they have given a written agreement to do so.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "124",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "125",
+    "title": "Production of documents or electronic records which another person having possession could refuse to produce",
+    "description": "No one shall be compelled to produce documents in his possession or electronic records under his control which any other person would be entitled to refuse to produce if they were in his possession or control, unless such last-mentioned person consents to their production.",
+    "simplified_text": "If a document or electronic record is in someone's possession but another person has the right to refuse its production, the possessor cannot be compelled to produce it without the entitled person's consent.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "125",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "126",
+    "title": "Witness not excused from answering on ground that answer will criminate",
+    "description": "A witness shall not be excused from answering any question as to any matter relevant to the matter in issue in any suit or in any civil or criminal proceeding, upon the ground that the answer to such question will criminate, or may tend directly or indirectly to criminate, such witness, or that it will expose, or tend directly or indirectly to expose, such witness to a penalty or forfeiture of any kind: Provided that no such answer, which a witness shall be compelled to give, shall subject him to any arrest or prosecution, or be proved against him in any criminal proceeding, except a prosecution for giving false evidence by such answer.",
+    "simplified_text": "A witness cannot refuse to answer a relevant question just because the answer might incriminate them or expose them to a penalty. However, the compelled answer cannot be used against the witness in any criminal prosecution (except for perjury). This balances the need for truth with protection against self-incrimination.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "126",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "127",
+    "title": "Accomplice",
+    "description": "An accomplice shall be a competent witness against an accused person; and a conviction is not illegal merely because it proceeds upon the uncorroborated testimony of an accomplice.",
+    "simplified_text": "An accomplice is competent to testify against a co-accused, and a conviction based solely on accomplice testimony is legally valid. However, as a rule of prudence, courts usually require corroboration of accomplice testimony before convicting.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "127",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "128",
+    "title": "Number of witnesses",
+    "description": "No particular number of witnesses shall in any case be required for the proof of any fact.",
+    "simplified_text": "There is no minimum number of witnesses required to prove a fact. Even a single credible witness's testimony can be sufficient. The quality of evidence matters, not the quantity.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "128",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "129",
+    "title": "Court to decide as to admissibility of evidence",
+    "description": "When either party proposes to give evidence of any fact, the Court may ask the party proposing to give the evidence in what manner the alleged fact, if proved, would be relevant; and the Court shall admit the evidence if it thinks that the fact, if proved, would be relevant, and not otherwise.",
+    "simplified_text": "The court decides whether proposed evidence is relevant and admissible. The party offering evidence may be asked to explain how the fact, if proved, would be relevant. Evidence is admitted only if the court is satisfied of its relevance.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "129",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "130",
+    "title": "Oral evidence referring to electronic record",
+    "description": "If oral evidence refers to the existence or contents of any electronic record, no evidence of such electronic record shall be admissible unless the same is proved in accordance with the provisions of section 39.",
+    "simplified_text": "When oral evidence refers to an electronic record, the electronic record itself must be proved in accordance with section 39's requirements for electronic evidence admissibility.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "130",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "131",
+    "title": "Party need not produce evidence not necessary",
+    "description": "Nothing in this Adhiniyam shall be construed to require any party to produce evidence which the party would not be required to produce in the ordinary course, whether by reason of privilege or any other ground.",
+    "simplified_text": "This law does not override existing privileges or grounds for not producing evidence. Parties are not required to produce evidence they are otherwise exempted from producing.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "132",
+    "chapter": "IX - Of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "132",
+    "title": "Order of production and examination of witnesses",
+    "description": "The order in which witnesses are produced and examined shall be regulated by the law and practice for the time being relating to civil and criminal procedure respectively, and in the absence of any such law, by the discretion of the Court.",
+    "simplified_text": "The order of producing and examining witnesses follows procedural law (civil or criminal). In the absence of specific rules, the court has discretion to determine the order.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "133",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "133",
+    "title": "Court to decide as to admissibility of evidence",
+    "description": "If either party proposes to give evidence of any fact, the Court may ask in what manner the alleged fact, if proved, would be relevant; and the Court shall admit the evidence if it thinks that the fact would be relevant, and not otherwise. If the fact proposed to be proved is one of which evidence is admissible only upon proof of some other fact, such last mentioned fact must be proved before evidence is given of the fact first mentioned, unless the party undertakes to give proof of such fact, and the Court is satisfied with such undertaking.",
+    "simplified_text": "The court controls evidence admissibility. If a fact's relevance depends on proving another fact first, the foundational fact must be proved first. However, the court can accept an undertaking to prove it later and admit the evidence provisionally.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "134",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "134",
+    "title": "Examination-in-chief, cross-examination and re-examination",
+    "description": "The examination of a witness by the party who calls him shall be called his examination-in-chief. The examination of a witness by the adverse party shall be called his cross-examination. The examination of a witness, subsequent to the cross-examination, by the party who called him, shall be called his re-examination.",
+    "simplified_text": "There are three stages of examining a witness: examination-in-chief (by the party who called the witness), cross-examination (by the opposing party), and re-examination (by the calling party again to clarify matters raised in cross-examination).",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "135-138",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "135",
+    "title": "Order of examinations",
+    "description": "Witnesses shall be first examined-in-chief, then (if the adverse party so desires) cross-examined, then (if the party calling him so desires) re-examined. The examination and cross-examination must relate to relevant facts but the cross-examination need not be confined to the facts to which the witness testified on his examination-in-chief. The re-examination shall be directed to the explanation of matters referred to in cross-examination; and if new matter is, by permission of the Court, introduced in re-examination, the adverse party may further cross-examine upon that matter.",
+    "simplified_text": "Witnesses are examined in order: examination-in-chief, cross-examination, then re-examination. Cross-examination can cover any relevant fact, not just what was covered in chief. Re-examination is limited to explaining matters raised in cross-examination. If new matters are introduced in re-examination, further cross-examination is allowed on those matters.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "136",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "136",
+    "title": "Cross-examination of person called to produce a document",
+    "description": "A person summoned to produce a document does not become a witness by the mere fact that he produces it, and cannot be cross-examined unless and until he is called as a witness.",
+    "simplified_text": "Merely producing a document when summoned does not make a person a witness. They cannot be cross-examined unless they are formally called as a witness. This protects document custodians from unwanted questioning.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "137-138",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "137",
+    "title": "Witnesses to character",
+    "description": "Witnesses to character may be cross-examined and re-examined.",
+    "simplified_text": "Witnesses who testify about a person's character can be subject to cross-examination and re-examination like any other witness.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "141",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "138",
+    "title": "Leading questions",
+    "description": "Any question suggesting the answer which the person putting it wishes or expects to receive, is called a leading question.",
+    "simplified_text": "A leading question is one that suggests the desired answer to the witness. For example, 'Did you see the accused strike the victim?' is a leading question because it suggests the answer 'yes'.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "142",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "139",
+    "title": "When they must not be asked",
+    "description": "Leading questions must not, if objected to by the adverse party, be asked in an examination-in-chief, or in a re-examination, except with the permission of the Court. The Court shall permit leading questions as to matters which are introductory or undisputed, or which have, in its opinion, been already sufficiently proved.",
+    "simplified_text": "Leading questions are generally not allowed during examination-in-chief or re-examination if the other side objects. Exceptions: the court permits them for introductory matters, undisputed facts, or matters already sufficiently proved.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "143",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "140",
+    "title": "When they may be asked",
+    "description": "Leading questions may be asked in cross-examination.",
+    "simplified_text": "Leading questions are freely permitted during cross-examination. This is because the purpose of cross-examination is to test the witness's credibility and accuracy.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "144",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "141",
+    "title": "Evidence as to matters in writing",
+    "description": "Any witness may be asked, whilst under examination, whether any contract, grant or other disposition of property as to which he is giving evidence, was not contained in a document, and if he says that it was, or if he is about to make any statement as to the contents of any document which is not produced, the adverse party may object to such evidence being given until the document itself is produced, or until the party who seeks to give secondary evidence has fulfilled the conditions prescribed for giving secondary evidence.",
+    "simplified_text": "A witness can be asked whether a matter they are testifying about was contained in a document. If so, the opposing party can object to oral evidence until the document is produced or conditions for secondary evidence are met. This enforces the best evidence rule.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "145",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "142",
+    "title": "Questions lawful in cross-examination",
+    "description": "When a witness is cross-examined, he may, in addition to the questions hereinbefore referred to, be asked any questions which tend: (1) to test his accuracy, veracity or credibility; (2) to discover who he is and what is his position in life; or (3) to shake his credit, by injuring his character, although the answer to such questions might tend directly or indirectly to criminate him or might expose him directly or indirectly to a penalty or forfeiture.",
+    "simplified_text": "During cross-examination, a witness can be asked questions to test their accuracy and credibility, discover their identity and position in life, or challenge their character, even if the answers might be self-incriminating. This gives broad scope to cross-examination.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "146",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "143",
+    "title": "When witness to be compelled to answer",
+    "description": "If any such question relates to a matter relevant to the suit or proceeding, the provisions of section 126 shall apply thereto. If any such question relates to a matter not relevant to the suit or proceeding, except in so far as it affects the credit of the witness by injuring his character, the Court shall decide whether or not the witness shall be compelled to answer it, and may warn the witness that he is not obliged to answer it. In exercising its discretion, the Court shall have regard to the following considerations: (1) such questions are proper if they are of such a nature that the truth of the imputation conveyed by them would seriously affect the opinion of the Court as to the credibility of the witness; (2) such questions are improper if the imputation conveyed relates to matters so remote in time, or of such a character, that the truth of the imputation would not affect the opinion of the Court.",
+    "simplified_text": "For relevant questions, the witness must answer (with protection under section 126). For questions only relevant to credibility, the court decides if the witness must answer, considering whether the imputation would seriously affect credibility. Remote or insignificant character attacks may be disallowed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "147",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "144",
+    "title": "Question not to be asked without reasonable grounds",
+    "description": "No such question as is referred to in section 143 ought to be asked, unless the person asking it has reasonable grounds for thinking that the imputation which it conveys is well-founded. Illustrations: (a) A barrister is instructed by his client that an important witness is a convicted felon. This is a reasonable ground for asking the witness whether he has been convicted. (b) A witness, of whom nothing is known, is asked at random whether he is not a pickpocket. There are no reasonable grounds for the question.",
+    "simplified_text": "Questions attacking a witness's character should only be asked if there are reasonable grounds for the imputation. Random or baseless character attacks are improper. The questioner must have some basis for believing the imputation is true.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "148",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "145",
+    "title": "Procedure of Court in case of question being asked without reasonable grounds",
+    "description": "If the Court is of opinion that any such question was asked without reasonable grounds, it may, if it was asked by any advocate or pleader, report the circumstances of the case to the High Court or other authority to which such advocate or pleader is subject in the exercise of his profession.",
+    "simplified_text": "If a lawyer asks improper character questions without reasonable grounds, the court can report the matter to the High Court or the relevant bar authority for disciplinary action.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "149",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "146",
+    "title": "Indecent and scandalous questions",
+    "description": "The Court may forbid any questions or inquiries which it regards as indecent or scandalous, although such questions or inquiries may have some bearing on the questions before the Court, unless they relate to facts in issue, or to matters necessary to be known in order to determine whether or not the facts in issue existed.",
+    "simplified_text": "Courts can prohibit indecent or scandalous questions even if somewhat relevant, unless they directly relate to facts in issue or are necessary to determine whether facts in issue existed.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "151-152",
+    "chapter": "X - Of the Examination of Witnesses",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "147",
+    "title": "Improper admission of evidence not ground for new trial or reversal",
+    "description": "The improper admission or rejection of evidence shall not be ground of itself for a new trial or reversal of any decision in any case if it shall appear to the Court before which such objection is raised that, independently of the evidence objected to and admitted, there was sufficient evidence to justify the decision, or that, if the rejected evidence had been received, it ought not to have varied the decision.",
+    "simplified_text": "Even if a court wrongly admitted or rejected evidence, this alone is not enough to overturn the judgment if the result would have been the same anyway. The appellate court looks at whether the mistake actually affected the outcome. If there was enough other evidence to support the decision, the judgment stands.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "167",
+    "chapter": "XI - Improper Admission and Rejection of Evidence",
+    "categories": [
+      "evidence-law",
+      "court-procedure"
+    ]
+  },
+  {
+    "section_number": "148",
+    "title": "Court to give reasons for admission or rejection of evidence",
+    "description": "Whenever the Court decides any question as to the admissibility of evidence, it shall state its reasons for its decision in its judgment or order.",
+    "simplified_text": "When a court decides to allow or reject evidence, it must give reasons for its decision. This ensures transparency and allows the higher court to review whether the decision was correct if the case is appealed. Judges cannot simply accept or reject evidence without explanation.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": "136 (part)",
+    "chapter": "XI - Improper Admission and Rejection of Evidence",
+    "categories": [
+      "evidence-law"
+    ]
+  },
+  {
+    "section_number": "149",
+    "title": "Electronic and digital records — scope and application",
+    "description": "The provisions of this Chapter shall apply to all electronic and digital records including records generated, received, stored or transmitted by electronic, digital, magnetic, optical or any other similar means. This Chapter applies to electronic communications, social media content, digital photographs, audio and video recordings, computer-generated documents, and any other form of digital evidence.",
+    "simplified_text": "This chapter covers all types of digital evidence including emails, WhatsApp messages, social media posts, digital photos, CCTV footage, audio recordings, computer files, and any other electronic data. These provisions are the BSA's major innovation, providing a dedicated framework for handling digital evidence in Indian courts.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "150",
+    "title": "Admissibility of electronic and digital records as evidence",
+    "description": "Electronic and digital records shall be admissible as evidence in any legal proceeding, subject to the conditions specified in this Adhiniyam. Such records shall have the same legal effect, validity and enforceability as paper-based records, provided they comply with the requirements of this Chapter.",
+    "simplified_text": "Electronic and digital records are now equally valid as paper documents in court. An email contract is as legally valid as a paper contract. A digital photograph is as good as a printed one. However, they must meet certain conditions specified in this law to be accepted as evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "151",
+    "title": "Authentication of electronic records",
+    "description": "An electronic record shall be authenticated by means of an electronic signature or any other reliable method of authentication as may be specified by the Central Government. The authentication shall identify the person and indicate that person's approval of the information contained in the electronic record.",
+    "simplified_text": "Electronic records must be authenticated (verified as genuine) using electronic signatures or other government-approved methods. Authentication proves who created or approved the digital document. For example, digitally signing a contract with an Aadhaar-based e-sign authenticates both your identity and your approval of the contract terms.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "152",
+    "title": "Preservation and integrity of electronic records",
+    "description": "Any person who is required to maintain electronic records shall ensure the integrity of the electronic record by maintaining it in the format in which it was originally generated, sent or received, or in a format which can be demonstrated to represent accurately the information originally generated, sent or received. The information contained in the electronic record shall remain complete and unaltered, apart from the addition of any endorsement and any change which arises in the normal course of communication, storage and display.",
+    "simplified_text": "If you are required to keep electronic records, you must preserve them properly. The records must be kept in their original format or a format that accurately represents the original. They must remain complete and unaltered. For example, if you receive an important email, you should not edit it — keep it in its original form.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "153",
+    "title": "Certificate for production of electronic records",
+    "description": "A certificate under this section shall be provided by a person occupying a responsible official position in relation to the operation of the relevant device or the management of the relevant activities, identifying the electronic record, describing the manner in which it was produced, providing the particulars of the device involved, and dealing with the conditions under which the electronic record was produced. Such certificate shall be evidence of any matter stated therein.",
+    "simplified_text": "When presenting electronic evidence in court, a certificate must be provided by a responsible person (like an IT manager or system administrator) who can confirm how the electronic record was created, which device produced it, and that the device was working properly. Without this certificate, your electronic evidence may be rejected by the court.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "154",
+    "title": "Electronic signature and electronic signature certificate",
+    "description": "The Court shall presume that the subscriber of an electronic signature accepted the Electronic Signature Certificate and that the information listed in the certificate is correct, unless the contrary is proved. Where an electronic signature is required by law, that requirement is satisfied if the electronic record is authenticated by means of an electronic signature in accordance with the provisions of the Information Technology Act, 2000.",
+    "simplified_text": "Courts trust the information in Electronic Signature Certificates and presume it is correct. If any law requires a signature, an electronic signature meeting IT Act standards satisfies that requirement. This means you can sign documents digitally for legal purposes, including government forms, contracts, and court filings.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "155",
+    "title": "Secure electronic records and secure electronic signatures",
+    "description": "The Court shall presume, unless contrary is proved, that a secure electronic record has not been altered since the specific point of time to which the secure status relates, and that a secure electronic signature is affixed by the subscriber with the intention of signing or approving the electronic record. A security procedure for the purpose of verifying the integrity of an electronic record or authenticating an electronic signature shall be as prescribed by the Central Government.",
+    "simplified_text": "If an electronic record or signature has been secured using government-prescribed security methods (like encryption or blockchain), the court presumes it has not been tampered with. This gives strong legal protection to properly secured digital documents.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "156",
+    "title": "Proof of digital evidence by expert testimony",
+    "description": "Where the authenticity, integrity or reliability of any electronic or digital record is in question, the Court may require expert testimony from a person having special knowledge of computer science, information technology, digital forensics or any other relevant field to establish the authenticity, integrity and reliability of such record.",
+    "simplified_text": "When there is a dispute about whether digital evidence is genuine, the court can call for expert testimony from digital forensics experts, IT professionals, or computer scientists. These experts can examine the evidence for signs of tampering, verify its origin, and confirm its reliability.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "157",
+    "title": "Examination of electronic evidence",
+    "description": "The Court may, on its own motion or on the application of any party, direct the examination of any electronic record by an examiner of electronic evidence appointed under the Information Technology Act, 2000, or by any other person having special knowledge regarding electronic records. The report of such examiner or person shall be admissible as evidence.",
+    "simplified_text": "Courts can appoint official electronic evidence examiners (under the IT Act) or other qualified experts to examine digital evidence. Their examination report is admissible as evidence. This is useful when the court needs independent verification of electronic records.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "158",
+    "title": "Production of electronic records from proper custody",
+    "description": "Electronic records produced from proper custody shall be presumed to be genuine. Proper custody includes custody of the person who would naturally have possession of the electronic record, or of any person authorised to maintain such records, or from any server, database or electronic storage system where such records are ordinarily maintained.",
+    "simplified_text": "Electronic records kept in proper custody (the right person's device, an official server, or an authorised database) are presumed genuine. For example, an email produced from the company's official email server, or bank records from the bank's database, are presumed authentic because they come from where they should naturally be stored.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "159",
+    "title": "Admissibility of electronic communications",
+    "description": "Electronic communications including electronic mail, instant messages, social media communications, voice over internet protocol communications, and other forms of electronic messaging shall be admissible as evidence, provided they are authenticated and their integrity is established in accordance with the provisions of this Chapter.",
+    "simplified_text": "Emails, WhatsApp messages, Facebook posts, Instagram messages, video calls, and other digital communications are admissible as evidence if properly authenticated. Screenshots alone may not be sufficient — proper authentication through certificates or expert verification is recommended.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "160",
+    "title": "Admissibility of social media content",
+    "description": "Content posted on social media platforms, including text posts, images, videos, comments and metadata associated therewith, shall be admissible as evidence if authenticated in accordance with this Chapter. The Court may take into account the metadata, timestamps, location data and other technical information associated with such content for the purpose of establishing its authenticity and relevance.",
+    "simplified_text": "Social media posts on platforms like Facebook, Twitter, Instagram and YouTube are admissible as evidence. This includes the actual post plus metadata like timestamps, location tags, and likes. Courts can use this technical data to verify when and where a post was made.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "161",
+    "title": "Admissibility of audio and video recordings",
+    "description": "Audio and video recordings, including recordings made by closed-circuit television cameras, body-worn cameras, mobile phones and other electronic devices, shall be admissible as evidence, subject to their authenticity being established in accordance with this Chapter. The Court may consider the chain of custody, metadata and any expert evidence regarding the integrity of such recordings.",
+    "simplified_text": "CCTV footage, mobile phone videos, body camera recordings, and audio recordings are all admissible as evidence if their authenticity is proved. The court will look at who had possession of the recording (chain of custody), the recording's metadata (date, time, device information), and may ask for expert analysis to confirm it has not been tampered with.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "162",
+    "title": "Admissibility of computer-generated documents",
+    "description": "Documents generated by a computer in the ordinary course of its use, including automated reports, logs, analytics and system-generated records, shall be admissible as evidence, subject to a certificate under section 153 being provided. The certificate must confirm that the computer was operating properly and that the document accurately reflects the data fed into or processed by the computer.",
+    "simplified_text": "Computer-generated documents like system logs, automated reports, analytics data, and transaction records are admissible as evidence with a proper Section 153 certificate. For example, bank transaction logs, website access logs, GPS tracking records, and automated billing systems produce evidence that courts will accept if properly certified.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "163",
+    "title": "Chain of custody for electronic evidence",
+    "description": "The party relying on electronic evidence shall establish the chain of custody of such evidence, showing that the evidence has been handled and preserved in a manner that ensures its integrity from the time of its creation or collection to the time of its production before the Court. Any break in the chain of custody may affect the weight to be given to such evidence.",
+    "simplified_text": "When presenting digital evidence, you must show a clear trail of who handled it from creation to court presentation. Every person who accessed, copied, or stored the evidence must be documented. If there are gaps in this chain, the court may give less weight to the evidence.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "164",
+    "title": "Hash value and digital fingerprinting",
+    "description": "For the purpose of establishing the integrity of electronic evidence, a hash value or digital fingerprint of the electronic record may be generated at the time of its collection or seizure. The hash value shall serve as evidence that the electronic record has not been altered subsequent to its collection or seizure. The hash algorithm used shall be one that is accepted as reliable by competent authorities.",
+    "simplified_text": "A hash value is like a digital fingerprint for electronic evidence — a unique code generated from the data. If even one bit of the data changes, the hash value changes completely. By recording the hash value when evidence is first collected and comparing it later, courts can verify the evidence has not been tampered with.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "165",
+    "title": "Forensic image and cloning of electronic devices",
+    "description": "For the purpose of preserving electronic evidence, a forensic image or clone of the electronic device or storage media containing such evidence may be created. Such forensic image or clone shall be admissible as evidence to the same extent as the original device or storage media, provided it is verified by hash value comparison or other reliable means.",
+    "simplified_text": "Police and forensic experts can create an exact copy (forensic image or clone) of a phone, computer, or hard drive for evidence purposes. This copy is legally equal to the original if verified by hash value comparison. This allows investigators to examine the copy while keeping the original device safely preserved.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "166",
+    "title": "Metadata as evidence",
+    "description": "Metadata associated with an electronic record, including but not limited to creation date, modification date, author information, file size, file type, geolocation data, device information and access logs, shall be admissible as evidence for the purpose of establishing the authenticity, origin, creation, modification or transmission of such electronic record.",
+    "simplified_text": "Metadata is hidden information embedded in digital files — like when a photo was taken, which device took it, and the GPS location. This metadata is admissible as evidence. A photograph's metadata can prove it was taken at a specific location on a specific date, which can confirm or contradict a person's alibi.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "167",
+    "title": "Cloud-stored electronic records",
+    "description": "Electronic records stored on cloud computing platforms or remote servers shall be admissible as evidence, provided the conditions of admissibility under this Chapter are met. The fact that an electronic record is stored on a server located outside India shall not by itself render such record inadmissible, provided it can be authenticated and its integrity established.",
+    "simplified_text": "Data stored on cloud services (like Google Drive, iCloud, AWS, or Dropbox) and remote servers is admissible as evidence. Even if the server is located outside India, the evidence is still admissible if properly authenticated. This is important because most modern data is stored on cloud servers that may be located anywhere in the world.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "168",
+    "title": "Internet of Things and device-generated data",
+    "description": "Data generated by Internet of Things devices, sensors, wearable technology, smart devices and other connected devices shall be admissible as evidence, subject to the provisions of this Chapter. Such data may include location data, health data, environmental data, usage patterns and other information automatically recorded by such devices.",
+    "simplified_text": "Data from smart devices, fitness trackers, smart home systems, vehicle GPS, and other IoT (Internet of Things) devices is admissible as evidence. For example, data from a smartwatch showing heart rate spikes, a smart home camera recording, or a vehicle's GPS tracking can all be used in court.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "169",
+    "title": "Power of Court to direct production of electronic records",
+    "description": "The Court may, at any stage of any suit, appeal or proceeding, direct any party to produce any electronic record in his possession or control, or direct any person having charge of any server, database or electronic system to produce any electronic record stored therein. The Court may also direct the preservation of electronic records pending the conclusion of proceedings.",
+    "simplified_text": "Courts have the power to order anyone — a party to the case, a company, or even an internet service provider — to produce electronic records. Courts can also order that electronic evidence be preserved (not deleted) while a case is ongoing. This is important because digital data can be easily deleted.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  },
+  {
+    "section_number": "170",
+    "title": "Power of Court to appoint expert for electronic evidence",
+    "description": "The Court may, on its own motion or on the application of any party, appoint an independent expert to examine, analyse and report on any electronic evidence. The expert shall have qualifications and experience in digital forensics, computer science, information technology or any other relevant field. The fees and expenses of such expert shall be borne as the Court may direct. The report of such expert shall be treated as evidence and may be relied upon by the Court in arriving at its decision.",
+    "simplified_text": "Courts can appoint independent digital forensics experts to examine electronic evidence. These experts analyse data for authenticity, look for tampering, recover deleted data, and provide technical opinions. Their report is treated as evidence. This is the court's tool for dealing with complex digital evidence that requires specialised technical knowledge.",
+    "punishment": null,
+    "is_bailable": null,
+    "is_cognizable": null,
+    "ipc_equivalent": null,
+    "chapter": "XII - Electronic and Digital Records",
+    "categories": [
+      "evidence-law",
+      "digital-evidence"
+    ]
+  }
+]

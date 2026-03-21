@@ -1,0 +1,403 @@
+{
+  "summary": {
+    "total": 19,
+    "passed": 18,
+    "failed": 1,
+    "pass_rate": 94.7
+  },
+  "by_language": {
+    "hi": {
+      "passed": 18,
+      "failed": 1
+    }
+  },
+  "by_law_code": {
+    "BNS": {
+      "passed": 1,
+      "failed": 0
+    },
+    "IPC": {
+      "passed": 1,
+      "failed": 0
+    },
+    "CONSTITUTION": {
+      "passed": 0,
+      "failed": 1
+    },
+    "CrPC": {
+      "passed": 1,
+      "failed": 0
+    },
+    "BNSS": {
+      "passed": 1,
+      "failed": 0
+    },
+    "MVA": {
+      "passed": 1,
+      "failed": 0
+    },
+    "TPA": {
+      "passed": 1,
+      "failed": 0
+    },
+    "RERA": {
+      "passed": 1,
+      "failed": 0
+    },
+    "BSA": {
+      "passed": 1,
+      "failed": 0
+    },
+    "IT_ACT": {
+      "passed": 1,
+      "failed": 0
+    },
+    "CONSUMER_PROTECTION": {
+      "passed": 1,
+      "failed": 0
+    },
+    "DV_ACT": {
+      "passed": 1,
+      "failed": 0
+    },
+    "NI_ACT": {
+      "passed": 1,
+      "failed": 0
+    },
+    "ARBITRATION": {
+      "passed": 1,
+      "failed": 0
+    },
+    "LABOUR_CODES": {
+      "passed": 1,
+      "failed": 0
+    },
+    "POCSO": {
+      "passed": 1,
+      "failed": 0
+    },
+    "SC_ST_ACT": {
+      "passed": 1,
+      "failed": 0
+    },
+    "HINDU_MARRIAGE": {
+      "passed": 1,
+      "failed": 0
+    },
+    "GENERAL": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "results": [
+    {
+      "test": 1,
+      "lang": "hi",
+      "law_code": "BNS",
+      "question": "What is the punishment for murder under BNS Section 103?",
+      "status": "PASS",
+      "elapsed": 40.1,
+      "rag_count": 8,
+      "rag_codes": [
+        "BNS"
+      ],
+      "answer_len": 703,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**हत्या के लिए दंड**\n\nBNS भाग VI, अधिनियम 103 के अनुसार, जीवन की सजा काट रहे व्यक्ति द्वारा हत्या करने पर, उन्हें मृत्यु दंड या जीवन की सजा दी जा सकती है।\n\nयहां कुछ महत्वपूर्ण बिंदु हैं:\n\n*   मृत्यु द"
+    },
+    {
+      "test": 2,
+      "lang": "hi",
+      "law_code": "IPC",
+      "question": "What is Section 420 IPC and what is the punishment for cheating?",
+      "status": "PASS",
+      "elapsed": 43.1,
+      "rag_count": 8,
+      "rag_codes": [
+        "IPC"
+      ],
+      "answer_len": 663,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**Section 420 IPC: Cheating and Dishonestly Inducing Delivery of Property**\n\nSection 420 IPC का अर्थ है कि किसी व्यक्ति को धोखा देकर उनके पास मौजूद संपत्ति को देने या बदलने के लिए मजबूर करना। यह एक गं"
+    },
+    {
+      "test": 3,
+      "lang": "hi",
+      "law_code": "CONSTITUTION",
+      "question": "What are my fundamental rights under Article 21 of the Indian Constitution?",
+      "status": "ERROR",
+      "elapsed": 180.0,
+      "errors": [
+        "EXC:ReadTimeout"
+      ]
+    },
+    {
+      "test": 4,
+      "lang": "hi",
+      "law_code": "CrPC",
+      "question": "What is the procedure for filing an FIR under CrPC Section 154?",
+      "status": "PASS",
+      "elapsed": 51.4,
+      "rag_count": 6,
+      "rag_codes": [
+        "CrPC"
+      ],
+      "answer_len": 770,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**FIR फाइल करने की प्रक्रिया**\n\nआपको पुलिस स्टेशन में जाना होगा और अपनी शिकायत दर्ज करनी होगी। पुलिस अधिकारी आपकी शिकायत सुनेंगे और एक FIR नंबर देंगे।\n\n**कदम 1: पुलिस स्टेशन जाना**\n\nआपको अपने निकटतम प"
+    },
+    {
+      "test": 5,
+      "lang": "hi",
+      "law_code": "BNSS",
+      "question": "What is the process for Zero FIR under BNSS?",
+      "status": "PASS",
+      "elapsed": 87.1,
+      "rag_count": 8,
+      "rag_codes": [
+        "CONSUMER_PROTECTION",
+        "CONSTITUTION",
+        "BNSS"
+      ],
+      "answer_len": 949,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**Zero FIR under BNSS: एक शून्य एफआईआर के लिए प्रक्रिया**\n\nएक शून्य एफआईआर (Zero FIR) एक ऐसी एफआईआर है जो किसी भी पुलिस स्टेशन में दर्ज की जा सकती है, चाहे वह घटनास्थल से दूर हो या न हो।\n\nBNSS के अनुस"
+    },
+    {
+      "test": 6,
+      "lang": "hi",
+      "law_code": "MVA",
+      "question": "What is the penalty for drunk driving under Motor Vehicles Act?",
+      "status": "PASS",
+      "elapsed": 25.4,
+      "rag_count": 8,
+      "rag_codes": [
+        "MVA"
+      ],
+      "answer_len": 394,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**पीने के बाद वाहन चलाने के लिए दंड**\n\nमोटर वाहन अधिनियम, 1988 के अनुसार, पीने के बाद वाहन चलाने के लिए निम्नलिखित दंड लग सकते हैं:\n\n* पहली बार: 6 महीने की कैद या ₹10,000 का जुर्माना या दोनों\n* दूसरी "
+    },
+    {
+      "test": 7,
+      "lang": "hi",
+      "law_code": "TPA",
+      "question": "What is a sale deed under Transfer of Property Act?",
+      "status": "PASS",
+      "elapsed": 42.0,
+      "rag_count": 8,
+      "rag_codes": [
+        "TPA"
+      ],
+      "answer_len": 631,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**विक्रय देयता (Sale Deed)**: एक विक्रय देयता एक ऐसा दस्तावेज है जिसमें किसी संपत्ति का विक्रय करने वाला व्यक्ति अपनी संपत्ति का हस्तांतरण दूसरे व्यक्ति को करता है। यह दस्तावेज संपत्ति के मालिकाना हकद"
+    },
+    {
+      "test": 8,
+      "lang": "hi",
+      "law_code": "RERA",
+      "question": "Builder has delayed my flat by 2 years. What can I do under RERA?",
+      "status": "PASS",
+      "elapsed": 53.7,
+      "rag_count": 8,
+      "rag_codes": [
+        "RERA"
+      ],
+      "answer_len": 1079,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपके अधिकारों के बारे में जानकारी**\nआपके प्रोजेक्ट के 2 साल के देरी से आपके घर की डिलीवरी हुई है। इस स्थिति में आप RERA के तहत क्या कर सकते हैं?\n**कार्रवाई के लिए आपके पास 2 विकल्प हैं**:\n1. **पूर्ण"
+    },
+    {
+      "test": 9,
+      "lang": "hi",
+      "law_code": "BSA",
+      "question": "How is electronic evidence admissible under Bharatiya Sakshya Adhiniyam?",
+      "status": "PASS",
+      "elapsed": 66.4,
+      "rag_count": 8,
+      "rag_codes": [
+        "BSA"
+      ],
+      "answer_len": 1502,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**इलेक्ट्रॉनिक सबूत की प्रवेश्यता**\n\nभारतीय साक्ष्य अधिनियम, 2023 (बीएसए) में इलेक्ट्रॉनिक सबूत की प्रवेश्यता के नियमों के अनुसार, इलेक्ट्रॉनिक सबूत को अदालत में पेश किया जा सकता है।\n\n**इलेक्ट्रॉनिक स"
+    },
+    {
+      "test": 10,
+      "lang": "hi",
+      "law_code": "IT_ACT",
+      "question": "Someone hacked my social media account. What sections of IT Act apply?",
+      "status": "PASS",
+      "elapsed": 42.6,
+      "rag_count": 8,
+      "rag_codes": [
+        "IT_ACT"
+      ],
+      "answer_len": 644,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपके सोशल मीडिया अकाउंट की हैकिंग के लिए आईटी एक्ट के कौन से अनुभाग लागू होंगे?**\n\nहैकिंग के मामले में आईटी एक्ट के **सेक्शन 66** के प्रावधान लागू होंगे। यह अनुभाग 'कंप्यूटर संबंधित अपराध' को संबोधि"
+    },
+    {
+      "test": 11,
+      "lang": "hi",
+      "law_code": "CONSUMER_PROTECTION",
+      "question": "How to file a consumer complaint for defective product?",
+      "status": "PASS",
+      "elapsed": 50.7,
+      "rag_count": 8,
+      "rag_codes": [
+        "CONSUMER_PROTECTION"
+      ],
+      "answer_len": 1091,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपको कैसे एक उपभोक्ता शिकायत दर्ज करें**\n\nएक उपभोक्ता शिकायत दर्ज करने के लिए, आपको निम्नलिखित चरणों का पालन करना होगा:\n\n1. **शिकायत का विवरण**: अपनी शिकायत का विवरण तैयार करें जिसमें शामिल हों:\n\n* "
+    },
+    {
+      "test": 12,
+      "lang": "hi",
+      "law_code": "DV_ACT",
+      "question": "What protection can I get under Domestic Violence Act?",
+      "status": "PASS",
+      "elapsed": 59.4,
+      "rag_count": 8,
+      "rag_codes": [
+        "DV_ACT"
+      ],
+      "answer_len": 1455,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपको घरेलू हिंसा अधिनियम के तहत क्या सुरक्षा मिल सकती है?**\n\nघरेलू हिंसा अधिनियम के तहत आप निम्नलिखित सुरक्षा का लाभ उठा सकते हैं:\n\n*   **संरक्षण आदेश**: आपके पति या परिवार के किसी सदस्य द्वारा किए "
+    },
+    {
+      "test": 13,
+      "lang": "hi",
+      "law_code": "NI_ACT",
+      "question": "What is the procedure for cheque bounce case under Section 138?",
+      "status": "PASS",
+      "elapsed": 42.8,
+      "rag_count": 8,
+      "rag_codes": [
+        "NI_ACT"
+      ],
+      "answer_len": 912,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**चेक बाउंस के मामले में धारा 138 के अनुसार कार्रवाई की प्रक्रिया**\n\nचेक बाउंस के मामले में धारा 138 के अनुसार, पेमेंट के लिए चेक देने वाले व्यक्ति (ड्रॉवर) को दंडित किया जा सकता है।\n\nचेक बाउंस के माम"
+    },
+    {
+      "test": 14,
+      "lang": "hi",
+      "law_code": "ARBITRATION",
+      "question": "How to challenge an arbitral award under Section 34?",
+      "status": "PASS",
+      "elapsed": 50.6,
+      "rag_count": 8,
+      "rag_codes": [
+        "BNS",
+        "CrPC",
+        "CONSUMER_PROTECTION",
+        "CONSTITUTION",
+        "BNSS",
+        "ARBITRATION",
+        "DV_ACT",
+        "BSA"
+      ],
+      "answer_len": 1064,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**Section 34 Arbitral Award Challenge: A Step-by-Step Guide**\n\nयदि आप एक विवादित न्यायाधीश के निर्णय को चुनौती देना चाहते हैं, तो आपको निम्नलिखित चरणों का पालन करना होगा:\n\n1. **समय सीमा का ध्यान रखें*"
+    },
+    {
+      "test": 15,
+      "lang": "hi",
+      "law_code": "LABOUR_CODES",
+      "question": "My employer has not paid salary for 3 months. What are my rights?",
+      "status": "PASS",
+      "elapsed": 48.3,
+      "rag_count": 8,
+      "rag_codes": [
+        "LABOUR_CODES"
+      ],
+      "answer_len": 907,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपके अधिकार**: आपके नियोक्ता ने 3 महीने से वेतन नहीं दिया है, जो एक गंभीर मुद्दा है। आप अपने अधिकारों के अनुसार कार्रवाई कर सकते हैं:\n\n1. **वेतन का भुगतान**: आपको अपने नियोक्ता से वेतन का भुगतान करन"
+    },
+    {
+      "test": 16,
+      "lang": "hi",
+      "law_code": "POCSO",
+      "question": "What is the procedure to report child abuse under POCSO Act?",
+      "status": "PASS",
+      "elapsed": 61.0,
+      "rag_count": 8,
+      "rag_codes": [
+        "POCSO"
+      ],
+      "answer_len": 1105,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**POCSO Act Reporting Procedure**\n\nआपको अपने जिले के **स्पेशल जुवेनाइल पुलिस यूनिट (SJPU)** या **लोकल पुलिस** को संपर्क करना होगा। यदि आप एक बच्चे को देख रहे हैं जिस पर शारीरिक शोषण का आरोप है, तो आपक"
+    },
+    {
+      "test": 17,
+      "lang": "hi",
+      "law_code": "SC_ST_ACT",
+      "question": "What legal action can I take for caste discrimination under SC ST Act?",
+      "status": "PASS",
+      "elapsed": 71.0,
+      "rag_count": 8,
+      "rag_codes": [
+        "SC_ST_ACT"
+      ],
+      "answer_len": 1886,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपको क्या करना है:**\n\nकास्ट डिस्क्रिमिनेशन के लिए SC/ST एक्ट के तहत कानूनी कार्रवाई करने के लिए, पहले यह सुनिश्चित करें कि घटना SC/ST एक्ट के तहत गंभीर है। यदि हाँ, तो निम्नलिखित कदम उठाएं:\n\n1. **FI"
+    },
+    {
+      "test": 18,
+      "lang": "hi",
+      "law_code": "HINDU_MARRIAGE",
+      "question": "What are the grounds for divorce under Hindu Marriage Act?",
+      "status": "PASS",
+      "elapsed": 39.8,
+      "rag_count": 8,
+      "rag_codes": [
+        "HINDU_MARRIAGE"
+      ],
+      "answer_len": 1139,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**Grounds for Divorce under Hindu Marriage Act:**\n\n1. **Adultery**: If your spouse has committed adultery, you can seek divorce.\n2. **Cruelty**: If your spouse has been cruel to you, you can seek divo"
+    },
+    {
+      "test": 19,
+      "lang": "hi",
+      "law_code": "GENERAL",
+      "question": "How to file an FIR in India?",
+      "status": "PASS",
+      "elapsed": 120.8,
+      "rag_count": 8,
+      "rag_codes": [
+        "CONSTITUTION",
+        "BNSS"
+      ],
+      "answer_len": 687,
+      "confidence": 0.9,
+      "errors": [],
+      "answer_preview": "**आपको पुलिस स्टेशन में FIR दाखिल करनी चाहिए**\n\nआपको निम्नलिखित चरणों का पालन करना होगा:\n1. **पुलिस स्टेशन का पता जानें**: अपने निकटतम पुलिस स्टेशन का पता और संपर्क जानकारी जानें।\n2. **पुलिस अधिकारी स"
+    }
+  ]
+}

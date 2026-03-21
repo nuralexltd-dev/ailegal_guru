@@ -1,0 +1,88 @@
+[
+  {
+    "test": 1,
+    "lang": "pa",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 81.6,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 2,
+    "lang": "pa",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "PASS",
+    "elapsed": 65.9,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 468,
+    "script_ratio": 1.594,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "**ਕੁਲਪੇਬਲ ਹਾਊਸਿਕਾਈਡ ਅਤੇ ਮਰਡਰ ਵਿਚ ਫਰਕ**: ਕੁਲਪੇਬਲ ਹਾਊਸਿਕਾਈਡ ਅਤੇ ਮਰਡਰ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਮੌਤ ਹੋ ਜਾਂਦੀ ਹੈ। ਪਰ ਇਹ ਦੋਵੇਂ ਹੀ ਅਫ਼ਸੋਸਨੇਕ ਹਨ। **ਕੁਲਪੇਬਲ ਹਾਊਸਿਕਾਈਡ** ਉਸ ਹਾਲਤ ਵਿਚ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਮੌਤ ਹੋ ਜਾਂਦੀ ਹੈ ਅਤੇ ਉਸ ਦੀ ਮੌਤ ਦਾ ਕਾਰਨ ਉਸ ਦੀ ਮੌਤ ਦੇ ਸਮੇਂ ਉਹ ਵਿਅਕਤੀ ਜਿਸ ਨੇ ਮੌਤ ਦਿੱਤੀ ਹੈ ਉਹ ਵਿਅਕਤੀ"
+  },
+  {
+    "test": 3,
+    "lang": "pa",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "FAIL",
+    "elapsed": 197.1,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 1004,
+    "script_ratio": 1.77,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(197s)"
+    ],
+    "answer_preview": "{\n  \"answer\": \"**ਥੀਫਟ ਦੇ ਲਈ ਬੀ.ਐਨ.ਐਸ. ਦੇ ਪ੍ਰੋਵੀਜ਼ਨਸ**\\n\\nਥੀਫਟ ਦੇ ਲਈ ਬੀ.ਐਨ.ਐਸ. ਵਿੱਚ ਕੁਝ ਪ੍ਰੋਵੀਜ਼ਨਸ ਹਨ:\\n\\n* ਬੀ.ਐਨ.ਐਸ. ਸੈਕਸ਼ਨ 300 ਵਿੱਚ ਥੀਫਟ ਦਾ ਵਰਣਨ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਹ ਧਾਰਾ ਇਹ ਦੱਸਦੀ ਹੈ ਕਿ ਕਿਸੇ ਵੀ ਵਿਅਕਤੀ ਨੇ ਕਿਸੇ ਹੋਰ ਦੀ ਮਲਕੀਅਤ ਵਾਲੀ ਚੀਜ਼ ਨੂੰ ਅਨੁਮਤੀ ਤੋਂ ਬਿਨਾਂ ਚੋਰੀ ਕਰਨ ਦੀ ਕਿਸੇ ਵੀ ਕਿਸਮ ਦੀ ਕਾਰਵਾਈ ਨੂੰ ਥੀਫਟ ਕਿਹਾ ਜ"
+  },
+  {
+    "test": 4,
+    "lang": "pa",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 103.2,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 5,
+    "lang": "pa",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  }
+]

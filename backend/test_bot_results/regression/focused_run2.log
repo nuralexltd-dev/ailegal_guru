@@ -1,0 +1,15 @@
+  Resuming: 32 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 5 languages = 95 tests
+  Remaining: 63 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 12:02:24
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Hindi (hi) — 6 tests
+  ✓ [33/95] hi|ARBITRATION          (116.1s)
+  ✓ [34/95] hi|LABOUR_CODES         (106.8s)
+  ✗ [35/95] hi|POCSO                (103.6s) [NOT_TRANSLATED]
+  ✓ [36/95] hi|SC_ST_ACT            (114.1s)
+  ✗ [37/95] hi|HINDU_MARRIAGE       (128.2s) [NOT_TRANSLATED]

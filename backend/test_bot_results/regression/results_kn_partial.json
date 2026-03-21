@@ -1,0 +1,90 @@
+[
+  {
+    "test": 1,
+    "lang": "kn",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 162.7,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 2,
+    "lang": "kn",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 3,
+    "lang": "kn",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "kn",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "FAIL",
+    "elapsed": 120.9,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 311,
+    "script_ratio": 1.76,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(121s)"
+    ],
+    "answer_preview": "**ಕ್ರಿಮಿನಲ್ ಇಂಟಿಮಿಡೇಷನ್ ಯಾವುದು?** ಕ್ರಿಮಿನಲ್ ಇಂಟಿಮಿಡೇಷನ್ ಎಂದರೆ ವ್ಯಕ್ತಿಯ ವ್ಯಕ್ತಿತ್ವದ ವಿರುದ್ಧ ಹಾನಿಯನ್ನು ಅಪಾಯಕಾರಿಯಾಗಿ ಹೇಳಿಕೊಳ್ಳುವುದು. ಉದಾಹರಣೆಗೆ, ಕೋಟಿಗೆ ಹಾನಿ ಮಾಡಲು ಅಪಾಯಕಾರಿ ಹೇಳಿಕೊಳ್ಳುವುದು, ವ್ಯಕ್ತಿಯ ಸಂಪತ್ತಿಗೆ ಹಾನಿ ಮಾಡಲು ಅಪಾಯಕಾರಿ ಹೇಳಿಕೊಳ್ಳುವುದು, ಅಥವಾ ವ್ಯಕ್ತಿಯ ವ್ಯಕ್ತಿತ್ವದ ವಿರುದ್ಧ ಹಾನಿಯನ್ನು ಅಪಾಯಕಾರಿಯಾಗಿ ಹೇಳಿ"
+  },
+  {
+    "test": 5,
+    "lang": "kn",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "FAIL",
+    "elapsed": 298.8,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 327,
+    "script_ratio": 1.698,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(299s)"
+    ],
+    "answer_preview": "**ಕಿಡ್ನಾಪಿಂಗ್ ಕೆಡೆಗೆ ಶಿಕ್ಷೆ**\nಕಿಡ್ನಾಪಿಂಗ್ ಕೆಡೆಗೆ ಶಿಕ್ಷೆ ಭಾರತೀಯ ನ್ಯಾಯ ಸಂಹಿತೆಯ ಭಾಗ 137 ರಲ್ಲಿ ವಿವರಿಸಲಾಗಿದೆ. ಇದರ ಪ್ರಕಾರ, ವ್ಯಕ್ತಿಯನ್ನು ಕಿಡ್ನಾಪ್ ಮಾಡಿ ಅವರ ಮರಣಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು ಎಂಬ ಉದ್ದೇಶದಿಂದ ಕಿಡ್ನಾಪಿಂಗ್ ಮಾಡಿದರೆ, ಅದಕ್ಕೆ ಶಿಕ್ಷೆಯು ಜೀವ ದಂಡನೆ ಅಥವಾ ಮರಣ ದಂಡನೆ ಆಗಿರುತ್ತದೆ.\nಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಭಾರತೀಯ ನ್ಯಾಯ ಸಂಹಿತೆಯ "
+  }
+]

@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import { useEffect, useRef, useState } from 'react';
 import {
   Scale, MessageSquare, Users, FileText, ArrowRight, Shield, BookOpen,
-  Sparkles, ChevronRight, Search, Bot, Mic, Globe, Zap, Clock,
-  CheckCircle2, Languages, Gavel, Building2,
+  Sparkles, ChevronRight, Search, Bot, Mic, Globe, Zap,
+  Languages, Gavel,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 

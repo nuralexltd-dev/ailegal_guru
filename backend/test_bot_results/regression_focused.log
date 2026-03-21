@@ -1,0 +1,25 @@
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 114 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 10:02:10
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  English (en) — 19 tests
+  ✓ [1/114] en|BNS                  (104.4s)
+  ✓ [2/114] en|IPC                  (232.8s)
+  ✗ [3/114] en|CONSTITUTION         (360.0s) [EXC:ReadTimeout]
+  ✗ [4/114] en|CrPC                 (360.0s) [EXC:ReadTimeout]
+  ✓ [5/114] en|BNSS                 (269.3s)
+  ✗ [6/114] en|MVA                  ( 98.5s) [EXC:RemoteProtocolError]
+  ✗ [7/114] en|TPA                  (360.0s) [EXC:ReadTimeout]
+  ✗ [8/114] en|RERA                 (360.0s) [EXC:ReadTimeout]
+  ✗ [9/114] en|BSA                  ( 52.5s) [EXC:ConnectError]
+  ✗ [10/114] en|IT_ACT               ( 52.5s) [EXC:ConnectError]
+  ✗ [11/114] en|CONSUMER_PROTECTION  ( 52.6s) [EXC:ConnectError]
+  ✓ [12/114] en|DV_ACT               ( 35.3s)
+  ✓ [13/114] en|NI_ACT               (126.9s)
+  ✓ [14/114] en|ARBITRATION          (156.2s)
+  ✓ [15/114] en|LABOUR_CODES         (214.9s)
+  ✓ [16/114] en|POCSO                (262.6s)

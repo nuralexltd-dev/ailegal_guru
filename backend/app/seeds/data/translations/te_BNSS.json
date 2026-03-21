@@ -1,0 +1,4250 @@
+[
+  {
+    "section_number": "1",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంక్షిప్త శీర్షిక",
+    "simplified_text": "This is the official title of the new నేర procedure చట్టం that replaced the CrPC 1973.",
+    "chapter": "I - ప్రాథమిక"
+  },
+  {
+    "section_number": "2",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అనువర్తనం",
+    "simplified_text": "This Act applies across భారతదేశం with specified మినహాయాలు మరియు governs నేర procedure.",
+    "chapter": "I - ప్రాథమిక"
+  },
+  {
+    "section_number": "3",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Interpretation of Statute",
+    "simplified_text": "Courts must interpret this సంహిత in a manner that aligns with its objectives మరియు constitutional principles.",
+    "chapter": "I - ప్రాథమిక"
+  },
+  {
+    "section_number": "4",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Saving",
+    "simplified_text": "This సెక్షన్ preserves the existing jurisdictional powers of various courts.",
+    "chapter": "I - ప్రాథమిక"
+  },
+  {
+    "section_number": "5",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిర్వచనాలు",
+    "simplified_text": "Key terms used throughout the BNSS are formally defined in this సెక్షన్.",
+    "chapter": "I - ప్రాథమిక"
+  },
+  {
+    "section_number": "6",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "రాజ్యాంగం of District Courts",
+    "simplified_text": "District Courts are established with judges appointed according to procedures.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of District న్యాయస్థానం",
+    "simplified_text": "The District న్యాయస్థానం has broad నేర jurisdiction లోపల its territorial limits.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Territorial Jurisdiction of నేర Courts",
+    "simplified_text": "నేర courts have jurisdiction where the నేరం occurred.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Extension of Jurisdiction",
+    "simplified_text": "Courts can extend jurisdiction in certain circumstances involving multiple jurisdictions.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Accused వ్యక్తి Resident in One District చేసిన to Another",
+    "simplified_text": "నిబంధనలు allow for trying accused persons in courts other than their residential district.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం to Inquire into Commitment",
+    "simplified_text": "Proper procedures are followed when commitments are made.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Chief Metropolitan మ్యాజిస్ట్రేట్",
+    "simplified_text": "Metropolitan areas have specialized మ్యాజిస్ట్రేట్ structures.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Powers of Metropolitan మ్యాజిస్ట్రేట్",
+    "simplified_text": "Metropolitan Magistrates have defined powers in their areas.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of Metropolitan మ్యాజిస్ట్రేట్",
+    "simplified_text": "Territorial jurisdiction is defined for Metropolitan Magistrates.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Determination of Place of నేరం",
+    "simplified_text": "Procedures exist for determining jurisdiction when the నేరం location is unclear.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం to Decide Jurisdiction",
+    "simplified_text": "Courts must verify their jurisdiction before initiating proceedings.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure if No న్యాయస్థానం Has Jurisdiction",
+    "simplified_text": "Transfer procedures exist when jurisdiction issues arise.",
+    "chapter": "II - రాజ్యాంగం of నేర Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Powers of District న్యాయస్థానం",
+    "simplified_text": "District Courts exercise specified నేర jurisdiction.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Powers of మ్యాజిస్ట్రేట్",
+    "simplified_text": "Magistrates exercise jurisdiction over specified నేరాలు.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of మ్యాజిస్ట్రేట్",
+    "simplified_text": "మ్యాజిస్ట్రేట్ jurisdiction depends on offense severity.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of మ్యాజిస్ట్రేట్ over నేరాలు",
+    "simplified_text": "Magistrates can try నేరాలు with limited శిక్ష.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure When న్యాయస్థానం Lacks Jurisdiction",
+    "simplified_text": "Proper procedures follow when jurisdiction is absent.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం's Powers Over Persons",
+    "simplified_text": "Courts have authority to direct persons to appear.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses",
+    "simplified_text": "సాక్ష్యదారు పరీక్ష is a key power of courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recording of సాక్ష్యం",
+    "simplified_text": "Complete record of సాక్ష్యం must ఉంటుంది maintained.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment మరియు నిందితత్వం",
+    "simplified_text": "Courts deliver judgment based on సాక్ష్యం presented.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "27",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentencing",
+    "simplified_text": "Courts impose శిక్ష as prescribed by చట్టం.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "28",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Powers of High న్యాయస్థానం",
+    "simplified_text": "High Courts have oversight powers over lower courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "29",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Appellate Powers of High న్యాయస్థానం",
+    "simplified_text": "High Courts can review decisions of subordinate courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "30",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Revisional Powers of High న్యాయస్థానం",
+    "simplified_text": "High Courts can revise judgments to ensure justice.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "31",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం's Power to Punish for Contempt",
+    "simplified_text": "Mechanisms exist to maintain న్యాయస్థానం authority.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "32",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం's Power to Award Compensation",
+    "simplified_text": "Courts provide restitution to affected persons.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "33",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం's కర్తవ్యం to Protect హక్కులు",
+    "simplified_text": "Procedural safeguards are ensured by courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "34",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Limitation of న్యాయస్థానం's Powers",
+    "simplified_text": "Courts operate లోపల defined చట్టసంబంధమైన boundaries.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "35",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "When పోలీసు చేయవచ్చు బంధనం Without Warrant",
+    "simplified_text": "Under BNSS సెక్షన్ 35 (replacing CrPC సెక్షన్ 41), a పోలీసు officer can బంధనం without a warrant in సంజ్ఞేయ నేరాలు. Key BNSS change: The officer MUST now record reasons for బంధనం in writing మరియు produce the arrested వ్యక్తి before a మ్యాజిస్ట్రేట్ లోపల 24 గంటలు. For నేరాలు punishable with less than 3 సంవత్సరాలు, బంధనం should ఉంటుంది avoided తప్ప necessary -- the officer must ఉంటుంది satisfied that the బంధనం is required to prevent the వ్యక్తి from committing further నేరాలు, tampering with సాక్ష్యం, or influencing witnesses. This provision aims to reduce unnecessary arrests.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "36",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బంధనం by Private వ్యక్తి మరియు Procedure",
+    "simplified_text": "A private పౌరుడు (any ordinary వ్యక్తి, not a పోలీసు officer) can బంధనం someone if they see the వ్యక్తి committing a non-బెయిల్‌సాధ్యమైన మరియు సంజ్ఞేయ నేరం హక్కు in front of them, or if the వ్యక్తి is a proclaimed offender. After arresting, you must hand over the వ్యక్తి to a పోలీసు officer or take them to the nearest పోలీసు station without unnecessary delay. This is similar to the old CrPC సెక్షన్ 43. You cannot detain the వ్యక్తి yourself for a long time.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "37",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బంధనం -- How Made",
+    "simplified_text": "Under BNSS సెక్షన్ 37 (replacing CrPC సెక్షన్ 46), an బంధనం is made by physically touching or confining the వ్యక్తి, తప్ప the వ్యక్తి surrenders స్వచ్ఛందంగా by words or actions. If the వ్యక్తి resists బంధనం, the పోలీసు officer can use necessary force to make the బంధనం. However, unnecessary force or violence is not permitted. Important: The హక్కు to cause మరణశిక్ష does NOT extend to నేరాలు that are not punishable with మరణశిక్ష or జీవితం సంపాత్తు. A స్త్రీ cannot ఉంటుంది arrested after sunset మరియు before sunrise except in exceptional circumstances మరియు with the prior permission of a మ్యాజిస్ట్రేట్.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "38",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "No Unnecessary Restraint -- Restrictions on Handcuffing",
+    "simplified_text": "BNSS సెక్షన్ 38 is a NEW provision with no direct CrPC equivalent. It explicitly restricts the use of handcuffs. Handcuffs can ONLY ఉంటుంది used on arrested persons in specific cases: (1) habitual, repeat, or proclaimed offenders, (2) persons accused of organised నేరం, terrorist acts, drug trafficking, (3) persons accused of చట్టవిరుద్ధ arms possession, హత్య, rape, acid attack, counterfeiting, human trafficking, or నేరాలు against the రాష్ట్రం. In all other cases, handcuffing is prohibited. This codifies the Supreme న్యాయస్థానం's guidelines from previous judgments on humane treatment of arrested persons.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "39",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "వెతకడం of Arrested వ్యక్తి",
+    "simplified_text": "When a వ్యక్తి is arrested under a warrant (without బెయిల్ provision, or where the వ్యక్తి cannot furnish బెయిల్), the పోలీసు officer can వెతకడం the arrested వ్యక్తి మరియు safely keep all articles found on them. The వెతకడం must ఉంటుంది conducted in the presence of a respectable వ్యక్తి of the locality. Any items found can ఉంటుంది used as సాక్ష్యం. A list of all seized items must ఉంటుంది prepared మరియు signed by the witnesses. This corresponds to CrPC సెక్షన్ 51.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "40",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure of బంధనం మరియు Duties of Officer Making బంధనం",
+    "simplified_text": "BNSS సెక్షన్ 40 (replacing CrPC సెక్షన్ 41B/C/D) mandates strict procedures during బంధనం: (1) The పోలీసు officer MUST wear a visible name tag/identification. (2) An బంధనం memo must ఉంటుంది prepared, signed by a సాక్ష్యదారు (family member or local respectable వ్యక్తి). (3) The arrested వ్యక్తి has the హక్కు to inform anyone of their choice about their బంధనం. (4) The బంధనం MUST ఉంటుంది entered in the పోలీసు station register లోపల 12 గంటలు. (5) Information about the బంధనం must ఉంటుంది displayed on the పోలీసు station notice board మరియు the district/రాష్ట్రం పోలీసు website. These are safeguards against చట్టవిరుద్ధ నిషేధం.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "41",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Aid to పోలీసు",
+    "simplified_text": "Cooperation between agencies supports చట్టం enforcement.",
+    "chapter": "IV - Aid to పోలీసు/మ్యాజిస్ట్రేట్"
+  },
+  {
+    "section_number": "42",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Aid to మ్యాజిస్ట్రేట్",
+    "simplified_text": "పోలీసు provide necessary support to magistrates.",
+    "chapter": "IV - Aid to పోలీసు/మ్యాజిస్ట్రేట్"
+  },
+  {
+    "section_number": "43",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బంధనం on Refusal to Give Name మరియు Residence",
+    "simplified_text": "If a వ్యక్తి commits or is accused of a non-సంజ్ఞేయ నేరం in front of a పోలీసు officer మరియు refuses to give their name మరియు address (or gives a false name/address), the officer can బంధనం them to verify their identity. Once the true name మరియు address are ascertained, the వ్యక్తి must ఉంటుంది released on bond. If the correct name మరియు address cannot ఉంటుంది determined లోపల 24 గంటలు, the వ్యక్తి must ఉంటుంది produced before a మ్యాజిస్ట్రేట్. This replaces CrPC సెక్షన్ 42.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "44",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Pursuit of Offenders into Other Jurisdictions",
+    "simplified_text": "A పోలీసు officer who is authorized to బంధనం a వ్యక్తి without a warrant can chase మరియు pursue that వ్యక్తి across jurisdictions -- meaning into any place in భారతదేశం, regardless of పోలీసు station or రాష్ట్రం boundaries. This ensures that an accused cannot escape బంధనం simply by crossing into a different పోలీసు jurisdiction. This replaces CrPC సెక్షన్ 48.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "45",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బంధనం How Made",
+    "simplified_text": "బంధనం involves physical సంరక్షణ or clear indication of ఉద్దేశ్యం to detain.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "46",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Officer's కర్తవ్యం on బంధనం",
+    "simplified_text": "Arrested persons must ఉంటుంది informed of reasons for their బంధనం.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "47",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "వ్యక్తి Arrested to ఉంటుంది Taken Before మ్యాజిస్ట్రేట్ Without Delay",
+    "simplified_text": "Under BNSS సెక్షన్ 47 (replacing CrPC సెక్షన్ 56/57), every వ్యక్తి arrested without a warrant MUST ఉంటుంది produced before a మ్యాజిస్ట్రేట్ లోపల 24 గంటలు (excluding travel time). This is a ప్రాథమిక constitutional హక్కు under అధికరణ 22 of the రాజ్యాంగం. The పోలీసు cannot detain anyone అతీతమైన 24 గంటలు without a మ్యాజిస్ట్రేట్'s order. If the పోలీసు fail to produce the arrested వ్యక్తి లోపల 24 గంటలు, the నిషేధం becomes చట్టవిరుద్ధ, మరియు the వ్యక్తి is entitled to ఉంటుంది released. This protects citizens from arbitrary పోలీసు నిషేధం.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "48",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure After బంధనం",
+    "simplified_text": "Prompt production before మ్యాజిస్ట్రేట్ is mandatory.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "49",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంరక్షణ of Arrested వ్యక్తి",
+    "simplified_text": "పోలీసు సంరక్షణ is limited in duration మరియు conditions.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "50",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Identification Procedures",
+    "simplified_text": "Formal identification procedures protect accused హక్కులు.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "51",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Medical పరీక్ష of Arrested వ్యక్తి",
+    "simplified_text": "Under BNSS సెక్షన్ 51 (replacing CrPC సెక్షన్ 53), when an arrested వ్యక్తి's శరీరం చేయవచ్చు contain సాక్ష్యం of a నేరం (like injuries, blood stains, DNA సాక్ష్యం), a registered medical practitioner can examine the వ్యక్తి at the request of a పోలీసు officer (sub-inspector or above). The medical పరీక్ష report must ఉంటుంది prepared మరియు given to the పోలీసు మరియు the arrested వ్యక్తి. New in BNSS: For sexual నేరాలు, the పరీక్ష of the accused must ఉంటుంది done by a registered medical practitioner లోపల 24 గంటలు of బంధనం. The పరీక్ష must ఉంటుంది done with due regard to the dignity of the వ్యక్తి.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "52",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Protection of Persons Arrested",
+    "simplified_text": "Protection measures ensure dignity మరియు safety of arrested persons.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "53",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Forensic పరీక్ష",
+    "simplified_text": "Scientific సాక్ష్యం collection follows defined procedures.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "54",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Officer's కర్తవ్యం to Inform",
+    "simplified_text": "ప్రాథమిక హక్కులు of arrested persons are communicated.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "55",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Health మరియు Safety of Arrested వ్యక్తి",
+    "simplified_text": "The వ్యక్తి who has సంరక్షణ of the accused (whether పోలీసు officer or jail authority) is legally responsible for the health మరియు safety of the accused. This means the accused must receive proper food, water, medical care, మరియు humane treatment while in సంరక్షణ. Any మరణశిక్ష or గాయం in సంరక్షణ can result in serious consequences for the custodial authority. This replaces CrPC సెక్షన్ 55A మరియు reinforces protection against custodial violence మరియు torture.",
+    "chapter": "IV - బంధనం of Persons"
+  },
+  {
+    "section_number": "56",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Record of బంధనం",
+    "simplified_text": "Complete documentation of బంధనం is required.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "57",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంరక్షణ మరియు బెయిల్",
+    "simplified_text": "Courts decide బెయిల్ conditions following బంధనం.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "58",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "హక్కు to Know Grounds of బంధనం",
+    "simplified_text": "Transparency is ensured in బంధనం procedures.",
+    "chapter": "V - బంధనం"
+  },
+  {
+    "section_number": "59",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons",
+    "simplified_text": "Summons compel attendance at న్యాయస్థానం proceedings.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Issue of Summons",
+    "simplified_text": "Courts can command attendance through summons.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Service of Summons",
+    "simplified_text": "Proper service ensures effective notice.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Failure to Appear on Summons",
+    "simplified_text": "Courts can proceed with విచారణ if accused fails to appear.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant for బంధనం",
+    "simplified_text": "Warrants authorize చట్టం enforcement to బంధనం.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Issue of Warrant",
+    "simplified_text": "Escalated process when summons fails.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Execution of Warrant",
+    "simplified_text": "Specific procedures govern warrant execution.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Return of Warrant",
+    "simplified_text": "Accountability for warrant execution is maintained.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons or Warrant for సాక్ష్యదారు",
+    "simplified_text": "సాక్ష్యదారు attendance is ensured through చట్టసంబంధమైన process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Form of Summons",
+    "simplified_text": "Under BNSS సెక్షన్ 68 (replacing CrPC సెక్షన్ 61), a న్యాయస్థానం summons must ఉంటుంది in writing, in duplicate, signed by the presiding officer, మరియు must bear the న్యాయస్థానం's seal. NEW in BNSS: Summons can now also ఉంటుంది issued in ELECTRONIC form -- via email, SMS, or other electronic means. This is a significant modernization. The summons must specify the details of the case మరియు the date on ఏది the వ్యక్తి must appear. Ignoring a న్యాయస్థానం summons is a punishable నేరం.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Substituted Service",
+    "simplified_text": "Alternative service methods are available.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Digital Summons",
+    "simplified_text": "Technology-enabled service is permitted.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Deemed Service",
+    "simplified_text": "చట్టసంబంధమైన fiction ensures effective process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Service of Summons by Electronic Means",
+    "simplified_text": "BNSS సెక్షన్ 72 is a NEW provision (no CrPC equivalent). Courts can now serve summons through electronic means including SMS, email, or any other prescribed electronic mode. This is in addition to traditional physical service. This modernizes the నేర justice system, making it faster మరియు more efficient. The electronic service is considered చెల్లుబాటుగల service under చట్టం, మరియు failure to appear after electronic service has the same consequences as ignoring a physically served summons.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons for Production of Documents",
+    "simplified_text": "Courts can compel submission of physical సాక్ష్యం.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "74",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "వెతకడం Warrant",
+    "simplified_text": "Warrants authorize వెతకడం of locations.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "75",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Conditions for వెతకడం Warrant",
+    "simplified_text": "Judicial authorization required for searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "76",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Contents of వెతకడం Warrant",
+    "simplified_text": "Particularity principle protects against unreasonable searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "77",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Execution of వెతకడం Warrant",
+    "simplified_text": "Specific procedures govern వెతకడం execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "78",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Officer's Authority During వెతకడం",
+    "simplified_text": "Necessary powers ensure effective execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "79",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంపాదన of Items",
+    "simplified_text": "సాక్ష్యం collection follows చట్టసంబంధమైన procedures.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "80",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Preservation of Seized Items",
+    "simplified_text": "Chain of సంరక్షణ is maintained.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "81",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Inspection of Seized Items",
+    "simplified_text": "Transparency in సాక్ష్యం handling.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "82",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Return of Seized Items",
+    "simplified_text": "ఆస్తి హక్కులు are respected.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "83",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Demolition or Destruction of Seized Items",
+    "simplified_text": "నిబంధనలు for items that cannot ఉంటుంది returned.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "84",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Proclamation for వ్యక్తి Absconding",
+    "simplified_text": "Under BNSS సెక్షన్ 84 (replacing CrPC సెక్షన్ 82), if a వ్యక్తి against whom an బంధనం warrant has been issued absconds or hides so the warrant cannot ఉంటుంది executed, the న్యాయస్థానం can issue a proclamation requiring the వ్యక్తి to appear at a specific place మరియు time (not less than 30 రోజులు from the date of publication). The proclamation is published: (1) publicly at a conspicuous place in the వ్యక్తి's town/village, (2) at a conspicuous place of the న్యాయస్థానం, మరియు (3) on the పోలీసు or న్యాయస్థానం website. If the వ్యక్తి fails to appear, they can ఉంటుంది declared a proclaimed offender, మరియు their ఆస్తి can ఉంటుంది attached.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Officer's Authority to వెతకడం",
+    "simplified_text": "చట్టం enforcement searches are governed by rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "86",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంపాదన of Vehicles",
+    "simplified_text": "చలన vehicles are విషయమైన to సంపాదన rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "87",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంపాదన of Electronic Records",
+    "simplified_text": "Digital సాక్ష్యం collection is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "88",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Digital సాక్ష్యం",
+    "simplified_text": "Cybercrime విచారణ procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "89",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "CCTV మరియు Surveillance Recordings",
+    "simplified_text": "Video సాక్ష్యం collection is authorized.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "90",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Bank Records",
+    "simplified_text": "Financial information access is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "91",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Telecom Records",
+    "simplified_text": "Communication records are accessible.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "92",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Biological Samples",
+    "simplified_text": "DNA collection procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "93",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Narcotic Substances",
+    "simplified_text": "Drug నేరాలు have specific సంపాదన protocols.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "94",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "When వెతకడం Warrant చేయవచ్చు ఉంటుంది Issued",
+    "simplified_text": "Under BNSS సెక్షన్ 94 (replacing CrPC సెక్షన్ 93), a న్యాయస్థానం can issue a వెతకడం warrant when: (1) a వ్యక్తి who was ordered to produce a document/thing is not expected to comply, (2) the న్యాయస్థానం does not know who possesses the document/thing, or (3) a సాధారణ వెతకడం is needed for the purposes of an inquiry or విచారణ. The వెతకడం warrant authorizes a పోలీసు officer to వెతకడం a specified place మరియు seize the items mentioned. NEW in BNSS: Every వెతకడం under this సెక్షన్ must ఉంటుంది videographed, మరియు the electronic record must ఉంటుంది preserved.",
+    "chapter": "VIII - వెతకడం మరియు సంపాదన"
+  },
+  {
+    "section_number": "95",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sealed Covers మరియు Containers",
+    "simplified_text": "Protective measures ensure సాక్ష్యం integrity.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "96",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Copies of Seized Documents",
+    "simplified_text": "Documentation procedures preserve హక్కులు.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "97",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "వెతకడం of Place Suspected to Contain Stolen ఆస్తి",
+    "simplified_text": "Under BNSS సెక్షన్ 97 (replacing CrPC సెక్షన్ 94), if a మ్యాజిస్ట్రేట్ (District, Sub-Divisional, or First Class) has reason to believe that stolen ఆస్తి is being stored or sold at a location, the మ్యాజిస్ట్రేట్ can issue a warrant authorizing a పోలీసు officer (above పోలీసుకర్మచారి rank) to enter మరియు వెతకడం that place. Any ఆస్తి found during the వెతకడం that the officer suspects to ఉంటుంది stolen must ఉంటుంది seized మరియు brought before the మ్యాజిస్ట్రేట్. The వెతకడం must follow all procedural safeguards including videography.",
+    "chapter": "VIII - వెతకడం మరియు సంపాదన"
+  },
+  {
+    "section_number": "98",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Prevention of నేరాలు",
+    "simplified_text": "Proactive measures prevent నేరాలు.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Require Security",
+    "simplified_text": "Magistrates can impose బెయిల్ conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure for వెతకడం -- Videography Mandatory",
+    "simplified_text": "BNSS సెక్షన్ 100 (replacing CrPC సెక్షన్ 100) sets out the procedure for conducting searches. Key requirements: (1) The వ్యక్తి in ఆరోపణ of the premises must allow entry on production of the warrant. (2) The వెతకడం must ఉంటుంది conducted in presence of two or more independent witnesses from the locality. (3) NEW మరియు MANDATORY in BNSS: The entire వెతకడం process MUST ఉంటుంది video-recorded. This is a major change from CrPC -- videography of searches is now legally mandatory, not optional. (4) A list of all seized items must ఉంటుంది prepared మరియు signed by the witnesses. (5) The occupant has the హక్కు to ఉంటుంది present during the వెతకడం.",
+    "chapter": "VIII - వెతకడం మరియు సంపాదన"
+  },
+  {
+    "section_number": "101",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sureties for Security",
+    "simplified_text": "Third parties guarantee compliance.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Breach of Security",
+    "simplified_text": "Failure to comply has consequences.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "Collection procedures are specified.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Duration of Security",
+    "simplified_text": "Time limits are imposed on conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Disposal of ఆస్తి Pending విచారణ",
+    "simplified_text": "Under BNSS సెక్షన్ 105 (replacing CrPC సెక్షన్ 104/451), during the pendency of a విచారణ, the న్యాయస్థానం has the power to decide the సంరక్షణ మరియు disposal of seized ఆస్తి. The న్యాయస్థానం can: (1) keep the ఆస్తి in న్యాయస్థానం సంరక్షణ, (2) return it to the rightful owner on a bond, (3) order its sale if it is perishable. The న్యాయస్థానం must consider competing claims మరియు ensure సాక్ష్యం is preserved. For vehicles seized in cases, the BNSS now enables faster release procedures by providing the వాహనం to the registered owner on a superdari bond.",
+    "chapter": "VIII - వెతకడం మరియు సంపాదన"
+  },
+  {
+    "section_number": "106",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Preventive నిషేధం",
+    "simplified_text": "Exceptional నిషేధం powers exist.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Conditions of Preventive నిషేధం",
+    "simplified_text": "Safeguards protect against abuse.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "108",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Review of Preventive నిషేధం",
+    "simplified_text": "Judicial oversight is maintained.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "109",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Maintenance of Wife మరియు Children",
+    "simplified_text": "Family support obligations are enforced.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Maintenance of Aged Parents",
+    "simplified_text": "Filial కర్తవ్యం is legally required.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure for Maintenance Order",
+    "simplified_text": "న్యాయస్థానం-ordered support is enforceable.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Quantum of Maintenance",
+    "simplified_text": "Payments are proportionate to earning capacity.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Variation of Maintenance Order",
+    "simplified_text": "Orders are flexible to changed circumstances.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Cessation of Maintenance",
+    "simplified_text": "Orders terminate when conditions change.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Execution of Maintenance Order",
+    "simplified_text": "Enforcement mechanisms ensure compliance.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Maintenance in Cases of Desertion",
+    "simplified_text": "Protection is afforded to abandoned family.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అనువర్తనం for Maintenance",
+    "simplified_text": "Procedure for seeking maintenance is available.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Maintenance of Children After Divorce",
+    "simplified_text": "బాలుడు support continues post-divorce.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "Common nuisances affecting community are defined.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Abatement of Public Nuisance",
+    "simplified_text": "Measures exist to eliminate nuisances.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure for Abating Public Nuisance",
+    "simplified_text": "Formal process ensures due process.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Order for Abatement",
+    "simplified_text": "Judicial authority commands removal.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Enter Premises",
+    "simplified_text": "Access is authorized for enforcement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Costs of Abatement",
+    "simplified_text": "Responsibility for expenses is assigned.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "125",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Obstruction in Abatement",
+    "simplified_text": "Interference is discouraged మరియు penalized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against Nuisance Order",
+    "simplified_text": "Remedy procedure is available.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Environmental Nuisances",
+    "simplified_text": "Pollution control is emphasized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Noise Nuisance",
+    "simplified_text": "Acoustic pollution is controlled.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Industrial Nuisances",
+    "simplified_text": "Manufacturing operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "130",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Construction Nuisances",
+    "simplified_text": "Building operations have limitations.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "131",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Traffic మరియు Transportation Nuisances",
+    "simplified_text": "వాహనం operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "132",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Dumping మరియు Waste Nuisances",
+    "simplified_text": "Waste management is regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "133",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Religious or Cultural Nuisances",
+    "simplified_text": "Community sensibilities are protected.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "134",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Nuisance Removal Fund",
+    "simplified_text": "Resources are managed for abatement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "135",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Information to పోలీసు About Planned నేరం",
+    "simplified_text": "Early warning enables prevention.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "136",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Report",
+    "simplified_text": "Documentation of information is maintained.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "137",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Action on Information",
+    "simplified_text": "Proactive చట్టం enforcement is exercised.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "138",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Surveillance",
+    "simplified_text": "Monitoring is used to prevent నేరాలు.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "139",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Under Cover Operations",
+    "simplified_text": "Infiltration techniques are authorized.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "140",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Informants",
+    "simplified_text": "Information networks are established.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "141",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Protection of Informants",
+    "simplified_text": "Confidentiality is maintained.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "142",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Preventive Arrests",
+    "simplified_text": "బంధనం for prevention is authorized.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "143",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిషేధం for Prevention",
+    "simplified_text": "Preventive నిషేధం has time limits.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "144",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Order for Maintenance of Wives, Children మరియు Parents",
+    "simplified_text": "BNSS సెక్షన్ 144 (replacing CrPC సెక్షన్ 125) provides the హక్కు to maintenance (financial support). A మ్యాజిస్ట్రేట్ can order a వ్యక్తి with sufficient means to pay monthly maintenance to: (1) their wife who cannot maintain herself (this includes a divorced wife until she remarries), (2) their legitimate or illegitimate minor children, (3) their adult children who are physically or mentally unable to maintain themselves (excluding married daughters), మరియు (4) their father or mother who cannot maintain themselves. NEW in BNSS: The మ్యాజిస్ట్రేట్ must try to dispose of the maintenance అనువర్తనం లోపల 60 రోజులు of service of notice. The interim maintenance must ఉంటుంది awarded లోపల 60 రోజులు మరియు final order లోపల 90 రోజులు. This addresses the issue of long delays in maintenance cases under CrPC.",
+    "chapter": "XI - Maintenance of Wife, Children మరియు Parents"
+  },
+  {
+    "section_number": "145",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Community Policing",
+    "simplified_text": "Cooperation with public is encouraged.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "146",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Checkpoints",
+    "simplified_text": "Traffic stops are authorized.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "147",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Random Checking",
+    "simplified_text": "Verification measures are used.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "148",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Frisking",
+    "simplified_text": "శరీరం searches have limitations.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "149",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Verification of Identity",
+    "simplified_text": "Identity checks are authorized.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "150",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Suspicious Persons",
+    "simplified_text": "Interrogation is authorized in prevention.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "151",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Loitering",
+    "simplified_text": "Vagrancy is controlled.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "152",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు to Prevent సంజ్ఞేయ నేరాలు",
+    "simplified_text": "Under BNSS సెక్షన్ 152 (replacing CrPC సెక్షన్ 149), every పోలీసు officer has a కర్తవ్యం to prevent సంజ్ఞేయ నేరాలు. This is not merely a power but a చట్టసంబంధమైన obligation. If a పోలీసు officer knows that a సంజ్ఞేయ నేరం is about to ఉంటుంది చేసిన మరియు fails to take preventive action, the officer can ఉంటుంది held బాధ్యferenc్కుండు. This సెక్షన్ empowers మరియు obligates పోలీసు officers to intervene before a నేరం occurs, rather than only reacting after a నేరం has been చేసిన. Preventive policing is a cornerstone of the నేర justice system.",
+    "chapter": "XII - Prevention of నేరాలు"
+  },
+  {
+    "section_number": "153",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Preventive Action Records",
+    "simplified_text": "Documentation ensures accountability.",
+    "chapter": "XI - Preventive Action of పోలీసు"
+  },
+  {
+    "section_number": "154",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Entry of Information in పోలీసు Record",
+    "simplified_text": "First Information Report is the starting point.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "155",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ప్రాథమిక విచారణ",
+    "simplified_text": "Initial inquiry precedes formal విచారణ.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "156",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Direction of పోలీసు Officer by మ్యాజిస్ట్రేట్",
+    "simplified_text": "Judicial oversight of పోలీసు is maintained.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "157",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Duties of పోలీసు Officer",
+    "simplified_text": "విచారణ procedures are prescribed.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "158",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Questioning of Witnesses",
+    "simplified_text": "సాక్ష్యదారు statements are recorded.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "159",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Statement of Accused",
+    "simplified_text": "హక్కు to silence is protected.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "160",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Rules for Recording Statements",
+    "simplified_text": "Documentation procedures ensure accuracy.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "161",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses",
+    "simplified_text": "Detailed సాక్ష్యదారు accounts are obtained.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "162",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Reports",
+    "simplified_text": "Findings are formally documented.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "163",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Issue Order in Urgent Cases of Nuisance or Apprehended Danger",
+    "simplified_text": "BNSS సెక్షన్ 163 (replacing CrPC సెక్షన్ 144) gives Magistrates the power to issue orders in urgent situations to prevent danger, nuisance, or disturbance of public tranquillity. This is commonly known as 'సెక్షన్ 144 orders' (now సెక్షన్ 163 under BNSS). The మ్యాజిస్ట్రేట్ can: (1) prohibit gatherings of people, (2) restrict movement in certain areas, (3) order any preventive measure. These orders are used during riots, communal tensions, elections, epidemics, మరియు natural disasters. The order can ఉంటుంది in force for up to 2 నెలలు (extendable to 6 నెలలు). No order can remain in force for more than 6 నెలలు. Internet shutdowns under this provision have been controversial -- the Supreme న్యాయస్థానం in Anuradha Bhasin v. సంఘం of భారతదేశం held that such orders must ఉంటుంది proportionate మరియు విషయమైన to review.",
+    "chapter": "XII - Prevention of నేరాలు"
+  },
+  {
+    "section_number": "164",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Prohibit Carrying Arms in Procession or Mass Drill",
+    "simplified_text": "Under BNSS సెక్షన్ 164 (replacing CrPC సెక్షన్ 144A), the District మ్యాజిస్ట్రేట్ can prohibit: (1) carrying arms (weapons) in processions, మరియు (2) organizing or participating in mass drill or mass training with arms, when necessary for public peace. This provision is used to prevent communal మరియు political violence, especially during processions, protests, మరియు rallies. Violation of such orders is a punishable నేరం. The prohibition is a preventive measure మరియు does not require that an actual breach of peace has occurred -- the apprehension of such breach is sufficient.",
+    "chapter": "XII - Prevention of నేరాలు"
+  },
+  {
+    "section_number": "165",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Special Power of పోలీసు",
+    "simplified_text": "Extraordinary measures for special నేరాలు.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "166",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Officer's కర్తవ్యం to Report",
+    "simplified_text": "Regular reporting is required.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "167",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Remand of Accused",
+    "simplified_text": "సంరక్షణ for విచారణ purpose is available.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "168",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ During విచారణ",
+    "simplified_text": "Release before విచారణ conclusion is possible.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "169",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recording of Confessions",
+    "simplified_text": "Voluntary admissions are documented.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "170",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Chargesheet Preparation",
+    "simplified_text": "Formal accusation document is filed.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "171",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Conclusion",
+    "simplified_text": "Process concludes with formal outcome.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "172",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Report to మ్యాజిస్ట్రేట్",
+    "simplified_text": "Judicial review of విచారణ follows.",
+    "chapter": "XII - Information to పోలీసు"
+  },
+  {
+    "section_number": "173",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Information Regarding Commission of సంజ్ఞేయ నేరాలు (FIR)",
+    "simplified_text": "BNSS సెక్షన్ 173 (replacing CrPC సెక్షన్ 154) governs the First Information Report (FIR). Any వ్యక్తి can file an FIR about a సంజ్ఞేయ నేరం at a పోలీసు station. If given orally, the పోలీసు must write it down, read it back to the informant, మరియు get their signature. The FIR is entered into the పోలీసు station's register. MAJOR BNSS CHANGES: (1) e-FIR: Information can now ఉంటుంది given through ELECTRONIC COMMUNICATION -- meaning you can file an FIR online or via electronic means. (2) Zero FIR: The FIR must ఉంటుంది registered regardless of the పోలీసు station's jurisdiction -- it will later ఉంటుంది transferred to the appropriate పోలీసు station. (3) The informant must receive a free copy of the FIR. (4) If the పోలీసు refuse to register an FIR, the informant can send the information to the Superintendent of పోలీసు who must investigate or order an విచారణ.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "174",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Information in Non-సంజ్ఞేయ Cases",
+    "simplified_text": "Under BNSS సెక్షన్ 174 (replacing CrPC సెక్షన్ 155), if someone reports a non-సంజ్ఞేయ నేరం (minor నేరాలు where పోలీసు cannot బంధనం without a warrant, like defamation, cheating, etc.), the Station House Officer (SHO) must: (1) record the substance of the information in the register (known as the Non-సంజ్ఞేయ Report or NCR), మరియు (2) direct the informant to the మ్యాజిస్ట్రేట్. The పోలీసు cannot investigate a non-సంజ్ఞేయ case without the మ్యాజిస్ట్రేట్'s written order. If two or more non-సంజ్ఞేయ నేరాలు are linked to a సంజ్ఞేయ నేరం, the entire case can ఉంటుంది investigated as సంజ్ఞేయ.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "175",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు Officer's Power to Investigate సంజ్ఞేయ Cases",
+    "simplified_text": "Under BNSS సెక్షన్ 175 (replacing CrPC సెక్షన్ 156), the officer in ఆరోపణ of a పోలీసు station (SHO) has the power to investigate any సంజ్ఞేయ case లోపల their jurisdiction WITHOUT needing a మ్యాజిస్ట్రేట్'s order. The విచారణ cannot ఉంటుంది questioned later on the ground that the officer had no power to investigate. A మ్యాజిస్ట్రేట్ can also order such an విచారణ under సెక్షన్ 175(3). KEY BNSS CHANGE: A ప్రాథమిక inquiry చేయవచ్చు ఉంటుంది conducted లోపల 14 రోజులు to determine whether a prima facie case exists before starting a full విచారణ. This applies to నేరాలు punishable with 3-7 సంవత్సరాలు సంపాత్తు.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "176",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure for విచారణ",
+    "simplified_text": "Under BNSS సెక్షన్ 176 (replacing CrPC సెక్షన్ 157), when a సంజ్ఞేయ నేరం is reported, the investigating officer must: (1) proceed to the spot of the నేరం, (2) investigate the facts మరియు circumstances of the case, (3) take measures to discover మరియు బంధనం the offender. NEW in BNSS: The విచారణ must ఉంటుంది completed expeditiously. For నేరాలు punishable with సంపాత్తు of 7 సంవత్సరాలు or more, the scene of నేరం MUST ఉంటుంది visited by a forensic expert, మరియు the forensic report must ఉంటుంది filed లోపల 7 రోజులు. This makes forensic సాక్ష్యం collection mandatory for serious నేరాలు.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "177",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Require Attendance of Witnesses",
+    "simplified_text": "Under BNSS సెక్షన్ 177 (replacing CrPC సెక్షన్ 160), the investigating పోలీసు officer can issue a written order requiring any వ్యక్తి who has జ్ఞానం about the case to appear before them for questioning. The వ్యక్తి must ఉంటుంది లోపల the limits of the officer's own station or an adjoining station. Important safeguards: (1) No male వ్యక్తి under 15 or స్త్రీ చేయుట ఉంటుంది required to attend at any place other than their residence. (2) The పోలీసు officer can visit their residence for పరీక్ష. (3) The రాష్ట్రం ప్రభుత్వం చేయవచ్చు allow the use of audio-video electronic means for such పరీక్ష.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "178",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses by పోలీసు",
+    "simplified_text": "Under BNSS సెక్షన్ 178 (replacing CrPC సెక్షన్ 161), during విచారణ, the పోలీసు officer can orally examine any వ్యక్తి who చేయవచ్చు know about the case. The వ్యక్తి examined is legally bound to answer all questions truthfully, EXCEPT questions that could incriminate them (హక్కు against self-incrimination under అధికరణ 20(3) of the రాజ్యాంగం). The పోలీసు officer must reduce the statement to writing. KEY BNSS CHANGE: Statements చేయవచ్చు now ఉంటుంది recorded through audio-video electronic means. The statement is not a confession మరియు cannot ఉంటుంది used as direct సాక్ష్యం in న్యాయస్థానం, but can ఉంటుంది used for contradicting the సాక్ష్యదారు.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "179",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నేరం Not Triable in న్యాయస్థానం or సంజ్ఞేయ",
+    "simplified_text": "Certain acts చేయవచ్చు lack prosecutable character.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Statements to పోలీసు Not to ఉంటుంది Signed -- Use of Statements",
+    "simplified_text": "Under BNSS సెక్షన్ 180 (replacing CrPC సెక్షన్ 162), statements made to the పోలీసు during విచారణ must NOT ఉంటుంది signed by the వ్యక్తి making them. These statements cannot ఉంటుంది used as సాక్ష్యం in న్యాయస్థానం EXCEPT for one purpose: to contradict the సాక్ష్యదారు if they change their story during విచారణ. This is a vital safeguard because పోలీసు statements are often given under pressure. However, a dying declaration or a statement under సెక్షన్ 179 (similar to old సెక్షన్ 164 CrPC -- statements before a మ్యాజిస్ట్రేట్) CAN ఉంటుంది used as సాక్ష్యం.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "181",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Certain courts alone can try నేరాలు.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "More than one న్యాయస్థానం చేయవచ్చు try నేరం.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ into Cause of మరణశిక్ష -- Inquest",
+    "simplified_text": "Under BNSS సెక్షన్ 183 (replacing CrPC సెక్షన్ 174), when పోలీసు receive information about a మరణశిక్ష that is suspicious, suicidal, or caused by హత్య, accident, animal attack, or machinery, the officer must: (1) వెంటనే inform the nearest Executive మ్యాజిస్ట్రేట్, (2) go to the place where the శరీరం is found, (3) conduct an inquest (విచారణ into the cause of మరణశిక్ష). NEW in BNSS: The inquest must ఉంటుంది videographed. The శరీరం must ఉంటుంది sent for post-mortem పరీక్ష. In cases of dowry మరణశిక్ష (మరణశిక్ష లోపల 7 సంవత్సరాలు of marriage), the inquest must ఉంటుంది conducted by an Executive మ్యాజిస్ట్రేట్. A post-mortem report must include photographs మరియు/or videography of the శరీరం.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "184",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు to Inquire మరియు Report on Suicide",
+    "simplified_text": "Under BNSS సెక్షన్ 184 (replacing CrPC సెక్షన్ 175/176), when a మరణశిక్ష or serious గాయం occurs in a workplace or labour premises, the పోలీసు must investigate the cause మరియు circumstances. This is particularly relevant for deaths in factories, construction sites, mines, etc. The పోలీసు officer must prepare a report about the circumstances of the మరణశిక్ష/గాయం. If the మరణశిక్ష appears to ఉంటుంది unnatural, a full విచారణ under సెక్షన్ 175 must ఉంటుంది initiated.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "185",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Transfer of Case",
+    "simplified_text": "Jurisdiction can ఉంటుంది shifted.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Stay of Proceedings",
+    "simplified_text": "విచారణ can ఉంటుంది temporarily halted.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Report of పోలీసు Officer -- Chargesheet",
+    "simplified_text": "BNSS సెక్షన్ 187 (replacing CrPC సెక్షన్ 173) governs the పోలీసు report (chargesheet/final report). After completing విచారణ, the పోలీసు must file a report before the మ్యాజిస్ట్రేట్. MAJOR BNSS CHANGES: (1) STRICT TIMELINES: విచారణ must ఉంటుంది completed లోపల 60 రోజులు for నేరాలు punishable with 10+ సంవత్సరాలు సంపాత్తు, మరియు లోపల 90 రోజులు for all other నేరాలు. (2) If విచారణ is not completed లోపల the prescribed time, the మ్యాజిస్ట్రేట్ చేయవచ్చు extend the period after recording reasons. (3) The chargesheet must include all documents, statements, forensic reports, మరియు electronic సాక్ష్యం collected. (4) The report must ఉంటుంది filed along with all సాక్ష్యం in electronic/digital form where possible. These timelines are meant to prevent indefinite విచారణ delays.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "188",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి మరియు Discharge",
+    "simplified_text": "Dismissal can occur at various stages.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of Courts in Different Districts",
+    "simplified_text": "District-based authority is defined.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం's Authority Over Persons",
+    "simplified_text": "Personal jurisdiction is territorial.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Substitution of Accused",
+    "simplified_text": "Accused can ఉంటుంది changed during proceedings.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "192",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of న్యాయస్థానం in Absence of Accused",
+    "simplified_text": "విచారణ in absentia is permitted.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "193",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Forensic సాక్ష్యం Collection Mandatory for Serious నేరాలు",
+    "simplified_text": "BNSS సెక్షన్ 193 is a groundbreaking NEW provision (no CrPC equivalent). For all నేరాలు punishable with 7 సంవత్సరాలు or more సంపాత్తు (like హత్య, దోపిడి, rape, దస్యువృత్తి, kidnapping), it is MANDATORY for the investigating officer to: (1) Visit the నేరం scene with a forensic expert, (2) Collect forensic సాక్ష్యం (DNA, fingerprints, blood samples, digital సాక్ష్యం, etc.), (3) Send the సాక్ష్యం to a forensic science laboratory లోపల 7 రోజులు, (4) The forensic lab must provide its report లోపల 30 రోజులు (extendable to 45 రోజులు with reasons). This provision significantly strengthens సాక్ష్యం-based విచారణ మరియు reduces reliance on confessions మరియు eyewitness సాక్ష్యం alone.",
+    "chapter": "XIII - Information to పోలీసు మరియు Powers to Investigate"
+  },
+  {
+    "section_number": "194",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction of Superior Courts",
+    "simplified_text": "Appellate jurisdiction is exercised.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "195",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభియోగం for Contempt of చట్టబద్ధ Authority of Public Servants",
+    "simplified_text": "Under BNSS సెక్షన్ 195 (replacing CrPC సెక్షన్ 195), for certain నేరాలు against public servants (contempt, false సాక్ష్యం, నేరాలు against public justice), the న్యాయస్థానం can take cognizance ONLY on a written complaint by the concerned ప్రభుత్వ సేవకుడు or their administrative superior. This means a private వ్యక్తి cannot directly file a case for these నేరాలు -- only the ప్రభుత్వ సేవకుడు can initiate అభియోగం. This provision protects against frivolous cases while ensuring that genuine నేరాలు against public servants are properly prosecuted through official channels.",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction Determination",
+    "simplified_text": "Jurisdictional finding is made.",
+    "chapter": "XIII - Jurisdiction of నేర Courts"
+  },
+  {
+    "section_number": "197",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Conditions for Initiation",
+    "simplified_text": "Prerequisites for విచారణ are defined.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Private Complaint Requirements",
+    "simplified_text": "Non-పోలీసు complaints follow rules.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "మ్యాజిస్ట్రేట్'s Authority to Call సాక్ష్యం",
+    "simplified_text": "ప్రాథమిక scrutiny is done.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Determination of Criminality",
+    "simplified_text": "Prima facie case assessment occurs.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష by మ్యాజిస్ట్రేట్",
+    "simplified_text": "ప్రాథమిక పరీక్ష is conducted.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "202",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Information Sufficiency",
+    "simplified_text": "Adequate details are required.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "203",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Frivolous or Vexatious Complaint",
+    "simplified_text": "Abuse of process is prevented.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "204",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sanction for అభియోగం",
+    "simplified_text": "Special approval is needed.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "205",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ప్రాథమిక Inquiry",
+    "simplified_text": "Pre-విచారణ విచారణ చేయవచ్చు occur.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "206",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Initiation of Proceedings Format",
+    "simplified_text": "Formal ప్రారంభం procedures apply.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "207",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Jurisdiction Confirmation",
+    "simplified_text": "Authority is verified.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "208",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Competency of Complainant",
+    "simplified_text": "Standing requirements are met.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "209",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recording of Proceeding Initiation",
+    "simplified_text": "Documentation is created.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "210",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint to మ్యాజిస్ట్రేట్",
+    "simplified_text": "Under BNSS సెక్షన్ 210 (replacing CrPC సెక్షన్ 200), any వ్యక్తి can file a నేర complaint before a మ్యాజిస్ట్రేట్. The complaint can ఉంటుంది: (1) written, (2) oral (the మ్యాజిస్ట్రేట్ will reduce it to writing), or (3) NEW in BNSS -- sent in electronic form (email, online portal, etc.). The మ్యాజిస్ట్రేట్ examines the complainant on oath to verify the complaint. If the మ్యాజిస్ట్రేట్ finds sufficient ground, they can: (a) issue process (summons/warrant) to the accused, (b) direct విచారణ under సెక్షన్ 175(3), or (c) dismiss the complaint if no prima facie case exists. This is the private complaint route -- an alternative to filing an FIR with the పోలీసు.",
+    "chapter": "XVI - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Defined",
+    "simplified_text": "Complaint initiates నేర proceedings.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Form of Complaint",
+    "simplified_text": "Formal requirements are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Where Complaint Can ఉంటుంది Filed",
+    "simplified_text": "Proper venue is required.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Before Complaint Disposal",
+    "simplified_text": "ప్రాథమిక విచారణ is discretionary.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power to Call for Report",
+    "simplified_text": "Information can ఉంటుంది requested.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Complainant",
+    "simplified_text": "Credibility assessment occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recording of పరీక్ష",
+    "simplified_text": "Accurate documentation is maintained.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Witnesses పరీక్ష",
+    "simplified_text": "Corroboration is sought.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Dismissal of Complaint",
+    "simplified_text": "Lack of merit leads to dismissal.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Taking Complaint on Record",
+    "simplified_text": "Formal receipt occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Direction to పోలీసు",
+    "simplified_text": "పోలీసు are ordered to act.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పోలీసు విచారణ Report",
+    "simplified_text": "Findings are presented.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ -- What Must ఉంటుంది Stated",
+    "simplified_text": "Under BNSS సెక్షన్ 223 (replacing CrPC సెక్షన్ 211), every నేర ఆరోపణ framed against an accused must clearly రాష్ట్రం: (1) the specific నేరం, (2) the సెక్షన్ of చట్టం violated, (3) the time మరియు place of the నేరం, (4) the వ్యక్తి against whom the నేరం was చేసిన, మరియు (5) the ఆస్తి involved (if any). The ఆరోపణ must give the accused clear మరియు sufficient notice of what they are accused of, so they can prepare their defence. If the ఆరోపణ is defective (vague or unclear), it can prejudice the accused's హక్కు to a fair విచారణ. However, a నిందితత్వం is not invalidated merely because of a defective ఆరోపణ, తప్ప the accused was actually misled or prejudiced by it.",
+    "chapter": "XVIII - ఆరోపణ"
+  },
+  {
+    "section_number": "224",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Proceeding After విచారణ",
+    "simplified_text": "Further action is determined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నేర Breach of Trust Complaint",
+    "simplified_text": "Distinct procedures for certain నేరాలు.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నేర Intimidation Complaint",
+    "simplified_text": "Threats are properly addressed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "227",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Joinder of Charges",
+    "simplified_text": "Under BNSS సెక్షన్ 227 (replacing CrPC సెక్షన్ 219), when a వ్యక్తి commits multiple similar నేరాలు లోపల 12 నెలలు, up to 3 such నేరాలు can ఉంటుంది clubbed together in one ఆరోపణ మరియు tried in a single విచారణ. This prevents multiplicity of trials మరియు saves judicial time. For example, if a వ్యక్తి చేసిన 3 thefts in 12 నెలలు, all 3 can ఉంటుంది tried together. However, నేరాలు of different kinds generally cannot ఉంటుంది joined in one విచారణ తప్ప they arise from the same transaction or facts. Misjoinder of charges can ఉంటుంది raised as a ground for అభ్యర్థన, but only if it causes actual prejudice to the accused.",
+    "chapter": "XVIII - ఆరోపణ"
+  },
+  {
+    "section_number": "228",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Defamation Complaint",
+    "simplified_text": "Reputation protection is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Fee",
+    "simplified_text": "Cost recovery mechanisms చేయవచ్చు apply.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Service of Complaint Copy",
+    "simplified_text": "Due notice is given.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంరక్షణ During Complaint Processing",
+    "simplified_text": "బెయిల్ during initial stages is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "232",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit for Complaint Disposal",
+    "simplified_text": "Swift justice is aimed at.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against Complaint Dismissal",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Amended Complaint",
+    "simplified_text": "Modifications are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Withdrawal of Complaint",
+    "simplified_text": "Case closure by complainant is allowed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Anonymous Complaint",
+    "simplified_text": "Identity protection is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "237",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Through Video Conference",
+    "simplified_text": "Remote access is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "238",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Multiple Complaints",
+    "simplified_text": "Similar matters are joined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Against Group of Persons",
+    "simplified_text": "Collective అభియోగం is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "240",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Supplementary Complaint",
+    "simplified_text": "Incremental information is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "241",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Processing Timeline",
+    "simplified_text": "Duration limits are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "242",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "మ్యాజిస్ట్రేట్'s Discretion in Complaint Matters",
+    "simplified_text": "Judgment calls are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "243",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judicial Review of Complaint Dismissal",
+    "simplified_text": "Appellate oversight exists.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Confidentiality",
+    "simplified_text": "Privacy is protected.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "245",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complainant Protection",
+    "simplified_text": "సాక్ష్యదారు safety is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "246",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Framing of ఆరోపణ in Sessions విచారణ",
+    "simplified_text": "Under BNSS సెక్షన్ 246 (replacing CrPC సెక్షన్ 228), in a Sessions విచారణ (for serious నేరాలు triable by a Sessions న్యాయమూర్తి), after the accused appears before the న్యాయస్థానం, the న్యాయమూర్తి reviews the పోలీసు report, సాక్ష్యం, మరియు hears both sides. If there is sufficient ground to presume the accused చేసిన the నేరం, the న్యాయమూర్తి frames a formal ఆరోపణ. The ఆరోపణ must specify the exact నేరం, the చట్టం violated, మరియు the time/place of the నేరం. If there is no sufficient ground, the accused is discharged under సెక్షన్ 247. Framing of ఆరోపణ is NOT equivalent to నిందితత్వం -- it only means there is enough material to proceed with the విచారణ.",
+    "chapter": "XIX - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "247",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge of Accused in Sessions విచారణ",
+    "simplified_text": "Under BNSS సెక్షన్ 247 (replacing CrPC సెక్షన్ 227), if the Sessions న్యాయమూర్తి, after reviewing all the material on record మరియు hearing both sides, finds that there is NOT sufficient ground to proceed against the accused, the న్యాయమూర్తి must discharge (release) the accused. The న్యాయమూర్తి must record the reasons for discharge in writing. Discharge at this stage means the అభియోగం has failed to make out even a prima facie case. The అభియోగం can challenge a discharge order by filing a పునర్విచారణ or అభ్యర్థన before the High న్యాయస్థానం.",
+    "chapter": "XIX - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "248",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Assistance",
+    "simplified_text": "చట్టసంబంధమైన aid is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "249",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Complaint Disposal Order",
+    "simplified_text": "Written decision is అందించిన.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "250",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయస్థానం of Session రాజ్యాంగం",
+    "simplified_text": "Judges preside over session courts.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "251",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం for అభియోగం in Sessions విచారణ",
+    "simplified_text": "Under BNSS సెక్షన్ 251 (replacing CrPC సెక్షన్ 231), after the ఆరోపణ is framed in a Sessions విచారణ, the అభియోగం must present its సాక్ష్యం by examining witnesses. NEW in BNSS: The అభియోగం must examine its witnesses లోపల 30 రోజులు of the ఆరోపణ being framed. The న్యాయమూర్తి can allow ప్రతిపరీక్ష to ఉంటుంది deferred. Each సాక్ష్యదారు is first examined-in-chief by the అభియోగం, then cross-examined by the defence, మరియు చేయవచ్చు ఉంటుంది re-examined by the అభియోగం. This timeline provision aims to speed up నేర trials ఏది previously dragged on for సంవత్సరాలు.",
+    "chapter": "XIX - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "252",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Procedure Before Session న్యాయస్థానం",
+    "simplified_text": "Formal విచారణ rules apply.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ Framing",
+    "simplified_text": "Formal accusation precedes విచారణ.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి",
+    "simplified_text": "Under BNSS సెక్షన్ 254 (replacing CrPC సెక్షన్ 232/248), if after hearing all the అభియోగం సాక్ష్యం మరియు the defence, the న్యాయమూర్తి finds that there is no సాక్ష్యం that the accused చేసిన the నేరం, the న్యాయమూర్తి must acquit the accused. An విముక్తి means the accused is found not దోషి మరియు is released. An విముక్తి order can ఉంటుంది challenged by the అభియోగం or the victim through an అభ్యర్థన to the High న్యాయస్థానం. The principle of 'నిరపరాధి until proven దోషి' underlies this provision -- the అభియోగం must prove guilt అతీతమైన reasonable doubt.",
+    "chapter": "XIX - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం in Session న్యాయస్థానం విచారణ",
+    "simplified_text": "Strict సాక్ష్యం rules apply.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష in Chief",
+    "simplified_text": "Main సాక్ష్యం is elicited.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Cross పరీక్ష",
+    "simplified_text": "రక్షణ challenges సాక్ష్యం.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Re-పరీక్ష",
+    "simplified_text": "Clarification of సాక్ష్యం occurs.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Arguments Before Session న్యాయస్థానం",
+    "simplified_text": "Oral submissions are made.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "260",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant విచారణ -- Framing of ఆరోపణ",
+    "simplified_text": "Under BNSS సెక్షన్ 260 (replacing CrPC సెక్షన్ 240), in a Warrant విచారణ before a మ్యాజిస్ట్రేట్ (for నేరాలు punishable with more than 2 సంవత్సరాలు సంపాత్తు), after hearing the అభియోగం మరియు examining the సాక్ష్యం, if the మ్యాజిస్ట్రేట్ is of opinion that there is ground for presuming the accused చేసిన the నేరం, the మ్యాజిస్ట్రేట్ frames a ఆరోపణ. The ఆరోపణ is read మరియు explained to the accused. The accused is asked whether they plead దోషి or దావా విచారణ (wish to ఉంటుంది tried). If the accused pleads దోషి, the మ్యాజిస్ట్రేట్ can convict. If the accused claims విచారణ, the అభియోగం presents its సాక్ష్యం.",
+    "chapter": "XIX - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "261",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment in Session న్యాయస్థానం",
+    "simplified_text": "Decision is formally pronounced.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "262",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Verdict Recording",
+    "simplified_text": "Finding is documented.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "263",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment Reasons",
+    "simplified_text": "Rationale for decision is explained.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "264",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిందితత్వం in Session న్యాయస్థానం",
+    "simplified_text": "దోషి finding occurs.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "265",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ of Warrant Cases on పోలీసు Report",
+    "simplified_text": "Under BNSS సెక్షన్ 265 (replacing CrPC సెక్షన్ 238), in warrant cases based on a పోలీసు chargesheet, when the accused appears before the మ్యాజిస్ట్రేట్, the మ్యాజిస్ట్రేట్ must supply the accused with copies of: (1) the పోలీసు report (chargesheet), (2) the FIR, (3) statements of witnesses recorded during విచారణ, (4) confessions/statements recorded under సెక్షన్ 179, మరియు (5) all other documents relied upon by the అభియోగం. After reviewing these documents మరియు hearing both sides, the మ్యాజిస్ట్రేట్ decides whether to frame a ఆరోపణ or discharge the accused. Supplying these copies is mandatory for a fair విచారణ.",
+    "chapter": "XIX - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి in Session న్యాయస్థానం",
+    "simplified_text": "Not దోషి finding occurs.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "267",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence in Session న్యాయస్థానం",
+    "simplified_text": "శిక్ష is pronounced.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "268",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Hearing on Sentence",
+    "simplified_text": "Pre-sentence submissions are made.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "269",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Probation Orders",
+    "simplified_text": "Suspended sentences are imposed.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "270",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "జరిమానా Imposition",
+    "simplified_text": "Monetary penalty is authorized.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "271",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons విచారణ Procedure",
+    "simplified_text": "Under BNSS సెక్షన్ 271 (replacing CrPC సెక్షన్ 251), in Summons విచారణ cases (for less serious నేరాలు punishable with up to 2 సంవత్సరాలు సంపాత్తు), the procedure is simpler మరియు faster. When the accused appears, the మ్యాజిస్ట్రేట్ states the particulars of the నేరం మరియు asks if the accused pleads దోషి or wants to defend. If the accused pleads దోషి, the మ్యాజిస్ట్రేట్ records the ఆరోపణ మరియు చేయవచ్చు convict. If the accused wants to defend, the మ్యాజిస్ట్రేట్ hears the అభియోగం సాక్ష్యం, then the defence. The విచారణ must ఉంటుంది concluded as speedily as possible -- NEW in BNSS: Summary disposal is encouraged for petty నేరాలు.",
+    "chapter": "XIX - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Contempt Powers of Session న్యాయస్థానం",
+    "simplified_text": "Authority over న్యాయస్థానం processes.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "273",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ During Session న్యాయస్థానం విచారణ",
+    "simplified_text": "Release conditions are set.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "274",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Adjournment During Session విచారణ",
+    "simplified_text": "విచారణ continuations are authorized.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "275",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Transfer of Session న్యాయస్థానం Case",
+    "simplified_text": "Cases చేయవచ్చు shift between judges.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "276",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ Before Session న్యాయస్థానం",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "277",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ During అభ్యర్థన to Session న్యాయస్థానం",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "278",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recording of Session న్యాయస్థానం విచారణ",
+    "simplified_text": "Documentation is comprehensive.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "279",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment Transcription",
+    "simplified_text": "Written copy is certified.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "280",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Certified Copy of Judgment",
+    "simplified_text": "Official records are available.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "281",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Apprehension Jurisdiction",
+    "simplified_text": "Higher courts hear serious matters.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "282",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Session న్యాయస్థానం అభ్యర్థన Hearing",
+    "simplified_text": "Appellate function is exercised.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "283",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Procedure",
+    "simplified_text": "Under BNSS సెక్షన్ 283 (replacing CrPC సెక్షన్ 262/263), summary trials are designed for quick disposal of minor నేరాలు. Key features: (1) Maximum sentence is 3 నెలలు సంపాత్తు (1 month for సెక్షన్ 2(w) నేరాలు). (2) The మ్యాజిస్ట్రేట్ records only the substance (summary) of సాక్ష్యం, not detailed depositions. (3) A brief statement of reasons is recorded with the finding. (4) Summary trials can ఉంటుంది conducted for: దొంగతనం under Rs. 20,000, receiving stolen ఆస్తి under Rs. 20,000, దాడి not causing తీవ్ర hurt, insult with intent to provoke breach of peace, మరియు other petty నేరాలు. This enables faster disposal of minor cases.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "284",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Session న్యాయస్థానం Powers",
+    "simplified_text": "Authority extends to various matters.",
+    "chapter": "XVI - విచారణ Before న్యాయస్థానం of Session"
+  },
+  {
+    "section_number": "285",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Record in Summary Trials మరియు అభ్యర్థన",
+    "simplified_text": "Under BNSS సెక్షన్ 285 (replacing CrPC సెక్షన్ 264), in summary trials, the మ్యాజిస్ట్రేట్ must maintain a proper record including: case serial number, dates, names of complainant మరియు accused, నేరం details, ఆరోపణ, finding, మరియు sentence. Although the procedure is summary (simplified), proper documentation is still required. An అభ్యర్థన against a summary విచారణ నిందితత్వం lies to the Sessions న్యాయస్థానం. If the accused is sentenced to సంపాత్తు exceeding one month, the case cannot ఉంటుంది tried summarily -- it must ఉంటుంది tried as a regular summons or warrant case.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "286",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant Case Definition",
+    "simplified_text": "Serious నేరాలు are warrant matters.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "287",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Framing of ఆరోపణ in Warrant Case",
+    "simplified_text": "Accusation is precise.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "288",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant Case విచారణ Procedure",
+    "simplified_text": "Detailed విచారణ rules apply.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "289",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం in Warrant Case",
+    "simplified_text": "Strict rules govern admissibility.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "290",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అనువర్తనం for ఆరోపణ Bargaining",
+    "simplified_text": "Under BNSS సెక్షన్ 290 (replacing CrPC సెక్షన్ 265B), an accused వ్యక్తి can apply for ఆరోపణ bargaining -- a process where the accused agrees to plead దోషి in exchange for a lesser శిక్ష. Conditions: (1) Available only for నేరాలు with సంపాత్తు up to 7 సంవత్సరాలు. (2) NOT available for నేరాలు affecting socio-economic conditions (like corruption, food adulteration), నేరాలు against women, or నేరాలు against children below 14 సంవత్సరాలు. (3) The accused must file a voluntary అనువర్తనం. (4) The న్యాయస్థానం must ఉంటుంది satisfied that the అనువర్తనం is voluntary. NEW in BNSS: The scope మరియు process remains largely the same as CrPC, but with enhanced నిబంధనలు for victim compensation.",
+    "chapter": "XXIII - ఆరోపణ Bargaining"
+  },
+  {
+    "section_number": "291",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment in Warrant Case",
+    "simplified_text": "Decision concludes విచారణ.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "292",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిందితత్వం in Warrant Case",
+    "simplified_text": "దోషి finding is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "293",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence in Warrant Case",
+    "simplified_text": "శిక్ష is determined.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "294",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి in Warrant Case",
+    "simplified_text": "Not దోషి finding is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "295",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన in Warrant Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "296",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ in Warrant Case",
+    "simplified_text": "Release is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "297",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "298",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge in Warrant Case",
+    "simplified_text": "విముక్తి before judgment is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "299",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Withdrawal in Warrant Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "300",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ in Warrant Case",
+    "simplified_text": "దోషి ఆరోపణ is accepted.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "301",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses in Warrant Case",
+    "simplified_text": "సాక్ష్యం is elicited.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "302",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Arguments in Warrant Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "303",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant Case Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "304",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Warrant Case Adjournment",
+    "simplified_text": "విచారణ continuance is authorized.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "305",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit in Warrant Case",
+    "simplified_text": "Swift విచారణ is ensured.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "306",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ of Warrant Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "307",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Warrant Case నిబంధనలు",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVII - విచారణ of Warrant Cases"
+  },
+  {
+    "section_number": "308",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons Case Definition",
+    "simplified_text": "Minor నేరాలు are summons cases.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "309",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons Case విచారణ Procedure",
+    "simplified_text": "Simplified విచారణ process applies.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "310",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం in Summons Case",
+    "simplified_text": "Less formal rules apply.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "311",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment in Summons Case",
+    "simplified_text": "Decision concludes విచారణ.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "312",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిందితత్వం in Summons Case",
+    "simplified_text": "దోషి finding is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "313",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence in Summons Case",
+    "simplified_text": "శిక్ష is limited.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "314",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి in Summons Case",
+    "simplified_text": "Not దోషి finding is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "315",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన in Summons Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "316",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ in Summons Case",
+    "simplified_text": "Release is presumptive.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "317",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "318",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge in Summons Case",
+    "simplified_text": "విముక్తి before judgment is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "319",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Withdrawal in Summons Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "320",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ in Summons Case",
+    "simplified_text": "దోషి ఆరోపణ is accepted.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "321",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses in Summons Case",
+    "simplified_text": "సాక్ష్యం is elicited.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "322",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Arguments in Summons Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "323",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons Case Record",
+    "simplified_text": "Documentation is సాధారణ.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "324",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summons Case Adjournment",
+    "simplified_text": "విచారణ continuance is authorized.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "325",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit in Summons Case",
+    "simplified_text": "Swift విచారణ is ensured.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "326",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ of Summons Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "327",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Summons Case నిబంధనలు",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVIII - విచారణ of Summons Cases"
+  },
+  {
+    "section_number": "328",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Definition",
+    "simplified_text": "Accelerated process for minor నేరాలు.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "329",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Eligibility",
+    "simplified_text": "Limited నేరాలు qualify.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "330",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Procedure",
+    "simplified_text": "Abbreviated process applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "331",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం in Summary విచారణ",
+    "simplified_text": "Minimal formality applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "332",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment in Summary విచారణ",
+    "simplified_text": "Rapid decision-making occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "333",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిందితత్వం in Summary విచారణ",
+    "simplified_text": "దోషి finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "334",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence in Summary విచారణ",
+    "simplified_text": "శిక్ష is minor.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "335",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి in Summary విచారణ",
+    "simplified_text": "Not దోషి finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "336",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన in Summary విచారణ",
+    "simplified_text": "Remedy has limitations.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "337",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ in Summary విచారణ",
+    "simplified_text": "Release is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "338",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "339",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge in Summary విచారణ",
+    "simplified_text": "విముక్తి before judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "340",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Withdrawal in Summary విచారణ",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "341",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ in Summary విచారణ",
+    "simplified_text": "దోషి ఆరోపణ is accepted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "342",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses in Summary విచారణ",
+    "simplified_text": "Abbreviated సాక్ష్యం occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "343",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Arguments in Summary విచారణ",
+    "simplified_text": "Oral submissions are limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "344",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Record",
+    "simplified_text": "Basic documentation occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "345",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Adjournment",
+    "simplified_text": "విచారణ continuance is restricted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "346",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit in Summary విచారణ",
+    "simplified_text": "Expedited justice is ensured.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "347",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ of Summary విచారణ",
+    "simplified_text": "Review is limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "348",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Reopening",
+    "simplified_text": "Limited grounds for reconsideration.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "349",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure for Compounding of నేరాలు",
+    "simplified_text": "Under BNSS సెక్షన్ 349 (replacing CrPC సెక్షన్ 320), certain నేర నేరాలు can ఉంటుంది COMPOUNDED (settled between parties). Compounding means the complainant/victim agrees to drop the case, usually because they have been compensated or reconciled with the accused. Two categories: (1) నేరాలు compoundable WITHOUT న్యాయస్థానం permission (less serious నేరాలు like causing సాధారణ hurt, defamation, నేర trespass, mischief), (2) నేరాలు compoundable WITH న్యాయస్థానం permission (more serious నేరాలు like స్వచ్ఛందంగా causing తీవ్ర hurt, దొంగతనం, cheating, dishonest misappropriation). Once compounded, the accused is acquitted. నేరాలు against the రాష్ట్రం, sexual నేరాలు, మరియు serious violent నేరాలు generally CANNOT ఉంటుంది compounded. Compounding promotes settlement మరియు reduces the burden on courts.",
+    "chapter": "XXIV - Compounding of నేరాలు"
+  },
+  {
+    "section_number": "350",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ in Absence of Accused",
+    "simplified_text": "In absentia judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "351",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary Trials for Traffic Violations",
+    "simplified_text": "Fast-track justice for traffic.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "352",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary Trials for Minor నేరాలు",
+    "simplified_text": "Lesser నేరాలు follow expedited process.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "353",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Summary విచారణ Records Preservation",
+    "simplified_text": "Documentation is maintained.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment of విముక్తి or నిందితత్వం",
+    "simplified_text": "Under BNSS సెక్షన్ 354 (replacing CrPC సెక్షన్ 353/354), the judgment in every నేర విచారణ must ఉంటుంది: (1) pronounced in open న్యాయస్థానం, (2) written in the న్యాయస్థానం's language, (3) contain the issues, the decision, మరియు the reasons. If convicted, the judgment must specify the exact నేరం మరియు the చట్టం సెక్షన్. KEY BNSS CHANGE: The judgment MUST ఉంటుంది delivered లోపల 30 రోజులు of the completion of arguments. Previously under CrPC, there was no such time limit, leading to long delays. If the accused is acquitted, the judgment must explain why the అభియోగం failed to prove the case అతీతమైన reasonable doubt. The judgment must also ఉంటుంది uploaded on the న్యాయస్థానం's website.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "355",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Summary విచారణ నిబంధనలు",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "356",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "Under BNSS సెక్షన్ 356 (replacing CrPC సెక్షన్ 357), when the న్యాయస్థానం convicts an accused మరియు imposes a జరిమానా, the న్యాయస్థానం can order that the జరిమానా (whole or భాగం) ఉంటుంది paid as compensation to the victim for the loss or గాయం caused by the నేరం. KEY BNSS CHANGES: (1) The న్యాయస్థానం MUST give reasons if it chooses NOT to order compensation. (2) Victim compensation is now given greater emphasis. (3) Every రాష్ట్రం ప్రభుత్వం must prepare a Victim Compensation Scheme. (4) Even if the accused is acquitted but the victim needs rehabilitation, the న్యాయస్థానం can recommend compensation from the రాష్ట్రం scheme. This provision significantly strengthens victims' హక్కులు in the నేర justice system.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం విచారణ Jurisdiction",
+    "simplified_text": "Serious matters are before high courts.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "358",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం విచారణ Procedure",
+    "simplified_text": "Elaborate process applies.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "359",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం Before High న్యాయస్థానం",
+    "simplified_text": "Stringent admissibility criteria.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "360",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Release on Probation or After Admonition",
+    "simplified_text": "Under BNSS సెక్షన్ 360 (replacing CrPC సెక్షన్ 360), the న్యాయస్థానం has the power to release a convicted వ్యక్తి on probation (conditional release) instead of sentencing them to prison, if: (1) The వ్యక్తి is 21 సంవత్సరాలు or older, (2) The నేరం is punishable with జరిమానా only or up to 7 సంవత్సరాలు సంపాత్తు, (3) The వ్యక్తి has no previous నిందితత్వం. For persons under 21, the న్యాయస్థానం can release them after admonition (a stern warning). The న్యాయస్థానం considers the character, age, health, మరియు circumstances of the accused. This promotes reformation over శిక్ష for first-time offenders in less serious cases.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "361",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment by High న్యాయస్థానం",
+    "simplified_text": "Senior న్యాయస్థానం pronounces decision.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "362",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం నిందితత్వం",
+    "simplified_text": "దోషి verdict is possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "363",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం విముక్తి",
+    "simplified_text": "Not దోషి verdict is possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "364",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Sentence",
+    "simplified_text": "శిక్ష is determined.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "365",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Appeals",
+    "simplified_text": "Further review possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "366",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం బెయిల్",
+    "simplified_text": "Release conditions set.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "367",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Transfer",
+    "simplified_text": "Jurisdiction shift possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "368",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం పునర్విచారణ",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "369",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Reference",
+    "simplified_text": "Consultative process exists.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "370",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Discharge",
+    "simplified_text": "విముక్తి before judgment possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "371",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం ఆరోపణ Recording",
+    "simplified_text": "Formal statements taken.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "372",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం సాక్ష్యదారు పరీక్ష",
+    "simplified_text": "సాక్ష్యం elicited formally.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "373",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన from Orders Requiring Security or Refusal of బెయిల్",
+    "simplified_text": "Under BNSS సెక్షన్ 373 (replacing CrPC సెక్షన్ 374/397), any వ్యక్తి who is aggrieved by: (1) an order to give security for keeping peace or good behaviour, (2) an order refusing బెయిల్, or (3) an order rejecting a surety, can file an అభ్యర్థన to the Sessions న్యాయస్థానం. This provides a remedy for persons who feel the మ్యాజిస్ట్రేట్'s order was unjust. The అభ్యర్థన must ఉంటుంది filed without unnecessary delay. The appellate న్యాయస్థానం can confirm, reverse, or modify the order. This is an important safeguard for personal liberty, especially in బెయిల్ refusal cases.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Arguments",
+    "simplified_text": "Full submissions presented.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "375",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం విచారణ Adjournment",
+    "simplified_text": "విచారణ continuance possible.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "376",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Record Maintenance",
+    "simplified_text": "Complete documentation.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "377",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "378",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "High న్యాయస్థానం Certificate Issue",
+    "simplified_text": "Official records అందించిన.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "379",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other High న్యాయస్థానం విచారణ నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XX - విచారణ Before High న్యాయస్థానం"
+  },
+  {
+    "section_number": "380",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against నిందితత్వం",
+    "simplified_text": "Under BNSS సెక్షన్ 380 (replacing CrPC సెక్షన్ 374), a వ్యక్తి convicted in a నేర విచారణ has the హక్కు to అభ్యర్థన: (1) నిందితత్వం by a మ్యాజిస్ట్రేట్ -- అభ్యర్థన to the Sessions న్యాయస్థానం. (2) నిందితత్వం by a Sessions/Additional Sessions న్యాయమూర్తి -- అభ్యర్థన to the High న్యాయస్థానం. (3) నిందితత్వం by a High న్యాయస్థానం (extraordinary jurisdiction) -- అభ్యర్థన to the Supreme న్యాయస్థానం. There is generally no అభ్యర్థన against విముక్తి except by the రాష్ట్రం/complainant (with leave of the న్యాయస్థానం). The appellate న్యాయస్థానం can: confirm the నిందితత్వం, acquit the accused, reduce the sentence, or order a retrial. This హక్కు of అభ్యర్థన is a ప్రాథమిక safeguard against miscarriage of justice.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "381",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "హక్కు of అభ్యర్థన",
+    "simplified_text": "Remedy is available post-నిందితత్వం.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "382",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against నిందితత్వం",
+    "simplified_text": "నిందితత్వం can ఉంటుంది reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "383",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against Sentence",
+    "simplified_text": "శిక్ష can ఉంటుంది reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "384",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Against Order",
+    "simplified_text": "Interlocutory decisions reviewable.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "385",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Procedure of అభ్యర్థన",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "386",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Grounds of అభ్యర్థన",
+    "simplified_text": "Appealable issues are defined.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "387",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit for అభ్యర్థన",
+    "simplified_text": "Deadline is strict.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "388",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన న్యాయస్థానం's Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "390",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Confirmation of నిందితత్వం on అభ్యర్థన",
+    "simplified_text": "దోషి verdict stands.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "391",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి on అభ్యర్థన",
+    "simplified_text": "Not దోషి finding declared.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "392",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence Alteration on అభ్యర్థన",
+    "simplified_text": "శిక్ష is adjusted.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "393",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Enhancement of Sentence on అభ్యర్థన",
+    "simplified_text": "Harsher శిక్ష possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "394",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Reduction of Sentence on అభ్యర్థన",
+    "simplified_text": "Lenient శిక్ష possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "395",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ During అభ్యర్థన",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "396",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Appellant's హక్కులు",
+    "simplified_text": "Protection is afforded.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other అభ్యర్థన నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "398",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ by High న్యాయస్థానం",
+    "simplified_text": "Under BNSS సెక్షన్ 398 (replacing CrPC సెక్షన్ 397), the High న్యాయస్థానం has REVISIONAL JURISDICTION -- the power to examine records of any నేర న్యాయస్థానం లోపల its jurisdiction to check if the finding, sentence, or order is correct, చట్టసంబంధమైన, మరియు proper. The High న్యాయస్థానం can: (1) confirm, reverse, or modify the order, (2) order a retrial, (3) enhance or reduce the sentence. పునర్విచారణ is different from అభ్యర్థన -- in పునర్విచారణ, the High న్యాయస్థానం examines the legality మరియు propriety, not the merits of the case in detail. A పునర్విచారణ petition is typically filed when an అభ్యర్థన is not available or when there is a clear illegality or impropriety in the lower న్యాయస్థానం's order.",
+    "chapter": "XXVII - పునర్విచారణ"
+  },
+  {
+    "section_number": "399",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Revisional Jurisdiction",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "400",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Grounds for పునర్విచారణ",
+    "simplified_text": "Reviewable issues are defined.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "401",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అనువర్తనం for పునర్విచారణ",
+    "simplified_text": "Formal review requested.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "402",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ Procedure",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "403",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ న్యాయస్థానం's Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "404",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "405",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ During పునర్విచారణ",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "406",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Reference by High న్యాయస్థానం",
+    "simplified_text": "Consultation mechanism exists.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "407",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Reference Procedure",
+    "simplified_text": "Formal process applies.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "408",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Opinion on Reference",
+    "simplified_text": "Consultative advice given.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "409",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit for Reference",
+    "simplified_text": "Deadline applies.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "410",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Multiple References",
+    "simplified_text": "Multiple consultations allowed.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "411",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Reference Finality",
+    "simplified_text": "Opinion is authoritative.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "412",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "413",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పునర్విచారణ Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "414",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other పునర్విచారణ నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXII - Reference మరియు పునర్విచారణ"
+  },
+  {
+    "section_number": "416",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Execution of Sentence",
+    "simplified_text": "శిక్ష is implemented.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "417",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Suspension of Sentence",
+    "simplified_text": "Implementation is deferred.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "418",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Remission of Sentence",
+    "simplified_text": "శిక్ష is forgiven.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "419",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Commutation of Sentence",
+    "simplified_text": "శిక్ష is reduced.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "420",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Pardoning Power",
+    "simplified_text": "Executive clemency available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "421",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Conditions for Suspension",
+    "simplified_text": "Probation rules govern.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "422",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Supervision During Suspension",
+    "simplified_text": "Probation monitoring occurs.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "423",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Breach of Suspension",
+    "simplified_text": "Breach consequences apply.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "424",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "మరణశిక్ష Sentence Execution",
+    "simplified_text": "Capital శిక్ష is formalized.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "425",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభ్యర్థన in మరణశిక్ష Sentence",
+    "simplified_text": "Special appellate process.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "426",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Mercy ఆరోపణ Procedure",
+    "simplified_text": "Last resort remedy available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "427",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Mercy ఆరోపణ Consideration",
+    "simplified_text": "Review is conducted.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "428",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Time Limit for Mercy ఆరోపణ",
+    "simplified_text": "Timeline applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "429",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Notification of Execution",
+    "simplified_text": "Information is communicated.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "430",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "శరీరం Disposal After Execution",
+    "simplified_text": "Dignified handling applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "431",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Remission Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "432",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Commutation Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "433",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Execution నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "435",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "హక్కు to బెయిల్",
+    "simplified_text": "Release is default position.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "436",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ Definition",
+    "simplified_text": "Condition for release.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ Amount Determination",
+    "simplified_text": "Quantum is decided.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Factors in బెయిల్",
+    "simplified_text": "Criteria are prescribed.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ Conditions",
+    "simplified_text": "Restrictions are imposed.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sureties for బెయిల్",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Execution of బెయిల్ Bond",
+    "simplified_text": "Formal document created.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "442",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ Bond Amount",
+    "simplified_text": "Surety amount specified.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "443",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Cancellation of బెయిల్",
+    "simplified_text": "Release can ఉంటుంది revoked.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "444",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Surrender on బెయిల్ Cancellation",
+    "simplified_text": "వ్యక్తి returns to సంరక్షణ.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "445",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Bond జప్తు",
+    "simplified_text": "Monetary loss results.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "446",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Recovery of Forfeited Bond",
+    "simplified_text": "Collection occurs.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "447",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge from బెయిల్",
+    "simplified_text": "Conditions can end.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "448",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Protection of Members of Armed Forces from బంధనం",
+    "simplified_text": "Under BNSS సెక్షన్ 448 (replacing CrPC సెక్షన్ 197), members of the Armed Forces (Army, Navy, Air Force, Coast Guard) మరియు public servants acting in their official capacity are protected from అభియోగం without prior sanction (permission) from the appropriate ప్రభుత్వం. The కేంద్ర ప్రభుత్వం's sanction is required before any న్యాయస్థానం can take cognizance of a నేర నేరం allegedly చేసిన by an Armed Forces member while on కర్తవ్యం. Similarly, for other public servants (like పోలీసు officers, ప్రభుత్వం officials), the రాష్ట్రం or కేంద్ర ప్రభుత్వం's sanction is needed. This protection prevents frivolous అభియోగం of public servants for bona fide actions in discharge of కర్తవ్యం, but has been criticized as sometimes shielding genuine offenders.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "449",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "అభియోగం of Judges మరియు Public Servants",
+    "simplified_text": "Under BNSS సెక్షన్ 449 (replacing CrPC సెక్షన్ 197), Judges, Magistrates, మరియు public servants who can only ఉంటుంది removed with ప్రభుత్వం sanction are protected from నేర అభియోగం for acts done in the discharge of official కర్తవ్యం, తప్ప the ప్రభుత్వం grants prior sanction. This means before a నేర case can proceed against a న్యాయమూర్తి or senior ప్రభుత్వ సేవకుడు for official acts, the appropriate ప్రభుత్వం must give permission. Purpose: Protect officials from harassment through frivolous cases. However, this protection does NOT extend to acts that have no connection with official కర్తవ్యం, or to acts done with corrupt or malicious intent.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "450",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Personal Bond",
+    "simplified_text": "No surety needed.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "451",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Surety Bond",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "452",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other బెయిల్ నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "453",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ అభ్యర్థన",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XXIV - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "454",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ప్రాథమిక Inquiry",
+    "simplified_text": "Pre-విచారణ విచారణ occurs.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "455",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Inquiry Officer Appointment",
+    "simplified_text": "Investigator is designated.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "456",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Inquiry Procedure",
+    "simplified_text": "Formal steps apply.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "457",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Witnesses in Inquiry",
+    "simplified_text": "సాక్ష్యం is recorded.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "458",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Inquiry Report",
+    "simplified_text": "Findings documented.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "459",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Post-Inquiry Action",
+    "simplified_text": "Proceedings initiated.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "460",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Procedure",
+    "simplified_text": "Formal విచారణ process.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "461",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ ప్రారంభం",
+    "simplified_text": "Proceedings begin.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "462",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ Recording",
+    "simplified_text": "Accusation documented.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "463",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ఆరోపణ Recording",
+    "simplified_text": "Response documented.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "464",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యం Presentation",
+    "simplified_text": "Proof offered.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "465",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Cross పరీక్ష",
+    "simplified_text": "రక్షణ challenges సాక్ష్యం.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "466",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Arguments",
+    "simplified_text": "Submissions made.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "467",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Judgment Delivery",
+    "simplified_text": "Decision pronounced.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "468",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "నిందితత్వం",
+    "simplified_text": "దోషి verdict delivered.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "469",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విముక్తి",
+    "simplified_text": "Not దోషి verdict delivered.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "470",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Sentence",
+    "simplified_text": "శిక్ష determined.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "471",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Discharge",
+    "simplified_text": "Case dismissal before విచారణ.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "472",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Mercy Petition -- Procedure మరియు Timeline",
+    "simplified_text": "BNSS సెక్షన్ 472 is a LANDMARK NEW provision with no direct CrPC equivalent. It provides STRICT TIMELINES for mercy petitions in మరణశిక్ష sentence cases. Previously, mercy petitions could remain pending for సంవత్సరాలు (even decades), causing extreme mental agony to మరణశిక్ష row convicts. Now: (1) A mercy petition to the Governor must ఉంటుంది disposed of లోపల 30 రోజులు. (2) If rejected by the Governor, a petition to the President must ఉంటుంది disposed of లోపల 60 రోజులు. (3) This timeline ensures that మరణశిక్ష row convicts are not subjected to prolonged uncertainty. The Supreme న్యాయస్థానం has previously held that inordinate delay in deciding mercy petitions itself constitutes a ground for commuting మరణశిక్ష sentence to జీవితం సంపాత్తు. BNSS now codifies this by mandating timelines.",
+    "chapter": "XXXV - Mercy Petition"
+  },
+  {
+    "section_number": "473",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Adjournment",
+    "simplified_text": "విచారణ continuance possible.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "474",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Record",
+    "simplified_text": "Documentation complete.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "475",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Certified Copy",
+    "simplified_text": "Official record available.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "476",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విచారణ Duration",
+    "simplified_text": "Time limit applied.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "477",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other విచారణ నిబంధనలు",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXV - నిబంధనలు as to Inquiries మరియు Trials"
+  },
+  {
+    "section_number": "478",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "When బెయిల్ చేయవచ్చు ఉంటుంది Taken in Case of Non-బెయిల్‌సాధ్యమైన నేరం",
+    "simplified_text": "BNSS సెక్షన్ 478 (replacing CrPC సెక్షన్ 437) governs బెయిల్ in non-బెయిల్‌సాధ్యమైన నేరాలు. A వ్యక్తి accused of a non-బెయిల్‌సాధ్యమైన నేరం can ఉంటుంది granted బెయిల్ by a మ్యాజిస్ట్రేట్ తప్ప: (1) there are reasonable grounds to believe the వ్యక్తి is దోషి of an నేరం punishable with మరణశిక్ష or జీవితం సంపాత్తు, (2) the వ్యక్తి is likely to abscond, tamper with సాక్ష్యం, or threaten witnesses. Special నిబంధనలు: (a) A వ్యక్తి under 16 సంవత్సరాలు, a స్త్రీ, or a sick/infirm వ్యక్తి చేయవచ్చు ఉంటుంది granted బెయిల్ even in serious నేరాలు. (b) If విచారణ is not completed లోపల 60 రోజులు (for నేరాలు with 10+ సంవత్సరాలు శిక్ష) or 90 రోజులు (for other నేరాలు), the వ్యక్తి gets DEFAULT బెయిల్ (mandatory release). This 60/90 day default బెయిల్ rule is a crucial protection under BNSS.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "479",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ in Case of బెయిల్‌సాధ్యమైన నేరం",
+    "simplified_text": "Under BNSS సెక్షన్ 479 (replacing CrPC సెక్షన్ 436), బెయిల్ in బెయిల్‌సాధ్యమైన నేరాలు is a MATTER OF హక్కు -- the పోలీసు or న్యాయస్థానం MUST grant బెయిల్ if the accused is ready to furnish బెయిల్. No discretion is involved. If the accused is indigent (too poor) మరియు cannot furnish బెయిల్, the న్యాయస్థానం must release them on a personal bond without sureties. If the వ్యక్తి is unable to furnish బెయిల్ లోపల a week, they must ఉంటుంది deemed to have been released on బెయిల్. The పోలీసు officer/న్యాయస్థానం cannot refuse బెయిల్ in బెయిల్‌సాధ్యమైన నేరాలు under any circumstances -- this is an absolute హక్కు of the accused.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "479A",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Conditions for Grant of బెయిల్ in Certain Cases",
+    "simplified_text": "BNSS సెక్షన్ 479A imposes additional conditions for బెయిల్ in serious cases (జీవితం సంపాత్తు or మరణశిక్ష penalty నేరాలు). The న్యాయస్థానం MUST: (1) give the Public Prosecutor (ప్రభుత్వం న్యాయవాది) an opportunity to ఉంటుంది heard before granting బెయిల్, (2) consider the నేర history of the accused, (3) assess the risk of absconding, (4) evaluate the possibility of సాక్ష్యం tampering. For నేరాలు involving organized నేరం, terrorism, NDPS Act, PMLA (money laundering), మరియు similar serious నేరాలు, the బెయిల్ conditions are even more stringent. This provision balances the accused's హక్కు to liberty with society's interest in ensuring justice is not defeated.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "480",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Maximum Period for ఏది Undertrial Prisoner Can ఉంటుంది Detained",
+    "simplified_text": "BNSS సెక్షన్ 480 (replacing CrPC సెక్షన్ 436A) provides a crucial safeguard for undertrial prisoners. If an undertrial has been in jail for HALF the maximum sentence prescribed for the నేరం (e.g., if maximum is 10 సంవత్సరాలు, then after 5 సంవత్సరాలు in jail as undertrial), the న్యాయస్థానం MUST release them on personal bond. మినహాయాలు: This does not apply to నేరాలు punishable with మరణశిక్ష. NEW in BNSS: For first-time offenders accused of నేరాలు with up to 7 సంవత్సరాలు సంపాత్తు, if they have served ONE-THIRD of the maximum sentence as undertrial, they must ఉంటుంది released on బెయిల్. This provision addresses the crisis of prolonged undertrial incarceration in భారతదేశం.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "481",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Appearance by న్యాయవాది",
+    "simplified_text": "చట్టసంబంధమైన representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "482",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Anticipatory బెయిల్ -- Direction for Grant of బెయిల్",
+    "simplified_text": "BNSS సెక్షన్ 482 (replacing CrPC సెక్షన్ 438) provides for ANTICIPATORY బెయిల్ -- pre-బంధనం బెయిల్. If a వ్యక్తి reasonably believes they చేయవచ్చు ఉంటుంది arrested for a non-బెయిల్‌సాధ్యమైన నేరం, they can apply to the High న్యాయస్థానం or Sessions న్యాయస్థానం for anticipatory బెయిల్ BEFORE బంధనం. The న్యాయస్థానం considers: (1) nature మరియు gravity of the accusation, (2) the applicant's background, (3) possibility of fleeing, (4) whether the accusation is motivated by malice. BNSS CHANGES: The anticipatory బెయిల్ అనువర్తనం must ఉంటుంది disposed of లోపల 30 రోజులు. The న్యాయస్థానం చేయవచ్చు impose conditions such as: cooperating with విచారణ, not leaving భారతదేశం without permission, not tampering with సాక్ష్యం, మరియు not making inducements to witnesses. Anticipatory బెయిల్ protects against malicious మరియు politically motivated arrests.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "483",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "బెయిల్ After నిందితత్వం -- బెయిల్ Pending అభ్యర్థన",
+    "simplified_text": "Under BNSS సెక్షన్ 483 (replacing CrPC సెక్షన్ 389), a వ్యక్తి who has been convicted మరియు sentenced to సంపాత్తు can apply for బెయిల్ pending అభ్యర్థన (suspension of sentence). The appellate న్యాయస్థానం considers: (1) the nature of the నేరం, (2) the length of sentence imposed, (3) the grounds of అభ్యర్థన మరియు their prima facie merit, (4) the likelihood of the అభ్యర్థన being heard soon. The న్యాయస్థానం can grant బెయిల్ with conditions. Generally, if the sentence is 3 సంవత్సరాలు or less మరియు the అభ్యర్థన has merit, బెయిల్ is granted. For longer sentences, the న్యాయస్థానం exercises greater scrutiny. బెయిల్ pending అభ్యర్థన is not a matter of హక్కు -- it is at the న్యాయస్థానం's discretion.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "484",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాక్ష్యదారు పరీక్ష",
+    "simplified_text": "సాక్ష్యం procedures prescribed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "485",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "పరీక్ష of Accused",
+    "simplified_text": "Self-సాక్ష్యం possible.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "486",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Bond of Accused మరియు Sureties",
+    "simplified_text": "Under BNSS సెక్షన్ 486 (replacing CrPC సెక్షన్ 441), when a వ్యక్తి is granted బెయిల్, they must execute a bond (a written undertaking) for a specified sum of money, promising to: (1) appear before the న్యాయస్థానం/పోలీసు on all dates, (2) continue attending until directed లేకుండా. If బెయిల్ is granted with sureties, one or more sureties must also sign bonds. The surety must ఉంటుంది a వ్యక్తి of means (able to pay the bond amount if the accused absconds). If the bond amount is excessive, the accused can apply to the న్యాయస్థానం to reduce it. The న్యాయస్థానం should not set బెయిల్ amounts so high as to make it impossible for the accused to get out of jail -- బెయిల్ should not become a tool of శిక్ష.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "487",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Cancellation of బెయిల్",
+    "simplified_text": "Under BNSS సెక్షన్ 487 (replacing CrPC సెక్షన్ 437(5)/439(2)), a న్యాయస్థానం that granted బెయిల్ can also cancel it. బెయిల్ చేయవచ్చు ఉంటుంది cancelled when: (1) the accused misuses బెయిల్ to tamper with సాక్ష్యం, threaten witnesses, or obstruct justice, (2) the accused is likely to abscond, (3) the accused commits another నేరం while on బెయిల్, (4) the accused does not appear in న్యాయస్థానం on dates, (5) in cases of serious నేరాలు (10+ సంవత్సరాలు or జీవితం), if new material shows the accused is likely దోషి. బెయిల్ cancellation is not automatic -- the అభియోగం must file an అనువర్తనం showing చెల్లుబాటుగల grounds. The accused must ఉంటుంది given a hearing before బెయిల్ is cancelled.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "488",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power of High న్యాయస్థానం or Sessions న్యాయస్థానం to Grant బెయిల్",
+    "simplified_text": "Under BNSS సెక్షన్ 488 (replacing CrPC సెక్షన్ 439), the High న్యాయస్థానం మరియు Sessions న్యాయస్థానం have wide powers to grant బెయిల్ even in non-బెయిల్‌సాధ్యమైన నేరాలు. They can: (1) grant బెయిల్ to any accused in సంరక్షణ, (2) reduce the బెయిల్ amount set by lower courts/పోలీసు, (3) impose conditions on బెయిల్, (4) cancel బెయిల్ already granted. The High న్యాయస్థానం మరియు Sessions న్యాయస్థానం exercise this power as a constitutional safeguard of personal liberty under అధికరణ 21. Generally, 'బెయిల్ is the rule, jail is the మినహాయం' -- courts should lean towards granting బెయిల్ తప్ప there are compelling reasons not to. The Supreme న్యాయస్థానం's guidelines in Siddharth v. రాష్ట్రం of UP (2021) మరియు Satender Kumar Antil v. CBI (2022) on బెయిల్ reform are relevant here.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "489",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Interpretation of సాక్ష్యం",
+    "simplified_text": "Meanings are determined.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "490",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Burden of Proof",
+    "simplified_text": "Guilt అతీతమైన reasonable doubt.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "491",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Bond to Comply with Conditions of బెయిల్",
+    "simplified_text": "Under BNSS సెక్షన్ 491 (replacing CrPC సెక్షన్ 437/438 conditions), when బెయిల్ is granted, the న్యాయస్థానం can impose conditions including: (1) regular attendance before the న్యాయస్థానం, (2) not leaving the jurisdiction without permission, (3) surrendering passport, (4) not contacting or intimidating witnesses, (5) not committing any నేరం, (6) reporting to the పోలీసు station at specified intervals, (7) cooperating with the విచారణ, (8) any other condition the న్యాయస్థానం deems fit. Violation of బెయిల్ conditions can lead to cancellation of బెయిల్. NEW in BNSS: Electronic monitoring as a బెయిల్ condition is contemplated -- such as wearing an ankle monitor or location tracking via mobile phone.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "492",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Default బెయిల్ -- Release on Expiry of విచారణ Period",
+    "simplified_text": "BNSS సెక్షన్ 492 (replacing the proviso to CrPC సెక్షన్ 167(2)) codifies the హక్కు to DEFAULT బెయిల్ (also called statutory బెయిల్ or compulsive బెయిల్). If the పోలీసు do not file a chargesheet లోపల: (1) 60 రోజులు for నేరాలు punishable with మరణశిక్ష, జీవితం సంపాత్తు, or 10+ సంవత్సరాలు సంపాత్తు, or (2) 90 రోజులు for all other నేరాలు, then the accused MUST ఉంటుంది released on బెయిల్ if they apply. This is an INDEFEASIBLE హక్కు -- the న్యాయస్థానం cannot refuse it. The హక్కు arises on the expiry of the period మరియు must ఉంటుంది exercised before the chargesheet is filed. Once the chargesheet is filed (even after the period), the default బెయిల్ హక్కు is lost. This is one of the most important safeguards against indefinite పోలీసు సంరక్షణ without ఆరోపణ.",
+    "chapter": "XXXIII - బెయిల్ మరియు Bonds"
+  },
+  {
+    "section_number": "493",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Presumption of Innocence",
+    "simplified_text": "Default position is not దోషి.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "494",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "హక్కు to Remain Silent",
+    "simplified_text": "Non-cooperation allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "495",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Privilege Against Self-Incrimination",
+    "simplified_text": "Compulsion not allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "496",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "న్యాయవాది హక్కు",
+    "simplified_text": "చట్టసంబంధమైన representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "497",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Saving of Existing చట్టం",
+    "simplified_text": "Prior enactments unaffected.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "498",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సాధారణ Saving",
+    "simplified_text": "Broad continuity preserved.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "499",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Repeal of CrPC",
+    "simplified_text": "Old చట్టం is superseded.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "500",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Pending Proceedings",
+    "simplified_text": "Old matters proceed under old చట్టం.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "501",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Pending Appeals",
+    "simplified_text": "Old appeals proceed.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "502",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Pending Revisions",
+    "simplified_text": "Old revisions proceed.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "503",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Transitional నిబంధనలు",
+    "simplified_text": "Bridge నిబంధనలు apply.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "504",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Power of ప్రభుత్వం",
+    "simplified_text": "Administrative authority defined.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "505",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Rule Making Power",
+    "simplified_text": "Subordinate legislation authorized.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "506",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Publication of Rules",
+    "simplified_text": "Public notice given.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "507",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Effective Date",
+    "simplified_text": "Implementation date specified.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "508",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Amendment Power",
+    "simplified_text": "Future changes possible.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "509",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Gazette Notification",
+    "simplified_text": "Official publication.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "510",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Other Supplementary నిబంధనలు",
+    "simplified_text": "Other rules specified.",
+    "chapter": "XXVII - Supplementary నిబంధనలు"
+  },
+  {
+    "section_number": "511",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "సంక్షిప్త శీర్షిక",
+    "simplified_text": "చట్టం name confirmed.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "512",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "విస్తారం",
+    "simplified_text": "Geographical scope defined.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "513",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "ప్రారంభం",
+    "simplified_text": "Effective date established.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "514",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Interpretation",
+    "simplified_text": "Construction methodology.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "515",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Schedules",
+    "simplified_text": "Supplementary information.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "516",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Forms",
+    "simplified_text": "Format requirements.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "517",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Rules మరియు Regulations",
+    "simplified_text": "Subordinate regulations.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "518",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Notifications",
+    "simplified_text": "Official announcements.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "519",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Gazette Publication",
+    "simplified_text": "Official publication medium.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "520",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Prior Proceedings",
+    "simplified_text": "Historical cases managed.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "521",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Amendments",
+    "simplified_text": "Modification process.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "522",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Repeal",
+    "simplified_text": "Supersession confirmed.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "523",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Continuity",
+    "simplified_text": "Seamless transition.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "524",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Saving Clause",
+    "simplified_text": "Safeguards specified.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "525",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Construction",
+    "simplified_text": "Broad interpretation approach.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "526",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Reference",
+    "simplified_text": "Updated citations used.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "527",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Authority",
+    "simplified_text": "Powers conferred.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "528",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Inherent Powers of High న్యాయస్థానం",
+    "simplified_text": "BNSS సెక్షన్ 528 (replacing CrPC సెక్షన్ 482) preserves the INHERENT POWERS of the High న్యాయస్థానం. These are extraordinary powers that exist independently of any specific statutory provision. The High న్యాయస్థానం can use inherent powers to: (1) give effect to any order under BNSS, (2) prevent abuse of the process of any న్యాయస్థానం, (3) secure the ends of justice. Common uses: quashing FIRs (e.g., in matrimonial disputes settled between parties), quashing నేర proceedings that are frivolous or vexatious, మరియు transferring cases. The Supreme న్యాయస్థానం has held that these powers must ఉంటుంది exercised sparingly మరియు with caution. The landmark case of రాష్ట్రం of Haryana v. Bhajan Lal (1992) laid down guidelines for when FIRs can ఉంటుంది quashed under this సెక్షన్.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "529",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Finality",
+    "simplified_text": "Supreme statute.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "530",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Electronic సాక్ష్యం మరియు Communication",
+    "simplified_text": "BNSS సెక్షన్ 530 is a TRANSFORMATIVE NEW provision (no CrPC equivalent). It comprehensively enables the use of electronic/digital means throughout the నేర justice process. Key features: (1) All trials, inquiries, మరియు proceedings can ఉంటుంది conducted electronically. (2) Summons, warrants, మరియు notices can ఉంటుంది served electronically (via email, SMS, etc.). (3) Communication between న్యాయస్థానం, అభియోగం, పోలీసు, accused, మరియు witnesses can ఉంటుంది through electronic means. (4) Electronic records are treated as documents under BNSS. (5) FIRs can ఉంటుంది filed electronically. (6) Chargesheets can ఉంటుంది filed in digital format. (7) సాక్ష్యం can ఉంటుంది presented in electronic form. This provision modernizes భారతదేశం's నేర justice system మరియు was partly inspired by the digital practices adopted during the COVID-19 pandemic.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "531",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Comprehensive Scope",
+    "simplified_text": "All-encompassing coverage.",
+    "chapter": "XXVIII - Final నిబంధనలు"
+  },
+  {
+    "section_number": "532",
+    "law_code": "BNSS",
+    "language": "te",
+    "title": "Audio-Video Recording of విచారణ Proceedings",
+    "simplified_text": "BNSS సెక్షన్ 532 is a SIGNIFICANT NEW provision (no CrPC equivalent). It mandates that for నేరాలు punishable with 7 సంవత్సరాలు or more సంపాత్తు, ALL విచారణ proceedings -- including సాక్ష్యదారు పరీక్ష, సాక్ష్యం recording, మరియు arguments -- should PREFERABLY ఉంటుంది recorded through audio-video electronic means. KEY IMPLICATIONS: (1) This creates a verifiable record of what happened in న్యాయస్థానం, reducing disputes about న్యాయస్థానం proceedings. (2) It enhances transparency మరియు accountability in the judicial process. (3) It helps appellate courts review విచారణ proceedings more effectively. (4) రాష్ట్రం Governments can extend this to all proceedings. (5) This provision complements the mandatory videography of searches (సెక్షన్ 100) మరియు forensic సాక్ష్యం collection (సెక్షన్ 193). Together, these నిబంధనలు push భారతదేశం's నేర justice system toward comprehensive digital documentation.",
+    "chapter": "XXXVI - Miscellaneous"
+  }
+]

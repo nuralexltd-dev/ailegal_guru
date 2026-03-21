@@ -1,0 +1,76 @@
+[
+  {
+    "test": 1,
+    "lang": "te",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "FAIL",
+    "elapsed": 180.2,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 171,
+    "script_ratio": 1.628,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(180s)"
+    ],
+    "answer_preview": "**హత్య శిక్ష:** BNS సెక్షన్ 103 ప్రకారం, మరో జీవిత శిక్ష కోసం పనిచేసే వ్యక్తి హత్య చేస్తే, వారికి మరణశిక్ష లేదా జీవిత ఖైదు జరుగుతుంది. **శిక్ష:** మరణశిక్ష లేదా జీవిత ఖైదు."
+  },
+  {
+    "test": 2,
+    "lang": "te",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 3,
+    "lang": "te",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 4,
+    "lang": "te",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 5,
+    "lang": "te",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 237.2,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  }
+]

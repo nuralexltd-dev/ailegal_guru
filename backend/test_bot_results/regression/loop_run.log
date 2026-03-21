@@ -1,0 +1,612 @@
+Sat Mar 21 12:23:10 IST 2026: Starting test loop
+Sat Mar 21 12:23:10 IST 2026: 37/114 tests done
+  Resuming: 37 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 77 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 12:23:10
+================================================================================
+
+  English (en): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Hindi (hi) — 1 tests
+  ✓ [38/114] hi|GENERAL              ( 64.2s)
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 19 tests
+  ✓ [39/114] bn|BNS                  (109.0s)
+  ✗ [40/114] bn|IPC                  (104.9s) [NOT_TRANSLATED]
+Sat Mar 21 12:30:13 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 12:30:23 IST 2026: 40/114 tests done
+  Resuming: 40 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 74 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 12:30:24
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 17 tests
+  ✓ [41/114] bn|CONSTITUTION         (180.4s)
+  ✓ [42/114] bn|CrPC                 (178.0s)
+  ✓ [43/114] bn|BNSS                 (133.9s)
+  ✓ [44/114] bn|MVA                  ( 91.7s)
+  ✓ [45/114] bn|TPA                  (126.5s)
+Sat Mar 21 12:45:36 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 12:45:47 IST 2026: 45/114 tests done
+  Resuming: 45 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 69 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 12:45:47
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 12 tests
+  ✓ [46/114] bn|RERA                 (156.4s)
+  ✓ [47/114] bn|BSA                  (229.8s)
+Sat Mar 21 12:55:51 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 12:56:01 IST 2026: 47/114 tests done
+  Resuming: 47 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 67 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 12:56:01
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 10 tests
+  ✗ [48/114] bn|IT_ACT               (124.8s) [EXC:RemoteProtocolError]
+  ✓ [49/114] bn|CONSUMER_PROTECTION  (140.2s)
+  ✓ [50/114] bn|DV_ACT               (151.0s)
+Sat Mar 21 13:03:38 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:03:48 IST 2026: 50/114 tests done
+  Resuming: 50 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 64 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:03:48
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 7 tests
+  ✓ [51/114] bn|NI_ACT               (247.6s)
+  ✓ [52/114] bn|ARBITRATION          (234.2s)
+Sat Mar 21 13:13:43 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:13:53 IST 2026: 52/114 tests done
+  Resuming: 52 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 62 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:13:53
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 5 tests
+Sat Mar 21 13:15:55 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:16:05 IST 2026: 52/114 tests done
+  Resuming: 52 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 62 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:16:05
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 5 tests
+  ✓ [53/114] bn|LABOUR_CODES         (116.4s)
+  ✓ [54/114] bn|POCSO                (135.9s)
+Sat Mar 21 13:21:11 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:21:21 IST 2026: 54/114 tests done
+  Resuming: 54 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 60 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:21:21
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Bengali (bn) — 3 tests
+  ✗ [55/114] bn|SC_ST_ACT            (127.5s) [NOT_TRANSLATED]
+  ✓ [56/114] bn|HINDU_MARRIAGE       (136.3s)
+  ✓ [57/114] bn|GENERAL              (154.7s)
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 19 tests
+  ✓ [58/114] ta|BNS                  (134.6s)
+Sat Mar 21 13:31:18 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:31:28 IST 2026: 58/114 tests done
+  Resuming: 58 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 56 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:31:28
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 18 tests
+Sat Mar 21 13:33:28 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:33:38 IST 2026: 58/114 tests done
+  Resuming: 58 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 56 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:33:39
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 18 tests
+  ✓ [59/114] ta|IPC                  (146.9s)
+  ✓ [60/114] ta|CONSTITUTION         (124.2s)
+  ✓ [61/114] ta|CrPC                 (121.6s)
+  ✓ [62/114] ta|BNSS                 (146.1s)
+Sat Mar 21 13:43:39 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:43:49 IST 2026: 62/114 tests done
+  Resuming: 62 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 52 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:43:50
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 14 tests
+  ✓ [63/114] ta|MVA                  (231.1s)
+Sat Mar 21 13:48:57 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:49:08 IST 2026: 63/114 tests done
+  Resuming: 63 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 51 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:49:08
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 13 tests
+  ✓ [64/114] ta|TPA                  (112.2s)
+  ✓ [65/114] ta|RERA                 (147.8s)
+  ✓ [66/114] ta|BSA                  (135.1s)
+  ✓ [67/114] ta|IT_ACT               (127.6s)
+Sat Mar 21 13:59:04 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 13:59:14 IST 2026: 67/114 tests done
+  Resuming: 67 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 47 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 13:59:14
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 9 tests
+Sat Mar 21 14:01:16 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:01:26 IST 2026: 67/114 tests done
+  Resuming: 67 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 47 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:01:26
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 9 tests
+  ✓ [68/114] ta|CONSUMER_PROTECTION  (169.8s)
+  ✓ [69/114] ta|DV_ACT               (209.7s)
+  ✓ [70/114] ta|NI_ACT               (136.0s)
+Sat Mar 21 14:11:16 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:11:26 IST 2026: 70/114 tests done
+  Resuming: 70 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 44 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:11:26
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 6 tests
+  ✓ [71/114] ta|ARBITRATION          (198.2s)
+Sat Mar 21 14:16:31 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:16:41 IST 2026: 71/114 tests done
+  Resuming: 71 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 43 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:16:41
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 5 tests
+  ✓ [72/114] ta|LABOUR_CODES         (136.9s)
+  ✓ [73/114] ta|POCSO                (118.2s)
+Sat Mar 21 14:21:36 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:21:46 IST 2026: 73/114 tests done
+  Resuming: 73 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 41 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:21:46
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Tamil (ta) — 3 tests
+  ✓ [74/114] ta|SC_ST_ACT            (163.8s)
+  ✓ [75/114] ta|HINDU_MARRIAGE       (207.0s)
+  ✓ [76/114] ta|GENERAL              (193.8s)
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 19 tests
+Sat Mar 21 14:31:42 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:31:52 IST 2026: 76/114 tests done
+  Resuming: 76 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 38 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:31:52
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 19 tests
+  ✓ [77/114] gu|BNS                  (210.2s)
+Sat Mar 21 14:36:54 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:37:04 IST 2026: 77/114 tests done
+  Resuming: 77 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 37 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:37:05
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 18 tests
+  ✗ [78/114] gu|IPC                  (108.2s) [NOT_TRANSLATED]
+  ✓ [79/114] gu|CONSTITUTION         (127.5s)
+  ✓ [80/114] gu|CrPC                 (134.0s)
+  ✓ [81/114] gu|BNSS                 (140.7s)
+Sat Mar 21 14:46:59 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:47:09 IST 2026: 81/114 tests done
+  Resuming: 81 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 33 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:47:09
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 14 tests
+  ✓ [82/114] gu|MVA                  (195.8s)
+  ✓ [83/114] gu|TPA                  (208.2s)
+Sat Mar 21 14:54:18 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 14:54:28 IST 2026: 83/114 tests done
+  Resuming: 83 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 31 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 14:54:28
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 12 tests
+  ✓ [84/114] gu|RERA                 (149.1s)
+  ✓ [85/114] gu|BSA                  (135.4s)
+  ✓ [86/114] gu|IT_ACT               (155.0s)
+Sat Mar 21 15:04:23 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 15:04:33 IST 2026: 86/114 tests done
+  Resuming: 86 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 28 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 15:04:33
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 9 tests
+  ✓ [87/114] gu|CONSUMER_PROTECTION  (241.3s)
+  ✓ [88/114] gu|DV_ACT               (220.2s)
+  ✓ [89/114] gu|NI_ACT               (234.5s)
+Sat Mar 21 15:16:34 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 15:16:44 IST 2026: 89/114 tests done
+  Resuming: 89 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 25 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 15:16:44
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 6 tests
+  ✓ [90/114] gu|ARBITRATION          (230.9s)
+Sat Mar 21 15:21:50 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 15:22:00 IST 2026: 90/114 tests done
+  Resuming: 90 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 24 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 15:22:00
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 5 tests
+  ✓ [91/114] gu|LABOUR_CODES         (156.4s)
+Sat Mar 21 15:26:55 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 15:27:05 IST 2026: 91/114 tests done
+  Resuming: 91 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 23 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 15:27:05
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Gujarati (gu) — 4 tests
+  ✓ [92/114] gu|POCSO                (173.7s)
+  ✓ [93/114] gu|SC_ST_ACT            (224.2s)
+  ✓ [94/114] gu|HINDU_MARRIAGE       (211.1s)
+  ✓ [95/114] gu|GENERAL              (180.4s)
+
+────────────────────────────────────────────────────────────────────────────────
+  Urdu (ur) — 19 tests
+Sat Mar 21 15:42:23 IST 2026: Test exited with code 137, restarting in 10s...
+Sat Mar 21 15:42:33 IST 2026: 95/114 tests done
+  Resuming: 95 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 19 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 15:42:33
+================================================================================
+
+  English (en): all done ✓
+
+  Hindi (hi): all done ✓
+
+  Bengali (bn): all done ✓
+
+  Tamil (ta): all done ✓
+
+  Gujarati (gu): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Urdu (ur) — 19 tests
+  ✗ [96/114] ur|BNS                  ( 69.9s) [NOT_TRANSLATED]
+  ✗ [97/114] ur|IPC                  ( 79.2s) [NOT_TRANSLATED]
+  ✓ [98/114] ur|CONSTITUTION         ( 74.6s)
+  ✗ [99/114] ur|CrPC                 ( 35.6s) [NOT_TRANSLATED]
+  ✗ [100/114] ur|BNSS                 ( 36.3s) [NOT_TRANSLATED]
+  ✓ [101/114] ur|MVA                  ( 34.7s)
+  ✓ [102/114] ur|TPA                  ( 61.5s)
+  ✓ [103/114] ur|RERA                 ( 63.6s)
+  ✗ [104/114] ur|BSA                  ( 41.8s) [NOT_TRANSLATED]
+  ✓ [105/114] ur|IT_ACT               ( 39.9s)
+  ✗ [106/114] ur|CONSUMER_PROTECTION  ( 39.2s) [NOT_TRANSLATED]
+  ✓ [107/114] ur|DV_ACT               ( 53.7s)
+  ✓ [108/114] ur|NI_ACT               ( 41.4s)
+  ✓ [109/114] ur|ARBITRATION          ( 42.7s)
+  ✓ [110/114] ur|LABOUR_CODES         ( 39.8s)
+  ✗ [111/114] ur|POCSO                ( 33.9s) [NOT_TRANSLATED]
+  ✓ [112/114] ur|SC_ST_ACT            ( 63.3s)
+  ✗ [113/114] ur|HINDU_MARRIAGE       ( 35.8s) [NOT_TRANSLATED]
+  ✗ [114/114] ur|GENERAL              ( 37.7s) [NOT_TRANSLATED]
+
+================================================================================
+  OVERALL: 88/114 PASSED (77.2%)
+  Duration: 982s (16.4m | 0.3h)
+================================================================================
+
+  BY LANGUAGE:
+  English     : 10/19 ██████████░░░░░░░░░░ 52.6%
+  Hindi       : 15/19 ███████████████░░░░░ 78.9%
+  Bengali     : 16/19 ████████████████░░░░ 84.2%
+  Tamil       : 19/19 ████████████████████ 100.0%
+  Gujarati    : 18/19 ██████████████████░░ 94.7%
+  Urdu        : 10/19 ██████████░░░░░░░░░░ 52.6%
+
+  BY LAW CODE:
+  ✗ BNS                   :  5/ 6 (83.3%)
+  ✗ IPC                   :  3/ 6 (50.0%)
+  ✗ CONSTITUTION          :  5/ 6 (83.3%)
+  ✗ CrPC                  :  4/ 6 (66.7%)
+  ✗ BNSS                  :  4/ 6 (66.7%)
+  ✗ MVA                   :  5/ 6 (83.3%)
+  ✗ TPA                   :  5/ 6 (83.3%)
+  ✗ RERA                  :  5/ 6 (83.3%)
+  ✗ BSA                   :  3/ 6 (50.0%)
+  ✗ IT_ACT                :  4/ 6 (66.7%)
+  ✗ CONSUMER_PROTECTION   :  4/ 6 (66.7%)
+  ✓ DV_ACT                :  6/ 6 (100.0%)
+  ✓ NI_ACT                :  6/ 6 (100.0%)
+  ✓ ARBITRATION           :  6/ 6 (100.0%)
+  ✓ LABOUR_CODES          :  6/ 6 (100.0%)
+  ✗ POCSO                 :  4/ 6 (66.7%)
+  ✗ SC_ST_ACT             :  4/ 6 (66.7%)
+  ✗ HINDU_MARRIAGE        :  4/ 6 (66.7%)
+  ✗ GENERAL               :  5/ 6 (83.3%)
+
+  TRANSLATION QUALITY:
+  Hindi       : 15/19 translated correctly
+  Bengali     : 16/18 translated correctly
+  Tamil       : 19/19 translated correctly
+  Gujarati    : 18/19 translated correctly
+  Urdu        : 10/19 translated correctly
+
+  ERROR BREAKDOWN:
+    NOT_TRANSLATED: 16
+    EXC:ReadTimeout: 4
+    EXC:RemoteProtocolError: 3
+    EXC:ConnectError: 3
+
+  Saved to test_bot_results/regression/
+Sat Mar 21 15:58:55 IST 2026: Test exited with code 1, restarting in 10s...
+Sat Mar 21 15:59:05 IST 2026: 114/114 tests done
+Sat Mar 21 15:59:05 IST 2026: All tests complete!
+Sat Mar 21 15:59:05 IST 2026: Test loop finished

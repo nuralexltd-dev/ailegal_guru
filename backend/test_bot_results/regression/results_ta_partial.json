@@ -1,0 +1,662 @@
+[
+  {
+    "test": 1,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 5.4,
+    "errors": [
+      "EXC:ReadError"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 2,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 3,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 5,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 6,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is the BNS provision for causing death by negligence?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 7,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "My neighbour threatened to kill me. Which BNS section applies?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 8,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is sexual harassment punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 9,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is the punishment for robbery under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 10,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "How does BNS handle organized crime?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 11,
+    "lang": "ta",
+    "law_code": "BNS",
+    "question": "What is mob lynching punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 12,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is Section 420 IPC and what is the punishment for cheating?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 13,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is the punishment for attempt to murder under IPC 307?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 14,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is Section 498A IPC about dowry harassment?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 15,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is the punishment for defamation under IPC Section 499?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 16,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "Explain IPC Section 376 regarding rape and its punishment",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 17,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is criminal breach of trust under IPC Section 405?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 18,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is the punishment for forgery under IPC Section 463?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 19,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is rioting under IPC Section 146 and its punishment?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 20,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What constitutes criminal conspiracy under IPC Section 120B?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 21,
+    "lang": "ta",
+    "law_code": "IPC",
+    "question": "What is the punishment for house trespass under IPC?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 22,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What are my fundamental rights under Article 21 of the Indian Constitution?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 23,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right to equality under Article 14?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 24,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "Explain the right to freedom of speech under Article 19",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 25,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right against exploitation under Article 23 and 24?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 26,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What are Directive Principles of State Policy?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 27,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right to constitutional remedies under Article 32?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 28,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "Explain the emergency provisions in the Indian Constitution",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 29,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What is the power of judicial review in India?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 30,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "What are fundamental duties under Article 51A?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 31,
+    "lang": "ta",
+    "law_code": "CONSTITUTION",
+    "question": "How does Article 370 abrogation affect Jammu and Kashmir?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 32,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is the procedure for filing an FIR under CrPC Section 154?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 33,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is anticipatory bail under CrPC Section 438?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 34,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is the process for a search warrant under CrPC?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 35,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "How does CrPC handle maintenance of wife, children and parents under Section 125?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 36,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is the procedure for recording confessions under CrPC?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 37,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "Explain the process of charge framing under CrPC",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 38,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is Section 41 CrPC about arrest without warrant?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 39,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What are the rights of arrested person under CrPC Section 50?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 40,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "What is the procedure for bail in non-bailable offences?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 41,
+    "lang": "ta",
+    "law_code": "CrPC",
+    "question": "How can I file a private complaint under CrPC Section 200?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 42,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What is the process for Zero FIR under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 43,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle electronic evidence differently from CrPC?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 44,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What are the new provisions for bail under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 45,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "How has BNSS changed the arrest procedure?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 46,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What is the provision for victim's rights under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 47,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle witness protection?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 48,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What is the timeline for filing chargesheet under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 49,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What is community service as punishment under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 50,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "How does BNSS handle forensic investigation?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 51,
+    "lang": "ta",
+    "law_code": "BNSS",
+    "question": "What are the new provisions for mercy petitions under BNSS?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 52,
+    "lang": "ta",
+    "law_code": "MVA",
+    "question": "What is the penalty for drunk driving under Motor Vehicles Act?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 53,
+    "lang": "ta",
+    "law_code": "MVA",
+    "question": "What is the fine for driving without license under MVA?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 54,
+    "lang": "ta",
+    "law_code": "MVA",
+    "question": "What are the penalties for overspeeding under MVA?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 55,
+    "lang": "ta",
+    "law_code": "MVA",
+    "question": "How to claim insurance after a road accident under MVA?",
+    "status": "ERROR",
+    "elapsed": 0.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  }
+]

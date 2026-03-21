@@ -1,0 +1,3930 @@
+[
+  {
+    "section_number": "41",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Police May Arrest Without Warrant",
+    "simplified_text": "Police can arrest you without a warrant if: (1) you committed a संज्ञेय गुन्हा, (2) a credible complaint exists against you, (3) you are a proclaimed offender, (4) you possess stolen मालमत्ता, (5) you obstruct a police officer, or (6) you are a deserter from armed forces. For गुन्हाs with less than 7 वर्ष कारावास, police should normally issue a notice under 41A instead of arresting.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "41A",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Notice of Appearance Before Police Officer",
+    "simplified_text": "If an गुन्हा carries less than 7 वर्ष कारावास, police MUST first issue a notice asking you to appear at the station instead of arresting you directly. If you comply with the notice, you cannot be arrested. This is a critical safeguard against unnecessary arrests. Non-compliance with this notice allows police to then arrest.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "46",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "How Arrest Is Made",
+    "simplified_text": "Arrest is made by physically touching or confining the व्यक्ती, or by the व्यक्ती voluntarily surrendering. IMPORTANT: A woman CANNOT be arrested between sunset and sunrise except in exceptional cases, and only with written permission from a female officer and a Judicial Magistrate of first class.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "49",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "No Unnecessary Restraint",
+    "simplified_text": "Police cannot use excessive force or unnecessary handcuffs. The arrested व्यक्ती should only be restrained to the minimum व्याप्ती needed to prevent escape. Handcuffing is generally not allowed unless the व्यक्ती is a dangerous गुन्हेगारी or likely to escape.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "50",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "व्यक्ती Arrested to Be Informed of Grounds of Arrest",
+    "simplified_text": "When you are arrested, the police MUST immediately tell you WHY you are being arrested and the specific गुन्हा. If arrested for a जामीनयोग्य गुन्हा, they must also tell you that you have the right to be released on bail. This is a fundamental constitutional right under अनुच्छेद 22(1).",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "50A",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Obligation to Inform Family of Arrest",
+    "simplified_text": "When someone is arrested, police MUST immediately inform a family member, friend, or any व्यक्ती nominated by the arrested व्यक्ती about: (1) the fकायदा of arrest, and (2) the place where they are being held. This information must also be displayed at the police station. This prevents secret/illegal detention.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "55A",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Health and Safety of Arrested व्यक्ती",
+    "simplified_text": "The police or any custodian is legally bound to take care of the health and safety of the arrested व्यक्ती. Any custodial torture, injury, or neglect leading to harm is a violation of this duty and can lead to कायदाion against the officers responsible.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "57",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "व्यक्ती Arrested Not to Be Detained More Than 24 Hours",
+    "simplified_text": "Police CANNOT keep an arrested व्यक्ती in custody for more than 24 hours without producing them before a Magistrate. This 24-hour limit excludes travel time to the न्यायालय. If not produced before a Magistrate within 24 hours, the detention becomes illegal and the व्यक्ती must be released.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "125",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Application of Maintenance Provisions to Certain Cases",
+    "simplified_text": "Maintenance कायदा/नियमs apply broadly to all cases of financial dependence.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order Not Excluded by Custody Order",
+    "simplified_text": "Even if the mother has custody, the father can be ordered to pay maintenance.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Effect of Change in Circumstances",
+    "simplified_text": "If your situation changes (job loss), you can ask न्यायालय to reduce maintenance.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "154",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "FIR to Be Recorded",
+    "simplified_text": "When you report a serious crime, police must file an FIR (First Information Report).",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "155",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Contents of FIR",
+    "simplified_text": "An FIR must contain basic details about the crime, accused, and witnesses.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "156",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Police Officer's Power to Investigate",
+    "simplified_text": "Police can start investigating serious crimes immediately without magistrate's permission.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "157",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Non-संज्ञेय गुन्हाs",
+    "simplified_text": "For minor गुन्हाs, police must get magistrate's permission to investigate.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "160",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Accused",
+    "simplified_text": "Police can question the accused during investigation about the crime.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "161",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Recording राज्यments",
+    "simplified_text": "Police must accurately record all राज्यments made by witnesses and accused.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "164",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination by Magistrate",
+    "simplified_text": "Magistrates can examine people during or after police investigation.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "165",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate's Power to Direct Investigation",
+    "simplified_text": "Magistrates can ask police to investigate specific aspects of a crime.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "167",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate's Power on Closing Report",
+    "simplified_text": "Magistrate can tell police to investigate more or close the case.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "169",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Charge Sheet to Be Submitted",
+    "simplified_text": "When police have enough evidence, they file a charge sheet recommending prosecution.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "173",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्राथमिक Examination",
+    "simplified_text": "Magistrate can examine the charge sheet and evidence before starting trial.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "177",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Cognizance of गुन्हाs",
+    "simplified_text": "न्यायालयs can only take cases authorized under this संहिता or other कायदा/नियमs.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "190",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditions for Initiation of Proceedings",
+    "simplified_text": "गुन्हेगारी cases must be started following the प्रक्रियाs in this संहिता.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "197",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Private Complaint",
+    "simplified_text": "Private नागरिकs can file complaints about crimes.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Complaints to Magistrates",
+    "simplified_text": "Complaints must go to a magistrate with jurisdiction over the area.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Trial to Be Conducted by Public Prosecutor",
+    "simplified_text": "In Sessions न्यायालय (which tries serious गुन्हाs like खून, dacoity), only the Public Prosecutor (शासन कायदा/नियमyer) can conduct the prosecution. The victim's private कायदा/नियमyer can assist but cannot conduct the prosecution independently.",
+    "chapter": "XVIII - Trial Before a न्यायालय of Session"
+  },
+  {
+    "section_number": "227",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Discharge of Accused in Sessions Trial",
+    "simplified_text": "In a Sessions trial, after considering the police chargesheet and evidence, if the Judge finds no sufficient grounds to proceed, the accused is DISCHARGED (case dropped against them). Discharge means there was not enough evidence even to frame charges. The accused can apply for discharge at this stage.",
+    "chapter": "XVIII - Trial Before a न्यायालय of Session"
+  },
+  {
+    "section_number": "228",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Framing of Charge in Sessions Trial",
+    "simplified_text": "If the Judge finds sufficient grounds to believe the accused committed the गुन्हा, charges are formally framed (written out) and read to the accused. The accused is then asked whether they plead guilty or wish to be tried. This is a crucial stage - once charges are framed, the trial proper begins.",
+    "chapter": "XVIII - Trial Before a न्यायालय of Session"
+  },
+  {
+    "section_number": "232",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Acquittal in Sessions Trial",
+    "simplified_text": "After hearing all prosecution evidence, if the Judge finds no evidence of guilt, the accused is ACQUITTED (declared not guilty). An acquittal at this stage means the prosecution completely failed to prove its case.",
+    "chapter": "XVIII - Trial Before a न्यायालय of Session"
+  },
+  {
+    "section_number": "238",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Compliance with कलम 207 in Warrant Trials on Police Report",
+    "simplified_text": "At the start of a warrant trial based on a police chargesheet, the Magistrate must ensure the accused has received copies of: (1) the FIR, (2) police report/chargesheet, (3) राज्यments of witnesses recorded under कलम 161, (4) confessions recorded under कलम 164, and (5) all other documents sent with the chargesheet. This is the accused's right.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Discharge in Warrant Trial",
+    "simplified_text": "In a warrant trial (for गुन्हाs punishable with more than 2 वर्ष), if after reviewing the chargesheet and evidence the Magistrate finds the charges groundless, the accused is discharged. The accused's कायदा/नियमyer can argue for discharge at this stage.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Evidence for Prosecution in Warrant Trial on Complaint",
+    "simplified_text": "In warrant trial cases started by private complaint (not police FIR), the Magistrate hears the prosecution evidence first. This is the stage where the complainant's witnesses are examined and cross-examined by the defence.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "251",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Substance of Accusation to Be राज्यd in Summons Trial",
+    "simplified_text": "In a summons trial (for lighter गुन्हाs with up to 2 वर्ष शिक्षा), the Magistrate reads out the accusation and asks whether the accused pleads guilty. If the accused pleads guilty, the Magistrate can convict directly. If not, the trial proceeds with evidence.",
+    "chapter": "XX - Trial of Summons Cases by Magistrates"
+  },
+  {
+    "section_number": "260",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Try Summarily",
+    "simplified_text": "Minor गुन्हाs (punishable up to 2 वर्ष कारावास) can be tried in a SUMMARY manner - a faster, simplified trial प्रक्रिया. This includes गुन्हाs like petty चोरी (under Rs 2000), receiving stolen मालमत्ता, lurking house-trespass, etc. The maximum sentence in summary trial is 3 महिने कारावास.",
+    "chapter": "XXI - Summary Trials"
+  },
+  {
+    "section_number": "313",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Examine the Accused",
+    "simplified_text": "The न्यायालय can question the accused at any stage to give them a chance to explain evidence against them. VERY IMPORTANT: The accused CANNOT be punished for refusing to answer or even for giving false answers under this कलम. This is different from witnesses who must tell the truth. This is भाग of the right against self-incrimination.",
+    "chapter": "XXIII - Evidence in Inquiries and Trials"
+  },
+  {
+    "section_number": "320",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Compounding of गुन्हाs",
+    "simplified_text": "Certain गुन्हाs can be COMPOUNDED (settled between भागies, leading to acquittal). Some गुन्हाs like simple hurt, defamation, गुन्हेगारी trespass can be compounded by the victim without न्यायालय permission. Some other गुन्हाs like voluntarily causing grievous hurt, चोरी, cheating can be compounded only with the न्यायालय's permission. Serious गुन्हाs like खून, rape, dacoity CANNOT be compounded.",
+    "chapter": "XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Language and Contents of Judgment",
+    "simplified_text": "Every गुन्हेगारी judgment must contain: (1) the issues/charges considered, (2) the decision (guilty/not guilty), and (3) reasons for the decision. For मृत्यू दंडty, the न्यायालय must give SPECIAL REASONS why जीवन कारावास is not sufficient. This ensures judicial accountability and allows meaningful appeals.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "When the न्यायालय convicts someone, it can order compensation to be paid to the victim from the दंड amount. Even when no दंड is imposed, the न्यायालय can order the convicted व्यक्ती to pay compensation to the victim for the loss suffered. This provides immediate relief to victims without needing a separate दीवानी suit.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "372",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "No Appeal Against Acquittal Except by राज्य शासन",
+    "simplified_text": "Generally, the राज्य शासन (through the Public Prosecutor) can appeal against an acquittal. The victim/complainant has a limited right to challenge acquittals. This was amended to give victims some appeal rights. The High न्यायालय can also be approached under कलम 378 for leave to appeal against acquittal.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appeals from Convictions",
+    "simplified_text": "Right to appeal against conviction: (1) Convicted by Sessions न्यायालय - appeal to High न्यायालय, (2) Convicted by Magistrate - appeal to Sessions न्यायालय, (3) Convicted by High न्यायालय - appeal to Supreme न्यायालय. If you plead guilty, appeal is limited to the व्याप्ती of sentence only. First appeal is a matter of RIGHT - the appellate न्यायालय re-examines all evidence.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "378",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appeal Against Acquittal",
+    "simplified_text": "The राज्य शासन can appeal against acquittals in the High न्यायालय through the Public Prosecutor. A private complainant can also seek special leave from the High न्यायालय to appeal against acquittal. The High न्यायालय will grant leave only if the acquittal appears perverse or based on wrong appreciation of evidence.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Suspension of Sentence Pending Appeal (Stay of Sentence)",
+    "simplified_text": "While your appeal is pending, the appellate न्यायालय can: (1) SUSPEND the sentence (so you don't serve it during the appeal), and (2) grant you BAIL during the appeal. This is commonly used to get convicted व्यक्तीs released while their appeal is being heard, especially when the appeal has good prospects of success.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Calling for Records to Exercise Powers of Revision",
+    "simplified_text": "The High न्यायालय or Sessions न्यायालय can call for records of any lower न्यायालय case to check if the order was correct, legal, and proper. This is the REVISION power - used when appeal is not available or when there is a patent illegality. Revision is not a substitute for appeal and has a narrower scope.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "401",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "High न्यायालय's Powers of Revision",
+    "simplified_text": "The High न्यायालय in revision can: (1) acquit the accused, (2) reduce the sentence, (3) enhance the sentence (after notice to accused), (4) alter the finding, or (5) order retrial. However, it cannot convert an acquittal into a conviction in revision. Revision petitions are useful when there is a miscarriage of justice.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "436",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "In What Cases Bail Is to Be Taken (जामीनयोग्य गुन्हाs)",
+    "simplified_text": "For जामीनयोग्य गुन्हाs, bail is a matter of RIGHT. The police station or न्यायालय MUST release you on bail if you can furnish the bail bond. Neither police nor the Magistrate has discretion to refuse bail in जामीनयोग्य गुन्हाs. If you cannot afford a surety, you can be released on व्यक्तीal bond. This is an absolute right.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Bail May Be Taken in Case of Non-जामीनयोग्य गुन्हा",
+    "simplified_text": "For NON-जामीनयोग्य गुन्हाs, bail is at the न्यायालय's discretion (not a right). The न्यायालय considers: (1) nature and gravity of गुन्हा, (2) evidence against the accused, (3) likelihood of fleeing justice, (4) गुन्हेगारी history, (5) possibility of tampering with evidence/witnesses. Bail is generally NOT granted for गुन्हाs punishable with मृत्यू or जीवन कारावास, except for women, children under 16, or sick/infirm व्यक्तीs.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Direction for Grant of Bail to व्यक्ती Apprehending Arrest (Anticipatory Bail)",
+    "simplified_text": "ANTICIPATORY BAIL can be sought BEFORE कायदाual arrest when you have reason to believe you may be arrested in a non-जामीनयोग्य case. Apply to Sessions न्यायालय or High न्यायालय. The न्यायालय considers: (1) nature of accusation, (2) background of applicant, (3) possibility of fleeing, (4) whether accusation is to injure/humiliate. If granted, upon arrest you will be released immediately on bail. The न्यायालय can impose conditions like cooperating with investigation, not leaving भारत, etc.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Special Powers of High न्यायालय or न्यायालय of Session Regarding Bail",
+    "simplified_text": "The High न्यायालय and Sessions न्यायालय have WIDE powers to grant bail even in serious गुन्हाs where the Magistrate cannot grant bail. They can also cancel bail already granted. If bail is rejected by a lower न्यायालय, you can approach the Sessions न्यायालय and then the High न्यायालय. The Supreme न्यायालय can also grant bail under अनुच्छेद 136 of the Constitution in exceptional cases.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Amount of Bond and Reduction Thereof",
+    "simplified_text": "The bail bond amount must be REASONABLE and not excessive. The न्यायालय must consider the financial condition of the accused. If the bail amount is too high for the accused to afford, they can apply for reduction. The Supreme न्यायालय has repeatedly held that imposing unreasonably high bail amounts defeats the purpose of bail and amounts to denial of bail.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Bond of Accused and Sureties",
+    "simplified_text": "When granted bail, you must sign a bail bond (a written promise to appear in न्यायालय). The न्यायालय may also require sureties (people who guarantee your appearance). If you cannot find sureties, you can request release on व्यक्तीAL BOND (without sureties). न्यायालयs should not insist on local sureties if it causes hardship, especially for व्यक्तीs from other राज्यs.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "460",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Irregularities Which Do Not Vitiate Proceedings",
+    "simplified_text": "Minor procedural errors by a Magistrate done in good faith do not automatically invalidate the proceedings. This prevents cases from being dismissed on technicalities when substantial justice has been done.",
+    "chapter": "XXXV - Irregular Proceedings"
+  },
+  {
+    "section_number": "468",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Bar to Taking Cognizance After Lapse of Period of Limitation",
+    "simplified_text": "There is a time limit to file गुन्हेगारी cases: (1) 6 महिने for गुन्हाs punishable with दंड only, (2) 1 year for गुन्हाs up to 1 year कारावास, (3) 3 वर्ष for गुन्हाs between 1-3 वर्ष कारावास. For गुन्हाs punishable with more than 3 वर्ष, there is NO limitation period. The period runs from the date of गुन्हा.",
+    "chapter": "XXXVI - Limitation for Taking Cognizance of Certain गुन्हाs"
+  },
+  {
+    "section_number": "482",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Saving of Inherent Powers of High न्यायालय",
+    "simplified_text": "कलम 482 gives the High न्यायालय INHERENT POWERS to: (1) give effect to orders under CrPC, (2) prevent ABUSE OF PROCESS of न्यायालय, and (3) secure the ENDS OF JUSTICE. This is most commonly used to QUASH FIRs and गुन्हेगारी proceedings when they are frivolous, malicious, or where the allegations do not make out any गुन्हा. This is one of the most frequently invoked provisions in गुन्हेगारी कायदा/नियम prकायदाice. Typical cases: matrimonial disputes where गुन्हेगारी cases are filed for harassment, commercial disputes wrongly given गुन्हेगारी color, and cases where भागies have settled.",
+    "chapter": "XXXVII - Miscellaneous"
+  },
+  {
+    "section_number": "91",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Report of Certain गुन्हाs",
+    "simplified_text": "If police think someone might commit a serious crime, they can report to magistrate who may take preventive कायदाion.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "93",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Definition of Unकायदा/नियमful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime or cause panic is illegal.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "संज्ञेय and Non-संज्ञेय Breach",
+    "simplified_text": "If you violate a peace bond, police need a magistrate's permission to arrest you.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "41B",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया of Arrest and Duties of Officer Making Arrest",
+    "simplified_text": "When making an arrest, the police officer MUST: (1) wear visible name tag and designation, (2) prepare a memo of arrest signed by a family member or local witness, (3) inform the arrested व्यक्ती of the right to have someone informed. These are D.K. Basu guidelines made statutory to prevent custodial abuse.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "41C",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Control Room at Districts",
+    "simplified_text": "Every district must have a police control room that displays details of all arrested व्यक्तीs including their names, addresses, and गुन्हाs charged. This ensures transparency in arrests and helps families track arrested व्यक्तीs. The information must be prominently displayed.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "41D",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Right of Arrested व्यक्ती to Meet an Advocate",
+    "simplified_text": "Every arrested व्यक्ती has the RIGHT to consult a कायदा/नियमyer during police interrogation. While the कायदा/नियमyer need not be present throughout the entire interrogation, the arrested व्यक्ती must be given opportunity to meet their कायदा/नियमyer. This is a fundamental right under अनुच्छेद 22(1) of the Constitution.",
+    "chapter": "V - Arrest of व्यक्तीs"
+  },
+  {
+    "section_number": "44",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "व्यक्तीs Not to Be Arrested Without Warrant in Certain Cases",
+    "simplified_text": "For minor गुन्हाs, police must first issue a notice asking you to appear. They can only arrest if you ignore it.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "437A",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Bail on Conclusion of Trial and Pending Appeal",
+    "simplified_text": "When a trial ends, the न्यायालय must take a bail bond from the accused to ensure they appear before the appellate न्यायालय if an appeal is filed. This applies even if the accused is acquitted, to ensure their availability if the prosecution appeals.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "204",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The magistrate can question witnesses brought by the complainant.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "207",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया After Complaint",
+    "simplified_text": "After recording, the magistrate follows the प्रक्रियाs in this संहिता.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "1",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Title and व्याप्ती",
+    "simplified_text": "This कायदा/नियम applies to all of भारत except Jammu and Kashmir. It governs how गुन्हेगारी cases are investigated, tried, and decided.",
+    "chapter": "अध्याय I - प्राथमिक"
+  },
+  {
+    "section_number": "2",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Application of the संहिता",
+    "simplified_text": "This संहिता applies to all गुन्हेगारी proceedings in all न्यायालयs in भारत, unless another कायदा/नियम provides otherwise.",
+    "chapter": "अध्याय I - प्राथमिक"
+  },
+  {
+    "section_number": "3",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Definitions",
+    "simplified_text": "This कलम deदंडs key terms used throughout the संहिता. Important definitions include संज्ञेय गुन्हा and जामीनयोग्य गुन्हा.",
+    "chapter": "अध्याय I - प्राथमिक"
+  },
+  {
+    "section_number": "4",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Construction of References to कायदाs",
+    "simplified_text": "When this संहिता refers to other कायदा/नियमs, it means the current version of those कायदा/नियमs.",
+    "chapter": "अध्याय I - प्राथमिक"
+  },
+  {
+    "section_number": "5",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Saving for Powers of न्यायालयs",
+    "simplified_text": "This संहिता does not restrict powers given to न्यायालयs by other कायदा/नियमs.",
+    "chapter": "अध्याय I - प्राथमिक"
+  },
+  {
+    "section_number": "6",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "गुन्हेगारी न्यायालयs",
+    "simplified_text": "गुन्हेगारी cases are heard in a hierarchy: Supreme न्यायालय (highest), High न्यायालयs, District न्यायालयs, and lower न्यायालयs.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "7",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "High न्यायालय",
+    "simplified_text": "Each राज्य has a High न्यायालय that handles major cases and hears appeals from lower न्यायालयs.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "8",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "District न्यायालय",
+    "simplified_text": "Each district has a District न्यायालय for trying serious गुन्हेगारी cases, sitting above magistrate न्यायालयs.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "9",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "न्यायालय of Session",
+    "simplified_text": "The Sessions न्यायालय hears serious cases. The judge sits alone, trying felonies.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "10",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate",
+    "simplified_text": "Magistrates are judicial officers who handle minor cases, conduct प्राथमिक inquiries, and issue warrants.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "11",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 11 - Constitution of गुन्हेगारी न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing constitution of गुन्हेगारी न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "12",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 12 - Constitution of गुन्हेगारी न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing constitution of गुन्हेगारी न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय II - Constitution of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "13",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 13 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "14",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 14 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "15",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 15 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "16",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 16 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "17",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 17 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "18",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 18 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "19",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 19 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "20",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 20 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "21",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 21 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "22",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 22 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "23",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 23 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "24",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 24 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "25",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 25 - Powers of न्यायालयs",
+    "simplified_text": "This कलम contains provisions governing powers of न्यायालयs in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय III - Power of न्यायालयs"
+  },
+  {
+    "section_number": "26",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Police Officer May Require Aid",
+    "simplified_text": "Police can request help from दीवानी authorities and नागरिकs to maintain कायदा/नियम and order in emergency situations.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "27",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty of Public to Aid Police Officer",
+    "simplified_text": "नागरिकs can be legally required to help police officers. Refusing to help without valid reason is an गुन्हा.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "28",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Police Officer May Require Military Aid",
+    "simplified_text": "In serious situations like riots or large-scale crime, police can ask the military for help.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "29",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duties of Military When Called Out",
+    "simplified_text": "When the military is called to help maintain order, their commanding officer has the same powers as the senior police officer.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "30",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appointment and Powers of Conservators of Peace",
+    "simplified_text": "The शासन can appoint special peace officers with police powers.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "31",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Removal of Obstruction",
+    "simplified_text": "If you deliberately interfere with a police officer, they can use reasonable force. Using excess force is illegal.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "32",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Providing Offenders with Food, Clothing and Bedding",
+    "simplified_text": "Police must provide basics (food, clothes, bedding) to arrested व्यक्तीs. Withholding these violates rights.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "33",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Make Rules",
+    "simplified_text": "The शासन can create rules about police organization, equipment, and training.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "34",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate's Power to Aid Police",
+    "simplified_text": "When necessary, magistrates can order officials and नागरिकs to help police.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "35",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Calling Out of Guard or Posse",
+    "simplified_text": "Magistrates can call on military or armed guards to prevent serious crimes.",
+    "chapter": "अध्याय IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "36",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty of Police to Prevent Commission of संज्ञेय गुन्हाs",
+    "simplified_text": "Police must try to prevent serious crimes when they know they might happen.",
+    "chapter": "अध्याय V - Arrest"
+  },
+  {
+    "section_number": "37",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "संज्ञेय गुन्हाs In Which Police May Interfere",
+    "simplified_text": "To prevent serious crimes, police can temporarily restrict public freedom in limited ways allowed by कायदा/नियम.",
+    "chapter": "अध्याय V - Arrest"
+  },
+  {
+    "section_number": "38",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Police Officer असणार नाही Interfere",
+    "simplified_text": "Police cannot stop people or goods without legal authority. Random checking without reason is illegal.",
+    "chapter": "अध्याय V - Arrest"
+  },
+  {
+    "section_number": "39",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty to Prevent Affray",
+    "simplified_text": "Police must try to stop fights and violence. They can use reasonable force to separate fighting people.",
+    "chapter": "अध्याय V - Arrest"
+  },
+  {
+    "section_number": "40",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Interfering With Religious Observances",
+    "simplified_text": "Police cannot interrupt religious ceremonies without good reason.",
+    "chapter": "अध्याय V - Arrest"
+  },
+  {
+    "section_number": "42",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty of Police Officer Making Arrest",
+    "simplified_text": "When arrested, you must be told immediately what crime and whether you can get bail.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "43",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty to Inform of Right to Consult कायदा/नियमyer",
+    "simplified_text": "When arrested, you have the right to consult a कायदा/नियमyer and be defended. Police must inform you of this right.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "45",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditional Release of व्यक्तीs Arrested",
+    "simplified_text": "For serious crimes, police can release you on your promise to appear without bail if they trust you.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "47",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "व्यक्ती Not to Be Detained More Than 24 Hours",
+    "simplified_text": "CRITICAL: You cannot be in police custody for more than 24 hours. After that, you must appear before a magistrate.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "48",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Right to Be Brought Before Magistrate",
+    "simplified_text": "Within 24 hours of arrest, you must appear before a magistrate. This prevents long-term secret detention.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "51",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Search of व्यक्ती Arrested",
+    "simplified_text": "Police can search your body when arrested to find weapons or stolen goods. They must treat you with dignity.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "52",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Inspection of Genital Organ, etc.",
+    "simplified_text": "Genital inspection of women can ONLY be done by female officers with senior officer permission. This protects dignity.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "53",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Accused by Medical Prकायदाitioner",
+    "simplified_text": "Medical examination for DNA, blood tests can only be done with your consent or with Sub-Inspector's written permission.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "54",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Accused in Sexual गुन्हा Cases",
+    "simplified_text": "For sexual assault cases, medical examination can be done (with consent or न्यायालय order) to collect evidence.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "55",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया for Conducting Examination",
+    "simplified_text": "Medical examinations must be done by qualified doctors with respect for dignity and privacy.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "56",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Record of Examination",
+    "simplified_text": "The doctor must make detailed notes about examination which can be used as न्यायालय evidence.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "58",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditions Under Which a Warrant May Be Granted",
+    "simplified_text": "A magistrate can only issue an arrest warrant if there's good reason to believe someone committed a crime.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "59",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Form and Contents of Warrant",
+    "simplified_text": "An arrest warrant must be a written document signed by magistrate, naming you and the specific crime.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Execution of Warrant",
+    "simplified_text": "Police can execute an arrest warrant. Sometimes न्यायालयs may authorize others to arrest.",
+    "chapter": "अध्याय VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Summons",
+    "simplified_text": "A summons is a legal notice telling you to appear in न्यायालय. You must obey it.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Warrant",
+    "simplified_text": "A warrant is an official written order from a magistrate ordering police to do something like arrest.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditions Under Which Summons May Be Issued",
+    "simplified_text": "न्यायालयs can issue a summons when they need a व्यक्ती's presence in न्यायालय.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditions Under Which Warrant of Arrest May Be Issued",
+    "simplified_text": "If you don't appear after getting a summons, the न्यायालय issues an arrest warrant.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Mode of Service of Summons",
+    "simplified_text": "A summons must be delivered to you व्यक्तीally, given to an adult family member, or sent by registered mail.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Mode of Service of Warrant",
+    "simplified_text": "An arrest warrant is executed by police who must identify themselves and tell you why.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Return of Summons",
+    "simplified_text": "After delivering a summons, the process server must report back to the न्यायालय confirming delivery.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Substituted Service of Summons",
+    "simplified_text": "If you cannot be found, the न्यायालय can serve the summons on your agent or publish in newspaper.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Effect of Non-Service of Summons",
+    "simplified_text": "If you're never properly served, the न्यायालय must send another summons before proceeding.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Attendance in Pursuance of Summons",
+    "simplified_text": "Once legally served with a summons, you must appear in न्यायालय. Ignoring it leads to arrest.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Process for Compelling Appearance",
+    "simplified_text": "If you don't appear after being summoned, the न्यायालय issues an arrest warrant.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditional Summons",
+    "simplified_text": "For minor matters, a magistrate may issue a notice instead of a formal summons.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Service of Processes on Dismissed Officials",
+    "simplified_text": "शासन officials can still be summoned and arrested for crimes like other नागरिकs.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "74",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Issue of Process for Compelling Production of Thing",
+    "simplified_text": "न्यायालयs can order you to bring documents or evidence to न्यायालय.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "75",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Search and Seize",
+    "simplified_text": "Police can search places to find crime evidence. They must follow proper प्रक्रियाs.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "76",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Search Warrant",
+    "simplified_text": "For most searches, police need a written warrant from a magistrate.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "77",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "When Warrant May Be Issued",
+    "simplified_text": "A magistrate can issue a search warrant if there's reason to believe evidence is hidden.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "78",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया for Execution of Search Warrant",
+    "simplified_text": "Search warrants are normally executed during the day. Night searches need special permission.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "79",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Search of व्यक्ती",
+    "simplified_text": "When searching a व्यक्ती, police must follow proper प्रक्रियाs. A female can only be searched by a female officer.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "80",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Seizure of Things Discovered During Search",
+    "simplified_text": "During a कायदा/नियमful search, police can take anything that appears to be crime evidence.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "81",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Receipt for Things Seized",
+    "simplified_text": "When police take evidence, they must give you a receipt listing everything. This prevents police from keeping your मालमत्ता.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "82",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Return of मालमत्ता Seized",
+    "simplified_text": "After the case is over, police must return seized मालमत्ता. They cannot keep your belongings as शिक्षा.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "83",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Custody of मालमत्ता Seized",
+    "simplified_text": "Police must properly protect seized evidence. Loss or damage is their responsibility.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "84",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Registers",
+    "simplified_text": "Police can examine books and records in banks and shops to find evidence.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Examine Records",
+    "simplified_text": "Police can access शासन records to gather evidence.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "86",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Summon Witness",
+    "simplified_text": "During investigation, police can call witnesses to give राज्यments.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "87",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Record of Examination",
+    "simplified_text": "Police must write down or record witness राज्यments. These can be used in न्यायालय.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "88",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Examine the Accused",
+    "simplified_text": "Police can question you during investigation. You have the right to remain silent and right to a कायदा/नियमyer.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "89",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "राज्यment by the Accused",
+    "simplified_text": "Your राज्यments to police can be recorded and used in न्यायालय. You have the right to a कायदा/नियमyer.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "90",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Seize Passport and Travel Documents",
+    "simplified_text": "न्यायालयs can take your passport to prevent you from fleeing the country.",
+    "chapter": "अध्याय VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "92",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Issue Notice",
+    "simplified_text": "A magistrate can summon you and ask you to explain why you shouldn't promise to keep peace.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "94",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power of Police to Disperse",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up if they don't obey.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "95",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Bound to Maintain Peace and Good Behaviour",
+    "simplified_text": "You promise in writing to keep peace. Breaking this bond results in forfeiture of the security amount.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "96",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Security for Keeping Peace",
+    "simplified_text": "A magistrate can order you to deposit money (up to Rs. 10,000) as security that you'll keep peace.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "97",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duration of Bond",
+    "simplified_text": "A peace bond can last up to 3 वर्ष. After that, you're released unless renewed.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "98",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Discharge on Compliance",
+    "simplified_text": "If you post the required security and promise to keep peace, you're released.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Arrest for Breach of Bond",
+    "simplified_text": "If you break your peace bond, police can arrest you without a warrant.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "101",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Impose Conditions",
+    "simplified_text": "A magistrate can add conditions to your bond, like staying away from specific people.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया After Arrest",
+    "simplified_text": "When arrested for breaking a peace bond, magistrate hears evidence and decides.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Forfeiture of Bond",
+    "simplified_text": "If you violated the peace bond, the magistrate can take your money as शिक्षा.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "If you don't pay the forfeited amount, शासन can recover it like unpaid taxes.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Definition of Good Behaviour",
+    "simplified_text": "Good behaviour means: no violence, no threats, no intimidation. Peaceful conduct required.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "106",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the peace bond order, you can appeal to the Sessions न्यायालय.",
+    "chapter": "अध्याय VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order for Maintenance of Wife, Children, and Parents",
+    "simplified_text": "If you're not supporting your wife, kids, or parents, न्यायालयs can order you to pay money monthly.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "108",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duty of व्यक्तीs to Maintain",
+    "simplified_text": "You're legally obligated to support dependents if you have income and मालमत्ता.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "109",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Amount of Maintenance",
+    "simplified_text": "The न्यायालय decides maintenance amount based on your income.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duration of Maintenance",
+    "simplified_text": "You must pay maintenance until your spouse remarries or child becomes adult.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Recovery of Maintenance",
+    "simplified_text": "If you don't pay maintenance, शासन collects it like unpaid taxes.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Modify Order",
+    "simplified_text": "If your income changes, you can ask न्यायालय to increase or decrease maintenance.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Enforcement of Order",
+    "simplified_text": "If you don't pay maintenance, your spouse/child can ask police to recover it.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Contravention of Order",
+    "simplified_text": "Not paying maintenance is a crime. You can be jailed for 3 महिने or दंडd Rs. 1000.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order to Refund Maintenance",
+    "simplified_text": "If you paid more maintenance than ordered, you can get the extra amount back.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया for Obtaining Maintenance Order",
+    "simplified_text": "To get maintenance from your spouse/parent, you apply to magistrate with proof of need.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction of Magistrate",
+    "simplified_text": "The magistrate where you or your spouse lives can order maintenance.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The न्यायालय can call witnesses to prove your spouse's income and ability to pay.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Affidavit as Evidence",
+    "simplified_text": "You can give sworn राज्यments about income instead of appearing every time.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order Continued During Appeal",
+    "simplified_text": "Even if your spouse appeals the order, you must keep paying.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order Applicable to Divorced व्यक्तीs",
+    "simplified_text": "After divorce, you can still be ordered to maintain your ex-wife if she's without means.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order for Maintenance of Illegitimate Children",
+    "simplified_text": "Children born outside marriage have same maintenance rights as legitimate children.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order Based on Presumption of Paternity",
+    "simplified_text": "If you lived with a woman as her husband, न्यायालय presumes you're the father.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Summon and Compel Evidence",
+    "simplified_text": "न्यायालय can force your employer or bank to reveal your income details.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Interim Order for Maintenance",
+    "simplified_text": "While a maintenance case is pending, न्यायालय can order temporary maintenance immediately.",
+    "chapter": "अध्याय IX - Order for Maintenance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "A public nuisance is anything that harms or bothers the general public. Examples: blocking roads, pollution, loud noise.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "130",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "शिक्षा for Public Nuisance",
+    "simplified_text": "Creating a public nuisance can get you 3 महिने jail and Rs. 250 दंड.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "131",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power of Magistrate to Suppress Nuisance",
+    "simplified_text": "A magistrate can order you to stop creating a nuisance, like to remove encroachments.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "132",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया for Suppressing Nuisance",
+    "simplified_text": "Before taking कायदाion, magistrate must tell you about the complaint and give you a chance.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "133",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Complainant",
+    "simplified_text": "The magistrate hears from the व्यक्ती complaining and can call witnesses.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "134",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Order on Completion of Inquiry",
+    "simplified_text": "Based on inquiry, magistrate orders you to stop the nuisance or pay दंड.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "135",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Conditional Orders",
+    "simplified_text": "The magistrate may order you to deposit money as security to stop the nuisance.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "136",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Compliance with Order",
+    "simplified_text": "If you obey the order and stop the nuisance, the case is closed.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "137",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Breach of Order",
+    "simplified_text": "If you break the magistrate's nuisance order, you face 6 महिने jail and Rs. 500 दंड.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "138",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the nuisance order, you can appeal to the Sessions न्यायालय.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "139",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Issue Warrant",
+    "simplified_text": "If you ignore the nuisance order, the magistrate can issue an arrest warrant.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "140",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Recovery of Cost",
+    "simplified_text": "If शासन has to spend money to stop your nuisance, you pay for it.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "141",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Unकायदा/नियमful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime is illegal.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "142",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Dispersal of Unकायदा/नियमful Assembly",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "143",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Notice of Dispersal",
+    "simplified_text": "Police must warn the crowd to leave and give them time before using force.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "144",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Impose Curfew",
+    "simplified_text": "In emergencies, a magistrate can ban gatherings or movement in an area.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "145",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Definition of Curfew Order",
+    "simplified_text": "A curfew bans people from going out between certain hours.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "146",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Duration of Curfew Order",
+    "simplified_text": "Curfews can last days or weeks depending on the emergency.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "147",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Breach of Curfew Order",
+    "simplified_text": "Breaking curfew leads to 3 महिने jail and Rs. 250 दंड.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "148",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power of Police During Curfew",
+    "simplified_text": "During curfew, police can stop you on the street and ask where you're going.",
+    "chapter": "अध्याय X - Public Nuisances"
+  },
+  {
+    "section_number": "149",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power of Police to Prevent Commission of गुन्हा",
+    "simplified_text": "Police can patrol, watch suspects, and take preventive measures to stop crimes.",
+    "chapter": "अध्याय XI - Preventive कायदाion of Police"
+  },
+  {
+    "section_number": "150",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Police Power in Respect of Suspicious व्यक्तीs",
+    "simplified_text": "Police can stop and question suspicious people. You must give your name and address.",
+    "chapter": "अध्याय XI - Preventive कायदाion of Police"
+  },
+  {
+    "section_number": "151",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Detain",
+    "simplified_text": "Police can temporarily hold a suspicious व्यक्ती, but not for more than 24 hours.",
+    "chapter": "अध्याय XI - Preventive कायदाion of Police"
+  },
+  {
+    "section_number": "152",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Information to Police Officer",
+    "simplified_text": "You can report any serious crime to police. They must file an FIR.",
+    "chapter": "अध्याय XI - Preventive कायदाion of Police"
+  },
+  {
+    "section_number": "153",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Exercise of Powers at Night",
+    "simplified_text": "Police can question suspicious व्यक्तीs and patrol at any time day or night.",
+    "chapter": "अध्याय XI - Preventive कायदाion of Police"
+  },
+  {
+    "section_number": "158",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Scope of Investigation",
+    "simplified_text": "Investigation must cover all areas reasonably suspected to be related to the crime.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "159",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "राज्यments During Investigation",
+    "simplified_text": "Police can record witness राज्यments during investigation for न्यायालय use.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "162",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "प्रक्रिया of Recording राज्यments",
+    "simplified_text": "राज्यments must be recorded following the prescribed प्रक्रिया and format.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "163",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Access to राज्यments",
+    "simplified_text": "Investigation राज्यments are not directly read in न्यायालय but help prove lying witnesses.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "166",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Closing Report",
+    "simplified_text": "When police find no evidence, they file a closing report and the case is closed.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "168",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Investigation to Be Completed Within Specified Period",
+    "simplified_text": "Police must complete investigation within 60/90 days or get magistrate's permission.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "170",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Charge Sheet Contents",
+    "simplified_text": "Charge sheet must list fकायदाs, circumstances, and evidence against the accused.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "171",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Charge Sheet Submission",
+    "simplified_text": "After filing charge sheet, the case goes to the magistrate for trial decision.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "172",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate's Powers on Receiving Charge Sheet",
+    "simplified_text": "Magistrate reviews charge sheet and decides whether to start trial.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "174",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Chargesheet Filing",
+    "simplified_text": "Chargesheet must be filed within the specified time period from arrest.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "175",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Closure Report",
+    "simplified_text": "When no evidence found, police file A Form closing the investigation.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "176",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate's Inquiry",
+    "simplified_text": "Magistrate can inquire about the case before deciding on charges.",
+    "chapter": "अध्याय XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "178",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction of गुन्हेगारी न्यायालयs",
+    "simplified_text": "Different न्यायालयs have jurisdiction based on the type and seriousness of crime.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "179",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Territorial Jurisdiction",
+    "simplified_text": "न्यायालयs can only try crimes committed within their geographical area.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "180",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Where गुन्हा Committed on Boundary",
+    "simplified_text": "When crime is on boundary between areas, either न्यायालय can try it.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "181",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction in Maritime गुन्हाs",
+    "simplified_text": "For crimes at sea, the nearest coastal न्यायालय has jurisdiction.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "182",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction in Railway गुन्हाs",
+    "simplified_text": "For crimes on trains, the न्यायालय at the nearest station has jurisdiction.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "183",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction of Various न्यायालयs",
+    "simplified_text": "Various न्यायालयs have jurisdiction based on गुन्हा type and शिक्षा.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "184",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Subject Matter Jurisdiction",
+    "simplified_text": "न्यायालयs can only try गुन्हाs under their power under this संहिता.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "185",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "व्यक्तीal Jurisdiction",
+    "simplified_text": "न्यायालयs have power over people properly brought before them.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "186",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Some न्यायालयs can only try specific types of crimes.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "187",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "Some crimes can be tried by multiple न्यायालयs having concurrent power.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "188",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Changing Jurisdiction",
+    "simplified_text": "When a case is transferred, the receiving न्यायालय gets jurisdiction.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "189",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Jurisdiction in Transferred Cases",
+    "simplified_text": "Transferred cases retain jurisdiction in the receiving न्यायालय.",
+    "chapter": "अध्याय XIII - Jurisdiction of गुन्हेगारी न्यायालयs"
+  },
+  {
+    "section_number": "191",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Who Can Initiate Proceedings",
+    "simplified_text": "Police, victims, or magistrates can start गुन्हेगारी cases.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "192",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Police Initiation",
+    "simplified_text": "Police start cases by filing a charge sheet (if evidence) or closure report.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "193",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Complaint Initiation",
+    "simplified_text": "Victims can file complaints directly with magistrates.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "194",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Magistrate Initiation",
+    "simplified_text": "Magistrates can start cases on their own motion in certain circumstances.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "195",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Direction to Police",
+    "simplified_text": "Magistrates can order police to investigate specific matters.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Sanction for Prosecution",
+    "simplified_text": "Certain crimes need permission from शासन before prosecution.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Public Servant Prosecution",
+    "simplified_text": "Public employee crimes need special शासन permission to prosecute.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Military व्यक्तीnel",
+    "simplified_text": "Military crimes have special prosecution प्रक्रियाs.",
+    "chapter": "अध्याय XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Form of Complaint",
+    "simplified_text": "Complaints can be oral or written, but must be recorded formally.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "202",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Recording Complaint",
+    "simplified_text": "The magistrate must write down the complaint in official form.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "203",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Examination of Complainant",
+    "simplified_text": "The magistrate questions the complainant under oath.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "205",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Dismiss Complaint",
+    "simplified_text": "If the magistrate finds no basis, they can dismiss the complaint.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "206",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Power to Direct Investigation",
+    "simplified_text": "The magistrate can order police to investigate the complaint.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "208",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Complaints Against Public Officers",
+    "simplified_text": "Public officer complaints have special प्रक्रियाs under this संहिता.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "209",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Frivolous Complaints",
+    "simplified_text": "Frivolous complaints can be dismissed by the magistrate.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "210",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "Appeal Against Dismissal",
+    "simplified_text": "If a complaint is dismissed, you can appeal to a higher न्यायालय.",
+    "chapter": "अध्याय XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 211 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 212 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 213 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 214 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 215 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 216 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 217 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 218 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 219 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 220 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 221 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 222 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 223 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "224",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 224 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 226 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 229 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 230 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 231 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 233 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 234 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 235 - प्रारंभ of Proceedings before Magistrates",
+    "simplified_text": "This कलम contains provisions governing प्रारंभ of proceedings before magistrates in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVI - प्रारंभ of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 236 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "237",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 237 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "240",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 240 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "241",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 241 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "242",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 242 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "243",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 243 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "245",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 245 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "246",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 246 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "247",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 247 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "248",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 248 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "249",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 249 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "250",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 250 - Charge",
+    "simplified_text": "This कलम contains provisions governing charge in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVII - Charge"
+  },
+  {
+    "section_number": "252",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 252 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 253 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 254 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 255 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 256 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 257 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 258 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 259 - Trial before न्यायालय of Session",
+    "simplified_text": "This कलम contains provisions governing trial before न्यायालय of session in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XVIII - Trial before न्यायालय of Session"
+  },
+  {
+    "section_number": "261",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 261 - Trial of Warrant Cases",
+    "simplified_text": "This कलम contains provisions governing trial of warrant cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "262",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 262 - Trial of Warrant Cases",
+    "simplified_text": "This कलम contains provisions governing trial of warrant cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "263",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 263 - Trial of Warrant Cases",
+    "simplified_text": "This कलम contains provisions governing trial of warrant cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "264",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 264 - Trial of Warrant Cases",
+    "simplified_text": "This कलम contains provisions governing trial of warrant cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "265",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 265 - Trial of Warrant Cases",
+    "simplified_text": "This कलम contains provisions governing trial of warrant cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 266 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "267",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 267 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "268",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 268 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "269",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 269 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "270",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 270 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "271",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 271 - Trial of Summons Cases",
+    "simplified_text": "This कलम contains provisions governing trial of summons cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 272 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "273",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 273 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "274",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 274 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "275",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 275 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "276",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 276 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "277",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 277 - Summary Trials",
+    "simplified_text": "This कलम contains provisions governing summary trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXI - Summary Trials"
+  },
+  {
+    "section_number": "278",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 278 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "279",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 279 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "280",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 280 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "281",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 281 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "282",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 282 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "283",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 283 - Judgment",
+    "simplified_text": "This कलम contains provisions governing judgment in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXII - Judgment"
+  },
+  {
+    "section_number": "284",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 284 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "285",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 285 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "286",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 286 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "287",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 287 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "288",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 288 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "289",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 289 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "290",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 290 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "291",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 291 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "292",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 292 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "293",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 293 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "294",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 294 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "295",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 295 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "296",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 296 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "297",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 297 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "298",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 298 - Sentence",
+    "simplified_text": "This कलम contains provisions governing sentence in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIII - Sentence"
+  },
+  {
+    "section_number": "299",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 299 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "300",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 300 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "301",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 301 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "302",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 302 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "303",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 303 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "304",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 304 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "305",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 305 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "306",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 306 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "307",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 307 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "308",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 308 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "309",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 309 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "310",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 310 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "311",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 311 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This कलम contains provisions governing general provisions as to inquiries and trials in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "312",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 312 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "314",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 314 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "315",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 315 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "316",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 316 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "317",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 317 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "318",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 318 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "319",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 319 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "321",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 321 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "322",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 322 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "323",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 323 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "324",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 324 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "325",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 325 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "326",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 326 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "327",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 327 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "328",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 328 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "329",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 329 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "330",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 330 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "331",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 331 - Provisions as to Accused व्यक्तीs of Unsound Mind",
+    "simplified_text": "This कलम contains provisions governing provisions as to accused व्यक्तीs of unsound mind in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXV - Provisions as to Accused व्यक्तीs of Unsound Mind"
+  },
+  {
+    "section_number": "332",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 332 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "333",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 333 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "334",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 334 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "335",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 335 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "336",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 336 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "337",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 337 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "338",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 338 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "339",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 339 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "340",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 340 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "341",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 341 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "342",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 342 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "343",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 343 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "344",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 344 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "345",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 345 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "346",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 346 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "347",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 347 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "348",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 348 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "349",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 349 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "350",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 350 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "351",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 351 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "352",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 352 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "353",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 353 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "355",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 355 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "356",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 356 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "358",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 358 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "359",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 359 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "360",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 360 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "361",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 361 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "362",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 362 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "363",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 363 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "364",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 364 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "365",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 365 - Provisions as to Bail and Bonds",
+    "simplified_text": "This कलम contains provisions governing provisions as to bail and bonds in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "366",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 366 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "367",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 367 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "368",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 368 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "369",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 369 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "370",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 370 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "371",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 371 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "373",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 373 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "375",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 375 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "376",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 376 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "377",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 377 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "379",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 379 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "380",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 380 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "381",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 381 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "382",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 382 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "383",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 383 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "384",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 384 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "385",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 385 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "386",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 386 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "387",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 387 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "388",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 388 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "390",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 390 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "391",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 391 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "392",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 392 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "393",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 393 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "394",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 394 - Judgment and Appeal",
+    "simplified_text": "This कलम contains provisions governing judgment and appeal in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "395",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 395 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "396",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 396 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "398",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 398 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "399",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 399 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "400",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 400 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "402",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 402 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "403",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 403 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "404",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 404 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "405",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 405 - Reference and Revision",
+    "simplified_text": "This कलम contains provisions governing reference and revision in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "406",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 406 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "407",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 407 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "408",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 408 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "409",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 409 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "410",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 410 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "411",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 411 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "412",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 412 - Transfer of Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "413",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 413 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "414",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 414 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "415",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 415 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "416",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 416 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "417",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 417 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "418",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 418 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "419",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 419 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "420",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 420 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "421",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 421 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "422",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 422 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "423",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 423 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "424",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 424 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "425",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 425 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "426",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 426 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "427",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 427 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "428",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 428 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "429",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 429 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "430",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 430 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "431",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 431 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "432",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 432 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "433",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 433 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "434",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 434 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "435",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 435 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This कलम contains provisions governing execution, suspension, remission and commutation in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "442",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 442 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "443",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 443 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "444",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 444 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "445",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 445 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "446",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 446 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "447",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 447 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "448",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 448 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "449",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 449 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "450",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 450 - Bail and Bonds (Additional)",
+    "simplified_text": "This कलम contains provisions governing bail and bonds (additional) in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "451",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 451 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "452",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 452 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "453",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 453 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "454",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 454 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "455",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 455 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "456",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 456 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "457",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 457 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "458",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 458 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "459",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 459 - Execution of Sentences",
+    "simplified_text": "This कलम contains provisions governing execution of sentences in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "461",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 461 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "462",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 462 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "463",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 463 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "464",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 464 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "465",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 465 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "466",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 466 - Disposal of मालमत्ता",
+    "simplified_text": "This कलम contains provisions governing disposal of मालमत्ता in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIII - Disposal of मालमत्ता"
+  },
+  {
+    "section_number": "467",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 467 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "469",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 469 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "470",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 470 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "471",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 471 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "472",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 472 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "473",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 473 - Transfer of गुन्हेगारी Cases",
+    "simplified_text": "This कलम contains provisions governing transfer of गुन्हेगारी cases in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXIV - Transfer of गुन्हेगारी Cases"
+  },
+  {
+    "section_number": "474",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 474 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "475",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 475 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "476",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 476 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "477",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 477 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "478",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 478 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "479",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 479 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "480",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 480 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "481",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 481 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "483",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 483 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "484",
+    "law_code": "CrPC",
+    "language": "mr",
+    "title": "कलम 484 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This कलम contains provisions governing irregular proceedings and miscellaneous in गुन्हेगारी proceedings.",
+    "chapter": "अध्याय XXXV - Irregular Proceedings / Miscellaneous"
+  }
+]

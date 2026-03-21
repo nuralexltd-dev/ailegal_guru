@@ -6,10 +6,11 @@ from app.models.lawyer import Lawyer, Specialization, lawyer_specializations
 from app.models.document_template import DocumentTemplate
 from app.models.chat import ChatSession, ChatMessage
 from app.models.section_translation import SectionTranslation
+from app.models.changelog import SectionChangelog
 
 __all__ = [
     "User", "Category", "LegalSection", "section_categories",
     "CaseLaw", "Lawyer", "Specialization", "lawyer_specializations",
     "DocumentTemplate", "ChatSession", "ChatMessage",
-    "SectionTranslation",
+    "SectionTranslation", "SectionChangelog",
 ]

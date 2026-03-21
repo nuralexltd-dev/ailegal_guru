@@ -1,0 +1,9 @@
+================================================================================
+  AI LEGAL GURU — MULTI-LANGUAGE CHATBOT VALIDATION
+  19 questions × 12 languages = 228 tests
+  Started: 2026-03-17 16:13:06
+================================================================================
+
+── English (en) ──
+  ✗ [  1/228] BNS                  (120.1s) [EXC:ReadTimeout]
+  ✗ [  2/228] IPC                  (120.0s) [EXC:ReadTimeout]

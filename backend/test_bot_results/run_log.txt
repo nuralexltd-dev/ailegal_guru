@@ -1,0 +1,10 @@
+======================================================================
+  AI LEGAL GURU — COMPREHENSIVE CHATBOT VALIDATION
+  367 questions × 3 languages = 1101 total tests
+  Started: 2026-03-17 16:11:08
+======================================================================
+
+======================================================================
+  TESTING LANGUAGE: Gujarati (gu) — 367 questions
+======================================================================
+  [1][gu] ✗ 1/50 BNS: What is the punishment for murder under Section 10... (120s)

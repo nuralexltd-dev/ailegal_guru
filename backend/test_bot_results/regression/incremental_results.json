@@ -1,0 +1,22 @@
+[
+  {
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "answer_len": 246,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "confidence": 0.9,
+    "answer_preview": "**Punishment for Murder under BNS Section 103:** If a person already serving a life sentence commits murder, they can be sentenced to death or life imprisonment meaning imprisonment for their entire r",
+    "status": "FAIL",
+    "elapsed": 260.8,
+    "errors": [
+      "SLOW(261s)"
+    ],
+    "test_num": 1
+  }
+]

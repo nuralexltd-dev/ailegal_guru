@@ -3,7 +3,7 @@ from sqlalchemy import select, or_, func
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 from app.models.legal_section import LegalSection
-from app.services.embedding import generate_embedding, translate_to_english
+from app.services.embedding import generate_embedding, translate_to_english, translate_to_language
 
 
 # Map common aliases to canonical law_code values
@@ -34,6 +34,47 @@ LAW_CODE_ALIASES: dict[str, str] = {
     "constitution": "CONSTITUTION",
     "constitution of india": "CONSTITUTION",
     "indian constitution": "CONSTITUTION",
+    "tpa": "TPA",
+    "transfer of property": "TPA",
+    "transfer of property act": "TPA",
+    "property act": "TPA",
+    "rera": "RERA",
+    "real estate": "RERA",
+    "real estate regulation": "RERA",
+    "it act": "IT_ACT",
+    "information technology act": "IT_ACT",
+    "information technology": "IT_ACT",
+    "cyber": "IT_ACT",
+    "cyber crime": "IT_ACT",
+    "consumer protection": "CONSUMER_PROTECTION",
+    "consumer protection act": "CONSUMER_PROTECTION",
+    "consumer": "CONSUMER_PROTECTION",
+    "dv act": "DV_ACT",
+    "domestic violence": "DV_ACT",
+    "domestic violence act": "DV_ACT",
+    "ni act": "NI_ACT",
+    "negotiable instruments": "NI_ACT",
+    "negotiable instruments act": "NI_ACT",
+    "cheque bounce": "NI_ACT",
+    "cheque dishonour": "NI_ACT",
+    "arbitration": "ARBITRATION",
+    "arbitration act": "ARBITRATION",
+    "arbitration and conciliation": "ARBITRATION",
+    "labour code": "LABOUR_CODES",
+    "labour codes": "LABOUR_CODES",
+    "labour law": "LABOUR_CODES",
+    "labor code": "LABOUR_CODES",
+    "pocso": "POCSO",
+    "pocso act": "POCSO",
+    "protection of children": "POCSO",
+    "sc st act": "SC_ST_ACT",
+    "sc/st act": "SC_ST_ACT",
+    "atrocities act": "SC_ST_ACT",
+    "scheduled caste": "SC_ST_ACT",
+    "scheduled tribe": "SC_ST_ACT",
+    "hindu marriage": "HINDU_MARRIAGE",
+    "hindu marriage act": "HINDU_MARRIAGE",
+    "hindu divorce": "HINDU_MARRIAGE",
 }
 
 # Words to strip when building search terms
@@ -46,11 +87,22 @@ FILLER_WORDS = {
     "offence", "offense", "crime", "law", "legal", "india", "indian",
 }
 
+# Well-known section numbers that are commonly referenced without "Section" prefix
+# These are so iconic they're used as bare numbers in conversation (e.g., "498A case", "302 murder")
+WELL_KNOWN_SECTIONS = {
+    "302", "304", "304A", "307", "376", "420", "498A", "506", "34", "120B",
+    "354", "375", "395", "396", "397", "406", "415", "467", "468", "471",
+    "138",  # NI Act cheque bounce
+    "66A",  # IT Act (struck down)
+}
+
 # Regex to match section references like "Section 302", "Sec 498A", "302 IPC", "IPC 420"
+LAW_CODE_PATTERN = r"ipc|bns|crpc|bnss|iea|bsa|mva|rera|tpa|pocso|ni\s*act|it\s*act"
 SECTION_PATTERN = re.compile(
     r"(?:section|sec\.?|s\.?)\s*(\d+[a-zA-Z]*)"   # "Section 302", "Sec 498A"
-    r"|(\d+[a-zA-Z]*)\s+(?:ipc|bns|crpc|bnss|iea|bsa|mva)"  # "302 IPC"
-    r"|(?:ipc|bns|crpc|bnss|iea|bsa|mva)\s+(\d+[a-zA-Z]*)",  # "IPC 302"
+    rf"|(\d+[a-zA-Z]*)\s+(?:{LAW_CODE_PATTERN})"  # "302 IPC"
+    rf"|(?:{LAW_CODE_PATTERN})\s+(\d+[a-zA-Z]*)"  # "IPC 302"
+    r"|(?<!\w)(\d+[a-zA-Z]+)(?!\w)",              # Bare alphanumeric like "498A", "304A" (number+letter)
     re.IGNORECASE,
 )
 
@@ -66,7 +118,7 @@ class RAGService:
         # Extract section numbers
         section_numbers: list[str] = []
         for match in SECTION_PATTERN.finditer(message):
-            num = match.group(1) or match.group(2) or match.group(3)
+            num = match.group(1) or match.group(2) or match.group(3) or match.group(4)
             if num:
                 section_numbers.append(num.upper())
 
@@ -93,7 +145,11 @@ class RAGService:
 
     async def retrieve_sections(self, message: str, max_sections: int = 8) -> list[LegalSection]:
         """Multi-strategy retrieval of relevant legal sections."""
-        analysis = self.analyze_query(message)
+        import asyncio
+
+        # Analyze original message first (fast, no LLM) for section numbers/law codes
+        original_analysis = self.analyze_query(message)
+
         seen_ids = set()
         results: list[LegalSection] = []
 
@@ -103,12 +159,12 @@ class RAGService:
                     seen_ids.add(s.id)
                     results.append(s)
 
-        # Strategy 1: Exact section + law_code match
-        if analysis["section_numbers"]:
+        # Strategy 1: Exact section + law_code match (instant DB lookup, no LLM needed)
+        if original_analysis["section_numbers"]:
             conditions = []
-            for sec_num in analysis["section_numbers"]:
-                if analysis["law_codes"]:
-                    for code in analysis["law_codes"]:
+            for sec_num in original_analysis["section_numbers"]:
+                if original_analysis["law_codes"]:
+                    for code in original_analysis["law_codes"]:
                         conditions.append(
                             (LegalSection.section_number == sec_num)
                             & (LegalSection.law_code == code)
@@ -129,34 +185,68 @@ class RAGService:
         if len(results) >= max_sections:
             return results
 
-        # Strategy 2: Vector similarity search (semantic)
-        try:
-            english_query = await translate_to_english(message)
-            query_embedding = await generate_embedding(english_query)
-            query = (
-                select(LegalSection)
-                .options(selectinload(LegalSection.case_laws))
-                .where(LegalSection.embedding.is_not(None))
-                .order_by(LegalSection.embedding.cosine_distance(query_embedding))
-                .limit(max_sections - len(results))
-            )
-            if analysis["law_codes"]:
-                query = query.where(LegalSection.law_code.in_(analysis["law_codes"]))
-            result = await self.db.execute(query)
-            await _add(list(result.scalars().all()))
-        except Exception:
-            pass  # Fall through to keyword search if embedding fails
+        # Translate to English (needed for embedding + text search) in parallel with nothing blocking
+        english_message = await translate_to_english(message)
+        analysis = self.analyze_query(english_message)
+
+        # Merge: prefer original section numbers/law codes (already extracted above)
+        if original_analysis["section_numbers"] and not analysis["section_numbers"]:
+            analysis["section_numbers"] = original_analysis["section_numbers"]
+        if original_analysis["law_codes"] and not analysis["law_codes"]:
+            analysis["law_codes"] = original_analysis["law_codes"]
+
+        # If exact match found new sections after translation, try again
+        if analysis["section_numbers"] and not original_analysis["section_numbers"]:
+            conditions = []
+            for sec_num in analysis["section_numbers"]:
+                if analysis["law_codes"]:
+                    for code in analysis["law_codes"]:
+                        conditions.append(
+                            (LegalSection.section_number == sec_num)
+                            & (LegalSection.law_code == code)
+                        )
+                else:
+                    conditions.append(LegalSection.section_number == sec_num)
+            if conditions:
+                query = (
+                    select(LegalSection)
+                    .options(selectinload(LegalSection.case_laws))
+                    .where(or_(*conditions))
+                    .limit(max_sections)
+                )
+                result = await self.db.execute(query)
+                await _add(list(result.scalars().all()))
 
         if len(results) >= max_sections:
             return results
 
-        # Strategy 3: Full-text search using tsvector + GIN index
-        search_text = " ".join(analysis["search_terms"]) if analysis["search_terms"] else message
-        if search_text.strip():
-            # Build tsquery: join words with & for AND matching
+        # Run vector search and full-text search in PARALLEL
+        async def _vector_search():
+            try:
+                query_embedding = await generate_embedding(english_message)
+                query = (
+                    select(LegalSection)
+                    .options(selectinload(LegalSection.case_laws))
+                    .where(LegalSection.embedding.is_not(None))
+                    .order_by(LegalSection.embedding.cosine_distance(query_embedding))
+                    .limit(max_sections)
+                )
+                if analysis["law_codes"]:
+                    query = query.where(LegalSection.law_code.in_(analysis["law_codes"]))
+                result = await self.db.execute(query)
+                return list(result.scalars().all())
+            except Exception:
+                return []
+
+        async def _fulltext_search():
+            search_text = " ".join(analysis["search_terms"]) if analysis["search_terms"] else english_message
+            if not search_text.strip():
+                return []
             ts_terms = re.findall(r"[a-zA-Z]+", search_text)
-            if ts_terms:
-                ts_query_str = " & ".join(ts_terms)
+            if not ts_terms:
+                return []
+            ts_query_str = " & ".join(ts_terms)
+            try:
                 query = (
                     select(LegalSection)
                     .options(selectinload(LegalSection.case_laws))
@@ -166,12 +256,22 @@ class RAGService:
                         )
                     )
                 )
-                # Filter by law code if specified
                 if analysis["law_codes"]:
                     query = query.where(LegalSection.law_code.in_(analysis["law_codes"]))
                 query = query.limit(max_sections)
                 result = await self.db.execute(query)
-                await _add(list(result.scalars().all()))
+                return list(result.scalars().all())
+            except Exception:
+                return []
+
+        # Run both searches in parallel
+        vector_results, fulltext_results = await asyncio.gather(
+            _vector_search(), _fulltext_search()
+        )
+
+        # Add vector results first (usually higher quality), then fulltext
+        await _add(vector_results)
+        await _add(fulltext_results)
 
         if len(results) >= max_sections:
             return results
@@ -232,8 +332,8 @@ class RAGService:
             content = s.simplified_text or s.description
             if content:
                 # Truncate very long content to keep context manageable
-                if len(content) > 600:
-                    content = content[:600] + "..."
+                if len(content) > 400:
+                    content = content[:400] + "..."
                 lines.append(f"Content: {content}")
 
             if s.punishment:
@@ -264,3 +364,10 @@ class RAGService:
             blocks.append("\n".join(lines))
 
         return "\n\n---\n\n".join(blocks)
+
+    async def format_context_translated(self, sections: list[LegalSection], language: str = "en") -> str:
+        """Format sections into context, then translate to target language at runtime."""
+        context = self.format_context(sections)
+        if not context or language == "en":
+            return context
+        return await translate_to_language(context, language)

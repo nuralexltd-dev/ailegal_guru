@@ -1,0 +1,34 @@
+  Resuming: 16 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 98 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 11:03:27
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  English (en) — 3 tests
+  ✗ [17/114] en|SC_ST_ACT            ( 69.8s) [EXC:RemoteProtocolError]
+  ✓ [18/114] en|HINDU_MARRIAGE       ( 26.5s)
+  ✓ [19/114] en|GENERAL              ( 70.5s)
+
+────────────────────────────────────────────────────────────────────────────────
+  Hindi (hi) — 19 tests
+  ✓ [20/114] hi|BNS                  ( 96.1s)
+  ✓ [21/114] hi|IPC                  (109.0s)
+  ✓ [22/114] hi|CONSTITUTION         (109.8s)
+  ✓ [23/114] hi|CrPC                 ( 92.2s)
+  ✗ [24/114] hi|BNSS                 ( 99.3s) [NOT_TRANSLATED]
+  Resuming: 24 tests already done
+================================================================================
+  AI LEGAL GURU — FOCUSED REGRESSION TEST
+  19 questions × 6 languages = 114 tests
+  Remaining: 90 | Server: http://localhost:8015/api/v1
+  Started: 2026-03-21 11:29:14
+================================================================================
+
+  English (en): all done ✓
+
+────────────────────────────────────────────────────────────────────────────────
+  Hindi (hi) — 14 tests
+  ✓ [25/114] hi|MVA                  ( 45.5s)

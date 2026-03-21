@@ -1,0 +1,4250 @@
+[
+  {
+    "section_number": "1",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சுருக்கமான தலைப்பு",
+    "simplified_text": "This is the official title of the new குற்ற procedure சட்டம் that replaced the CrPC 1973.",
+    "chapter": "I - முதன்மை"
+  },
+  {
+    "section_number": "2",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பயன்பாடு",
+    "simplified_text": "This Act applies across இந்தியா with specified விதிவிலக்குகள் மற்றும் governs குற்ற procedure.",
+    "chapter": "I - முதன்மை"
+  },
+  {
+    "section_number": "3",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Interpretation of Statute",
+    "simplified_text": "Courts must interpret this சட்டம் in a manner that aligns with its objectives மற்றும் constitutional principles.",
+    "chapter": "I - முதன்மை"
+  },
+  {
+    "section_number": "4",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Saving",
+    "simplified_text": "This பிரிவு preserves the existing jurisdictional powers of various courts.",
+    "chapter": "I - முதன்மை"
+  },
+  {
+    "section_number": "5",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வரையறைகள்",
+    "simplified_text": "Key terms used throughout the BNSS are formally defined in this பிரிவு.",
+    "chapter": "I - முதன்மை"
+  },
+  {
+    "section_number": "6",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "அரசமைப்பு of District Courts",
+    "simplified_text": "District Courts are established with judges appointed according to procedures.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of District நீதிமன்றம்",
+    "simplified_text": "The District நீதிமன்றம் has broad குற்ற jurisdiction உள்ளே its territorial limits.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Territorial Jurisdiction of குற்ற Courts",
+    "simplified_text": "குற்ற courts have jurisdiction where the குற்றம் occurred.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Extension of Jurisdiction",
+    "simplified_text": "Courts can extend jurisdiction in certain circumstances involving multiple jurisdictions.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Accused நபர் Resident in One District செய்யப்பட்ட to Another",
+    "simplified_text": "விதிகள் allow for trying accused persons in courts other than their residential district.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம் to Inquire into Commitment",
+    "simplified_text": "Proper procedures are followed when commitments are made.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Chief Metropolitan மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Metropolitan areas have specialized மாஜிஸ்ட்ரேட் structures.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Powers of Metropolitan மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Metropolitan Magistrates have defined powers in their areas.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of Metropolitan மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Territorial jurisdiction is defined for Metropolitan Magistrates.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Determination of Place of குற்றம்",
+    "simplified_text": "Procedures exist for determining jurisdiction when the குற்றம் location is unclear.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம் to Decide Jurisdiction",
+    "simplified_text": "Courts must verify their jurisdiction before initiating proceedings.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure if No நீதிமன்றம் Has Jurisdiction",
+    "simplified_text": "Transfer procedures exist when jurisdiction issues arise.",
+    "chapter": "II - அரசமைப்பு of குற்ற Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Powers of District நீதிமன்றம்",
+    "simplified_text": "District Courts exercise specified குற்ற jurisdiction.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Powers of மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Magistrates exercise jurisdiction over specified குற்றங்கள்.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of மாஜிஸ்ட்ரேட்",
+    "simplified_text": "மாஜிஸ்ட்ரேட் jurisdiction depends on offense severity.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of மாஜிஸ்ட்ரேட் over குற்றங்கள்",
+    "simplified_text": "Magistrates can try குற்றங்கள் with limited தண்டனை.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure When நீதிமன்றம் Lacks Jurisdiction",
+    "simplified_text": "Proper procedures follow when jurisdiction is absent.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம்'s Powers Over Persons",
+    "simplified_text": "Courts have authority to direct persons to appear.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses",
+    "simplified_text": "சாட்சி ஆய்வு is a key power of courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recording of சாக்ష்யம்",
+    "simplified_text": "Complete record of சாக்ష்யம் must ஆக maintained.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment மற்றும் தண்டனை",
+    "simplified_text": "Courts deliver judgment based on சாக்ష்யம் presented.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "27",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentencing",
+    "simplified_text": "Courts impose தண்டனை as prescribed by சட்டம்.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "28",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Powers of High நீதிமன்றம்",
+    "simplified_text": "High Courts have oversight powers over lower courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "29",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Appellate Powers of High நீதிமன்றம்",
+    "simplified_text": "High Courts can review decisions of subordinate courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "30",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Revisional Powers of High நீதிமன்றம்",
+    "simplified_text": "High Courts can revise judgments to ensure justice.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "31",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம்'s Power to Punish for Contempt",
+    "simplified_text": "Mechanisms exist to maintain நீதிமன்றம் authority.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "32",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம்'s Power to Award Compensation",
+    "simplified_text": "Courts provide restitution to affected persons.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "33",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம்'s கடமை to Protect உரிமைகள்",
+    "simplified_text": "Procedural safeguards are ensured by courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "34",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Limitation of நீதிமன்றம்'s Powers",
+    "simplified_text": "Courts operate உள்ளே defined சட்ত boundaries.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "35",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "When 警察 இருக்க வாய்ப்புள்ளது கைது Without Warrant",
+    "simplified_text": "Under BNSS பிரிவு 35 (replacing CrPC பிரிவு 41), a 警察 officer can கைது without a warrant in அறிவாய்ந்த குற்றங்கள். Key BNSS change: The officer MUST now record reasons for கைது in writing மற்றும் produce the arrested நபர் before a மாஜிஸ்ட்ரேட் உள்ளே 24 மணிநேரம். For குற்றங்கள் punishable with less than 3 ஆண்டுகள், கைது should ஆக avoided தவிர necessary -- the officer must ஆக satisfied that the கைது is required to prevent the நபர் from committing further குற்றங்கள், tampering with சாக்ష்யம், or influencing witnesses. This provision aims to reduce unnecessary arrests.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "36",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைது by Private நபர் மற்றும் Procedure",
+    "simplified_text": "A private குடிமகன் (any ordinary நபர், not a 警察 officer) can கைது someone if they see the நபர் committing a non-பிணை தர முடிய மற்றும் அறிவாய்ந்த குற்றம் உரிமை in front of them, or if the நபர் is a proclaimed offender. After arresting, you must hand over the நபர் to a 警察 officer or take them to the nearest 警察 station without unnecessary delay. This is similar to the old CrPC பிரிவு 43. You cannot detain the நபர் yourself for a long time.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "37",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைது -- How Made",
+    "simplified_text": "Under BNSS பிரிவு 37 (replacing CrPC பிரிவு 46), an கைது is made by physically touching or confining the நபர், தவிர the நபர் surrenders தன்னுரிமையாக by words or actions. If the நபர் resists கைது, the 警察 officer can use necessary force to make the கைது. However, unnecessary force or violence is not permitted. Important: The உரிமை to cause மரண தண்டனை does NOT extend to குற்றங்கள் that are not punishable with மரண தண்டனை or வாழ்க்கை சிறைத்தண்டனை. A பெண் cannot ஆக arrested after sunset மற்றும் before sunrise except in exceptional circumstances மற்றும் with the prior permission of a மாஜிஸ்ட்ரேட்.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "38",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "No Unnecessary Restraint -- Restrictions on Handcuffing",
+    "simplified_text": "BNSS பிரிவு 38 is a NEW provision with no direct CrPC equivalent. It explicitly restricts the use of handcuffs. Handcuffs can ONLY ஆக used on arrested persons in specific cases: (1) habitual, repeat, or proclaimed offenders, (2) persons accused of organised குற்றம், terrorist acts, drug trafficking, (3) persons accused of சட்ட விரோத arms possession, கொலை, rape, acid attack, counterfeiting, human trafficking, or குற்றங்கள் against the மாநிலம். In all other cases, handcuffing is prohibited. This codifies the Supreme நீதிமன்றம்'s guidelines from previous judgments on humane treatment of arrested persons.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "39",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தேடல் of Arrested நபர்",
+    "simplified_text": "When a நபர் is arrested under a warrant (without பிணை provision, or where the நபர் cannot furnish பிணை), the 警察 officer can தேடல் the arrested நபர் மற்றும் safely keep all articles found on them. The தேடல் must ஆக conducted in the presence of a respectable நபர் of the locality. Any items found can ஆக used as சாக்ష்யம். A list of all seized items must ஆக prepared மற்றும் signed by the witnesses. This corresponds to CrPC பிரிவு 51.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "40",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure of கைது மற்றும் Duties of Officer Making கைது",
+    "simplified_text": "BNSS பிரிவு 40 (replacing CrPC பிரிவு 41B/C/D) mandates strict procedures during கைது: (1) The 警察 officer MUST wear a visible name tag/identification. (2) An கைது memo must ஆக prepared, signed by a சாட்சி (family member or local respectable நபர்). (3) The arrested நபர் has the உரிமை to inform anyone of their choice about their கைது. (4) The கைது MUST ஆக entered in the 警察 station register உள்ளே 12 மணிநேரம். (5) Information about the கைது must ஆக displayed on the 警察 station notice board மற்றும் the district/மாநிலம் 警察 website. These are safeguards against சட்ட விரோத தடுப்பு.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "41",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Aid to 警察",
+    "simplified_text": "Cooperation between agencies supports சட்டம் enforcement.",
+    "chapter": "IV - Aid to 警察/மாஜிஸ்ட்ரேட்"
+  },
+  {
+    "section_number": "42",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Aid to மாஜிஸ்ட்ரேட்",
+    "simplified_text": "警察 provide necessary support to magistrates.",
+    "chapter": "IV - Aid to 警察/மாஜிஸ்ட்ரேட்"
+  },
+  {
+    "section_number": "43",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைது on Refusal to Give Name மற்றும் Residence",
+    "simplified_text": "If a நபர் commits or is accused of a non-அறிவாய்ந்த குற்றம் in front of a 警察 officer மற்றும் refuses to give their name மற்றும் address (or gives a false name/address), the officer can கைது them to verify their identity. Once the true name மற்றும் address are ascertained, the நபர் must ஆக released on bond. If the correct name மற்றும் address cannot ஆக determined உள்ளே 24 மணிநேரம், the நபர் must ஆக produced before a மாஜிஸ்ட்ரேட். This replaces CrPC பிரிவு 42.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "44",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Pursuit of Offenders into Other Jurisdictions",
+    "simplified_text": "A 警察 officer who is authorized to கைது a நபர் without a warrant can chase மற்றும் pursue that நபர் across jurisdictions -- meaning into any place in இந்தியா, regardless of 警察 station or மாநிலம் boundaries. This ensures that an accused cannot escape கைது simply by crossing into a different 警察 jurisdiction. This replaces CrPC பிரிவு 48.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "45",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைது How Made",
+    "simplified_text": "கைது involves physical காவல் or clear indication of நோக்கம் to detain.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "46",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Officer's கடமை on கைது",
+    "simplified_text": "Arrested persons must ஆக informed of reasons for their கைது.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "47",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நபர் Arrested to ஆக Taken Before மாஜிஸ்ட்ரேட் Without Delay",
+    "simplified_text": "Under BNSS பிரிவு 47 (replacing CrPC பிரிவு 56/57), every நபர் arrested without a warrant MUST ஆக produced before a மாஜிஸ்ட்ரேட் உள்ளே 24 மணிநேரம் (excluding travel time). This is a அடிப்படை constitutional உரிமை under உறுப்புரை 22 of the அரசமைப்பு. The 警察 cannot detain anyone அப்புறம் 24 மணிநேரம் without a மாஜிஸ்ட்ரேட்'s order. If the 警察 fail to produce the arrested நபர் உள்ளே 24 மணிநேரம், the தடுப்பு becomes சட்ட விரோத, மற்றும் the நபர் is entitled to ஆக released. This protects citizens from arbitrary 警察 தடுப்பு.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "48",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure After கைது",
+    "simplified_text": "Prompt production before மாஜிஸ்ட்ரேட் is mandatory.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "49",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "காவல் of Arrested நபர்",
+    "simplified_text": "警察 காவல் is limited in duration மற்றும் conditions.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "50",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Identification Procedures",
+    "simplified_text": "Formal identification procedures protect accused உரிமைகள்.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "51",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Medical ஆய்வு of Arrested நபர்",
+    "simplified_text": "Under BNSS பிரிவு 51 (replacing CrPC பிரிவு 53), when an arrested நபர்'s உடல் இருக்க வாய்ப்புள்ளது contain சாக்ష்யம் of a குற்றம் (like injuries, blood stains, DNA சாக்ష்யம்), a registered medical practitioner can examine the நபர் at the request of a 警察 officer (sub-inspector or above). The medical ஆய்வு report must ஆக prepared மற்றும் given to the 警察 மற்றும் the arrested நபர். New in BNSS: For sexual குற்றங்கள், the ஆய்வு of the accused must ஆக done by a registered medical practitioner உள்ளே 24 மணிநேரம் of கைது. The ஆய்வு must ஆக done with due regard to the dignity of the நபர்.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "52",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Protection of Persons Arrested",
+    "simplified_text": "Protection measures ensure dignity மற்றும் safety of arrested persons.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "53",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Forensic ஆய்வு",
+    "simplified_text": "Scientific சாக்ష்யம் collection follows defined procedures.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "54",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Officer's கடமை to Inform",
+    "simplified_text": "அடிப்படை உரிமைகள் of arrested persons are communicated.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "55",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Health மற்றும் Safety of Arrested நபர்",
+    "simplified_text": "The நபர் who has காவல் of the accused (whether 警察 officer or jail authority) is legally responsible for the health மற்றும் safety of the accused. This means the accused must receive proper food, water, medical care, மற்றும் humane treatment while in காவல். Any மரண தண்டனை or காயம் in காவல் can result in serious consequences for the custodial authority. This replaces CrPC பிரிவு 55A மற்றும் reinforces protection against custodial violence மற்றும் torture.",
+    "chapter": "IV - கைது of Persons"
+  },
+  {
+    "section_number": "56",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Record of கைது",
+    "simplified_text": "Complete documentation of கைது is required.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "57",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "காவல் மற்றும் பிணை",
+    "simplified_text": "Courts decide பிணை conditions following கைது.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "58",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "உரிமை to Know Grounds of கைது",
+    "simplified_text": "Transparency is ensured in கைது procedures.",
+    "chapter": "V - கைது"
+  },
+  {
+    "section_number": "59",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons",
+    "simplified_text": "Summons compel attendance at நீதிமன்றம் proceedings.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Issue of Summons",
+    "simplified_text": "Courts can command attendance through summons.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Service of Summons",
+    "simplified_text": "Proper service ensures effective notice.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Failure to Appear on Summons",
+    "simplified_text": "Courts can proceed with விசாரணை if accused fails to appear.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant for கைது",
+    "simplified_text": "Warrants authorize சட்டம் enforcement to கைது.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Issue of Warrant",
+    "simplified_text": "Escalated process when summons fails.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Execution of Warrant",
+    "simplified_text": "Specific procedures govern warrant execution.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Return of Warrant",
+    "simplified_text": "Accountability for warrant execution is maintained.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons or Warrant for சாட்சி",
+    "simplified_text": "சாட்சி attendance is ensured through சட்ত process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Form of Summons",
+    "simplified_text": "Under BNSS பிரிவு 68 (replacing CrPC பிரிவு 61), a நீதிமன்றம் summons must ஆக in writing, in duplicate, signed by the presiding officer, மற்றும் must bear the நீதிமன்றம்'s seal. NEW in BNSS: Summons can now also ஆக issued in ELECTRONIC form -- via email, SMS, or other electronic means. This is a significant modernization. The summons must specify the details of the case மற்றும் the date on எது the நபர் must appear. Ignoring a நீதிமன்றம் summons is a punishable குற்றம்.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Substituted Service",
+    "simplified_text": "Alternative service methods are available.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Digital Summons",
+    "simplified_text": "Technology-enabled service is permitted.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Deemed Service",
+    "simplified_text": "சட்ত fiction ensures effective process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Service of Summons by Electronic Means",
+    "simplified_text": "BNSS பிரிவு 72 is a NEW provision (no CrPC equivalent). Courts can now serve summons through electronic means including SMS, email, or any other prescribed electronic mode. This is in addition to traditional physical service. This modernizes the குற்ற justice system, making it faster மற்றும் more efficient. The electronic service is considered செல்லுபடி service under சட்டம், மற்றும் failure to appear after electronic service has the same consequences as ignoring a physically served summons.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons for Production of Documents",
+    "simplified_text": "Courts can compel submission of physical சாக்ష்யம்.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "74",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தேடல் Warrant",
+    "simplified_text": "Warrants authorize தேடல் of locations.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "75",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Conditions for தேடல் Warrant",
+    "simplified_text": "Judicial authorization required for searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "76",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Contents of தேடல் Warrant",
+    "simplified_text": "Particularity principle protects against unreasonable searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "77",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Execution of தேடல் Warrant",
+    "simplified_text": "Specific procedures govern தேடல் execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "78",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Officer's Authority During தேடல்",
+    "simplified_text": "Necessary powers ensure effective execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "79",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைப்பற்றுதல் of Items",
+    "simplified_text": "சாக்ష்யம் collection follows சட்ত procedures.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "80",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Preservation of Seized Items",
+    "simplified_text": "Chain of காவல் is maintained.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "81",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Inspection of Seized Items",
+    "simplified_text": "Transparency in சாக்ష்யம் handling.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "82",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Return of Seized Items",
+    "simplified_text": "சொத்து உரிமைகள் are respected.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "83",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Demolition or Destruction of Seized Items",
+    "simplified_text": "விதிகள் for items that cannot ஆக returned.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "84",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Proclamation for நபர் Absconding",
+    "simplified_text": "Under BNSS பிரிவு 84 (replacing CrPC பிரிவு 82), if a நபர் against whom an கைது warrant has been issued absconds or hides so the warrant cannot ஆக executed, the நீதிமன்றம் can issue a proclamation requiring the நபர் to appear at a specific place மற்றும் time (not less than 30 நாட்கள் from the date of publication). The proclamation is published: (1) publicly at a conspicuous place in the நபர்'s town/village, (2) at a conspicuous place of the நீதிமன்றம், மற்றும் (3) on the 警察 or நீதிமன்றம் website. If the நபர் fails to appear, they can ஆக declared a proclaimed offender, மற்றும் their சொத்து can ஆக attached.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Officer's Authority to தேடல்",
+    "simplified_text": "சட்டம் enforcement searches are governed by rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "86",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைப்பற்றுதல் of Vehicles",
+    "simplified_text": "இயந்திர vehicles are விஷயம் to கைப்பற்றுதல் rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "87",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "கைப்பற்றுதல் of Electronic Records",
+    "simplified_text": "Digital சாக்ష்யம் collection is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "88",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Digital சாக்ష்யம்",
+    "simplified_text": "Cybercrime விசாரணை procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "89",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "CCTV மற்றும் Surveillance Recordings",
+    "simplified_text": "Video சாக்ష்யம் collection is authorized.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "90",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Bank Records",
+    "simplified_text": "Financial information access is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "91",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Telecom Records",
+    "simplified_text": "Communication records are accessible.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "92",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Biological Samples",
+    "simplified_text": "DNA collection procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "93",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Narcotic Substances",
+    "simplified_text": "Drug குற்றங்கள் have specific கைப்பற்றுதல் protocols.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "94",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "When தேடல் Warrant இருக்க வாய்ப்புள்ளது ஆக Issued",
+    "simplified_text": "Under BNSS பிரிவு 94 (replacing CrPC பிரிவு 93), a நீதிமன்றம் can issue a தேடல் warrant when: (1) a நபர் who was ordered to produce a document/thing is not expected to comply, (2) the நீதிமன்றம் does not know who possesses the document/thing, or (3) a பொதுவான தேடல் is needed for the purposes of an inquiry or விசாரணை. The தேடல் warrant authorizes a 警察 officer to தேடல் a specified place மற்றும் seize the items mentioned. NEW in BNSS: Every தேடல் under this பிரிவு must ஆக videographed, மற்றும் the electronic record must ஆக preserved.",
+    "chapter": "VIII - தேடல் மற்றும் கைப்பற்றுதல்"
+  },
+  {
+    "section_number": "95",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sealed Covers மற்றும் Containers",
+    "simplified_text": "Protective measures ensure சாக்ష்யம் integrity.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "96",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Copies of Seized Documents",
+    "simplified_text": "Documentation procedures preserve உரிமைகள்.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "97",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தேடல் of Place Suspected to Contain Stolen சொத்து",
+    "simplified_text": "Under BNSS பிரிவு 97 (replacing CrPC பிரிவு 94), if a மாஜிஸ்ட்ரேட் (District, Sub-Divisional, or First Class) has reason to believe that stolen சொத்து is being stored or sold at a location, the மாஜிஸ்ட்ரேட் can issue a warrant authorizing a 警察 officer (above 警察官 rank) to enter மற்றும் தேடல் that place. Any சொத்து found during the தேடல் that the officer suspects to ஆக stolen must ஆக seized மற்றும் brought before the மாஜிஸ்ட்ரேட். The தேடல் must follow all procedural safeguards including videography.",
+    "chapter": "VIII - தேடல் மற்றும் கைப்பற்றுதல்"
+  },
+  {
+    "section_number": "98",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Prevention of குற்றங்கள்",
+    "simplified_text": "Proactive measures prevent குற்றங்கள்.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Require Security",
+    "simplified_text": "Magistrates can impose பிணை conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure for தேடல் -- Videography Mandatory",
+    "simplified_text": "BNSS பிரிவு 100 (replacing CrPC பிரிவு 100) sets out the procedure for conducting searches. Key requirements: (1) The நபர் in ஆரோபணம் of the premises must allow entry on production of the warrant. (2) The தேடல் must ஆக conducted in presence of two or more independent witnesses from the locality. (3) NEW மற்றும் MANDATORY in BNSS: The entire தேடல் process MUST ஆக video-recorded. This is a major change from CrPC -- videography of searches is now legally mandatory, not optional. (4) A list of all seized items must ஆக prepared மற்றும் signed by the witnesses. (5) The occupant has the உரிமை to ஆக present during the தேடல்.",
+    "chapter": "VIII - தேடல் மற்றும் கைப்பற்றுதல்"
+  },
+  {
+    "section_number": "101",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sureties for Security",
+    "simplified_text": "Third parties guarantee compliance.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Breach of Security",
+    "simplified_text": "Failure to comply has consequences.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "Collection procedures are specified.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Duration of Security",
+    "simplified_text": "Time limits are imposed on conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Disposal of சொத்து Pending விசாரணை",
+    "simplified_text": "Under BNSS பிரிவு 105 (replacing CrPC பிரிவு 104/451), during the pendency of a விசாரணை, the நீதிமன்றம் has the power to decide the காவல் மற்றும் disposal of seized சொத்து. The நீதிமன்றம் can: (1) keep the சொத்து in நீதிமன்றம் காவல், (2) return it to the rightful owner on a bond, (3) order its sale if it is perishable. The நீதிமன்றம் must consider competing claims மற்றும் ensure சாக்ష்யம் is preserved. For vehicles seized in cases, the BNSS now enables faster release procedures by providing the வாহनம் to the registered owner on a superdari bond.",
+    "chapter": "VIII - தேடல் மற்றும் கைப்பற்றுதல்"
+  },
+  {
+    "section_number": "106",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Preventive தடுப்பு",
+    "simplified_text": "Exceptional தடுப்பு powers exist.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Conditions of Preventive தடுப்பு",
+    "simplified_text": "Safeguards protect against abuse.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "108",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Review of Preventive தடுப்பு",
+    "simplified_text": "Judicial oversight is maintained.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "109",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Maintenance of Wife மற்றும் Children",
+    "simplified_text": "Family support obligations are enforced.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Maintenance of Aged Parents",
+    "simplified_text": "Filial கடமை is legally required.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure for Maintenance Order",
+    "simplified_text": "நீதிமன்றம்-ordered support is enforceable.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Quantum of Maintenance",
+    "simplified_text": "Payments are proportionate to earning capacity.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Variation of Maintenance Order",
+    "simplified_text": "Orders are flexible to changed circumstances.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Cessation of Maintenance",
+    "simplified_text": "Orders terminate when conditions change.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Execution of Maintenance Order",
+    "simplified_text": "Enforcement mechanisms ensure compliance.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Maintenance in Cases of Desertion",
+    "simplified_text": "Protection is afforded to abandoned family.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பயன்பாடு for Maintenance",
+    "simplified_text": "Procedure for seeking maintenance is available.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Maintenance of Children After Divorce",
+    "simplified_text": "குழந்தை support continues post-divorce.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "Common nuisances affecting community are defined.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Abatement of Public Nuisance",
+    "simplified_text": "Measures exist to eliminate nuisances.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure for Abating Public Nuisance",
+    "simplified_text": "Formal process ensures due process.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Order for Abatement",
+    "simplified_text": "Judicial authority commands removal.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Enter Premises",
+    "simplified_text": "Access is authorized for enforcement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Costs of Abatement",
+    "simplified_text": "Responsibility for expenses is assigned.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "125",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Obstruction in Abatement",
+    "simplified_text": "Interference is discouraged மற்றும் penalized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against Nuisance Order",
+    "simplified_text": "Remedy procedure is available.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Environmental Nuisances",
+    "simplified_text": "Pollution control is emphasized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Noise Nuisance",
+    "simplified_text": "Acoustic pollution is controlled.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Industrial Nuisances",
+    "simplified_text": "Manufacturing operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "130",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Construction Nuisances",
+    "simplified_text": "Building operations have limitations.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "131",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Traffic மற்றும் Transportation Nuisances",
+    "simplified_text": "வாহनம் operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "132",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Dumping மற்றும் Waste Nuisances",
+    "simplified_text": "Waste management is regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "133",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Religious or Cultural Nuisances",
+    "simplified_text": "Community sensibilities are protected.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "134",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Nuisance Removal Fund",
+    "simplified_text": "Resources are managed for abatement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "135",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Information to 警察 About Planned குற்றம்",
+    "simplified_text": "Early warning enables prevention.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "136",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Report",
+    "simplified_text": "Documentation of information is maintained.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "137",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Action on Information",
+    "simplified_text": "Proactive சட்டம் enforcement is exercised.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "138",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Surveillance",
+    "simplified_text": "Monitoring is used to prevent குற்றங்கள்.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "139",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Under Cover Operations",
+    "simplified_text": "Infiltration techniques are authorized.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "140",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Informants",
+    "simplified_text": "Information networks are established.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "141",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Protection of Informants",
+    "simplified_text": "Confidentiality is maintained.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "142",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Preventive Arrests",
+    "simplified_text": "கைது for prevention is authorized.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "143",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தடுப்பு for Prevention",
+    "simplified_text": "Preventive தடுப்பு has time limits.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "144",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Order for Maintenance of Wives, Children மற்றும் Parents",
+    "simplified_text": "BNSS பிரிவு 144 (replacing CrPC பிரிவு 125) provides the உரிமை to maintenance (financial support). A மாஜிஸ்ட்ரேட் can order a நபர் with sufficient means to pay monthly maintenance to: (1) their wife who cannot maintain herself (this includes a divorced wife until she remarries), (2) their legitimate or illegitimate minor children, (3) their adult children who are physically or mentally unable to maintain themselves (excluding married daughters), மற்றும் (4) their father or mother who cannot maintain themselves. NEW in BNSS: The மாஜிஸ்ட்ரேட் must try to dispose of the maintenance பயன்பாடு உள்ளே 60 நாட்கள் of service of notice. The interim maintenance must ஆக awarded உள்ளே 60 நாட்கள் மற்றும் final order உள்ளே 90 நாட்கள். This addresses the issue of long delays in maintenance cases under CrPC.",
+    "chapter": "XI - Maintenance of Wife, Children மற்றும் Parents"
+  },
+  {
+    "section_number": "145",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Community Policing",
+    "simplified_text": "Cooperation with public is encouraged.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "146",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Checkpoints",
+    "simplified_text": "Traffic stops are authorized.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "147",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Random Checking",
+    "simplified_text": "Verification measures are used.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "148",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Frisking",
+    "simplified_text": "உடல் searches have limitations.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "149",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Verification of Identity",
+    "simplified_text": "Identity checks are authorized.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "150",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Suspicious Persons",
+    "simplified_text": "Interrogation is authorized in prevention.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "151",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Loitering",
+    "simplified_text": "Vagrancy is controlled.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "152",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 to Prevent அறிவாய்ந்த குற்றங்கள்",
+    "simplified_text": "Under BNSS பிரிவு 152 (replacing CrPC பிரிவு 149), every 警察 officer has a கடமை to prevent அறிவாய்ந்த குற்றங்கள். This is not merely a power but a சட்ত obligation. If a 警察 officer knows that a அறிவாய்ந்த குற்றம் is about to ஆக செய்யப்பட்ட மற்றும் fails to take preventive action, the officer can ஆக held பொறுப்பு. This பிரிவு empowers மற்றும் obligates 警察 officers to intervene before a குற்றம் occurs, rather than only reacting after a குற்றம் has been செய்யப்பட்ட. Preventive policing is a cornerstone of the குற்ற justice system.",
+    "chapter": "XII - Prevention of குற்றங்கள்"
+  },
+  {
+    "section_number": "153",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Preventive Action Records",
+    "simplified_text": "Documentation ensures accountability.",
+    "chapter": "XI - Preventive Action of 警察"
+  },
+  {
+    "section_number": "154",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Entry of Information in 警察 Record",
+    "simplified_text": "First Information Report is the starting point.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "155",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "முதன்மை விசாரணை",
+    "simplified_text": "Initial inquiry precedes formal விசாரணை.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "156",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Direction of 警察 Officer by மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Judicial oversight of 警察 is maintained.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "157",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Duties of 警察 Officer",
+    "simplified_text": "விசாரணை procedures are prescribed.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "158",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Questioning of Witnesses",
+    "simplified_text": "சாட்சி statements are recorded.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "159",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Statement of Accused",
+    "simplified_text": "உரிமை to silence is protected.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "160",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Rules for Recording Statements",
+    "simplified_text": "Documentation procedures ensure accuracy.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "161",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses",
+    "simplified_text": "Detailed சாட்சி accounts are obtained.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "162",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Reports",
+    "simplified_text": "Findings are formally documented.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "163",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Issue Order in Urgent Cases of Nuisance or Apprehended Danger",
+    "simplified_text": "BNSS பிரிவு 163 (replacing CrPC பிரிவு 144) gives Magistrates the power to issue orders in urgent situations to prevent danger, nuisance, or disturbance of public tranquillity. This is commonly known as 'பிரிவு 144 orders' (now பிரிவு 163 under BNSS). The மாஜிஸ்ட்ரேட் can: (1) prohibit gatherings of people, (2) restrict movement in certain areas, (3) order any preventive measure. These orders are used during riots, communal tensions, elections, epidemics, மற்றும் natural disasters. The order can ஆக in force for up to 2 மாதங்கள் (extendable to 6 மாதங்கள்). No order can remain in force for more than 6 மாதங்கள். Internet shutdowns under this provision have been controversial -- the Supreme நீதிமன்றம் in Anuradha Bhasin v. ஒன்றியம் of இந்தியா held that such orders must ஆக proportionate மற்றும் விஷயம் to review.",
+    "chapter": "XII - Prevention of குற்றங்கள்"
+  },
+  {
+    "section_number": "164",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Prohibit Carrying Arms in Procession or Mass Drill",
+    "simplified_text": "Under BNSS பிரிவு 164 (replacing CrPC பிரிவு 144A), the District மாஜிஸ்ட்ரேட் can prohibit: (1) carrying arms (weapons) in processions, மற்றும் (2) organizing or participating in mass drill or mass training with arms, when necessary for public peace. This provision is used to prevent communal மற்றும் political violence, especially during processions, protests, மற்றும் rallies. Violation of such orders is a punishable குற்றம். The prohibition is a preventive measure மற்றும் does not require that an actual breach of peace has occurred -- the apprehension of such breach is sufficient.",
+    "chapter": "XII - Prevention of குற்றங்கள்"
+  },
+  {
+    "section_number": "165",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Special Power of 警察",
+    "simplified_text": "Extraordinary measures for special குற்றங்கள்.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "166",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Officer's கடமை to Report",
+    "simplified_text": "Regular reporting is required.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "167",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Remand of Accused",
+    "simplified_text": "காவல் for விசாரணை purpose is available.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "168",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை During விசாரணை",
+    "simplified_text": "Release before விசாரணை conclusion is possible.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "169",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recording of Confessions",
+    "simplified_text": "Voluntary admissions are documented.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "170",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Chargesheet Preparation",
+    "simplified_text": "Formal accusation document is filed.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "171",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Conclusion",
+    "simplified_text": "Process concludes with formal outcome.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "172",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Report to மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Judicial review of விசாரணை follows.",
+    "chapter": "XII - Information to 警察"
+  },
+  {
+    "section_number": "173",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Information Regarding Commission of அறிவாய்ந்த குற்றங்கள் (FIR)",
+    "simplified_text": "BNSS பிரிவு 173 (replacing CrPC பிரிவு 154) governs the First Information Report (FIR). Any நபர் can file an FIR about a அறிவாய்ந்த குற்றம் at a 警察 station. If given orally, the 警察 must write it down, read it back to the informant, மற்றும் get their signature. The FIR is entered into the 警察 station's register. MAJOR BNSS CHANGES: (1) e-FIR: Information can now ஆக given through ELECTRONIC COMMUNICATION -- meaning you can file an FIR online or via electronic means. (2) Zero FIR: The FIR must ஆக registered regardless of the 警察 station's jurisdiction -- it will later ஆக transferred to the appropriate 警察 station. (3) The informant must receive a free copy of the FIR. (4) If the 警察 refuse to register an FIR, the informant can send the information to the Superintendent of 警察 who must investigate or order an விசாரணை.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "174",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Information in Non-அறிவாய்ந்த Cases",
+    "simplified_text": "Under BNSS பிரிவு 174 (replacing CrPC பிரிவு 155), if someone reports a non-அறிவாய்ந்த குற்றம் (minor குற்றங்கள் where 警察 cannot கைது without a warrant, like defamation, cheating, etc.), the Station House Officer (SHO) must: (1) record the substance of the information in the register (known as the Non-அறிவாய்ந்த Report or NCR), மற்றும் (2) direct the informant to the மாஜிஸ்ட்ரேட். The 警察 cannot investigate a non-அறிவாய்ந்த case without the மாஜிஸ்ட்ரேட்'s written order. If two or more non-அறிவாய்ந்த குற்றங்கள் are linked to a அறிவாய்ந்த குற்றம், the entire case can ஆக investigated as அறிவாய்ந்த.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "175",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 Officer's Power to Investigate அறிவாய்ந்த Cases",
+    "simplified_text": "Under BNSS பிரிவு 175 (replacing CrPC பிரிவு 156), the officer in ஆரோபணம் of a 警察 station (SHO) has the power to investigate any அறிவாய்ந்த case உள்ளே their jurisdiction WITHOUT needing a மாஜிஸ்ட்ரேட்'s order. The விசாரணை cannot ஆக questioned later on the ground that the officer had no power to investigate. A மாஜிஸ்ட்ரேட் can also order such an விசாரணை under பிரிவு 175(3). KEY BNSS CHANGE: A முதன்மை inquiry இருக்க வாய்ப்புள்ளது ஆக conducted உள்ளே 14 நாட்கள் to determine whether a prima facie case exists before starting a full விசாரணை. This applies to குற்றங்கள் punishable with 3-7 ஆண்டுகள் சிறைத்தண்டனை.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "176",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure for விசாரணை",
+    "simplified_text": "Under BNSS பிரிவு 176 (replacing CrPC பிரிவு 157), when a அறிவாய்ந்த குற்றம் is reported, the investigating officer must: (1) proceed to the spot of the குற்றம், (2) investigate the facts மற்றும் circumstances of the case, (3) take measures to discover மற்றும் கைது the offender. NEW in BNSS: The விசாரணை must ஆக completed expeditiously. For குற்றங்கள் punishable with சிறைத்தண்டனை of 7 ஆண்டுகள் or more, the scene of குற்றம் MUST ஆக visited by a forensic expert, மற்றும் the forensic report must ஆக filed உள்ளே 7 நாட்கள். This makes forensic சாக்ష்யம் collection mandatory for serious குற்றங்கள்.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "177",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Require Attendance of Witnesses",
+    "simplified_text": "Under BNSS பிரிவு 177 (replacing CrPC பிரிவு 160), the investigating 警察 officer can issue a written order requiring any நபர் who has அறிவு about the case to appear before them for questioning. The நபர் must ஆக உள்ளே the limits of the officer's own station or an adjoining station. Important safeguards: (1) No male நபர் under 15 or பெண் இருக்க வேண்டும் ஆக required to attend at any place other than their residence. (2) The 警察 officer can visit their residence for ஆய்வு. (3) The மாநிலம் அரசு இருக்க வாய்ப்புள்ளது allow the use of audio-video electronic means for such ஆய்வு.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "178",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses by 警察",
+    "simplified_text": "Under BNSS பிரிவு 178 (replacing CrPC பிரிவு 161), during விசாரணை, the 警察 officer can orally examine any நபர் who இருக்க வாய்ப்புள்ளது know about the case. The நபர் examined is legally bound to answer all questions truthfully, EXCEPT questions that could incriminate them (உரிமை against self-incrimination under உறுப்புரை 20(3) of the அரசமைப்பு). The 警察 officer must reduce the statement to writing. KEY BNSS CHANGE: Statements இருக்க வாய்ப்புள்ளது now ஆக recorded through audio-video electronic means. The statement is not a confession மற்றும் cannot ஆக used as direct சாக்ష்யம் in நீதிமன்றம், but can ஆக used for contradicting the சாட்சி.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "179",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "குற்றம் Not Triable in நீதிமன்றம் or அறிவாய்ந்த",
+    "simplified_text": "Certain acts இருக்க வாய்ப்புள்ளது lack prosecutable character.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Statements to 警察 Not to ஆக Signed -- Use of Statements",
+    "simplified_text": "Under BNSS பிரிவு 180 (replacing CrPC பிரிவு 162), statements made to the 警察 during விசாரணை must NOT ஆக signed by the நபர் making them. These statements cannot ஆக used as சாக்ష்யம் in நீதிமன்றம் EXCEPT for one purpose: to contradict the சாட்சி if they change their story during விசாரணை. This is a vital safeguard because 警察 statements are often given under pressure. However, a dying declaration or a statement under பிரிவு 179 (similar to old பிரிவு 164 CrPC -- statements before a மாஜிஸ்ட்ரேட்) CAN ஆக used as சாக்ష்யம்.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "181",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Certain courts alone can try குற்றங்கள்.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "More than one நீதிமன்றம் இருக்க வாய்ப்புள்ளது try குற்றம்.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை into Cause of மரண தண்டனை -- Inquest",
+    "simplified_text": "Under BNSS பிரிவு 183 (replacing CrPC பிரிவு 174), when 警察 receive information about a மரண தண்டனை that is suspicious, suicidal, or caused by கொலை, accident, animal attack, or machinery, the officer must: (1) உடனே inform the nearest Executive மாஜிஸ்ட்ரேட், (2) go to the place where the உடல் is found, (3) conduct an inquest (விசாரணை into the cause of மரண தண்டனை). NEW in BNSS: The inquest must ஆக videographed. The உடல் must ஆக sent for post-mortem ஆய்வு. In cases of dowry மரண தண்டனை (மரண தண்டனை உள்ளே 7 ஆண்டுகள் of marriage), the inquest must ஆக conducted by an Executive மாஜிஸ்ட்ரேட். A post-mortem report must include photographs மற்றும்/or videography of the உடல்.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "184",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 to Inquire மற்றும் Report on Suicide",
+    "simplified_text": "Under BNSS பிரிவு 184 (replacing CrPC பிரிவு 175/176), when a மரண தண்டனை or serious காயம் occurs in a workplace or labour premises, the 警察 must investigate the cause மற்றும் circumstances. This is particularly relevant for deaths in factories, construction sites, mines, etc. The 警察 officer must prepare a report about the circumstances of the மரண தண்டனை/காயம். If the மரண தண்டனை appears to ஆக unnatural, a full விசாரணை under பிரிவு 175 must ஆக initiated.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "185",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Transfer of Case",
+    "simplified_text": "Jurisdiction can ஆக shifted.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Stay of Proceedings",
+    "simplified_text": "விசாரணை can ஆக temporarily halted.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Report of 警察 Officer -- Chargesheet",
+    "simplified_text": "BNSS பிரிவு 187 (replacing CrPC பிரிவு 173) governs the 警察 report (chargesheet/final report). After completing விசாரணை, the 警察 must file a report before the மாஜிஸ்ட்ரேட். MAJOR BNSS CHANGES: (1) STRICT TIMELINES: விசாரணை must ஆக completed உள்ளே 60 நாட்கள் for குற்றங்கள் punishable with 10+ ஆண்டுகள் சிறைத்தண்டனை, மற்றும் உள்ளே 90 நாட்கள் for all other குற்றங்கள். (2) If விசாரணை is not completed உள்ளே the prescribed time, the மாஜிஸ்ட்ரேட் இருக்க வாய்ப்புள்ளது extend the period after recording reasons. (3) The chargesheet must include all documents, statements, forensic reports, மற்றும் electronic சாக்ష்யம் collected. (4) The report must ஆக filed along with all சாக்ష்யம் in electronic/digital form where possible. These timelines are meant to prevent indefinite விசாரணை delays.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "188",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு மற்றும் Discharge",
+    "simplified_text": "Dismissal can occur at various stages.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of Courts in Different Districts",
+    "simplified_text": "District-based authority is defined.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம்'s Authority Over Persons",
+    "simplified_text": "Personal jurisdiction is territorial.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Substitution of Accused",
+    "simplified_text": "Accused can ஆக changed during proceedings.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "192",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of நீதிமன்றம் in Absence of Accused",
+    "simplified_text": "விசாரணை in absentia is permitted.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "193",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Forensic சாக்ష்யம் Collection Mandatory for Serious குற்றங்கள்",
+    "simplified_text": "BNSS பிரிவு 193 is a groundbreaking NEW provision (no CrPC equivalent). For all குற்றங்கள் punishable with 7 ஆண்டுகள் or more சிறைத்தண்டனை (like கொலை, கொள்ளை, rape, கூட்ட கொள்ளை, kidnapping), it is MANDATORY for the investigating officer to: (1) Visit the குற்றம் scene with a forensic expert, (2) Collect forensic சாக்ష்யம் (DNA, fingerprints, blood samples, digital சாக்ష்யம், etc.), (3) Send the சாக்ష்யம் to a forensic science laboratory உள்ளே 7 நாட்கள், (4) The forensic lab must provide its report உள்ளே 30 நாட்கள் (extendable to 45 நாட்கள் with reasons). This provision significantly strengthens சாக்ష்யம்-based விசாரணை மற்றும் reduces reliance on confessions மற்றும் eyewitness சாக்ష்யம் alone.",
+    "chapter": "XIII - Information to 警察 மற்றும் Powers to Investigate"
+  },
+  {
+    "section_number": "194",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction of Superior Courts",
+    "simplified_text": "Appellate jurisdiction is exercised.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "195",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வழக்குத்தொடர்பு for Contempt of சட்ட பூர்வ Authority of Public Servants",
+    "simplified_text": "Under BNSS பிரிவு 195 (replacing CrPC பிரிவு 195), for certain குற்றங்கள் against public servants (contempt, false சாக்ష்யம், குற்றங்கள் against public justice), the நீதிமன்றம் can take cognizance ONLY on a written complaint by the concerned அரசு பணியாளர் or their administrative superior. This means a private நபர் cannot directly file a case for these குற்றங்கள் -- only the அரசு பணியாளர் can initiate வழக்குத்தொடர்பு. This provision protects against frivolous cases while ensuring that genuine குற்றங்கள் against public servants are properly prosecuted through official channels.",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction Determination",
+    "simplified_text": "Jurisdictional finding is made.",
+    "chapter": "XIII - Jurisdiction of குற்ற Courts"
+  },
+  {
+    "section_number": "197",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Conditions for Initiation",
+    "simplified_text": "Prerequisites for விசாரணை are defined.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Private Complaint Requirements",
+    "simplified_text": "Non-警察 complaints follow rules.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மாஜிஸ்ட்ரேட்'s Authority to Call சாக்ష்யம்",
+    "simplified_text": "முதன்மை scrutiny is done.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Determination of Criminality",
+    "simplified_text": "Prima facie case assessment occurs.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு by மாஜிஸ்ட்ரேட்",
+    "simplified_text": "முதன்மை ஆய்வு is conducted.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "202",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Information Sufficiency",
+    "simplified_text": "Adequate details are required.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "203",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Frivolous or Vexatious Complaint",
+    "simplified_text": "Abuse of process is prevented.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "204",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sanction for வழக்குத்தொடர்பு",
+    "simplified_text": "Special approval is needed.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "205",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "முதன்மை Inquiry",
+    "simplified_text": "Pre-விசாரணை விசாரணை இருக்க வாய்ப்புள்ளது occur.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "206",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Initiation of Proceedings Format",
+    "simplified_text": "Formal தொடக்கம் procedures apply.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "207",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Jurisdiction Confirmation",
+    "simplified_text": "Authority is verified.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "208",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Competency of Complainant",
+    "simplified_text": "Standing requirements are met.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "209",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recording of Proceeding Initiation",
+    "simplified_text": "Documentation is created.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "210",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint to மாஜிஸ்ட்ரேட்",
+    "simplified_text": "Under BNSS பிரிவு 210 (replacing CrPC பிரிவு 200), any நபர் can file a குற்ற complaint before a மாஜிஸ்ட்ரேட். The complaint can ஆக: (1) written, (2) oral (the மாஜிஸ்ட்ரேட் will reduce it to writing), or (3) NEW in BNSS -- sent in electronic form (email, online portal, etc.). The மாஜிஸ்ட்ரேட் examines the complainant on oath to verify the complaint. If the மாஜிஸ்ட்ரேட் finds sufficient ground, they can: (a) issue process (summons/warrant) to the accused, (b) direct விசாரணை under பிரிவு 175(3), or (c) dismiss the complaint if no prima facie case exists. This is the private complaint route -- an alternative to filing an FIR with the 警察.",
+    "chapter": "XVI - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Defined",
+    "simplified_text": "Complaint initiates குற்ற proceedings.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Form of Complaint",
+    "simplified_text": "Formal requirements are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Where Complaint Can ஆக Filed",
+    "simplified_text": "Proper venue is required.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Before Complaint Disposal",
+    "simplified_text": "முதன்மை விசாரணை is discretionary.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power to Call for Report",
+    "simplified_text": "Information can ஆக requested.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Complainant",
+    "simplified_text": "Credibility assessment occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recording of ஆய்வு",
+    "simplified_text": "Accurate documentation is maintained.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Witnesses ஆய்வு",
+    "simplified_text": "Corroboration is sought.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Dismissal of Complaint",
+    "simplified_text": "Lack of merit leads to dismissal.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Taking Complaint on Record",
+    "simplified_text": "Formal receipt occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Direction to 警察",
+    "simplified_text": "警察 are ordered to act.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "警察 விசாரணை Report",
+    "simplified_text": "Findings are presented.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆரோபணம் -- What Must ஆக Stated",
+    "simplified_text": "Under BNSS பிரிவு 223 (replacing CrPC பிரிவு 211), every குற்ற ஆரோபணம் framed against an accused must clearly மாநிலம்: (1) the specific குற்றம், (2) the பிரிவு of சட்டம் violated, (3) the time மற்றும் place of the குற்றம், (4) the நபர் against whom the குற்றம் was செய்யப்பட்ட, மற்றும் (5) the சொத்து involved (if any). The ஆரோபணம் must give the accused clear மற்றும் sufficient notice of what they are accused of, so they can prepare their defence. If the ஆரோபணம் is defective (vague or unclear), it can prejudice the accused's உரிமை to a fair விசாரணை. However, a தண்டனை is not invalidated merely because of a defective ஆரோபணம், தவிர the accused was actually misled or prejudiced by it.",
+    "chapter": "XVIII - ஆரோபணம்"
+  },
+  {
+    "section_number": "224",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Proceeding After விசாரணை",
+    "simplified_text": "Further action is determined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "குற்ற Breach of Trust Complaint",
+    "simplified_text": "Distinct procedures for certain குற்றங்கள்.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "குற்ற Intimidation Complaint",
+    "simplified_text": "Threats are properly addressed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "227",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Joinder of Charges",
+    "simplified_text": "Under BNSS பிரிவு 227 (replacing CrPC பிரிவு 219), when a நபர் commits multiple similar குற்றங்கள் உள்ளே 12 மாதங்கள், up to 3 such குற்றங்கள் can ஆக clubbed together in one ஆரோபணம் மற்றும் tried in a single விசாரணை. This prevents multiplicity of trials மற்றும் saves judicial time. For example, if a நபர் செய்யப்பட்ட 3 thefts in 12 மாதங்கள், all 3 can ஆக tried together. However, குற்றங்கள் of different kinds generally cannot ஆக joined in one விசாரணை தவிர they arise from the same transaction or facts. Misjoinder of charges can ஆக raised as a ground for வேண்டுகோள், but only if it causes actual prejudice to the accused.",
+    "chapter": "XVIII - ஆரோபணம்"
+  },
+  {
+    "section_number": "228",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Defamation Complaint",
+    "simplified_text": "Reputation protection is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Fee",
+    "simplified_text": "Cost recovery mechanisms இருக்க வாய்ப்புள்ளது apply.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Service of Complaint Copy",
+    "simplified_text": "Due notice is given.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "காவல் During Complaint Processing",
+    "simplified_text": "பிணை during initial stages is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "232",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit for Complaint Disposal",
+    "simplified_text": "Swift justice is aimed at.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against Complaint Dismissal",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Amended Complaint",
+    "simplified_text": "Modifications are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Withdrawal of Complaint",
+    "simplified_text": "Case closure by complainant is allowed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Anonymous Complaint",
+    "simplified_text": "Identity protection is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "237",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Through Video Conference",
+    "simplified_text": "Remote access is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "238",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Multiple Complaints",
+    "simplified_text": "Similar matters are joined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Against Group of Persons",
+    "simplified_text": "Collective வழக்குத்தொடர்பு is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "240",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Supplementary Complaint",
+    "simplified_text": "Incremental information is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "241",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Processing Timeline",
+    "simplified_text": "Duration limits are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "242",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மாஜிஸ்ட்ரேட்'s Discretion in Complaint Matters",
+    "simplified_text": "Judgment calls are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "243",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judicial Review of Complaint Dismissal",
+    "simplified_text": "Appellate oversight exists.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Confidentiality",
+    "simplified_text": "Privacy is protected.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "245",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complainant Protection",
+    "simplified_text": "சாட்சி safety is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "246",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Framing of ஆரோபணம் in Sessions விசாரணை",
+    "simplified_text": "Under BNSS பிரிவு 246 (replacing CrPC பிரிவு 228), in a Sessions விசாரணை (for serious குற்றங்கள் triable by a Sessions நீதிபதி), after the accused appears before the நீதிமன்றம், the நீதிபதி reviews the 警察 report, சாக்ష்யம், மற்றும் hears both sides. If there is sufficient ground to presume the accused செய்யப்பட்ட the குற்றம், the நீதிபதி frames a formal ஆரோபணம். The ஆரோபணம் must specify the exact குற்றம், the சட்டம் violated, மற்றும் the time/place of the குற்றம். If there is no sufficient ground, the accused is discharged under பிரிவு 247. Framing of ஆரோபணம் is NOT equivalent to தண்டனை -- it only means there is enough material to proceed with the விசாரணை.",
+    "chapter": "XIX - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "247",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge of Accused in Sessions விசாரணை",
+    "simplified_text": "Under BNSS பிரிவு 247 (replacing CrPC பிரிவு 227), if the Sessions நீதிபதி, after reviewing all the material on record மற்றும் hearing both sides, finds that there is NOT sufficient ground to proceed against the accused, the நீதிபதி must discharge (release) the accused. The நீதிபதி must record the reasons for discharge in writing. Discharge at this stage means the வழக்குத்தொடர்பு has failed to make out even a prima facie case. The வழக்குத்தொடர்பு can challenge a discharge order by filing a மறுஆய்வு or வேண்டுகோள் before the High நீதிமன்றம்.",
+    "chapter": "XIX - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "248",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Assistance",
+    "simplified_text": "சட்ত aid is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "249",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Complaint Disposal Order",
+    "simplified_text": "Written decision is வழங்கப்பட்ட.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "250",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "நீதிமன்றம் of Session அரசமைப்பு",
+    "simplified_text": "Judges preside over session courts.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "251",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் for வழக்குத்தொடர்பு in Sessions விசாரணை",
+    "simplified_text": "Under BNSS பிரிவு 251 (replacing CrPC பிரிவு 231), after the ஆரோபணம் is framed in a Sessions விசாரணை, the வழக்குத்தொடர்பு must present its சாக்ష்யம் by examining witnesses. NEW in BNSS: The வழக்குத்தொடர்பு must examine its witnesses உள்ளே 30 நாட்கள் of the ஆரோபணம் being framed. The நீதிபதி can allow எதிர்ஆய்வு to ஆக deferred. Each சாட்சி is first examined-in-chief by the வழக்குத்தொடர்பு, then cross-examined by the defence, மற்றும் இருக்க வாய்ப்புள்ளது ஆக re-examined by the வழக்குத்தொடர்பு. This timeline provision aims to speed up குற்ற trials எது previously dragged on for ஆண்டுகள்.",
+    "chapter": "XIX - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "252",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Procedure Before Session நீதிமன்றம்",
+    "simplified_text": "Formal விசாரணை rules apply.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆரோபணம் Framing",
+    "simplified_text": "Formal accusation precedes விசாரணை.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு",
+    "simplified_text": "Under BNSS பிரிவு 254 (replacing CrPC பிரிவு 232/248), if after hearing all the வழக்குத்தொடர்பு சாக்ష்யம் மற்றும் the defence, the நீதிபதி finds that there is no சாக்ష்யம் that the accused செய்யப்பட்ட the குற்றம், the நீதிபதி must acquit the accused. An விடுவிப்பு means the accused is found not குற்றவாளி மற்றும் is released. An விடுவிப்பு order can ஆக challenged by the வழக்குத்தொடர்பு or the victim through an வேண்டுகோள் to the High நீதிமன்றம். The principle of 'குற்றமற்ற until proven குற்றவாளி' underlies this provision -- the வழக்குத்தொடர்பு must prove guilt அப்புறம் reasonable doubt.",
+    "chapter": "XIX - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் in Session நீதிமன்றம் விசாரணை",
+    "simplified_text": "Strict சாக்ష்யம் rules apply.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு in Chief",
+    "simplified_text": "Main சாக்ష்யம் is elicited.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Cross ஆய்வு",
+    "simplified_text": "பாதுகாப்பு challenges சாக்ష்யம்.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Re-ஆய்வு",
+    "simplified_text": "Clarification of சாக்ష்யம் occurs.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Arguments Before Session நீதிமன்றம்",
+    "simplified_text": "Oral submissions are made.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "260",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant விசாரணை -- Framing of ஆரோபணம்",
+    "simplified_text": "Under BNSS பிரிவு 260 (replacing CrPC பிரிவு 240), in a Warrant விசாரணை before a மாஜிஸ்ட்ரேட் (for குற்றங்கள் punishable with more than 2 ஆண்டுகள் சிறைத்தண்டனை), after hearing the வழக்குத்தொடர்பு மற்றும் examining the சாக்ష்யம், if the மாஜிஸ்ட்ரேட் is of opinion that there is ground for presuming the accused செய்யப்பட்ட the குற்றம், the மாஜிஸ்ட்ரேட் frames a ஆரோபணம். The ஆரோபணம் is read மற்றும் explained to the accused. The accused is asked whether they plead குற்றவாளி or கோரிக்கை விசாரணை (wish to ஆக tried). If the accused pleads குற்றவாளி, the மாஜிஸ்ட்ரேட் can convict. If the accused claims விசாரணை, the வழக்குத்தொடர்பு presents its சாக்ష்யம்.",
+    "chapter": "XIX - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "261",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment in Session நீதிமன்றம்",
+    "simplified_text": "Decision is formally pronounced.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "262",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Verdict Recording",
+    "simplified_text": "Finding is documented.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "263",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment Reasons",
+    "simplified_text": "Rationale for decision is explained.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "264",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தண்டனை in Session நீதிமன்றம்",
+    "simplified_text": "குற்றவாளி finding occurs.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "265",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை of Warrant Cases on 警察 Report",
+    "simplified_text": "Under BNSS பிரிவு 265 (replacing CrPC பிரிவு 238), in warrant cases based on a 警察 chargesheet, when the accused appears before the மாஜிஸ்ட்ரேட், the மாஜிஸ்ட்ரேட் must supply the accused with copies of: (1) the 警察 report (chargesheet), (2) the FIR, (3) statements of witnesses recorded during விசாரணை, (4) confessions/statements recorded under பிரிவு 179, மற்றும் (5) all other documents relied upon by the வழக்குத்தொடர்பு. After reviewing these documents மற்றும் hearing both sides, the மாஜிஸ்ட்ரேட் decides whether to frame a ஆரோபணம் or discharge the accused. Supplying these copies is mandatory for a fair விசாரணை.",
+    "chapter": "XIX - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு in Session நீதிமன்றம்",
+    "simplified_text": "Not குற்றவாளி finding occurs.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "267",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence in Session நீதிமன்றம்",
+    "simplified_text": "தண்டனை is pronounced.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "268",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Hearing on Sentence",
+    "simplified_text": "Pre-sentence submissions are made.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "269",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Probation Orders",
+    "simplified_text": "Suspended sentences are imposed.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "270",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "அபராதம் Imposition",
+    "simplified_text": "Monetary penalty is authorized.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "271",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons விசாரணை Procedure",
+    "simplified_text": "Under BNSS பிரிவு 271 (replacing CrPC பிரிவு 251), in Summons விசாரணை cases (for less serious குற்றங்கள் punishable with up to 2 ஆண்டுகள் சிறைத்தண்டனை), the procedure is simpler மற்றும் faster. When the accused appears, the மாஜிஸ்ட்ரேட் states the particulars of the குற்றம் மற்றும் asks if the accused pleads குற்றவாளி or wants to defend. If the accused pleads குற்றவாளி, the மாஜிஸ்ட்ரேட் records the மனு மற்றும் இருக்க வாய்ப்புள்ளது convict. If the accused wants to defend, the மாஜிஸ்ட்ரேட் hears the வழக்குத்தொடர்பு சாக்ష்யம், then the defence. The விசாரணை must ஆக concluded as speedily as possible -- NEW in BNSS: Summary disposal is encouraged for petty குற்றங்கள்.",
+    "chapter": "XIX - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Contempt Powers of Session நீதிமன்றம்",
+    "simplified_text": "Authority over நீதிமன்றம் processes.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "273",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை During Session நீதிமன்றம் விசாரணை",
+    "simplified_text": "Release conditions are set.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "274",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Adjournment During Session விசாரணை",
+    "simplified_text": "விசாரணை continuations are authorized.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "275",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Transfer of Session நீதிமன்றம் Case",
+    "simplified_text": "Cases இருக்க வாய்ப்புள்ளது shift between judges.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "276",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு Before Session நீதிமன்றம்",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "277",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை During வேண்டுகோள் to Session நீதிமன்றம்",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "278",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recording of Session நீதிமன்றம் விசாரணை",
+    "simplified_text": "Documentation is comprehensive.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "279",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment Transcription",
+    "simplified_text": "Written copy is certified.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "280",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Certified Copy of Judgment",
+    "simplified_text": "Official records are available.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "281",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Apprehension Jurisdiction",
+    "simplified_text": "Higher courts hear serious matters.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "282",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Session நீதிமன்றம் வேண்டுகோள் Hearing",
+    "simplified_text": "Appellate function is exercised.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "283",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Procedure",
+    "simplified_text": "Under BNSS பிரிவு 283 (replacing CrPC பிரிவு 262/263), summary trials are designed for quick disposal of minor குற்றங்கள். Key features: (1) Maximum sentence is 3 மாதங்கள் சிறைத்தண்டனை (1 month for பிரிவு 2(w) குற்றங்கள்). (2) The மாஜிஸ்ட்ரேட் records only the substance (summary) of சாக்ష்யம், not detailed depositions. (3) A brief statement of reasons is recorded with the finding. (4) Summary trials can ஆக conducted for: திருட்டு under Rs. 20,000, receiving stolen சொத்து under Rs. 20,000, தாக்குதல் not causing கடுமையான hurt, insult with intent to provoke breach of peace, மற்றும் other petty குற்றங்கள். This enables faster disposal of minor cases.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "284",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Session நீதிமன்றம் Powers",
+    "simplified_text": "Authority extends to various matters.",
+    "chapter": "XVI - விசாரணை Before நீதிமன்றம் of Session"
+  },
+  {
+    "section_number": "285",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Record in Summary Trials மற்றும் வேண்டுகோள்",
+    "simplified_text": "Under BNSS பிரிவு 285 (replacing CrPC பிரிவு 264), in summary trials, the மாஜிஸ்ட்ரேட் must maintain a proper record including: case serial number, dates, names of complainant மற்றும் accused, குற்றம் details, மனு, finding, மற்றும் sentence. Although the procedure is summary (simplified), proper documentation is still required. An வேண்டுகோள் against a summary விசாரணை தண்டனை lies to the Sessions நீதிமன்றம். If the accused is sentenced to சிறைத்தண்டனை exceeding one month, the case cannot ஆக tried summarily -- it must ஆக tried as a regular summons or warrant case.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "286",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant Case Definition",
+    "simplified_text": "Serious குற்றங்கள் are warrant matters.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "287",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Framing of ஆரோபணம் in Warrant Case",
+    "simplified_text": "Accusation is precise.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "288",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant Case விசாரணை Procedure",
+    "simplified_text": "Detailed விசாரணை rules apply.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "289",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் in Warrant Case",
+    "simplified_text": "Strict rules govern admissibility.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "290",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பயன்பாடு for மனு Bargaining",
+    "simplified_text": "Under BNSS பிரிவு 290 (replacing CrPC பிரிவு 265B), an accused நபர் can apply for மனு bargaining -- a process where the accused agrees to plead குற்றவாளி in exchange for a lesser தண்டனை. Conditions: (1) Available only for குற்றங்கள் with சிறைத்தண்டனை up to 7 ஆண்டுகள். (2) NOT available for குற்றங்கள் affecting socio-economic conditions (like corruption, food adulteration), குற்றங்கள் against women, or குற்றங்கள் against children below 14 ஆண்டுகள். (3) The accused must file a voluntary பயன்பாடு. (4) The நீதிமன்றம் must ஆக satisfied that the பயன்பாடு is voluntary. NEW in BNSS: The scope மற்றும் process remains largely the same as CrPC, but with enhanced விதிகள் for victim compensation.",
+    "chapter": "XXIII - மனு Bargaining"
+  },
+  {
+    "section_number": "291",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment in Warrant Case",
+    "simplified_text": "Decision concludes விசாரணை.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "292",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தண்டனை in Warrant Case",
+    "simplified_text": "குற்றவாளி finding is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "293",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence in Warrant Case",
+    "simplified_text": "தண்டனை is determined.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "294",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு in Warrant Case",
+    "simplified_text": "Not குற்றவாளி finding is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "295",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் in Warrant Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "296",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை in Warrant Case",
+    "simplified_text": "Release is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "297",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "298",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge in Warrant Case",
+    "simplified_text": "விடுவிப்பு before judgment is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "299",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Withdrawal in Warrant Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "300",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மனு in Warrant Case",
+    "simplified_text": "குற்றவாளி மனு is accepted.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "301",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses in Warrant Case",
+    "simplified_text": "சாக்ష்யம் is elicited.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "302",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Arguments in Warrant Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "303",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant Case Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "304",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Warrant Case Adjournment",
+    "simplified_text": "விசாரணை continuance is authorized.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "305",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit in Warrant Case",
+    "simplified_text": "Swift விசாரணை is ensured.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "306",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு of Warrant Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "307",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Warrant Case விதிகள்",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVII - விசாரணை of Warrant Cases"
+  },
+  {
+    "section_number": "308",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons Case Definition",
+    "simplified_text": "Minor குற்றங்கள் are summons cases.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "309",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons Case விசாரணை Procedure",
+    "simplified_text": "Simplified விசாரணை process applies.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "310",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் in Summons Case",
+    "simplified_text": "Less formal rules apply.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "311",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment in Summons Case",
+    "simplified_text": "Decision concludes விசாரணை.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "312",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தண்டனை in Summons Case",
+    "simplified_text": "குற்றவாளி finding is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "313",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence in Summons Case",
+    "simplified_text": "தண்டனை is limited.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "314",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு in Summons Case",
+    "simplified_text": "Not குற்றவாளி finding is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "315",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் in Summons Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "316",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை in Summons Case",
+    "simplified_text": "Release is presumptive.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "317",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "318",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge in Summons Case",
+    "simplified_text": "விடுவிப்பு before judgment is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "319",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Withdrawal in Summons Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "320",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மனு in Summons Case",
+    "simplified_text": "குற்றவாளி மனு is accepted.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "321",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses in Summons Case",
+    "simplified_text": "சாக்ష்யம் is elicited.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "322",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Arguments in Summons Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "323",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons Case Record",
+    "simplified_text": "Documentation is எளிய.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "324",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summons Case Adjournment",
+    "simplified_text": "விசாரணை continuance is authorized.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "325",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit in Summons Case",
+    "simplified_text": "Swift விசாரணை is ensured.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "326",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு of Summons Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "327",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Summons Case விதிகள்",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVIII - விசாரணை of Summons Cases"
+  },
+  {
+    "section_number": "328",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Definition",
+    "simplified_text": "Accelerated process for minor குற்றங்கள்.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "329",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Eligibility",
+    "simplified_text": "Limited குற்றங்கள் qualify.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "330",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Procedure",
+    "simplified_text": "Abbreviated process applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "331",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் in Summary விசாரணை",
+    "simplified_text": "Minimal formality applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "332",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment in Summary விசாரணை",
+    "simplified_text": "Rapid decision-making occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "333",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தண்டனை in Summary விசாரணை",
+    "simplified_text": "குற்றவாளி finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "334",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence in Summary விசாரணை",
+    "simplified_text": "தண்டனை is minor.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "335",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு in Summary விசாரணை",
+    "simplified_text": "Not குற்றவாளி finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "336",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் in Summary விசாரணை",
+    "simplified_text": "Remedy has limitations.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "337",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை in Summary விசாரணை",
+    "simplified_text": "Release is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "338",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "339",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge in Summary விசாரணை",
+    "simplified_text": "விடுவிப்பு before judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "340",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Withdrawal in Summary விசாரணை",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "341",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மனு in Summary விசாரணை",
+    "simplified_text": "குற்றவாளி மனு is accepted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "342",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses in Summary விசாரணை",
+    "simplified_text": "Abbreviated சாக்ష்யம் occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "343",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Arguments in Summary விசாரணை",
+    "simplified_text": "Oral submissions are limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "344",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Record",
+    "simplified_text": "Basic documentation occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "345",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Adjournment",
+    "simplified_text": "விசாரணை continuance is restricted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "346",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit in Summary விசாரணை",
+    "simplified_text": "Expedited justice is ensured.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "347",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு of Summary விசாரணை",
+    "simplified_text": "Review is limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "348",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Reopening",
+    "simplified_text": "Limited grounds for reconsideration.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "349",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure for Compounding of குற்றங்கள்",
+    "simplified_text": "Under BNSS பிரிவு 349 (replacing CrPC பிரிவு 320), certain குற்ற குற்றங்கள் can ஆக COMPOUNDED (settled between parties). Compounding means the complainant/victim agrees to drop the case, usually because they have been compensated or reconciled with the accused. Two categories: (1) குற்றங்கள் compoundable WITHOUT நீதிமன்றம் permission (less serious குற்றங்கள் like causing எளிய hurt, defamation, குற்ற trespass, mischief), (2) குற்றங்கள் compoundable WITH நீதிமன்றம் permission (more serious குற்றங்கள் like தன்னுரிமையாக causing கடுமையான hurt, திருட்டு, cheating, dishonest misappropriation). Once compounded, the accused is acquitted. குற்றங்கள் against the மாநிலம், sexual குற்றங்கள், மற்றும் serious violent குற்றங்கள் generally CANNOT ஆக compounded. Compounding promotes settlement மற்றும் reduces the burden on courts.",
+    "chapter": "XXIV - Compounding of குற்றங்கள்"
+  },
+  {
+    "section_number": "350",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை in Absence of Accused",
+    "simplified_text": "In absentia judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "351",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary Trials for Traffic Violations",
+    "simplified_text": "Fast-track justice for traffic.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "352",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary Trials for Minor குற்றங்கள்",
+    "simplified_text": "Lesser குற்றங்கள் follow expedited process.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "353",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Summary விசாரணை Records Preservation",
+    "simplified_text": "Documentation is maintained.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment of விடுவிப்பு or தண்டனை",
+    "simplified_text": "Under BNSS பிரிவு 354 (replacing CrPC பிரிவு 353/354), the judgment in every குற்ற விசாரணை must ஆக: (1) pronounced in open நீதிமன்றம், (2) written in the நீதிமன்றம்'s language, (3) contain the issues, the decision, மற்றும் the reasons. If convicted, the judgment must specify the exact குற்றம் மற்றும் the சட்டம் பிரிவு. KEY BNSS CHANGE: The judgment MUST ஆக delivered உள்ளே 30 நாட்கள் of the completion of arguments. Previously under CrPC, there was no such time limit, leading to long delays. If the accused is acquitted, the judgment must explain why the வழக்குத்தொடர்பு failed to prove the case அப்புறம் reasonable doubt. The judgment must also ஆக uploaded on the நீதிமன்றம்'s website.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "355",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Summary விசாரணை விதிகள்",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "356",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "Under BNSS பிரிவு 356 (replacing CrPC பிரிவு 357), when the நீதிமன்றம் convicts an accused மற்றும் imposes a அபராதம், the நீதிமன்றம் can order that the அபராதம் (whole or பகுதி) ஆக paid as compensation to the victim for the loss or காயம் caused by the குற்றம். KEY BNSS CHANGES: (1) The நீதிமன்றம் MUST give reasons if it chooses NOT to order compensation. (2) Victim compensation is now given greater emphasis. (3) Every மாநிலம் அரசு must prepare a Victim Compensation Scheme. (4) Even if the accused is acquitted but the victim needs rehabilitation, the நீதிமன்றம் can recommend compensation from the மாநிலம் scheme. This provision significantly strengthens victims' உரிமைகள் in the குற்ற justice system.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் விசாரணை Jurisdiction",
+    "simplified_text": "Serious matters are before high courts.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "358",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் விசாரணை Procedure",
+    "simplified_text": "Elaborate process applies.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "359",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் Before High நீதிமன்றம்",
+    "simplified_text": "Stringent admissibility criteria.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "360",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Release on Probation or After Admonition",
+    "simplified_text": "Under BNSS பிரிவு 360 (replacing CrPC பிரிவு 360), the நீதிமன்றம் has the power to release a convicted நபர் on probation (conditional release) instead of sentencing them to prison, if: (1) The நபர் is 21 ஆண்டுகள் or older, (2) The குற்றம் is punishable with அபராதம் only or up to 7 ஆண்டுகள் சிறைத்தண்டனை, (3) The நபர் has no previous தண்டனை. For persons under 21, the நீதிமன்றம் can release them after admonition (a stern warning). The நீதிமன்றம் considers the character, age, health, மற்றும் circumstances of the accused. This promotes reformation over தண்டனை for first-time offenders in less serious cases.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "361",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment by High நீதிமன்றம்",
+    "simplified_text": "Senior நீதிமன்றம் pronounces decision.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "362",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் தண்டனை",
+    "simplified_text": "குற்றவாளி verdict is possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "363",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் விடுவிப்பு",
+    "simplified_text": "Not குற்றவாளி verdict is possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "364",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Sentence",
+    "simplified_text": "தண்டனை is determined.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "365",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Appeals",
+    "simplified_text": "Further review possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "366",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் பிணை",
+    "simplified_text": "Release conditions set.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "367",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Transfer",
+    "simplified_text": "Jurisdiction shift possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "368",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் மறுஆய்வு",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "369",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Reference",
+    "simplified_text": "Consultative process exists.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "370",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Discharge",
+    "simplified_text": "விடுவிப்பு before judgment possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "371",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் மனு Recording",
+    "simplified_text": "Formal statements taken.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "372",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் சாட்சி ஆய்வு",
+    "simplified_text": "சாக்ష்யம் elicited formally.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "373",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் from Orders Requiring Security or Refusal of பிணை",
+    "simplified_text": "Under BNSS பிரிவு 373 (replacing CrPC பிரிவு 374/397), any நபர் who is aggrieved by: (1) an order to give security for keeping peace or good behaviour, (2) an order refusing பிணை, or (3) an order rejecting a surety, can file an வேண்டுகோள் to the Sessions நீதிமன்றம். This provides a remedy for persons who feel the மாஜிஸ்ட்ரேட்'s order was unjust. The வேண்டுகோள் must ஆக filed without unnecessary delay. The appellate நீதிமன்றம் can confirm, reverse, or modify the order. This is an important safeguard for personal liberty, especially in பிணை refusal cases.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Arguments",
+    "simplified_text": "Full submissions presented.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "375",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் விசாரணை Adjournment",
+    "simplified_text": "விசாரணை continuance possible.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "376",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Record Maintenance",
+    "simplified_text": "Complete documentation.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "377",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "378",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "High நீதிமன்றம் Certificate Issue",
+    "simplified_text": "Official records வழங்கப்பட்ட.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "379",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other High நீதிமன்றம் விசாரணை விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XX - விசாரணை Before High நீதிமன்றம்"
+  },
+  {
+    "section_number": "380",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against தண்டனை",
+    "simplified_text": "Under BNSS பிரிவு 380 (replacing CrPC பிரிவு 374), a நபர் convicted in a குற்ற விசாரணை has the உரிமை to வேண்டுகோள்: (1) தண்டனை by a மாஜிஸ்ட்ரேட் -- வேண்டுகோள் to the Sessions நீதிமன்றம். (2) தண்டனை by a Sessions/Additional Sessions நீதிபதி -- வேண்டுகோள் to the High நீதிமன்றம். (3) தண்டனை by a High நீதிமன்றம் (extraordinary jurisdiction) -- வேண்டுகோள் to the Supreme நீதிமன்றம். There is generally no வேண்டுகோள் against விடுவிப்பு except by the மாநிலம்/complainant (with leave of the நீதிமன்றம்). The appellate நீதிமன்றம் can: confirm the தண்டனை, acquit the accused, reduce the sentence, or order a retrial. This உரிமை of வேண்டுகோள் is a அடிப்படை safeguard against miscarriage of justice.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "381",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "உரிமை of வேண்டுகோள்",
+    "simplified_text": "Remedy is available post-தண்டனை.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "382",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against தண்டனை",
+    "simplified_text": "தண்டனை can ஆக reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "383",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against Sentence",
+    "simplified_text": "தண்டனை can ஆக reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "384",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Against Order",
+    "simplified_text": "Interlocutory decisions reviewable.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "385",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Procedure of வேண்டுகோள்",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "386",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Grounds of வேண்டுகோள்",
+    "simplified_text": "Appealable issues are defined.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "387",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit for வேண்டுகோள்",
+    "simplified_text": "Deadline is strict.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "388",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் நீதிமன்றம்'s Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "390",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Confirmation of தண்டனை on வேண்டுகோள்",
+    "simplified_text": "குற்றவாளி verdict stands.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "391",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு on வேண்டுகோள்",
+    "simplified_text": "Not குற்றவாளி finding declared.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "392",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence Alteration on வேண்டுகோள்",
+    "simplified_text": "தண்டனை is adjusted.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "393",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Enhancement of Sentence on வேண்டுகோள்",
+    "simplified_text": "Harsher தண்டனை possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "394",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Reduction of Sentence on வேண்டுகோள்",
+    "simplified_text": "Lenient தண்டனை possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "395",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை During வேண்டுகோள்",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "396",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Appellant's உரிமைகள்",
+    "simplified_text": "Protection is afforded.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other வேண்டுகோள் விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "398",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு by High நீதிமன்றம்",
+    "simplified_text": "Under BNSS பிரிவு 398 (replacing CrPC பிரிவு 397), the High நீதிமன்றம் has REVISIONAL JURISDICTION -- the power to examine records of any குற்ற நீதிமன்றம் உள்ளே its jurisdiction to check if the finding, sentence, or order is correct, சட்ত, மற்றும் proper. The High நீதிமன்றம் can: (1) confirm, reverse, or modify the order, (2) order a retrial, (3) enhance or reduce the sentence. மறுஆய்வு is different from வேண்டுகோள் -- in மறுஆய்வு, the High நீதிமன்றம் examines the legality மற்றும் propriety, not the merits of the case in detail. A மறுஆய்வு petition is typically filed when an வேண்டுகோள் is not available or when there is a clear illegality or impropriety in the lower நீதிமன்றம்'s order.",
+    "chapter": "XXVII - மறுஆய்வு"
+  },
+  {
+    "section_number": "399",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Revisional Jurisdiction",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "400",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Grounds for மறுஆய்வு",
+    "simplified_text": "Reviewable issues are defined.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "401",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பயன்பாடு for மறுஆய்வு",
+    "simplified_text": "Formal review requested.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "402",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு Procedure",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "403",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு நீதிமன்றம்'s Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "404",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "405",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை During மறுஆய்வு",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "406",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Reference by High நீதிமன்றம்",
+    "simplified_text": "Consultation mechanism exists.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "407",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Reference Procedure",
+    "simplified_text": "Formal process applies.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "408",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Opinion on Reference",
+    "simplified_text": "Consultative advice given.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "409",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit for Reference",
+    "simplified_text": "Deadline applies.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "410",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Multiple References",
+    "simplified_text": "Multiple consultations allowed.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "411",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Reference Finality",
+    "simplified_text": "Opinion is authoritative.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "412",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "413",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மறுஆய்வு Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "414",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other மறுஆய்வு விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXII - Reference மற்றும் மறுஆய்வு"
+  },
+  {
+    "section_number": "416",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Execution of Sentence",
+    "simplified_text": "தண்டனை is implemented.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "417",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Suspension of Sentence",
+    "simplified_text": "Implementation is deferred.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "418",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Remission of Sentence",
+    "simplified_text": "தண்டனை is forgiven.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "419",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Commutation of Sentence",
+    "simplified_text": "தண்டனை is reduced.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "420",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Pardoning Power",
+    "simplified_text": "Executive clemency available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "421",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Conditions for Suspension",
+    "simplified_text": "Probation rules govern.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "422",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Supervision During Suspension",
+    "simplified_text": "Probation monitoring occurs.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "423",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Breach of Suspension",
+    "simplified_text": "Breach consequences apply.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "424",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மரண தண்டனை Sentence Execution",
+    "simplified_text": "Capital தண்டனை is formalized.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "425",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வேண்டுகோள் in மரண தண்டனை Sentence",
+    "simplified_text": "Special appellate process.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "426",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Mercy மனு Procedure",
+    "simplified_text": "Last resort remedy available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "427",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Mercy மனு Consideration",
+    "simplified_text": "Review is conducted.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "428",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Time Limit for Mercy மனு",
+    "simplified_text": "Timeline applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "429",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Notification of Execution",
+    "simplified_text": "Information is communicated.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "430",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "உடல் Disposal After Execution",
+    "simplified_text": "Dignified handling applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "431",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Remission Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "432",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Commutation Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "433",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Execution விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "435",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "உரிமை to பிணை",
+    "simplified_text": "Release is default position.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "436",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை Definition",
+    "simplified_text": "Condition for release.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை Amount Determination",
+    "simplified_text": "Quantum is decided.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Factors in பிணை",
+    "simplified_text": "Criteria are prescribed.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை Conditions",
+    "simplified_text": "Restrictions are imposed.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sureties for பிணை",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Execution of பிணை Bond",
+    "simplified_text": "Formal document created.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "442",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை Bond Amount",
+    "simplified_text": "Surety amount specified.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "443",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Cancellation of பிணை",
+    "simplified_text": "Release can ஆக revoked.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "444",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Surrender on பிணை Cancellation",
+    "simplified_text": "நபர் returns to காவல்.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "445",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Bond கொ收்பு",
+    "simplified_text": "Monetary loss results.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "446",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Recovery of Forfeited Bond",
+    "simplified_text": "Collection occurs.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "447",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge from பிணை",
+    "simplified_text": "Conditions can end.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "448",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Protection of Members of Armed Forces from கைது",
+    "simplified_text": "Under BNSS பிரிவு 448 (replacing CrPC பிரிவு 197), members of the Armed Forces (Army, Navy, Air Force, Coast Guard) மற்றும் public servants acting in their official capacity are protected from வழக்குத்தொடர்பு without prior sanction (permission) from the appropriate அரசு. The மத்திய அரசு's sanction is required before any நீதிமன்றம் can take cognizance of a குற்ற குற்றம் allegedly செய்யப்பட்ட by an Armed Forces member while on கடமை. Similarly, for other public servants (like 警察 officers, அரசு officials), the மாநிலம் or மத்திய அரசு's sanction is needed. This protection prevents frivolous வழக்குத்தொடர்பு of public servants for bona fide actions in discharge of கடமை, but has been criticized as sometimes shielding genuine offenders.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "449",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வழக்குத்தொடர்பு of Judges மற்றும் Public Servants",
+    "simplified_text": "Under BNSS பிரிவு 449 (replacing CrPC பிரிவு 197), Judges, Magistrates, மற்றும் public servants who can only ஆக removed with அரசு sanction are protected from குற்ற வழக்குத்தொடர்பு for acts done in the discharge of official கடமை, தவிர the அரசு grants prior sanction. This means before a குற்ற case can proceed against a நீதிபதி or senior அரசு பணியாளர் for official acts, the appropriate அரசு must give permission. Purpose: Protect officials from harassment through frivolous cases. However, this protection does NOT extend to acts that have no connection with official கடமை, or to acts done with corrupt or malicious intent.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "450",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Personal Bond",
+    "simplified_text": "No surety needed.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "451",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Surety Bond",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "452",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other பிணை விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "453",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை வேண்டுகோள்",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XXIV - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "454",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "முதன்மை Inquiry",
+    "simplified_text": "Pre-விசாரணை விசாரணை occurs.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "455",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Inquiry Officer Appointment",
+    "simplified_text": "Investigator is designated.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "456",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Inquiry Procedure",
+    "simplified_text": "Formal steps apply.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "457",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Witnesses in Inquiry",
+    "simplified_text": "சாக்ష்யம் is recorded.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "458",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Inquiry Report",
+    "simplified_text": "Findings documented.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "459",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Post-Inquiry Action",
+    "simplified_text": "Proceedings initiated.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "460",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Procedure",
+    "simplified_text": "Formal விசாரணை process.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "461",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை தொடக்கம்",
+    "simplified_text": "Proceedings begin.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "462",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆரோபணம் Recording",
+    "simplified_text": "Accusation documented.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "463",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "மனு Recording",
+    "simplified_text": "Response documented.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "464",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாக்ష்யம் Presentation",
+    "simplified_text": "Proof offered.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "465",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Cross ஆய்வு",
+    "simplified_text": "பாதுகாப்பு challenges சாக்ష்யம்.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "466",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Arguments",
+    "simplified_text": "Submissions made.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "467",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Judgment Delivery",
+    "simplified_text": "Decision pronounced.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "468",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தண்டனை",
+    "simplified_text": "குற்றவாளி verdict delivered.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "469",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விடுவிப்பு",
+    "simplified_text": "Not குற்றவாளி verdict delivered.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "470",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Sentence",
+    "simplified_text": "தண்டனை determined.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "471",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Discharge",
+    "simplified_text": "Case dismissal before விசாரணை.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "472",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Mercy Petition -- Procedure மற்றும் Timeline",
+    "simplified_text": "BNSS பிரிவு 472 is a LANDMARK NEW provision with no direct CrPC equivalent. It provides STRICT TIMELINES for mercy petitions in மரண தண்டனை sentence cases. Previously, mercy petitions could remain pending for ஆண்டுகள் (even decades), causing extreme mental agony to மரண தண்டனை row convicts. Now: (1) A mercy petition to the Governor must ஆக disposed of உள்ளே 30 நாட்கள். (2) If rejected by the Governor, a petition to the President must ஆக disposed of உள்ளே 60 நாட்கள். (3) This timeline ensures that மரண தண்டனை row convicts are not subjected to prolonged uncertainty. The Supreme நீதிமன்றம் has previously held that inordinate delay in deciding mercy petitions itself constitutes a ground for commuting மரண தண்டனை sentence to வாழ்க்கை சிறைத்தண்டனை. BNSS now codifies this by mandating timelines.",
+    "chapter": "XXXV - Mercy Petition"
+  },
+  {
+    "section_number": "473",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Adjournment",
+    "simplified_text": "விசாரணை continuance possible.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "474",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Record",
+    "simplified_text": "Documentation complete.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "475",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Certified Copy",
+    "simplified_text": "Official record available.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "476",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "விசாரணை Duration",
+    "simplified_text": "Time limit applied.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "477",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other விசாரணை விதிகள்",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXV - விதிகள் as to Inquiries மற்றும் Trials"
+  },
+  {
+    "section_number": "478",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "When பிணை இருக்க வாய்ப்புள்ளது ஆக Taken in Case of Non-பிணை தர முடிய குற்றம்",
+    "simplified_text": "BNSS பிரிவு 478 (replacing CrPC பிரிவு 437) governs பிணை in non-பிணை தர முடிய குற்றங்கள். A நபர் accused of a non-பிணை தர முடிய குற்றம் can ஆக granted பிணை by a மாஜிஸ்ட்ரேட் தவிர: (1) there are reasonable grounds to believe the நபர் is குற்றவாளி of an குற்றம் punishable with மரண தண்டனை or வாழ்க்கை சிறைத்தண்டனை, (2) the நபர் is likely to abscond, tamper with சாக்ష்யம், or threaten witnesses. Special விதிகள்: (a) A நபர் under 16 ஆண்டுகள், a பெண், or a sick/infirm நபர் இருக்க வாய்ப்புள்ளது ஆக granted பிணை even in serious குற்றங்கள். (b) If விசாரணை is not completed உள்ளே 60 நாட்கள் (for குற்றங்கள் with 10+ ஆண்டுகள் தண்டனை) or 90 நாட்கள் (for other குற்றங்கள்), the நபர் gets DEFAULT பிணை (mandatory release). This 60/90 day default பிணை rule is a crucial protection under BNSS.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "479",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை in Case of பிணை தர முடிய குற்றம்",
+    "simplified_text": "Under BNSS பிரிவு 479 (replacing CrPC பிரிவு 436), பிணை in பிணை தர முடிய குற்றங்கள் is a MATTER OF உரிமை -- the 警察 or நீதிமன்றம் MUST grant பிணை if the accused is ready to furnish பிணை. No discretion is involved. If the accused is indigent (too poor) மற்றும் cannot furnish பிணை, the நீதிமன்றம் must release them on a personal bond without sureties. If the நபர் is unable to furnish பிணை உள்ளே a week, they must ஆக deemed to have been released on பிணை. The 警察 officer/நீதிமன்றம் cannot refuse பிணை in பிணை தர முடிய குற்றங்கள் under any circumstances -- this is an absolute உரிமை of the accused.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "479A",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Conditions for Grant of பிணை in Certain Cases",
+    "simplified_text": "BNSS பிரிவு 479A imposes additional conditions for பிணை in serious cases (வாழ்க்கை சிறைத்தண்டனை or மரண தண்டனை penalty குற்றங்கள்). The நீதிமன்றம் MUST: (1) give the Public Prosecutor (அரசு வழக்குரைஞர்) an opportunity to ஆக heard before granting பிணை, (2) consider the குற்ற history of the accused, (3) assess the risk of absconding, (4) evaluate the possibility of சாக்ష்யம் tampering. For குற்றங்கள் involving organized குற்றம், terrorism, NDPS Act, PMLA (money laundering), மற்றும் similar serious குற்றங்கள், the பிணை conditions are even more stringent. This provision balances the accused's உரிமை to liberty with society's interest in ensuring justice is not defeated.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "480",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Maximum Period for எது Undertrial Prisoner Can ஆக Detained",
+    "simplified_text": "BNSS பிரிவு 480 (replacing CrPC பிரிவு 436A) provides a crucial safeguard for undertrial prisoners. If an undertrial has been in jail for HALF the maximum sentence prescribed for the குற்றம் (e.g., if maximum is 10 ஆண்டுகள், then after 5 ஆண்டுகள் in jail as undertrial), the நீதிமன்றம் MUST release them on personal bond. விதிவிலக்குகள்: This does not apply to குற்றங்கள் punishable with மரண தண்டனை. NEW in BNSS: For first-time offenders accused of குற்றங்கள் with up to 7 ஆண்டுகள் சிறைத்தண்டனை, if they have served ONE-THIRD of the maximum sentence as undertrial, they must ஆக released on பிணை. This provision addresses the crisis of prolonged undertrial incarceration in இந்தியா.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "481",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Appearance by வழக்குரைஞர்",
+    "simplified_text": "சட்ত representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "482",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Anticipatory பிணை -- Direction for Grant of பிணை",
+    "simplified_text": "BNSS பிரிவு 482 (replacing CrPC பிரிவு 438) provides for ANTICIPATORY பிணை -- pre-கைது பிணை. If a நபர் reasonably believes they இருக்க வாய்ப்புள்ளது ஆக arrested for a non-பிணை தர முடிய குற்றம், they can apply to the High நீதிமன்றம் or Sessions நீதிமன்றம் for anticipatory பிணை BEFORE கைது. The நீதிமன்றம் considers: (1) nature மற்றும் gravity of the accusation, (2) the applicant's background, (3) possibility of fleeing, (4) whether the accusation is motivated by malice. BNSS CHANGES: The anticipatory பிணை பயன்பாடு must ஆக disposed of உள்ளே 30 நாட்கள். The நீதிமன்றம் இருக்க வாய்ப்புள்ளது impose conditions such as: cooperating with விசாரணை, not leaving இந்தியா without permission, not tampering with சாக்ష்யம், மற்றும் not making inducements to witnesses. Anticipatory பிணை protects against malicious மற்றும் politically motivated arrests.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "483",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பிணை After தண்டனை -- பிணை Pending வேண்டுகோள்",
+    "simplified_text": "Under BNSS பிரிவு 483 (replacing CrPC பிரிவு 389), a நபர் who has been convicted மற்றும் sentenced to சிறைத்தண்டனை can apply for பிணை pending வேண்டுகோள் (suspension of sentence). The appellate நீதிமன்றம் considers: (1) the nature of the குற்றம், (2) the length of sentence imposed, (3) the grounds of வேண்டுகோள் மற்றும் their prima facie merit, (4) the likelihood of the வேண்டுகோள் being heard soon. The நீதிமன்றம் can grant பிணை with conditions. Generally, if the sentence is 3 ஆண்டுகள் or less மற்றும் the வேண்டுகோள் has merit, பிணை is granted. For longer sentences, the நீதிமன்றம் exercises greater scrutiny. பிணை pending வேண்டுகோள் is not a matter of உரிமை -- it is at the நீதிமன்றம்'s discretion.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "484",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சாட்சி ஆய்வு",
+    "simplified_text": "சாக்ష்யம் procedures prescribed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "485",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "ஆய்வு of Accused",
+    "simplified_text": "Self-சாக்ష்யம் possible.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "486",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Bond of Accused மற்றும் Sureties",
+    "simplified_text": "Under BNSS பிரிவு 486 (replacing CrPC பிரிவு 441), when a நபர் is granted பிணை, they must execute a bond (a written undertaking) for a specified sum of money, promising to: (1) appear before the நீதிமன்றம்/警察 on all dates, (2) continue attending until directed இல்லையெனில். If பிணை is granted with sureties, one or more sureties must also sign bonds. The surety must ஆக a நபர் of means (able to pay the bond amount if the accused absconds). If the bond amount is excessive, the accused can apply to the நீதிமன்றம் to reduce it. The நீதிமன்றம் should not set பிணை amounts so high as to make it impossible for the accused to get out of jail -- பிணை should not become a tool of தண்டனை.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "487",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Cancellation of பிணை",
+    "simplified_text": "Under BNSS பிரிவு 487 (replacing CrPC பிரிவு 437(5)/439(2)), a நீதிமன்றம் that granted பிணை can also cancel it. பிணை இருக்க வாய்ப்புள்ளது ஆக cancelled when: (1) the accused misuses பிணை to tamper with சாக்ష்யம், threaten witnesses, or obstruct justice, (2) the accused is likely to abscond, (3) the accused commits another குற்றம் while on பிணை, (4) the accused does not appear in நீதிமன்றம் on dates, (5) in cases of serious குற்றங்கள் (10+ ஆண்டுகள் or வாழ்க்கை), if new material shows the accused is likely குற்றவாளி. பிணை cancellation is not automatic -- the வழக்குத்தொடர்பு must file an பயன்பாடு showing செல்லுபடி grounds. The accused must ஆக given a hearing before பிணை is cancelled.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "488",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power of High நீதிமன்றம் or Sessions நீதிமன்றம் to Grant பிணை",
+    "simplified_text": "Under BNSS பிரிவு 488 (replacing CrPC பிரிவு 439), the High நீதிமன்றம் மற்றும் Sessions நீதிமன்றம் have wide powers to grant பிணை even in non-பிணை தர முடிய குற்றங்கள். They can: (1) grant பிணை to any accused in காவல், (2) reduce the பிணை amount set by lower courts/警察, (3) impose conditions on பிணை, (4) cancel பிணை already granted. The High நீதிமன்றம் மற்றும் Sessions நீதிமன்றம் exercise this power as a constitutional safeguard of personal liberty under உறுப்புரை 21. Generally, 'பிணை is the rule, jail is the விதிவிலக்கு' -- courts should lean towards granting பிணை தவிர there are compelling reasons not to. The Supreme நீதிமன்றம்'s guidelines in Siddharth v. மாநிலம் of UP (2021) மற்றும் Satender Kumar Antil v. CBI (2022) on பிணை reform are relevant here.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "489",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Interpretation of சாக்ష்யம்",
+    "simplified_text": "Meanings are determined.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "490",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Burden of Proof",
+    "simplified_text": "Guilt அப்புறம் reasonable doubt.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "491",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Bond to Comply with Conditions of பிணை",
+    "simplified_text": "Under BNSS பிரிவு 491 (replacing CrPC பிரிவு 437/438 conditions), when பிணை is granted, the நீதிமன்றம் can impose conditions including: (1) regular attendance before the நீதிமன்றம், (2) not leaving the jurisdiction without permission, (3) surrendering passport, (4) not contacting or intimidating witnesses, (5) not committing any குற்றம், (6) reporting to the 警察 station at specified intervals, (7) cooperating with the விசாரணை, (8) any other condition the நீதிமன்றம் deems fit. Violation of பிணை conditions can lead to cancellation of பிணை. NEW in BNSS: Electronic monitoring as a பிணை condition is contemplated -- such as wearing an ankle monitor or location tracking via mobile phone.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "492",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Default பிணை -- Release on Expiry of விசாரணை Period",
+    "simplified_text": "BNSS பிரிவு 492 (replacing the proviso to CrPC பிரிவு 167(2)) codifies the உரிமை to DEFAULT பிணை (also called statutory பிணை or compulsive பிணை). If the 警察 do not file a chargesheet உள்ளே: (1) 60 நாட்கள் for குற்றங்கள் punishable with மரண தண்டனை, வாழ்க்கை சிறைத்தண்டனை, or 10+ ஆண்டுகள் சிறைத்தண்டனை, or (2) 90 நாட்கள் for all other குற்றங்கள், then the accused MUST ஆக released on பிணை if they apply. This is an INDEFEASIBLE உரிமை -- the நீதிமன்றம் cannot refuse it. The உரிமை arises on the expiry of the period மற்றும் must ஆக exercised before the chargesheet is filed. Once the chargesheet is filed (even after the period), the default பிணை உரிமை is lost. This is one of the most important safeguards against indefinite 警察 காவல் without ஆரோபணம்.",
+    "chapter": "XXXIII - பிணை மற்றும் Bonds"
+  },
+  {
+    "section_number": "493",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Presumption of Innocence",
+    "simplified_text": "Default position is not குற்றவாளி.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "494",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "உரிமை to Remain Silent",
+    "simplified_text": "Non-cooperation allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "495",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Privilege Against Self-Incrimination",
+    "simplified_text": "Compulsion not allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "496",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "வழக்குரைஞர் உரிமை",
+    "simplified_text": "சட்ত representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "497",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Saving of Existing சட்டம்",
+    "simplified_text": "Prior enactments unaffected.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "498",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "பொதுவான Saving",
+    "simplified_text": "Broad continuity preserved.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "499",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Repeal of CrPC",
+    "simplified_text": "Old சட்டம் is superseded.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "500",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Pending Proceedings",
+    "simplified_text": "Old matters proceed under old சட்டம்.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "501",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Pending Appeals",
+    "simplified_text": "Old appeals proceed.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "502",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Pending Revisions",
+    "simplified_text": "Old revisions proceed.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "503",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Transitional விதிகள்",
+    "simplified_text": "Bridge விதிகள் apply.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "504",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Power of அரசு",
+    "simplified_text": "Administrative authority defined.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "505",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Rule Making Power",
+    "simplified_text": "Subordinate legislation authorized.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "506",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Publication of Rules",
+    "simplified_text": "Public notice given.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "507",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Effective Date",
+    "simplified_text": "Implementation date specified.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "508",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Amendment Power",
+    "simplified_text": "Future changes possible.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "509",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Gazette Notification",
+    "simplified_text": "Official publication.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "510",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Other Supplementary விதிகள்",
+    "simplified_text": "Other rules specified.",
+    "chapter": "XXVII - Supplementary விதிகள்"
+  },
+  {
+    "section_number": "511",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "சுருக்கமான தலைப்பு",
+    "simplified_text": "சட்டம் name confirmed.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "512",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "அளவு",
+    "simplified_text": "Geographical scope defined.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "513",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "தொடக்கம்",
+    "simplified_text": "Effective date established.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "514",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Interpretation",
+    "simplified_text": "Construction methodology.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "515",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Schedules",
+    "simplified_text": "Supplementary information.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "516",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Forms",
+    "simplified_text": "Format requirements.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "517",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Rules மற்றும் Regulations",
+    "simplified_text": "Subordinate regulations.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "518",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Notifications",
+    "simplified_text": "Official announcements.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "519",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Gazette Publication",
+    "simplified_text": "Official publication medium.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "520",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Prior Proceedings",
+    "simplified_text": "Historical cases managed.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "521",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Amendments",
+    "simplified_text": "Modification process.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "522",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Repeal",
+    "simplified_text": "Supersession confirmed.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "523",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Continuity",
+    "simplified_text": "Seamless transition.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "524",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Saving Clause",
+    "simplified_text": "Safeguards specified.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "525",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Construction",
+    "simplified_text": "Broad interpretation approach.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "526",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Reference",
+    "simplified_text": "Updated citations used.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "527",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Authority",
+    "simplified_text": "Powers conferred.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "528",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Inherent Powers of High நீதிமன்றம்",
+    "simplified_text": "BNSS பிரிவு 528 (replacing CrPC பிரிவு 482) preserves the INHERENT POWERS of the High நீதிமன்றம். These are extraordinary powers that exist independently of any specific statutory provision. The High நீதிமன்றம் can use inherent powers to: (1) give effect to any order under BNSS, (2) prevent abuse of the process of any நீதிமன்றம், (3) secure the ends of justice. Common uses: quashing FIRs (e.g., in matrimonial disputes settled between parties), quashing குற்ற proceedings that are frivolous or vexatious, மற்றும் transferring cases. The Supreme நீதிமன்றம் has held that these powers must ஆக exercised sparingly மற்றும் with caution. The landmark case of மாநிலம் of Haryana v. Bhajan Lal (1992) laid down guidelines for when FIRs can ஆக quashed under this பிரிவு.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "529",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Finality",
+    "simplified_text": "Supreme statute.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "530",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Electronic சாக்ష்யம் மற்றும் Communication",
+    "simplified_text": "BNSS பிரிவு 530 is a TRANSFORMATIVE NEW provision (no CrPC equivalent). It comprehensively enables the use of electronic/digital means throughout the குற்ற justice process. Key features: (1) All trials, inquiries, மற்றும் proceedings can ஆக conducted electronically. (2) Summons, warrants, மற்றும் notices can ஆக served electronically (via email, SMS, etc.). (3) Communication between நீதிமன்றம், வழக்குத்தொடர்பு, 警察, accused, மற்றும் witnesses can ஆக through electronic means. (4) Electronic records are treated as documents under BNSS. (5) FIRs can ஆக filed electronically. (6) Chargesheets can ஆக filed in digital format. (7) சாக்ష்யம் can ஆக presented in electronic form. This provision modernizes இந்தியா's குற்ற justice system மற்றும் was partly inspired by the digital practices adopted during the COVID-19 pandemic.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "531",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Comprehensive Scope",
+    "simplified_text": "All-encompassing coverage.",
+    "chapter": "XXVIII - Final விதிகள்"
+  },
+  {
+    "section_number": "532",
+    "law_code": "BNSS",
+    "language": "ta",
+    "title": "Audio-Video Recording of விசாரணை Proceedings",
+    "simplified_text": "BNSS பிரிவு 532 is a SIGNIFICANT NEW provision (no CrPC equivalent). It mandates that for குற்றங்கள் punishable with 7 ஆண்டுகள் or more சிறைத்தண்டனை, ALL விசாரணை proceedings -- including சாட்சி ஆய்வு, சாக்ష்யம் recording, மற்றும் arguments -- should PREFERABLY ஆக recorded through audio-video electronic means. KEY IMPLICATIONS: (1) This creates a verifiable record of what happened in நீதிமன்றம், reducing disputes about நீதிமன்றம் proceedings. (2) It enhances transparency மற்றும் accountability in the judicial process. (3) It helps appellate courts review விசாரணை proceedings more effectively. (4) மாநிலம் Governments can extend this to all proceedings. (5) This provision complements the mandatory videography of searches (பிரிவு 100) மற்றும் forensic சாக்ష்யம் collection (பிரிவு 193). Together, these விதிகள் push இந்தியா's குற்ற justice system toward comprehensive digital documentation.",
+    "chapter": "XXXVI - Miscellaneous"
+  }
+]

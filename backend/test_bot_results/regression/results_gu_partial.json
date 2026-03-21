@@ -1,0 +1,434 @@
+[
+  {
+    "test": 1,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "ERROR",
+    "elapsed": 23.1,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 2,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 3,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 5,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 6,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is the BNS provision for causing death by negligence?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 7,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "My neighbour threatened to kill me. Which BNS section applies?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 8,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is sexual harassment punishment under BNS?",
+    "status": "PASS",
+    "elapsed": 59.7,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 220,
+    "script_ratio": 1.578,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "સેક્સયુઅલ હેરાસ્મેન્ટ માટે બીએનએસ હેઠળ નિર્દિષ્ટ દંડ છે. બીએનએસ સેક્શન 73 અનુસાર, સેક્સયુઅલ હેરાસ્મેન્ટ માટે કર્મચારી અથવા નિર્દિષ્ટ સ્થળે સેક્સયુઅલ હેરાસ્મેન્ટ કરવાની દંડ છે. આ દંડ રિજિડર્સ ઇમ્પ્રિઝનમેન્ટ તેમ જ ફાઇન છે."
+  },
+  {
+    "test": 9,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is the punishment for robbery under BNS?",
+    "status": "PASS",
+    "elapsed": 85.2,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 256,
+    "script_ratio": 1.612,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "**રોબરી માટેની દંડ**\nબીએનએસ સેક્શન 315 મુજબ, રોબરી માટે કાયદેસર નિર્દોષની સજા હોઈ શકે છે. જો કોઈ વ્યક્તિ રોબરી કરે છે, તો તેની સજા 10 વર્ષ સુધીની કઠોર કેદ અને જરિમાનો હોઈ શકે છે. જો રોબરી હાઈવે પર થાય છે અને તે સવારે થાય છે, તો સજા 14 વર્ષ સુધી હોઈ શકે છે."
+  },
+  {
+    "test": 10,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "How does BNS handle organized crime?",
+    "status": "FAIL",
+    "elapsed": 169.0,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 308,
+    "script_ratio": 1.615,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(169s)"
+    ],
+    "answer_preview": "**બીએનએસ હેઠલ સંગઠિત ક્રિમિનલ કાર્યવાહી**\nબીએનએસ હેઠલ સંગઠિત ક્રિમિનલ કાર્યવાહી માટે બીએનએસ ની સેક્શન ૧૧૧ અનુસાર, જો કોઈ વ્યક્તિ સંગઠિત ક્રિમિનલ કાર્યવાહીમાં સામેલ હોય છે, તો તેને સંગઠિત ક્રિમિનલ કાર્યવાહી માટે દંડિત કરવામાં આવશે.\nઆ ક્રિમિનલ કાર્યવાહી માટે દંડની શરૂઆત ૫ વર્ષ થી લઈને જીવલંગન સુધી હોઈ"
+  },
+  {
+    "test": 11,
+    "lang": "gu",
+    "law_code": "BNS",
+    "question": "What is mob lynching punishment under BNS?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 12,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is Section 420 IPC and what is the punishment for cheating?",
+    "status": "FAIL",
+    "elapsed": 346.0,
+    "rag_count": 8,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 369,
+    "script_ratio": 1.586,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(346s)"
+    ],
+    "answer_preview": "**સેક્શન 420 IPC અને ચેટિંગ માટેનું સજા**\n\nસેક્શન 420 IPC એ ચેટિંગ અને દિશોનિષ્ઠ પ્રાપ્તિ માટેનો ભારતીય દંડ કાયદો હોય છે. આ સેક્શન હિંસાની કોઈ પ્રકાર ન હોવા છતાં તે એક ગંભીર અપરાધ છે જે માત્ર દિશોનિષ્ઠ પ્રાપ્તિ માટે જ નહીં પરંતુ આર્થિક અથવા વ્યવસાયિક પ્રકારે પણ ચેટિંગ કરવાનું છે.\n\nસેક્શન 420 IPC હેઠ"
+  },
+  {
+    "test": 13,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is the punishment for attempt to murder under IPC 307?",
+    "status": "ERROR",
+    "elapsed": 88.2,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 14,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is Section 498A IPC about dowry harassment?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 15,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is the punishment for defamation under IPC Section 499?",
+    "status": "ERROR",
+    "elapsed": 171.8,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 16,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "Explain IPC Section 376 regarding rape and its punishment",
+    "status": "PASS",
+    "elapsed": 111.5,
+    "rag_count": 7,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 1048,
+    "script_ratio": 1.504,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "{\n  \"answer\": \"**રેપની સજા અને શર્તો**\\n\\nરેપની સજા મુજબ, રેપ કરનારને નિમ્નલિખિત શર્તો પ્રમાણે સજા આપવામાં આવે છે:\\n\\n* રેપ કરનારને કનીસ સુધીની 10 વર્ષની કઠોર કેદ અને નાણાકીય જરૂરી ફીનો સજા આપવામાં આવે છે.\\n\\n* રેપ કરનારને કનીસ સુધીની 10 વર્ષની કઠોર કેદ અને નાણાકીય જરૂરી ફીનો સજા આપવામાં આવે છે.\\n\\n"
+  },
+  {
+    "test": 17,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is criminal breach of trust under IPC Section 405?",
+    "status": "FAIL",
+    "elapsed": 193.4,
+    "rag_count": 8,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 933,
+    "script_ratio": 1.813,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(193s)"
+    ],
+    "answer_preview": "{\n  \"answer\": \"**ક્રિમિનલ બ્રેચ ઓફ ટ્રસ્ટ (ક્રિમિનલ બ્રેચ ઓફ ટ્રસ્ટ)**: એ એવી હેસિયની છે જ્યાં કોઈ વ્યક્તિ એક વ્યક્તિને પ્રત્યેના વિશ્વાસને લંબાવીને તેની માલિકીની માલિકીની માલિકીમાં હેસિયની કરે છે. આ વિશેષતાઓ હોય છે: માલિકીની માલિકીમાં હેસિયની કરવાની માલિકીની માલિકીમાં હેસિયની કરવાની માલિકીની માલિકી"
+  },
+  {
+    "test": 18,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is the punishment for forgery under IPC Section 463?",
+    "status": "ERROR",
+    "elapsed": 16.9,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 19,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is rioting under IPC Section 146 and its punishment?",
+    "status": "PASS",
+    "elapsed": 50.6,
+    "rag_count": 8,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 329,
+    "script_ratio": 1.738,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [],
+    "answer_preview": "રિઓટિંગ એ એક અનુચિત સમૂહ દ્વારા કરવામાં આવેલ હિંસા અથવા વિવાદ છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી સજા છે. તેની સજા સીધી "
+  },
+  {
+    "test": 20,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What constitutes criminal conspiracy under IPC Section 120B?",
+    "status": "FAIL",
+    "elapsed": 169.0,
+    "rag_count": 7,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 985,
+    "script_ratio": 1.602,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(169s)"
+    ],
+    "answer_preview": "{\n  \"answer\": \"**ક્રિમિનલ કોન્સ્પિરસી શું છે?**\\n\\nક્રિમિનલ કોન્સ્પિરસી એ એવી સંમતિ છે જે દરમિયાન વ્યક્તિઓ કોઈ અનૈતિક ક્રિયાની યોજના બનાવે છે અથવા કોઈ નૈતિક ક્રિયાને અનૈતિક માર્ગદ્વારા કરવાની યોજના બનાવે છે. જો સંમતિ વિશેષ અનૈતિક ક્રિયા નથી, તો કોઈ પણ અનૈતિક ક્રિયા કરવા માટેની યોજના બનાવવા માટે કોઈ "
+  },
+  {
+    "test": 21,
+    "lang": "gu",
+    "law_code": "IPC",
+    "question": "What is the punishment for house trespass under IPC?",
+    "status": "FAIL",
+    "elapsed": 197.4,
+    "rag_count": 8,
+    "rag_codes": [
+      "IPC"
+    ],
+    "answer_len": 170,
+    "script_ratio": 1.764,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(197s)"
+    ],
+    "answer_preview": "**હાઉસ ટ્રેપાસ માટે દંડ શું છે?**\nહાઉસ ટ્રેપાસ માટે પુનઃશિક્ષણ કે જેલ શું છે? \nહાઉસ ટ્રેપાસ માટે દંડ શું છે? \nહાઉસ ટ્રેપાસ માટે દંડ શું છે? \nહાઉસ ટ્રેપાસ માટે દંડ શું છે?"
+  },
+  {
+    "test": 22,
+    "lang": "gu",
+    "law_code": "CONSTITUTION",
+    "question": "What are my fundamental rights under Article 21 of the Indian Constitution?",
+    "status": "FAIL",
+    "elapsed": 299.2,
+    "rag_count": 8,
+    "rag_codes": [
+      "CONSTITUTION"
+    ],
+    "answer_len": 1011,
+    "script_ratio": 1.479,
+    "confidence": 0.9,
+    "has_action_steps": false,
+    "has_follow_ups": false,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(299s)"
+    ],
+    "answer_preview": "{\n  \"answer\": \"**આપના મૂલભૂત હક્કો શું છે?** ભારતીય સંવિધાનના અનુચ્છેદ 21 હેઠળ, તમને નીચેના મૂલભૂત હક્કો મળે છે: \\n\\n* જીવન અને વ્યક્તિગત સ્વતંત્રતાની રક્ષા \\n* જીવનની સારવાર કરવાનો હક્ક \\n* સતત વિકાસ અને વિકાસનો હક્ક \\n* સતત શિક્ષણ અને શિક્ષણનો હક્ક \\n* સતત સાંસ્કૃતિક વિકાસ અને સાંસ્કૃતિક વિકાસનો હ"
+  },
+  {
+    "test": 23,
+    "lang": "gu",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right to equality under Article 14?",
+    "status": "ERROR",
+    "elapsed": 360.0,
+    "errors": [
+      "EXC:ReadTimeout"
+    ],
+    "error_detail": ""
+  },
+  {
+    "test": 24,
+    "lang": "gu",
+    "law_code": "CONSTITUTION",
+    "question": "Explain the right to freedom of speech under Article 19",
+    "status": "FAIL",
+    "elapsed": 35.3,
+    "errors": [
+      "SERVER_500"
+    ],
+    "error_body": "Internal Server Error"
+  },
+  {
+    "test": 25,
+    "lang": "gu",
+    "law_code": "CONSTITUTION",
+    "question": "What is the right against exploitation under Article 23 and 24?",
+    "status": "FAIL",
+    "elapsed": 58.3,
+    "errors": [
+      "SERVER_500"
+    ],
+    "error_body": "Internal Server Error"
+  }
+]

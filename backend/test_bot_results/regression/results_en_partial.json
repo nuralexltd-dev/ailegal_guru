@@ -1,0 +1,90 @@
+[
+  {
+    "test": 1,
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "What is the punishment for murder under BNS Section 103?",
+    "status": "FAIL",
+    "elapsed": 211.8,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 199,
+    "script_ratio": 1.0,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(212s)"
+    ],
+    "answer_preview": "Under BNS Section 103, the punishment for murder by a life-convict is death or imprisonment for the remainder of their natural life. This is a severe punishment reflecting the gravity of the offense."
+  },
+  {
+    "test": 2,
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "What is the difference between culpable homicide and murder under BNS?",
+    "status": "ERROR",
+    "elapsed": 40.5,
+    "errors": [
+      "EXC:RemoteProtocolError"
+    ],
+    "error_detail": "Server disconnected without sending a response."
+  },
+  {
+    "test": 3,
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "What are the provisions for theft under BNS?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 4,
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "How does BNS define criminal intimidation?",
+    "status": "ERROR",
+    "elapsed": 4.0,
+    "errors": [
+      "EXC:ConnectError"
+    ],
+    "error_detail": "All connection attempts failed"
+  },
+  {
+    "test": 5,
+    "lang": "en",
+    "law_code": "BNS",
+    "question": "What is the punishment for kidnapping under BNS Section 137?",
+    "status": "FAIL",
+    "elapsed": 259.7,
+    "rag_count": 8,
+    "rag_codes": [
+      "BNS"
+    ],
+    "answer_len": 205,
+    "script_ratio": 1.0,
+    "confidence": 0.9,
+    "has_action_steps": true,
+    "has_follow_ups": true,
+    "has_fir_draft": false,
+    "has_diagnosis": false,
+    "has_cost": false,
+    "has_limitation": false,
+    "has_case_strength": false,
+    "errors": [
+      "SLOW(260s)"
+    ],
+    "answer_preview": "Under BNS Section 137, the punishment for kidnapping with the intent to murder is imprisonment for life or rigorous imprisonment up to 10 years, and a fine. This is a serious offence with severe penalties."
+  }
+]

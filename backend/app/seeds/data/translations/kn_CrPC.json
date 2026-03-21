@@ -1,0 +1,3930 @@
+[
+  {
+    "section_number": "41",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Police May Arrest Without Warrant",
+    "simplified_text": "Police can arrest you without a warrant if: (1) you ಸಂಘಟಿತ a cognizable ಅಪರಾಧ, (2) a credible complaint exists against you, (3) you are a proclaimed offender, (4) you possess stolen ಆಸ್ತಿ, (5) you obstruct a police officer, or (6) you are a deserter from armed forces. For ಅಪರಾಧಗಳು with less than 7 years imprisonment, police should normally issue a notice under 41A instead of arresting.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "41A",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Notice of Appearance Before Police Officer",
+    "simplified_text": "If an ಅಪರಾಧ carries less than 7 years imprisonment, police MUST first issue a notice asking you to appear at the station instead of arresting you directly. If you comply with the notice, you cannot be arrested. This is a critical safeguard against unnecessary arrests. Non-compliance with this notice allows police to then arrest.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "46",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "How Arrest Is Made",
+    "simplified_text": "Arrest is made by physically touching or confining the ವ್ಯಕ್ತಿ, or by the ವ್ಯಕ್ತಿ voluntarily surrendering. IMPORTANT: A woman CANNOT be arrested between sunset and sunrise except in exceptional cases, and only with written permission from a female officer and a Judicial Magistrate of first class.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "49",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "No Unnecessary Restraint",
+    "simplified_text": "Police cannot use excessive force or unnecessary handcuffs. The arrested ವ್ಯಕ್ತಿ should only be restrained to the minimum ವ್ಯಾಪ್ತಿ needed to prevent escape. Handcuffing is generally not allowed unless the ವ್ಯಕ್ತಿ is a dangerous criminal or likely to escape.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "50",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಕ್ತಿ Arrested to Be Informed of Grounds of Arrest",
+    "simplified_text": "When you are arrested, the police MUST immediately tell you WHY you are being arrested and the specific ಅಪರಾಧ. If arrested for a bailable ಅಪರಾಧ, they must also tell you that you have the ಹಕ್ಕು to be released on bail. This is a fundamental ಸಂವಿಧಾನal ಹಕ್ಕು under ಅನುಚ್ಛೇದ 22(1).",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "50A",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Obligation to Inform Family of Arrest",
+    "simplified_text": "When someone is arrested, police MUST immediately inform a family member, friend, or any ವ್ಯಕ್ತಿ nominated by the arrested ವ್ಯಕ್ತಿ about: (1) the fಕಾಯಿದೆ of arrest, and (2) the place where they are being held. This information must also be displayed at the police station. This prevents secret/illegal detention.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "55A",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Health and Safety of Arrested ವ್ಯಕ್ತಿ",
+    "simplified_text": "The police or any custodian is legally bound to take care of the health and safety of the arrested ವ್ಯಕ್ತಿ. Any custodial torture, injury, or neglect leading to harm is a violation of this ಕರ್ತವ್ಯ and can lead to ಕಾಯಿದೆion against the officers responsible.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "57",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಕ್ತಿ Arrested Not to Be Detained More Than 24 Hours",
+    "simplified_text": "Police CANNOT keep an arrested ವ್ಯಕ್ತಿ in custody for more than 24 hours without producing them before a Magistrate. This 24-hour limit excludes travel time to the court. If not produced before a Magistrate ಒಳಗೆ 24 hours, the detention becomes illegal and the ವ್ಯಕ್ತಿ must be released.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "125",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Application of Maintenance Provisions to Certain Cases",
+    "simplified_text": "Maintenance laws apply broadly to all cases of financial dependence.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order Not Excluded by Custody Order",
+    "simplified_text": "Even if the mother has custody, the father can be ordered to pay maintenance.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Effect of Change in Circumstances",
+    "simplified_text": "If your situation changes (job loss), you can ask court to reduce maintenance.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "154",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "FIR to Be Recorded",
+    "simplified_text": "When you report a serious crime, police must file an FIR (First Information Report).",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "155",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Contents of FIR",
+    "simplified_text": "An FIR must contain basic details about the crime, accused, and witnesses.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "156",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Police Officer's Power to Investigate",
+    "simplified_text": "Police can start investigating serious crimes immediately without magistrate's permission.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "157",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Non-Cognizable ಅಪರಾಧಗಳು",
+    "simplified_text": "For minor ಅಪರಾಧಗಳು, police must get magistrate's permission to investigate.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "160",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Accused",
+    "simplified_text": "Police can question the accused during investigation about the crime.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "161",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Recording ರಾಜ್ಯments",
+    "simplified_text": "Police must accurately record all ರಾಜ್ಯments made by witnesses and accused.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "164",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination by Magistrate",
+    "simplified_text": "Magistrates can examine people during or after police investigation.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "165",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate's Power to Direct Investigation",
+    "simplified_text": "Magistrates can ask police to investigate specific aspects of a crime.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "167",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate's Power on Closing Report",
+    "simplified_text": "Magistrate can tell police to investigate more or close the case.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "169",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Charge Sheet to Be Submitted",
+    "simplified_text": "When police have enough evidence, they file a charge sheet recommending prosecution.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "173",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Preliminary Examination",
+    "simplified_text": "Magistrate can examine the charge sheet and evidence before starting trial.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "177",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Cognizance of ಅಪರಾಧಗಳು",
+    "simplified_text": "Courts can only take cases authorized under this ಸಂಹಿತೆ or other laws.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditions for Initiation of Proceedings",
+    "simplified_text": "Criminal cases must be started following the procedures in this ಸಂಹಿತೆ.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "197",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Private Complaint",
+    "simplified_text": "Private ನಾಗರಿಕs can file complaints about crimes.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Complaints to Magistrates",
+    "simplified_text": "Complaints must go to a magistrate with jurisdiction over the area.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Trial to Be Conducted by Public Prosecutor",
+    "simplified_text": "In Sessions Court (which tries serious ಅಪರಾಧಗಳು like murder, dacoity), only the Public Prosecutor (government lawyer) can conduct the prosecution. The victim's private lawyer can assist but cannot conduct the prosecution independently.",
+    "chapter": "XVIII - Trial Before a Court of Session"
+  },
+  {
+    "section_number": "227",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Discharge of Accused in Sessions Trial",
+    "simplified_text": "In a Sessions trial, after considering the police chargesheet and evidence, if the Judge finds no sufficient grounds to proceed, the accused is DISCHARGED (case dropped against them). Discharge means there was not enough evidence even to frame charges. The accused can apply for discharge at this stage.",
+    "chapter": "XVIII - Trial Before a Court of Session"
+  },
+  {
+    "section_number": "228",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Framing of Charge in Sessions Trial",
+    "simplified_text": "If the Judge finds sufficient grounds to believe the accused ಸಂಘಟಿತ the ಅಪರಾಧ, charges are formally framed (written out) and read to the accused. The accused is then asked whether they plead guilty or wish to be ವಿಚಾರಣೆ. This is a crucial stage - once charges are framed, the trial proper begins.",
+    "chapter": "XVIII - Trial Before a Court of Session"
+  },
+  {
+    "section_number": "232",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Acquittal in Sessions Trial",
+    "simplified_text": "After hearing all prosecution evidence, if the Judge finds no evidence of guilt, the accused is ACQUITTED (declared not guilty). An acquittal at this stage means the prosecution completely failed to prove its case.",
+    "chapter": "XVIII - Trial Before a Court of Session"
+  },
+  {
+    "section_number": "238",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Compliance with Section 207 in Warrant Trials on Police Report",
+    "simplified_text": "At the start of a warrant trial based on a police chargesheet, the Magistrate must ensure the accused has received copies of: (1) the FIR, (2) police report/chargesheet, (3) ರಾಜ್ಯments of witnesses recorded under Section 161, (4) confessions recorded under Section 164, and (5) all other documents sent with the chargesheet. This is the accused's ಹಕ್ಕು.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Discharge in Warrant Trial",
+    "simplified_text": "In a warrant trial (for ಅಪರಾಧಗಳು punishable with more than 2 years), if after reviewing the chargesheet and evidence the Magistrate finds the charges groundless, the accused is discharged. The accused's lawyer can argue for discharge at this stage.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Evidence for Prosecution in Warrant Trial on Complaint",
+    "simplified_text": "In warrant trial cases started by private complaint (not police FIR), the Magistrate hears the prosecution evidence first. This is the stage where the complainant's witnesses are examined and cross-examined by the defence.",
+    "chapter": "XIX - Trial of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "251",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Substance of Accusation to Be ರಾಜ್ಯd in Summons Trial",
+    "simplified_text": "In a summons trial (for lighter ಅಪರಾಧಗಳು with up to 2 years ಶಿಕ್ಷೆ), the Magistrate reads out the accusation and asks whether the accused pleads guilty. If the accused pleads guilty, the Magistrate can convict directly. If not, the trial proceeds with evidence.",
+    "chapter": "XX - Trial of Summons Cases by Magistrates"
+  },
+  {
+    "section_number": "260",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Try Summarily",
+    "simplified_text": "Minor ಅಪರಾಧಗಳು (punishable up to 2 years imprisonment) can be ವಿಚಾರಣೆ in a SUMMARY manner - a faster, simplified trial procedure. This includes ಅಪರಾಧಗಳು like petty theft (under Rs 2000), receiving stolen ಆಸ್ತಿ, lurking house-trespass, etc. The maximum sentence in summary trial is 3 months imprisonment.",
+    "chapter": "XXI - Summary Trials"
+  },
+  {
+    "section_number": "313",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Examine the Accused",
+    "simplified_text": "The court can question the accused at any stage to give them a chance to explain evidence against them. VERY IMPORTANT: The accused CANNOT be punished for refusing to answer or even for giving false answers under this section. This is different from witnesses who must tell the truth. This is part of the ಹಕ್ಕು against self-incrimination.",
+    "chapter": "XXIII - Evidence in Inquiries and Trials"
+  },
+  {
+    "section_number": "320",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Compounding of ಅಪರಾಧಗಳು",
+    "simplified_text": "Certain ಅಪರಾಧಗಳು can be COMPOUNDED (settled between parties, leading to acquittal). Some ಅಪರಾಧಗಳು like simple hurt, defamation, criminal trespass can be compounded by the victim without court permission. Some other ಅಪರಾಧಗಳು like voluntarily causing grievous hurt, theft, cheating can be compounded only with the court's permission. Serious ಅಪರಾಧಗಳು like murder, rape, dacoity CANNOT be compounded.",
+    "chapter": "XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Language and Contents of Judgment",
+    "simplified_text": "Every criminal judgment must contain: (1) the issues/charges considered, (2) the decision (guilty/not guilty), and (3) reasons for the decision. For death penalty, the court must give SPECIAL REASONS why life imprisonment is not sufficient. This ensures judicial accountability and allows meaningful appeals.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "When the court convicts someone, it can order compensation to be paid to the victim from the fine amount. Even when no fine is imposed, the court can order the convicted ವ್ಯಕ್ತಿ to pay compensation to the victim for the loss suffered. This provides immediate relief to victims without needing a separate civil suit.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "372",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "No Appeal Against Acquittal Except by ರಾಜ್ಯ Government",
+    "simplified_text": "Generally, the ರಾಜ್ಯ Government (through the Public Prosecutor) can appeal against an acquittal. The victim/complainant has a limited ಹಕ್ಕು to challenge acquittals. This was amended to give victims some appeal ಹಕ್ಕುs. The High Court can also be approached under Section 378 for leave to appeal against acquittal.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appeals from Convictions",
+    "simplified_text": "ಹಕ್ಕು to appeal against conviction: (1) Convicted by Sessions Court - appeal to High Court, (2) Convicted by Magistrate - appeal to Sessions Court, (3) Convicted by High Court - appeal to Supreme Court. If you plead guilty, appeal is limited to the ವ್ಯಾಪ್ತಿ of sentence only. First appeal is a matter of ಹಕ್ಕು - the appellate court re-examines all evidence.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "378",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appeal Against Acquittal",
+    "simplified_text": "The ರಾಜ್ಯ Government can appeal against acquittals in the High Court through the Public Prosecutor. A private complainant can also seek special leave from the High Court to appeal against acquittal. The High Court will grant leave only if the acquittal appears perverse or based on wrong appreciation of evidence.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Suspension of Sentence Pending Appeal (Stay of Sentence)",
+    "simplified_text": "While your appeal is pending, the appellate court can: (1) SUSPEND the sentence (so you don't serve it during the appeal), and (2) grant you BAIL during the appeal. This is commonly used to get convicted ವ್ಯಕ್ತಿs released while their appeal is being heard, especially when the appeal has good prospects of success.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Calling for Records to Exercise Powers of Revision",
+    "simplified_text": "The High Court or Sessions Court can call for records of any lower court case to check if the order was correct, legal, and proper. This is the REVISION power - used when appeal is not available or when there is a patent illegality. Revision is not a substitute for appeal and has a narrower scope.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "401",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "High Court's Powers of Revision",
+    "simplified_text": "The High Court in revision can: (1) acquit the accused, (2) reduce the sentence, (3) enhance the sentence (after notice to accused), (4) alter the finding, or (5) order retrial. However, it cannot convert an acquittal into a conviction in revision. Revision petitions are useful when there is a miscarriage of justice.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "436",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "In What Cases Bail Is to Be Taken (Bailable ಅಪರಾಧಗಳು)",
+    "simplified_text": "For BAILABLE ಅಪರಾಧಗಳು, bail is a matter of ಹಕ್ಕು. The police station or court MUST release you on bail if you can furnish the bail bond. Neither police nor the Magistrate has discretion to refuse bail in bailable ಅಪರಾಧಗಳು. If you cannot afford a surety, you can be released on ವ್ಯಕ್ತಿal bond. This is an absolute ಹಕ್ಕು.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Bail May Be Taken in Case of Non-Bailable ಅಪರಾಧ",
+    "simplified_text": "For NON-BAILABLE ಅಪರಾಧಗಳು, bail is at the court's discretion (not a ಹಕ್ಕು). The court considers: (1) nature and gravity of ಅಪರಾಧ, (2) evidence against the accused, (3) likelihood of fleeing justice, (4) criminal history, (5) possibility of tampering with evidence/witnesses. Bail is generally NOT granted for ಅಪರಾಧಗಳು punishable with death or life imprisonment, except for women, children under 16, or sick/infirm ವ್ಯಕ್ತಿs.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Direction for Grant of Bail to ವ್ಯಕ್ತಿ Apprehending Arrest (Anticipatory Bail)",
+    "simplified_text": "ANTICIPATORY BAIL can be sought BEFORE ಕಾಯಿದೆual arrest when you have reason to believe you may be arrested in a non-bailable case. Apply to Sessions Court or High Court. The court considers: (1) nature of accusation, (2) background of applicant, (3) possibility of fleeing, (4) whether accusation is to injure/humiliate. If granted, upon arrest you will be released immediately on bail. The court can impose conditions like cooperating with investigation, not leaving ಭಾರತ, etc.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Special Powers of High Court or Court of Session Regarding Bail",
+    "simplified_text": "The High Court and Sessions Court have WIDE powers to grant bail even in serious ಅಪರಾಧಗಳು where the Magistrate cannot grant bail. They can also cancel bail already granted. If bail is rejected by a lower court, you can approach the Sessions Court and then the High Court. The Supreme Court can also grant bail under ಅನುಚ್ಛೇದ 136 of the ಸಂವಿಧಾನ in exceptional cases.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Amount of Bond and Reduction Thereof",
+    "simplified_text": "The bail bond amount must be REASONABLE and not excessive. The court must consider the financial condition of the accused. If the bail amount is too high for the accused to afford, they can apply for reduction. The Supreme Court has repeatedly held that imposing unreasonably high bail amounts defeats the purpose of bail and amounts to denial of bail.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Bond of Accused and Sureties",
+    "simplified_text": "When granted bail, you must sign a bail bond (a written promise to appear in court). The court may also require sureties (people who guarantee your appearance). If you cannot find sureties, you can request release on ವ್ಯಕ್ತಿAL BOND (without sureties). Courts should not insist on local sureties if it causes hardship, especially for ವ್ಯಕ್ತಿs from other ರಾಜ್ಯs.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "460",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Irregularities Which Do Not Vitiate Proceedings",
+    "simplified_text": "Minor procedural errors by a Magistrate done in good faith do not automatically invalidate the proceedings. This prevents cases from being dismissed on technicalities when substantial justice has been done.",
+    "chapter": "XXXV - Irregular Proceedings"
+  },
+  {
+    "section_number": "468",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Bar to Taking Cognizance After Lapse of Period of Limitation",
+    "simplified_text": "There is a time limit to file criminal cases: (1) 6 months for ಅಪರಾಧಗಳು punishable with fine only, (2) 1 year for ಅಪರಾಧಗಳು up to 1 year imprisonment, (3) 3 years for ಅಪರಾಧಗಳು between 1-3 years imprisonment. For ಅಪರಾಧಗಳು punishable with more than 3 years, there is NO limitation period. The period runs from the date of ಅಪರಾಧ.",
+    "chapter": "XXXVI - Limitation for Taking Cognizance of Certain ಅಪರಾಧಗಳು"
+  },
+  {
+    "section_number": "482",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Saving of Inherent Powers of High Court",
+    "simplified_text": "Section 482 gives the High Court INHERENT POWERS to: (1) give effect to orders under CrPC, (2) prevent ABUSE OF PROCESS of court, and (3) secure the ENDS OF JUSTICE. This is most commonly used to QUASH FIRs and criminal proceedings when they are frivolous, malicious, or where the allegations do not make out any ಅಪರಾಧ. This is one of the most frequently invoked provisions in criminal law prಕಾಯಿದೆice. Typical cases: matrimonial disputes where criminal cases are filed for harassment, commercial disputes wrongly given criminal color, and cases where parties have settled.",
+    "chapter": "XXXVII - Miscellaneous"
+  },
+  {
+    "section_number": "91",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Report of Certain ಅಪರಾಧಗಳು",
+    "simplified_text": "If police think someone might commit a serious crime, they can report to magistrate who may take preventive ಕಾಯಿದೆion.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "93",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Definition of Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime or cause panic is illegal.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Cognizable and Non-Cognizable Breach",
+    "simplified_text": "If you violate a peace bond, police need a magistrate's permission to arrest you.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "41B",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "simplified_text": "When making an arrest, the police officer MUST: (1) wear visible name tag and designation, (2) prepare a memo of arrest signed by a family member or local witness, (3) inform the arrested ವ್ಯಕ್ತಿ of the ಹಕ್ಕು to have someone informed. These are D.K. Basu guidelines made statutory to prevent custodial abuse.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "41C",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Control Room at Districts",
+    "simplified_text": "Every district must have a police control room that displays details of all arrested ವ್ಯಕ್ತಿs including their names, addresses, and ಅಪರಾಧಗಳು charged. This ensures transparency in arrests and helps families track arrested ವ್ಯಕ್ತಿs. The information must be prominently displayed.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "41D",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಹಕ್ಕು of Arrested ವ್ಯಕ್ತಿ to Meet an Advocate",
+    "simplified_text": "Every arrested ವ್ಯಕ್ತಿ has the ಹಕ್ಕು to consult a lawyer during police interrogation. While the lawyer need not be present throughout the entire interrogation, the arrested ವ್ಯಕ್ತಿ must be given opportunity to meet their lawyer. This is a fundamental ಹಕ್ಕು under ಅನುಚ್ಛೇದ 22(1) of the ಸಂವಿಧಾನ.",
+    "chapter": "V - Arrest of ವ್ಯಕ್ತಿs"
+  },
+  {
+    "section_number": "44",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಕ್ತಿs Not to Be Arrested Without Warrant in Certain Cases",
+    "simplified_text": "For minor ಅಪರಾಧಗಳು, police must first issue a notice asking you to appear. They can only arrest if you ignore it.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "437A",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Bail on Conclusion of Trial and Pending Appeal",
+    "simplified_text": "When a trial ends, the court must take a bail bond from the accused to ensure they appear before the appellate court if an appeal is filed. This applies even if the accused is acquitted, to ensure their availability if the prosecution appeals.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "204",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The magistrate can question witnesses brought by the complainant.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "207",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure After Complaint",
+    "simplified_text": "After recording, the magistrate follows the procedures in this ಸಂಹಿತೆ.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "1",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಶೀರ್ಷಿಕೆ and ವ್ಯಾಪ್ತಿ",
+    "simplified_text": "This law applies to all of ಭಾರತ except Jammu and Kashmir. It governs how criminal cases are investigated, ವಿಚಾರಣೆ, and decided.",
+    "chapter": "ಅಧ್ಯಾಯ I - Preliminary"
+  },
+  {
+    "section_number": "2",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Application of the ಸಂಹಿತೆ",
+    "simplified_text": "This ಸಂಹಿತೆ applies to all criminal proceedings in all courts in ಭಾರತ, unless another law provides otherwise.",
+    "chapter": "ಅಧ್ಯಾಯ I - Preliminary"
+  },
+  {
+    "section_number": "3",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಾಖ್ಯಾನಗಳು",
+    "simplified_text": "This section defines key terms used throughout the ಸಂಹಿತೆ. Important ವ್ಯಾಖ್ಯಾನಗಳು include cognizable ಅಪರಾಧ and bailable ಅಪರಾಧ.",
+    "chapter": "ಅಧ್ಯಾಯ I - Preliminary"
+  },
+  {
+    "section_number": "4",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Construction of References to ಕಾಯಿದೆs",
+    "simplified_text": "When this ಸಂಹಿತೆ refers to other laws, it means the current version of those laws.",
+    "chapter": "ಅಧ್ಯಾಯ I - Preliminary"
+  },
+  {
+    "section_number": "5",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Saving for Powers of Courts",
+    "simplified_text": "This ಸಂಹಿತೆ does not restrict powers given to courts by other laws.",
+    "chapter": "ಅಧ್ಯಾಯ I - Preliminary"
+  },
+  {
+    "section_number": "6",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Criminal Courts",
+    "simplified_text": "Criminal cases are heard in a hierarchy: Supreme Court (highest), High Courts, District Courts, and lower courts.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "High Court",
+    "simplified_text": "Each ರಾಜ್ಯ has a High Court that handles major cases and hears appeals from lower courts.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "District Court",
+    "simplified_text": "Each district has a District Court for trying serious criminal cases, sitting above magistrate courts.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Court of Session",
+    "simplified_text": "The Sessions Court hears serious cases. The judge sits alone, trying felonies.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate",
+    "simplified_text": "Magistrates are judicial officers who handle minor cases, conduct preliminary inquiries, and issue warrants.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 11 - ಸಂವಿಧಾನ of Criminal Courts",
+    "simplified_text": "This section contains provisions governing ಸಂವಿಧಾನ of criminal courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 12 - ಸಂವಿಧಾನ of Criminal Courts",
+    "simplified_text": "This section contains provisions governing ಸಂವಿಧಾನ of criminal courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ II - ಸಂವಿಧಾನ of Criminal Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 13 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 14 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 15 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 16 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 17 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 18 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 19 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 20 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 21 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 22 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 23 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 24 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 25 - Powers of Courts",
+    "simplified_text": "This section contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Police Officer May Require Aid",
+    "simplified_text": "Police can request help from civil authorities and ನಾಗರಿಕs to maintain law and order in emergency situations.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "27",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ of Public to Aid Police Officer",
+    "simplified_text": "ನಾಗರಿಕs can be legally required to help police officers. Refusing to help without valid reason is an ಅಪರಾಧ.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "28",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Police Officer May Require Military Aid",
+    "simplified_text": "In serious situations like riots or large-scale crime, police can ask the military for help.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "29",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Duties of Military When Called Out",
+    "simplified_text": "When the military is called to help maintain order, their commanding officer has the same powers as the senior police officer.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "30",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appointment and Powers of Conservators of Peace",
+    "simplified_text": "The government can appoint special peace officers with police powers.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "31",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Removal of Obstruction",
+    "simplified_text": "If you deliberately interfere with a police officer, they can use reasonable force. Using excess force is illegal.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "32",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Providing Offenders with Food, Clothing and Bedding",
+    "simplified_text": "Police must provide basics (food, clothes, bedding) to arrested ವ್ಯಕ್ತಿs. Withholding these violates ಹಕ್ಕುs.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "33",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Make Rules",
+    "simplified_text": "The government can create rules about police organization, equipment, and training.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "34",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate's Power to Aid Police",
+    "simplified_text": "When necessary, magistrates can order officials and ನಾಗರಿಕs to help police.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "35",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Calling Out of Guard or Posse",
+    "simplified_text": "Magistrates can call on military or armed guards to prevent serious crimes.",
+    "chapter": "ಅಧ್ಯಾಯ IV - Aid to Police/Magistrate"
+  },
+  {
+    "section_number": "36",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ of Police to Prevent Commission of Cognizable ಅಪರಾಧಗಳು",
+    "simplified_text": "Police must try to prevent serious crimes when they know they might happen.",
+    "chapter": "ಅಧ್ಯಾಯ V - Arrest"
+  },
+  {
+    "section_number": "37",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Cognizable ಅಪರಾಧಗಳು In Which Police May Interfere",
+    "simplified_text": "To prevent serious crimes, police can temporarily restrict public freedom in limited ways allowed ಕಾನೂನಿನ ಮೂಲಕ.",
+    "chapter": "ಅಧ್ಯಾಯ V - Arrest"
+  },
+  {
+    "section_number": "38",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Police Officer Shall Not Interfere",
+    "simplified_text": "Police cannot stop people or goods without legal authority. Random checking without reason is illegal.",
+    "chapter": "ಅಧ್ಯಾಯ V - Arrest"
+  },
+  {
+    "section_number": "39",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ to Prevent Affray",
+    "simplified_text": "Police must try to stop fights and violence. They can use reasonable force to separate fighting people.",
+    "chapter": "ಅಧ್ಯಾಯ V - Arrest"
+  },
+  {
+    "section_number": "40",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Interfering With Religious Observances",
+    "simplified_text": "Police cannot interrupt religious ceremonies without good reason.",
+    "chapter": "ಅಧ್ಯಾಯ V - Arrest"
+  },
+  {
+    "section_number": "42",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ of Police Officer Making Arrest",
+    "simplified_text": "When arrested, you must be told immediately what crime and whether you can get bail.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "43",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ to Inform of ಹಕ್ಕು to Consult Lawyer",
+    "simplified_text": "When arrested, you have the ಹಕ್ಕು to consult a lawyer and be defended. Police must inform you of this ಹಕ್ಕು.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "45",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditional Release of ವ್ಯಕ್ತಿs Arrested",
+    "simplified_text": "For serious crimes, police can release you on your promise to appear without bail if they trust you.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "47",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಕ್ತಿ Not to Be Detained More Than 24 Hours",
+    "simplified_text": "CRITICAL: You cannot be in police custody for more than 24 hours. After that, you must appear before a magistrate.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "48",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಹಕ್ಕು to Be Brought Before Magistrate",
+    "simplified_text": "ಒಳಗೆ 24 hours of arrest, you must appear before a magistrate. This prevents long-term secret detention.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "51",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Search of ವ್ಯಕ್ತಿ Arrested",
+    "simplified_text": "Police can search your body when arrested to find weapons or stolen goods. They must treat you with dignity.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "52",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Inspection of Genital Organ, etc.",
+    "simplified_text": "Genital inspection of women can ONLY be done by female officers with senior officer permission. This protects dignity.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "53",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Accused by Medical Prಕಾಯಿದೆitioner",
+    "simplified_text": "Medical examination for DNA, blood tests can only be done with your consent or with Sub-Inspector's written permission.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "54",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Accused in Sexual ಅಪರಾಧ Cases",
+    "simplified_text": "For sexual assault cases, medical examination can be done (with consent or court order) to collect evidence.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "55",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure for Conducting Examination",
+    "simplified_text": "Medical examinations must be done by qualified doctors with respect for dignity and privacy.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "56",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Record of Examination",
+    "simplified_text": "The doctor must make detailed notes about examination which can be used as court evidence.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "58",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditions Under Which a Warrant May Be Granted",
+    "simplified_text": "A magistrate can only issue an arrest warrant if there's good reason to believe someone ಸಂಘಟಿತ a crime.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "59",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Form and Contents of Warrant",
+    "simplified_text": "An arrest warrant must be a written document signed by magistrate, naming you and the specific crime.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Execution of Warrant",
+    "simplified_text": "Police can execute an arrest warrant. Sometimes courts may authorize others to arrest.",
+    "chapter": "ಅಧ್ಯಾಯ VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Summons",
+    "simplified_text": "A summons is a legal notice telling you to appear in court. You must obey it.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Warrant",
+    "simplified_text": "A warrant is an official written order from a magistrate ordering police to do something like arrest.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditions Under Which Summons May Be Issued",
+    "simplified_text": "Courts can issue a summons when they need a ವ್ಯಕ್ತಿ's presence in court.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditions Under Which Warrant of Arrest May Be Issued",
+    "simplified_text": "If you don't appear after getting a summons, the court issues an arrest warrant.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Mode of Service of Summons",
+    "simplified_text": "A summons must be delivered to you ವ್ಯಕ್ತಿally, given to an adult family member, or sent by registered mail.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Mode of Service of Warrant",
+    "simplified_text": "An arrest warrant is executed by police who must identify themselves and tell you why.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Return of Summons",
+    "simplified_text": "After delivering a summons, the process server must report back to the court confirming delivery.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Substituted Service of Summons",
+    "simplified_text": "If you cannot be found, the court can serve the summons on your agent or publish in newspaper.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Effect of Non-Service of Summons",
+    "simplified_text": "If you're never properly served, the court must send another summons before proceeding.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Attendance in Pursuance of Summons",
+    "simplified_text": "Once legally served with a summons, you must appear in court. Ignoring it leads to arrest.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Process for Compelling Appearance",
+    "simplified_text": "If you don't appear after being summoned, the court issues an arrest warrant.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditional Summons",
+    "simplified_text": "For minor matters, a magistrate may issue a notice instead of a formal summons.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Service of Processes on Dismissed Officials",
+    "simplified_text": "Government officials can still be summoned and arrested for crimes like other ನಾಗರಿಕs.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "74",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Issue of Process for Compelling Production of Thing",
+    "simplified_text": "Courts can order you to bring documents or evidence to court.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "75",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Search and Seize",
+    "simplified_text": "Police can search places to find crime evidence. They must follow proper procedures.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "76",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Search Warrant",
+    "simplified_text": "For most searches, police need a written warrant from a magistrate.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "77",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "When Warrant May Be Issued",
+    "simplified_text": "A magistrate can issue a search warrant if there's reason to believe evidence is hidden.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "78",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure for Execution of Search Warrant",
+    "simplified_text": "Search warrants are normally executed during the day. Night searches need special permission.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "79",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Search of ವ್ಯಕ್ತಿ",
+    "simplified_text": "When searching a ವ್ಯಕ್ತಿ, police must follow proper procedures. A female can only be searched by a female officer.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "80",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Seizure of Things Discovered During Search",
+    "simplified_text": "During a lawful search, police can take anything that appears to be crime evidence.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "81",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Receipt for Things Seized",
+    "simplified_text": "When police take evidence, they must give you a receipt listing everything. This prevents police from keeping your ಆಸ್ತಿ.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "82",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Return of ಆಸ್ತಿ Seized",
+    "simplified_text": "After the case is over, police must return seized ಆಸ್ತಿ. They cannot keep your belongings as ಶಿಕ್ಷೆ.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "83",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Custody of ಆಸ್ತಿ Seized",
+    "simplified_text": "Police must properly protect seized evidence. Loss or damage is their responsibility.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "84",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Registers",
+    "simplified_text": "Police can examine books and records in banks and shops to find evidence.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Examine Records",
+    "simplified_text": "Police can access government records to gather evidence.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "86",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Summon Witness",
+    "simplified_text": "During investigation, police can call witnesses to give ರಾಜ್ಯments.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "87",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Record of Examination",
+    "simplified_text": "Police must write down or record witness ರಾಜ್ಯments. These can be used in court.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "88",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Examine the Accused",
+    "simplified_text": "Police can question you during investigation. You have the ಹಕ್ಕು to remain silent and ಹಕ್ಕು to a lawyer.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "89",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ರಾಜ್ಯment by the Accused",
+    "simplified_text": "Your ರಾಜ್ಯments to police can be recorded and used in court. You have the ಹಕ್ಕು to a lawyer.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "90",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Seize Passport and Travel Documents",
+    "simplified_text": "Courts can take your passport to prevent you from fleeing the country.",
+    "chapter": "ಅಧ್ಯಾಯ VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "92",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Issue Notice",
+    "simplified_text": "A magistrate can summon you and ask you to explain why you shouldn't promise to keep peace.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "94",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power of Police to Disperse",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up if they don't obey.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "95",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Bound to Maintain Peace and Good Behaviour",
+    "simplified_text": "You promise in writing to keep peace. Breaking this bond results in forfeiture of the security amount.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "96",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Security for Keeping Peace",
+    "simplified_text": "A magistrate can order you to deposit money (up to Rs. 10,000) as security that you'll keep peace.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "97",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Duration of Bond",
+    "simplified_text": "A peace bond can last up to 3 years. After that, you're released unless renewed.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "98",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Discharge on Compliance",
+    "simplified_text": "If you post the required security and promise to keep peace, you're released.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Arrest for Breach of Bond",
+    "simplified_text": "If you break your peace bond, police can arrest you without a warrant.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "101",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Impose Conditions",
+    "simplified_text": "A magistrate can add conditions to your bond, like staying away from specific people.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure After Arrest",
+    "simplified_text": "When arrested for breaking a peace bond, magistrate hears evidence and decides.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Forfeiture of Bond",
+    "simplified_text": "If you violated the peace bond, the magistrate can take your money as ಶಿಕ್ಷೆ.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "If you don't pay the forfeited amount, government can recover it like unpaid taxes.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Definition of Good Behaviour",
+    "simplified_text": "Good behaviour means: no violence, no threats, no intimidation. Peaceful conduct required.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "106",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the peace bond order, you can appeal to the Sessions Court.",
+    "chapter": "ಅಧ್ಯಾಯ VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order for Maintenance of Wife, Children, and Parents",
+    "simplified_text": "If you're not supporting your wife, kids, or parents, courts can order you to pay money monthly.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "108",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಕರ್ತವ್ಯ of ವ್ಯಕ್ತಿs to Maintain",
+    "simplified_text": "You're legally obligated to support dependents if you have income and ಆಸ್ತಿ.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "109",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Amount of Maintenance",
+    "simplified_text": "The court decides maintenance amount based on your income.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Duration of Maintenance",
+    "simplified_text": "You must pay maintenance until your spouse remarries or child becomes adult.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Recovery of Maintenance",
+    "simplified_text": "If you don't pay maintenance, government collects it like unpaid taxes.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Modify Order",
+    "simplified_text": "If your income changes, you can ask court to increase or decrease maintenance.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Enforcement of Order",
+    "simplified_text": "If you don't pay maintenance, your spouse/child can ask police to recover it.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Contravention of Order",
+    "simplified_text": "Not paying maintenance is a crime. You can be jailed for 3 months or fined Rs. 1000.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order to Refund Maintenance",
+    "simplified_text": "If you paid more maintenance than ordered, you can get the extra amount back.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure for Obtaining Maintenance Order",
+    "simplified_text": "To get maintenance from your spouse/parent, you apply to magistrate with proof of need.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction of Magistrate",
+    "simplified_text": "The magistrate where you or your spouse lives can order maintenance.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The court can call witnesses to prove your spouse's income and ability to pay.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Affidavit as Evidence",
+    "simplified_text": "You can give sworn ರಾಜ್ಯments about income instead of appearing every time.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order Continued During Appeal",
+    "simplified_text": "Even if your spouse appeals the order, you must keep paying.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order Applicable to Divorced ವ್ಯಕ್ತಿs",
+    "simplified_text": "After divorce, you can still be ordered to maintain your ex-wife if she's without means.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order for Maintenance of Illegitimate Children",
+    "simplified_text": "Children born outside marriage have same maintenance ಹಕ್ಕುs as legitimate children.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order Based on Presumption of Paternity",
+    "simplified_text": "If you lived with a woman as her husband, court presumes you're the father.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Summon and Compel Evidence",
+    "simplified_text": "Court can force your employer or bank to reveal your income details.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Interim Order for Maintenance",
+    "simplified_text": "While a maintenance case is pending, court can order temporary maintenance immediately.",
+    "chapter": "ಅಧ್ಯಾಯ IX - Order for Maintenance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "A public nuisance is anything that harms or bothers the general public. Examples: blocking roads, pollution, loud noise.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "130",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ಶಿಕ್ಷೆ for Public Nuisance",
+    "simplified_text": "Creating a public nuisance can get you 3 months jail and Rs. 250 fine.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "131",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power of Magistrate to Suppress Nuisance",
+    "simplified_text": "A magistrate can order you to stop creating a nuisance, like to remove encroachments.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "132",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure for Suppressing Nuisance",
+    "simplified_text": "Before taking ಕಾಯಿದೆion, magistrate must tell you about the complaint and give you a chance.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "133",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Complainant",
+    "simplified_text": "The magistrate hears from the ವ್ಯಕ್ತಿ complaining and can call witnesses.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "134",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Order on Completion of Inquiry",
+    "simplified_text": "Based on inquiry, magistrate orders you to stop the nuisance or pay fine.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "135",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Conditional Orders",
+    "simplified_text": "The magistrate may order you to deposit money as security to stop the nuisance.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "136",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Compliance with Order",
+    "simplified_text": "If you obey the order and stop the nuisance, the case is closed.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "137",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Breach of Order",
+    "simplified_text": "If you break the magistrate's nuisance order, you face 6 months jail and Rs. 500 fine.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "138",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the nuisance order, you can appeal to the Sessions Court.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "139",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Issue Warrant",
+    "simplified_text": "If you ignore the nuisance order, the magistrate can issue an arrest warrant.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "140",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Recovery of Cost",
+    "simplified_text": "If government has to spend money to stop your nuisance, you pay for it.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "141",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime is illegal.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "142",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Dispersal of Unlawful Assembly",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "143",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Notice of Dispersal",
+    "simplified_text": "Police must warn the crowd to leave and give them time before using force.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "144",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Impose Curfew",
+    "simplified_text": "In emergencies, a magistrate can ban gatherings or movement in an area.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "145",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Definition of Curfew Order",
+    "simplified_text": "A curfew bans people from going out between certain hours.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "146",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Duration of Curfew Order",
+    "simplified_text": "Curfews can last days or weeks depending on the emergency.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "147",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Breach of Curfew Order",
+    "simplified_text": "Breaking curfew leads to 3 months jail and Rs. 250 fine.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "148",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power of Police During Curfew",
+    "simplified_text": "During curfew, police can stop you on the street and ask where you're going.",
+    "chapter": "ಅಧ್ಯಾಯ X - Public Nuisances"
+  },
+  {
+    "section_number": "149",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power of Police to Prevent Commission of ಅಪರಾಧ",
+    "simplified_text": "Police can patrol, watch suspects, and take preventive measures to stop crimes.",
+    "chapter": "ಅಧ್ಯಾಯ XI - Preventive ಕಾಯಿದೆion of Police"
+  },
+  {
+    "section_number": "150",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Police Power in Respect of Suspicious ವ್ಯಕ್ತಿs",
+    "simplified_text": "Police can stop and question suspicious people. You must give your name and address.",
+    "chapter": "ಅಧ್ಯಾಯ XI - Preventive ಕಾಯಿದೆion of Police"
+  },
+  {
+    "section_number": "151",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Detain",
+    "simplified_text": "Police can temporarily hold a suspicious ವ್ಯಕ್ತಿ, but not for more than 24 hours.",
+    "chapter": "ಅಧ್ಯಾಯ XI - Preventive ಕಾಯಿದೆion of Police"
+  },
+  {
+    "section_number": "152",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Information to Police Officer",
+    "simplified_text": "You can report any serious crime to police. They must file an FIR.",
+    "chapter": "ಅಧ್ಯಾಯ XI - Preventive ಕಾಯಿದೆion of Police"
+  },
+  {
+    "section_number": "153",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Exercise of Powers at Night",
+    "simplified_text": "Police can question suspicious ವ್ಯಕ್ತಿs and patrol at any time day or night.",
+    "chapter": "ಅಧ್ಯಾಯ XI - Preventive ಕಾಯಿದೆion of Police"
+  },
+  {
+    "section_number": "158",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Scope of Investigation",
+    "simplified_text": "Investigation must cover all areas reasonably suspected to be related to the crime.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "159",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ರಾಜ್ಯments During Investigation",
+    "simplified_text": "Police can record witness ರಾಜ್ಯments during investigation for court use.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "162",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Procedure of Recording ರಾಜ್ಯments",
+    "simplified_text": "ರಾಜ್ಯments must be recorded following the prescribed procedure and format.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "163",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Access to ರಾಜ್ಯments",
+    "simplified_text": "Investigation ರಾಜ್ಯments are not directly read in court but help prove lying witnesses.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "166",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Closing Report",
+    "simplified_text": "When police find no evidence, they file a closing report and the case is closed.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "168",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Investigation to Be Completed ಒಳಗೆ Specified Period",
+    "simplified_text": "Police must complete investigation ಒಳಗೆ 60/90 days or get magistrate's permission.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "170",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Charge Sheet Contents",
+    "simplified_text": "Charge sheet must list fಕಾಯಿದೆs, circumstances, and evidence against the accused.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "171",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Charge Sheet Submission",
+    "simplified_text": "After filing charge sheet, the case goes to the magistrate for trial decision.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "172",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate's Powers on Receiving Charge Sheet",
+    "simplified_text": "Magistrate reviews charge sheet and decides whether to start trial.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "174",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Chargesheet Filing",
+    "simplified_text": "Chargesheet must be filed ಒಳಗೆ the specified time period from arrest.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "175",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Closure Report",
+    "simplified_text": "When no evidence found, police file A Form closing the investigation.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "176",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate's Inquiry",
+    "simplified_text": "Magistrate can inquire about the case before deciding on charges.",
+    "chapter": "ಅಧ್ಯಾಯ XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "178",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction of Criminal Courts",
+    "simplified_text": "Different courts have jurisdiction based on the type and seriousness of crime.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "179",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Territorial Jurisdiction",
+    "simplified_text": "Courts can only try crimes ಸಂಘಟಿತ ಒಳಗೆ their geographical area.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Where ಅಪರಾಧ ಸಂಘಟಿತ on Boundary",
+    "simplified_text": "When crime is on boundary between areas, either court can try it.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "181",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction in Maritime ಅಪರಾಧಗಳು",
+    "simplified_text": "For crimes at sea, the nearest coastal court has jurisdiction.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction in Railway ಅಪರಾಧಗಳು",
+    "simplified_text": "For crimes on trains, the court at the nearest station has jurisdiction.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction of Various Courts",
+    "simplified_text": "Various courts have jurisdiction based on ಅಪರಾಧ type and ಶಿಕ್ಷೆ.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "184",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವಿಷಯ Matter Jurisdiction",
+    "simplified_text": "Courts can only try ಅಪರಾಧಗಳು under their power under this ಸಂಹಿತೆ.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "185",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "ವ್ಯಕ್ತಿal Jurisdiction",
+    "simplified_text": "Courts have power over people properly brought before them.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Some courts can only try specific types of crimes.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "Some crimes can be ವಿಚಾರಣೆ by multiple courts having concurrent power.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "188",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Changing Jurisdiction",
+    "simplified_text": "When a case is transferred, the receiving court gets jurisdiction.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Jurisdiction in Transferred Cases",
+    "simplified_text": "Transferred cases retain jurisdiction in the receiving court.",
+    "chapter": "ಅಧ್ಯಾಯ XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Who Can Initiate Proceedings",
+    "simplified_text": "Police, victims, or magistrates can start criminal cases.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "192",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Police Initiation",
+    "simplified_text": "Police start cases by filing a charge sheet (if evidence) or closure report.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "193",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Complaint Initiation",
+    "simplified_text": "Victims can file complaints directly with magistrates.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "194",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Magistrate Initiation",
+    "simplified_text": "Magistrates can start cases on their own motion in certain circumstances.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "195",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Direction to Police",
+    "simplified_text": "Magistrates can order police to investigate specific matters.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Sanction for Prosecution",
+    "simplified_text": "Certain crimes need permission from government before prosecution.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Public Servant Prosecution",
+    "simplified_text": "Public employee crimes need special government permission to prosecute.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Military ವ್ಯಕ್ತಿnel",
+    "simplified_text": "Military crimes have special prosecution procedures.",
+    "chapter": "ಅಧ್ಯಾಯ XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Form of Complaint",
+    "simplified_text": "Complaints can be oral or written, but must be recorded formally.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "202",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Recording Complaint",
+    "simplified_text": "The magistrate must write down the complaint in official form.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "203",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Examination of Complainant",
+    "simplified_text": "The magistrate questions the complainant under oath.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "205",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Dismiss Complaint",
+    "simplified_text": "If the magistrate finds no basis, they can dismiss the complaint.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "206",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Power to Direct Investigation",
+    "simplified_text": "The magistrate can order police to investigate the complaint.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "208",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Complaints Against Public Officers",
+    "simplified_text": "Public officer complaints have special procedures under this ಸಂಹಿತೆ.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "209",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Frivolous Complaints",
+    "simplified_text": "Frivolous complaints can be dismissed by the magistrate.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "210",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Appeal Against Dismissal",
+    "simplified_text": "If a complaint is dismissed, you can appeal to a higher court.",
+    "chapter": "ಅಧ್ಯಾಯ XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 211 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 212 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 213 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 214 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 215 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 216 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 217 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 218 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 219 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 220 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 221 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 222 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 223 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "224",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 224 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 226 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 229 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 230 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 231 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 233 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 234 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 235 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This section contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 236 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "237",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 237 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "240",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 240 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "241",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 241 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "242",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 242 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "243",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 243 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "245",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 245 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "246",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 246 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "247",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 247 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "248",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 248 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "249",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 249 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "250",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 250 - Charge",
+    "simplified_text": "This section contains provisions governing charge in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVII - Charge"
+  },
+  {
+    "section_number": "252",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 252 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 253 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 254 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 255 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 256 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 257 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 258 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 259 - Trial before Court of Session",
+    "simplified_text": "This section contains provisions governing trial before court of session in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XVIII - Trial before Court of Session"
+  },
+  {
+    "section_number": "261",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 261 - Trial of Warrant Cases",
+    "simplified_text": "This section contains provisions governing trial of warrant cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "262",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 262 - Trial of Warrant Cases",
+    "simplified_text": "This section contains provisions governing trial of warrant cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "263",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 263 - Trial of Warrant Cases",
+    "simplified_text": "This section contains provisions governing trial of warrant cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "264",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 264 - Trial of Warrant Cases",
+    "simplified_text": "This section contains provisions governing trial of warrant cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "265",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 265 - Trial of Warrant Cases",
+    "simplified_text": "This section contains provisions governing trial of warrant cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XIX - Trial of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 266 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "267",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 267 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "268",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 268 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "269",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 269 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "270",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 270 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "271",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 271 - Trial of Summons Cases",
+    "simplified_text": "This section contains provisions governing trial of summons cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XX - Trial of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 272 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "273",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 273 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "274",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 274 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "275",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 275 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "276",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 276 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "277",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 277 - Summary Trials",
+    "simplified_text": "This section contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXI - Summary Trials"
+  },
+  {
+    "section_number": "278",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 278 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "279",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 279 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "280",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 280 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "281",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 281 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "282",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 282 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "283",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 283 - Judgment",
+    "simplified_text": "This section contains provisions governing judgment in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXII - Judgment"
+  },
+  {
+    "section_number": "284",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 284 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "285",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 285 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "286",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 286 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "287",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 287 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "288",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 288 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "289",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 289 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "290",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 290 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "291",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 291 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "292",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 292 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "293",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 293 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "294",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 294 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "295",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 295 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "296",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 296 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "297",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 297 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "298",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 298 - Sentence",
+    "simplified_text": "This section contains provisions governing sentence in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIII - Sentence"
+  },
+  {
+    "section_number": "299",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 299 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "300",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 300 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "301",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 301 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "302",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 302 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "303",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 303 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "304",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 304 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "305",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 305 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "306",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 306 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "307",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 307 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "308",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 308 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "309",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 309 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "310",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 310 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "311",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 311 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This section contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "312",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 312 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "314",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 314 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "315",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 315 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "316",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 316 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "317",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 317 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "318",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 318 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "319",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 319 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "321",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 321 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "322",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 322 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "323",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 323 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "324",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 324 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "325",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 325 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "326",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 326 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "327",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 327 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "328",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 328 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "329",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 329 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "330",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 330 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "331",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 331 - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind",
+    "simplified_text": "This section contains provisions governing provisions as to accused ವ್ಯಕ್ತಿs of unsound mind in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXV - Provisions as to Accused ವ್ಯಕ್ತಿs of Unsound Mind"
+  },
+  {
+    "section_number": "332",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 332 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "333",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 333 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "334",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 334 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "335",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 335 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "336",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 336 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "337",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 337 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "338",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 338 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "339",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 339 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "340",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 340 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "341",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 341 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "342",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 342 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "343",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 343 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "344",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 344 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "345",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 345 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "346",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 346 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "347",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 347 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "348",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 348 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "349",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 349 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "350",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 350 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "351",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 351 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "352",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 352 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "353",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 353 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "355",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 355 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "356",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 356 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "358",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 358 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "359",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 359 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "360",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 360 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "361",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 361 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "362",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 362 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "363",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 363 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "364",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 364 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "365",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 365 - Provisions as to Bail and Bonds",
+    "simplified_text": "This section contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "366",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 366 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "367",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 367 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "368",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 368 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "369",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 369 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "370",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 370 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "371",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 371 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "373",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 373 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "375",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 375 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "376",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 376 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "377",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 377 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "379",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 379 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "380",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 380 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "381",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 381 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "382",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 382 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "383",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 383 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "384",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 384 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "385",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 385 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "386",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 386 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "387",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 387 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "388",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 388 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "390",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 390 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "391",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 391 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "392",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 392 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "393",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 393 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "394",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 394 - Judgment and Appeal",
+    "simplified_text": "This section contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "395",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 395 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "396",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 396 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "398",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 398 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "399",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 399 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "400",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 400 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "402",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 402 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "403",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 403 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "404",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 404 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "405",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 405 - Reference and Revision",
+    "simplified_text": "This section contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "406",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 406 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "407",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 407 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "408",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 408 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "409",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 409 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "410",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 410 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "411",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 411 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "412",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 412 - Transfer of Cases",
+    "simplified_text": "This section contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "413",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 413 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "414",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 414 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "415",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 415 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "416",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 416 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "417",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 417 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "418",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 418 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "419",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 419 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "420",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 420 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "421",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 421 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "422",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 422 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "423",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 423 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "424",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 424 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "425",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 425 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "426",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 426 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "427",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 427 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "428",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 428 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "429",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 429 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "430",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 430 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "431",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 431 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "432",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 432 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "433",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 433 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "434",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 434 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "435",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 435 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This section contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "442",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 442 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "443",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 443 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "444",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 444 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "445",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 445 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "446",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 446 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "447",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 447 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "448",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 448 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "449",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 449 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "450",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 450 - Bail and Bonds (Additional)",
+    "simplified_text": "This section contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "451",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 451 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "452",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 452 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "453",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 453 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "454",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 454 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "455",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 455 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "456",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 456 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "457",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 457 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "458",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 458 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "459",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 459 - Execution of Sentences",
+    "simplified_text": "This section contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "461",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 461 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "462",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 462 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "463",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 463 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "464",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 464 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "465",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 465 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "466",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 466 - Disposal of ಆಸ್ತಿ",
+    "simplified_text": "This section contains provisions governing disposal of ಆಸ್ತಿ in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIII - Disposal of ಆಸ್ತಿ"
+  },
+  {
+    "section_number": "467",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 467 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "469",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 469 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "470",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 470 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "471",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 471 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "472",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 472 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "473",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 473 - Transfer of Criminal Cases",
+    "simplified_text": "This section contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "474",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 474 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "475",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 475 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "476",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 476 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "477",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 477 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "478",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 478 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "479",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 479 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "480",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 480 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "481",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 481 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "483",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 483 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "484",
+    "law_code": "CrPC",
+    "language": "kn",
+    "title": "Section 484 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This section contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "ಅಧ್ಯಾಯ XXXV - Irregular Proceedings / Miscellaneous"
+  }
+]

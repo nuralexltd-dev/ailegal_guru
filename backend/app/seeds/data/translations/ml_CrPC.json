@@ -1,0 +1,3930 @@
+[
+  {
+    "section_number": "41",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Police ഉണ്ടായിരിക്കാം Arrest Without Warrant",
+    "simplified_text": "Police can arrest you without a warrant if: (1) you committed a cognizable കുറ്റം, (2) a credible complaint exists against you, (3) you are a proclaimed offender, (4) you possess stolen സ്വത്ത്, (5) you obstruct a police officer, or (6) you are a deserter from armed forces. For offences with less than 7 years തടവ്, police should normally issue a notice under 41A instead of arresting.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41A",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Notice of Appearance Before Police Officer",
+    "simplified_text": "If an കുറ്റം carries less than 7 years തടവ്, police MUST first issue a notice asking you to appear at the station instead of arresting you directly. If you comply with the notice, you cannot be arrested. This is a critical safeguard against unnecessary arrests. Non-compliance with this notice allows police to then arrest.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "46",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "How Arrest Is Made",
+    "simplified_text": "Arrest is made by physically touching or confining the വ്യക്തി, or by the വ്യക്തി voluntarily surrendering. IMPORTANT: A woman CANNOT be arrested between sunset and sunrise except in exceptional cases, and only with written permission from a female officer and a Judicial മജിസ്ട്രേറ്റ് of first class.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "49",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "No Unnecessary Restraint",
+    "simplified_text": "Police cannot use excessive force or unnecessary handcuffs. The arrested വ്യക്തി should only be restrained to the minimum extent needed to prevent escape. Handcuffing is generally not allowed unless the വ്യക്തി is a dangerous criminal or likely to escape.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "50",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വ്യക്തി Arrested to Be Informed of Grounds of Arrest",
+    "simplified_text": "When you are arrested, the police MUST immediately tell you WHY you are being arrested and the specific കുറ്റം. If arrested for a bailable കുറ്റം, they must also tell you that you have the right to be released on bail. This is a fundamental constitutional right under അനുച്ഛേദം 22(1).",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "50A",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Obligation to Inform Family of Arrest",
+    "simplified_text": "When someone is arrested, police MUST immediately inform a family member, friend, or any വ്യക്തി nominated by the arrested വ്യക്തി about: (1) the fact of arrest, and (2) the place where they are being held. This information must also be displayed at the police station. This prevents secret/illegal detention.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "55A",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Health and Safety of Arrested വ്യക്തി",
+    "simplified_text": "The police or any custodian is legally bound to take care of the health and safety of the arrested വ്യക്തി. Any custodial torture, injury, or neglect leading to harm is a violation of this duty and can lead to action against the officers responsible.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "57",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വ്യക്തി Arrested Not to Be Detained More Than 24 Hours",
+    "simplified_text": "Police CANNOT keep an arrested വ്യക്തി in custody for more than 24 hours without producing them before a മജിസ്ട്രേറ്റ്. This 24-hour limit excludes travel time to the കോടതി. If not produced before a മജിസ്ട്രേറ്റ് within 24 hours, the detention becomes illegal and the വ്യക്തി must be released.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "125",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Application of Maintenance Provisions to Certain Cases",
+    "simplified_text": "Maintenance laws apply broadly to all cases of financial dependence.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order Not Excluded by Custody Order",
+    "simplified_text": "Even if the mother has custody, the father can be ordered to pay maintenance.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Effect of Change in Circumstances",
+    "simplified_text": "If your situation changes (job loss), you can ask കോടതി to reduce maintenance.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "154",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "FIR to Be Recorded",
+    "simplified_text": "When you report a serious crime, police must file an FIR (First Information Report).",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "155",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Contents of FIR",
+    "simplified_text": "An FIR must contain basic details about the crime, പ്രതിയാളി, and witnesses.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "156",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Police Officer's Power to Investigate",
+    "simplified_text": "Police can start investigating serious crimes immediately without മജിസ്ട്രേറ്റ്'s permission.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "157",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Non-Cognizable Offences",
+    "simplified_text": "For minor offences, police must get മജിസ്ട്രേറ്റ്'s permission to investigate.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "160",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of പ്രതിയാളി",
+    "simplified_text": "Police can question the പ്രതിയാളി during investigation about the crime.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "161",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Recording Statements",
+    "simplified_text": "Police must accurately record all statements made by witnesses and പ്രതിയാളി.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "164",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination by മജിസ്ട്രേറ്റ്",
+    "simplified_text": "Magistrates can examine people during or after police investigation.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "165",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്'s Power to Direct Investigation",
+    "simplified_text": "Magistrates can ask police to investigate specific aspects of a crime.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "167",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്'s Power on Closing Report",
+    "simplified_text": "മജിസ്ട്രേറ്റ് can tell police to investigate more or close the case.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "169",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Charge Sheet to Be Submitted",
+    "simplified_text": "When police have enough തെളിവ്, they file a charge sheet recommending പ്രോസിക്യൂഷൻ.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "173",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Preliminary Examination",
+    "simplified_text": "മജിസ്ട്രേറ്റ് can examine the charge sheet and തെളിവ് before starting വിചാരണ.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "177",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Cognizance of Offences",
+    "simplified_text": "Courts can only take cases authorized under this സംഹിത or other laws.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditions for Initiation of Proceedings",
+    "simplified_text": "Criminal cases must be started following the procedures in this സംഹിത.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "197",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Private Complaint",
+    "simplified_text": "Private citizens can file complaints about crimes.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Complaints to Magistrates",
+    "simplified_text": "Complaints must go to a മജിസ്ട്രേറ്റ് with jurisdiction over the area.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വിചാരണ to Be Conducted by Public Prosecutor",
+    "simplified_text": "In Sessions കോടതി (which tries serious offences like കൊലപാതകം, സായുധ കൊള്ളയടിച്ചത്), only the Public Prosecutor (സർക്കാർ lawyer) can conduct the പ്രോസിക്യൂഷൻ. The victim's private lawyer can assist but cannot conduct the പ്രോസിക്യൂഷൻ independently.",
+    "chapter": "XVIII - വിചാരണ Before a കോടതി of Session"
+  },
+  {
+    "section_number": "227",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Discharge of പ്രതിയാളി in Sessions വിചാരണ",
+    "simplified_text": "In a Sessions വിചാരണ, after considering the police chargesheet and തെളിവ്, if the ജഡ്ജി finds no sufficient grounds to proceed, the പ്രതിയാളി is DISCHARGED (case dropped against them). Discharge means there was not enough തെളിവ് even to frame charges. The പ്രതിയാളി can apply for discharge at this stage.",
+    "chapter": "XVIII - വിചാരണ Before a കോടതി of Session"
+  },
+  {
+    "section_number": "228",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Framing of Charge in Sessions വിചാരണ",
+    "simplified_text": "If the ജഡ്ജി finds sufficient grounds to believe the പ്രതിയാളി committed the കുറ്റം, charges are formally framed (written out) and read to the പ്രതിയാളി. The പ്രതിയാളി is then asked whether they plead guilty or wish to be tried. This is a crucial stage - once charges are framed, the വിചാരണ proper begins.",
+    "chapter": "XVIII - വിചാരണ Before a കോടതി of Session"
+  },
+  {
+    "section_number": "232",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Acquittal in Sessions വിചാരണ",
+    "simplified_text": "After hearing all പ്രോസിക്യൂഷൻ തെളിവ്, if the ജഡ്ജി finds no തെളിവ് of guilt, the പ്രതിയാളി is ACQUITTED (declared not guilty). An acquittal at this stage means the പ്രോസിക്യൂഷൻ completely failed to prove its case.",
+    "chapter": "XVIII - വിചാരണ Before a കോടതി of Session"
+  },
+  {
+    "section_number": "238",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Compliance with വകുപ്പ് 207 in Warrant Trials on Police Report",
+    "simplified_text": "At the start of a warrant വിചാരണ based on a police chargesheet, the മജിസ്ട്രേറ്റ് must ensure the പ്രതിയാളി has received copies of: (1) the FIR, (2) police report/chargesheet, (3) statements of witnesses recorded under വകുപ്പ് 161, (4) confessions recorded under വകുപ്പ് 164, and (5) all other documents sent with the chargesheet. This is the പ്രതിയാളി's right.",
+    "chapter": "XIX - വിചാരണ of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Discharge in Warrant വിചാരണ",
+    "simplified_text": "In a warrant വിചാരണ (for offences punishable with more than 2 years), if after reviewing the chargesheet and തെളിവ് the മജിസ്ട്രേറ്റ് finds the charges groundless, the പ്രതിയാളി is discharged. The പ്രതിയാളി's lawyer can argue for discharge at this stage.",
+    "chapter": "XIX - വിചാരണ of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "തെളിവ് for പ്രോസിക്യൂഷൻ in Warrant വിചാരണ on Complaint",
+    "simplified_text": "In warrant വിചാരണ cases started by private complaint (not police FIR), the മജിസ്ട്രേറ്റ് hears the പ്രോസിക്യൂഷൻ തെളിവ് first. This is the stage where the complainant's witnesses are examined and cross-examined by the defence.",
+    "chapter": "XIX - വിചാരണ of Warrant Cases by Magistrates"
+  },
+  {
+    "section_number": "251",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Substance of Accusation to Be Stated in Summons വിചാരണ",
+    "simplified_text": "In a summons വിചാരണ (for lighter offences with up to 2 years ശിക്ഷ), the മജിസ്ട്രേറ്റ് reads out the accusation and asks whether the പ്രതിയാളി pleads guilty. If the പ്രതിയാളി pleads guilty, the മജിസ്ട്രേറ്റ് can convict directly. If not, the വിചാരണ proceeds with തെളിവ്.",
+    "chapter": "XX - വിചാരണ of Summons Cases by Magistrates"
+  },
+  {
+    "section_number": "260",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Try Summarily",
+    "simplified_text": "Minor offences (punishable up to 2 years തടവ്) can be tried in a SUMMARY manner - a faster, simplified വിചാരണ procedure. This includes offences like petty മോഷണം (under Rs 2000), receiving stolen സ്വത്ത്, lurking house-trespass, etc. The maximum sentence in summary വിചാരണ is 3 months തടവ്.",
+    "chapter": "XXI - Summary Trials"
+  },
+  {
+    "section_number": "313",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Examine the പ്രതിയാളി",
+    "simplified_text": "The കോടതി can question the പ്രതിയാളി at any stage to give them a chance to explain തെളിവ് against them. VERY IMPORTANT: The പ്രതിയാളി CANNOT be punished for refusing to answer or even for giving false answers under this വകുപ്പ്. This is different from witnesses who must tell the truth. This is ഭാഗം of the right against self-incrimination.",
+    "chapter": "XXIII - തെളിവ് in Inquiries and Trials"
+  },
+  {
+    "section_number": "320",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Compounding of Offences",
+    "simplified_text": "Certain offences can be COMPOUNDED (settled between parties, leading to acquittal). Some offences like simple hurt, defamation, criminal trespass can be compounded by the victim without കോടതി permission. Some other offences like voluntarily causing grievous hurt, മോഷണം, cheating can be compounded only with the കോടതി's permission. Serious offences like കൊലപാതകം, ബലാത്സംഗം, സായുധ കൊള്ളയടിച്ചത് CANNOT be compounded.",
+    "chapter": "XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Language and Contents of Judgment",
+    "simplified_text": "Every criminal judgment must contain: (1) the issues/charges considered, (2) the decision (guilty/not guilty), and (3) reasons for the decision. For മരണശിക്ഷ ശിക്ഷ, the കോടതി must give SPECIAL REASONS why ജീവനാന്തം തടവ് is not sufficient. This ensures judicial accountability and allows meaningful appeals.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "When the കോടതി convicts someone, it can order compensation to be paid to the victim from the പിഴ amount. Even when no പിഴ is imposed, the കോടതി can order the convicted വ്യക്തി to pay compensation to the victim for the loss suffered. This provides immediate relief to victims without needing a separate civil suit.",
+    "chapter": "XXVII - The Judgment"
+  },
+  {
+    "section_number": "372",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "No Appeal Against Acquittal Except by സംസ്ഥാനം സർക്കാർ",
+    "simplified_text": "Generally, the സംസ്ഥാനം സർക്കാർ (through the Public Prosecutor) can appeal against an acquittal. The victim/complainant has a limited right to challenge acquittals. This was amended to give victims some appeal rights. The High കോടതി can also be approached under വകുപ്പ് 378 for leave to appeal against acquittal.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appeals from Convictions",
+    "simplified_text": "Right to appeal against conviction: (1) Convicted by Sessions കോടതി - appeal to High കോടതി, (2) Convicted by മജിസ്ട്രേറ്റ് - appeal to Sessions കോടതി, (3) Convicted by High കോടതി - appeal to Supreme കോടതി. If you plead guilty, appeal is limited to the extent of sentence only. First appeal is a matter of RIGHT - the appellate കോടതി re-examines all തെളിവ്.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "378",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appeal Against Acquittal",
+    "simplified_text": "The സംസ്ഥാനം സർക്കാർ can appeal against acquittals in the High കോടതി through the Public Prosecutor. A private complainant can also seek special leave from the High കോടതി to appeal against acquittal. The High കോടതി will grant leave only if the acquittal appears perverse or based on wrong appreciation of തെളിവ്.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Suspension of Sentence Pending Appeal (Stay of Sentence)",
+    "simplified_text": "While your appeal is pending, the appellate കോടതി can: (1) SUSPEND the sentence (so you don't serve it during the appeal), and (2) grant you BAIL during the appeal. This is commonly used to get convicted persons released while their appeal is being heard, especially when the appeal has good prospects of success.",
+    "chapter": "XXIX - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Calling for Records to Exercise Powers of Revision",
+    "simplified_text": "The High കോടതി or Sessions കോടതി can call for records of any lower കോടതി case to check if the order was correct, legal, and proper. This is the REVISION power - used when appeal is not available or when there is a patent illegality. Revision is not a substitute for appeal and has a narrower scope.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "401",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "High കോടതി's Powers of Revision",
+    "simplified_text": "The High കോടതി in revision can: (1) acquit the പ്രതിയാളി, (2) reduce the sentence, (3) enhance the sentence (after notice to പ്രതിയാളി), (4) alter the finding, or (5) order retrial. However, it cannot convert an acquittal into a conviction in revision. Revision petitions are useful when there is a miscarriage of justice.",
+    "chapter": "XXX - Reference and Revision"
+  },
+  {
+    "section_number": "436",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "In What Cases Bail Is to Be Taken (Bailable Offences)",
+    "simplified_text": "For BAILABLE offences, bail is a matter of RIGHT. The police station or കോടതി MUST release you on bail if you can furnish the bail bond. Neither police nor the മജിസ്ട്രേറ്റ് has discretion to refuse bail in bailable offences. If you cannot afford a surety, you can be released on personal bond. This is an absolute right.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Bail ഉണ്ടായിരിക്കാം Be Taken in Case of Non-Bailable കുറ്റം",
+    "simplified_text": "For NON-BAILABLE offences, bail is at the കോടതി's discretion (not a right). The കോടതി considers: (1) nature and gravity of കുറ്റം, (2) തെളിവ് against the പ്രതിയാളി, (3) likelihood of fleeing justice, (4) criminal history, (5) possibility of tampering with തെളിവ്/witnesses. Bail is generally NOT granted for offences punishable with മരണശിക്ഷ or ജീവനാന്തം തടവ്, except for women, children under 16, or sick/infirm persons.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Direction for Grant of Bail to വ്യക്തി Apprehending Arrest (Anticipatory Bail)",
+    "simplified_text": "ANTICIPATORY BAIL can be sought BEFORE actual arrest when you have reason to believe you ഉണ്ടായിരിക്കാം be arrested in a non-bailable case. Apply to Sessions കോടതി or High കോടതി. The കോടതി considers: (1) nature of accusation, (2) background of applicant, (3) possibility of fleeing, (4) whether accusation is to injure/humiliate. If granted, upon arrest you will be released immediately on bail. The കോടതി can impose conditions like cooperating with investigation, not leaving India, etc.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Special Powers of High കോടതി or കോടതി of Session Regarding Bail",
+    "simplified_text": "The High കോടതി and Sessions കോടതി have WIDE powers to grant bail even in serious offences where the മജിസ്ട്രേറ്റ് cannot grant bail. They can also cancel bail already granted. If bail is rejected by a lower കോടതി, you can approach the Sessions കോടതി and then the High കോടതി. The Supreme കോടതി can also grant bail under അനുച്ഛേദം 136 of the ഭരണഘടന in exceptional cases.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Amount of Bond and Reduction Thereof",
+    "simplified_text": "The bail bond amount must be REASONABLE and not excessive. The കോടതി must consider the financial condition of the പ്രതിയാളി. If the bail amount is too high for the പ്രതിയാളി to afford, they can apply for reduction. The Supreme കോടതി has repeatedly held that imposing unreasonably high bail amounts defeats the purpose of bail and amounts to denial of bail.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Bond of പ്രതിയാളി and Sureties",
+    "simplified_text": "When granted bail, you must sign a bail bond (a written promise to appear in കോടതി). The കോടതി ഉണ്ടായിരിക്കാം also require sureties (people who guarantee your appearance). If you cannot find sureties, you can request release on PERSONAL BOND (without sureties). Courts should not insist on local sureties if it causes hardship, especially for persons from other states.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "460",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Irregularities Which Do Not Vitiate Proceedings",
+    "simplified_text": "Minor procedural errors by a മജിസ്ട്രേറ്റ് done in good faith do not automatically invalidate the proceedings. This prevents cases from being dismissed on technicalities when substantial justice has been done.",
+    "chapter": "XXXV - Irregular Proceedings"
+  },
+  {
+    "section_number": "468",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Bar to Taking Cognizance After Lapse of Period of Limitation",
+    "simplified_text": "There is a time limit to file criminal cases: (1) 6 months for offences punishable with പിഴ only, (2) 1 year for offences up to 1 year തടവ്, (3) 3 years for offences between 1-3 years തടവ്. For offences punishable with more than 3 years, there is NO limitation period. The period runs from the date of കുറ്റം.",
+    "chapter": "XXXVI - Limitation for Taking Cognizance of Certain Offences"
+  },
+  {
+    "section_number": "482",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Saving of Inherent Powers of High കോടതി",
+    "simplified_text": "വകുപ്പ് 482 gives the High കോടതി INHERENT POWERS to: (1) give effect to orders under CrPC, (2) prevent ABUSE OF PROCESS of കോടതി, and (3) secure the ENDS OF JUSTICE. This is most commonly used to QUASH FIRs and criminal proceedings when they are frivolous, malicious, or where the allegations do not make out any കുറ്റം. This is one of the most frequently invoked provisions in criminal നിയമം practice. Typical cases: matrimonial disputes where criminal cases are filed for harassment, commercial disputes wrongly given criminal color, and cases where parties have settled.",
+    "chapter": "XXXVII - Miscellaneous"
+  },
+  {
+    "section_number": "91",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Report of Certain Offences",
+    "simplified_text": "If police think someone might commit a serious crime, they can report to മജിസ്ട്രേറ്റ് who ഉണ്ടായിരിക്കാം take preventive action.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "93",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Definition of Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime or cause panic is illegal.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Cognizable and Non-Cognizable Breach",
+    "simplified_text": "If you violate a peace bond, police need a മജിസ്ട്രേറ്റ്'s permission to arrest you.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "41B",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "simplified_text": "When making an arrest, the police officer MUST: (1) wear visible name tag and designation, (2) prepare a memo of arrest signed by a family member or local സാക്ഷി, (3) inform the arrested വ്യക്തി of the right to have someone informed. These are D.K. Basu guidelines made statutory to prevent custodial abuse.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41C",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Control Room at Districts",
+    "simplified_text": "Every district must have a police control room that displays details of all arrested persons including their names, addresses, and offences charged. This ensures transparency in arrests and helps families track arrested persons. The information must be prominently displayed.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "41D",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Right of Arrested വ്യക്തി to Meet an Advocate",
+    "simplified_text": "Every arrested വ്യക്തി has the RIGHT to consult a lawyer during police interrogation. While the lawyer need not be present throughout the entire interrogation, the arrested വ്യക്തി must be given opportunity to meet their lawyer. This is a അടിസ്ഥാന അവകാശം under അനുച്ഛേദം 22(1) of the ഭരണഘടന.",
+    "chapter": "V - Arrest of Persons"
+  },
+  {
+    "section_number": "44",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Persons Not to Be Arrested Without Warrant in Certain Cases",
+    "simplified_text": "For minor offences, police must first issue a notice asking you to appear. They can only arrest if you ignore it.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "437A",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Bail on Conclusion of വിചാരണ and Pending Appeal",
+    "simplified_text": "When a വിചാരണ ends, the കോടതി must take a bail bond from the പ്രതിയാളി to ensure they appear before the appellate കോടതി if an appeal is filed. This applies even if the പ്രതിയാളി is acquitted, to ensure their availability if the പ്രോസിക്യൂഷൻ appeals.",
+    "chapter": "XXXIII - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "204",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് can question witnesses brought by the complainant.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "207",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure After Complaint",
+    "simplified_text": "After recording, the മജിസ്ട്രേറ്റ് follows the procedures in this സംഹിത.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "1",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Title and Extent",
+    "simplified_text": "This നിയമം applies to all of India except Jammu and Kashmir. It governs how criminal cases are investigated, tried, and decided.",
+    "chapter": "അധ്യായം I - Preliminary"
+  },
+  {
+    "section_number": "2",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Application of the സംഹിത",
+    "simplified_text": "This സംഹിത applies to all criminal proceedings in all courts in India, unless another നിയമം provides otherwise.",
+    "chapter": "അധ്യായം I - Preliminary"
+  },
+  {
+    "section_number": "3",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Definitions",
+    "simplified_text": "This വകുപ്പ് defines key terms used throughout the സംഹിത. Important definitions include cognizable കുറ്റം and bailable കുറ്റം.",
+    "chapter": "അധ്യായം I - Preliminary"
+  },
+  {
+    "section_number": "4",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Construction of References to Acts",
+    "simplified_text": "When this സംഹിത refers to other laws, it means the current version of those laws.",
+    "chapter": "അധ്യായം I - Preliminary"
+  },
+  {
+    "section_number": "5",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Saving for Powers of Courts",
+    "simplified_text": "This സംഹിത does not restrict powers given to courts by other laws.",
+    "chapter": "അധ്യായം I - Preliminary"
+  },
+  {
+    "section_number": "6",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Criminal Courts",
+    "simplified_text": "Criminal cases are heard in a hierarchy: Supreme കോടതി (highest), High Courts, District Courts, and lower courts.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "High കോടതി",
+    "simplified_text": "Each സംസ്ഥാനം has a High കോടതി that handles major cases and hears appeals from lower courts.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "District കോടതി",
+    "simplified_text": "Each district has a District കോടതി for trying serious criminal cases, sitting above മജിസ്ട്രേറ്റ് courts.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "കോടതി of Session",
+    "simplified_text": "The Sessions കോടതി hears serious cases. The ജഡ്ജി sits alone, trying felonies.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്",
+    "simplified_text": "Magistrates are judicial officers who handle minor cases, conduct preliminary inquiries, and issue warrants.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 11 - ഭരണഘടന of Criminal Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing ഭരണഘടന of criminal courts in criminal proceedings.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 12 - ഭരണഘടന of Criminal Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing ഭരണഘടന of criminal courts in criminal proceedings.",
+    "chapter": "അധ്യായം II - ഭരണഘടന of Criminal Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 13 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 14 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 15 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 16 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 17 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 18 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 19 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 20 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 21 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 22 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 23 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 24 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 25 - Powers of Courts",
+    "simplified_text": "This വകുപ്പ് contains provisions governing powers of courts in criminal proceedings.",
+    "chapter": "അധ്യായം III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Police Officer ഉണ്ടായിരിക്കാം Require Aid",
+    "simplified_text": "Police can request help from civil authorities and citizens to maintain നിയമം and order in emergency situations.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "27",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty of Public to Aid Police Officer",
+    "simplified_text": "Citizens can be legally required to help police officers. Refusing to help without valid reason is an കുറ്റം.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "28",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Police Officer ഉണ്ടായിരിക്കാം Require Military Aid",
+    "simplified_text": "In serious situations like riots or large-scale crime, police can ask the military for help.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "29",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duties of Military When Called Out",
+    "simplified_text": "When the military is called to help maintain order, their commanding officer has the same powers as the senior police officer.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "30",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appointment and Powers of Conservators of Peace",
+    "simplified_text": "The സർക്കാർ can appoint special peace officers with police powers.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "31",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Removal of Obstruction",
+    "simplified_text": "If you deliberately interfere with a police officer, they can use reasonable force. Using excess force is illegal.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "32",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Providing Offenders with Food, Clothing and Bedding",
+    "simplified_text": "Police must provide basics (food, clothes, bedding) to arrested persons. Withholding these violates rights.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "33",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Make Rules",
+    "simplified_text": "The സർക്കാർ can create rules about police organization, equipment, and training.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "34",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്'s Power to Aid Police",
+    "simplified_text": "When necessary, magistrates can order officials and citizens to help police.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "35",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Calling Out of Guard or Posse",
+    "simplified_text": "Magistrates can call on military or armed guards to prevent serious crimes.",
+    "chapter": "അധ്യായം IV - Aid to Police/മജിസ്ട്രേറ്റ്"
+  },
+  {
+    "section_number": "36",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty of Police to Prevent Commission of Cognizable Offences",
+    "simplified_text": "Police must try to prevent serious crimes when they know they might happen.",
+    "chapter": "അധ്യായം V - Arrest"
+  },
+  {
+    "section_number": "37",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Cognizable Offences In Which Police ഉണ്ടായിരിക്കാം Interfere",
+    "simplified_text": "To prevent serious crimes, police can temporarily restrict public freedom in limited ways allowed by നിയമം.",
+    "chapter": "അധ്യായം V - Arrest"
+  },
+  {
+    "section_number": "38",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Police Officer ഇല്ല Interfere",
+    "simplified_text": "Police cannot stop people or goods without legal authority. Random checking without reason is illegal.",
+    "chapter": "അധ്യായം V - Arrest"
+  },
+  {
+    "section_number": "39",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty to Prevent Affray",
+    "simplified_text": "Police must try to stop fights and violence. They can use reasonable force to separate fighting people.",
+    "chapter": "അധ്യായം V - Arrest"
+  },
+  {
+    "section_number": "40",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Interfering With Religious Observances",
+    "simplified_text": "Police cannot interrupt religious ceremonies without good reason.",
+    "chapter": "അധ്യായം V - Arrest"
+  },
+  {
+    "section_number": "42",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty of Police Officer Making Arrest",
+    "simplified_text": "When arrested, you must be told immediately what crime and whether you can get bail.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "43",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty to Inform of Right to Consult Lawyer",
+    "simplified_text": "When arrested, you have the right to consult a lawyer and be defended. Police must inform you of this right.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "45",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditional Release of Persons Arrested",
+    "simplified_text": "For serious crimes, police can release you on your promise to appear without bail if they trust you.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "47",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വ്യക്തി Not to Be Detained More Than 24 Hours",
+    "simplified_text": "CRITICAL: You cannot be in police custody for more than 24 hours. After that, you must appear before a മജിസ്ട്രേറ്റ്.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "48",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Right to Be Brought Before മജിസ്ട്രേറ്റ്",
+    "simplified_text": "Within 24 hours of arrest, you must appear before a മജിസ്ട്രേറ്റ്. This prevents long-term secret detention.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "51",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Search of വ്യക്തി Arrested",
+    "simplified_text": "Police can search your body when arrested to find weapons or stolen goods. They must treat you with dignity.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "52",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Inspection of Genital Organ, etc.",
+    "simplified_text": "Genital inspection of women can ONLY be done by female officers with senior officer permission. This protects dignity.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "53",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of പ്രതിയാളി by Medical Practitioner",
+    "simplified_text": "Medical examination for DNA, blood tests can only be done with your consent or with Sub-Inspector's written permission.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "54",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of പ്രതിയാളി in Sexual കുറ്റം Cases",
+    "simplified_text": "For ലൈംഗിക അതിക്രമണം cases, medical examination can be done (with consent or കോടതി order) to collect തെളിവ്.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "55",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure for Conducting Examination",
+    "simplified_text": "Medical examinations must be done by qualified doctors with respect for dignity and privacy.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "56",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Record of Examination",
+    "simplified_text": "The doctor must make detailed notes about examination which can be used as കോടതി തെളിവ്.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "58",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditions Under Which a Warrant ഉണ്ടായിരിക്കാം Be Granted",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can only issue an arrest warrant if there's good reason to believe someone committed a crime.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "59",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Form and Contents of Warrant",
+    "simplified_text": "An arrest warrant must be a written രേഖ signed by മജിസ്ട്രേറ്റ്, naming you and the specific crime.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Execution of Warrant",
+    "simplified_text": "Police can execute an arrest warrant. Sometimes courts ഉണ്ടായിരിക്കാം authorize others to arrest.",
+    "chapter": "അധ്യായം VI - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Summons",
+    "simplified_text": "A summons is a legal notice telling you to appear in കോടതി. You must obey it.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Warrant",
+    "simplified_text": "A warrant is an official written order from a മജിസ്ട്രേറ്റ് ordering police to do something like arrest.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditions Under Which Summons ഉണ്ടായിരിക്കാം Be Issued",
+    "simplified_text": "Courts can issue a summons when they need a വ്യക്തി's presence in കോടതി.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditions Under Which Warrant of Arrest ഉണ്ടായിരിക്കാം Be Issued",
+    "simplified_text": "If you don't appear after getting a summons, the കോടതി issues an arrest warrant.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Mode of Service of Summons",
+    "simplified_text": "A summons must be delivered to you personally, given to an adult family member, or sent by registered mail.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Mode of Service of Warrant",
+    "simplified_text": "An arrest warrant is executed by police who must identify themselves and tell you why.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Return of Summons",
+    "simplified_text": "After delivering a summons, the process server must report back to the കോടതി confirming delivery.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Substituted Service of Summons",
+    "simplified_text": "If you cannot be found, the കോടതി can serve the summons on your agent or publish in newspaper.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Effect of Non-Service of Summons",
+    "simplified_text": "If you're never properly served, the കോടതി must send another summons before proceeding.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Attendance in Pursuance of Summons",
+    "simplified_text": "Once legally served with a summons, you must appear in കോടതി. Ignoring it leads to arrest.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Process for Compelling Appearance",
+    "simplified_text": "If you don't appear after being summoned, the കോടതി issues an arrest warrant.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditional Summons",
+    "simplified_text": "For minor matters, a മജിസ്ട്രേറ്റ് ഉണ്ടായിരിക്കാം issue a notice instead of a formal summons.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Service of Processes on Dismissed Officials",
+    "simplified_text": "സർക്കാർ officials can still be summoned and arrested for crimes like other citizens.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "74",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Issue of Process for Compelling Production of Thing",
+    "simplified_text": "Courts can order you to bring documents or തെളിവ് to കോടതി.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "75",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Search and Seize",
+    "simplified_text": "Police can search places to find crime തെളിവ്. They must follow proper procedures.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "76",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Search Warrant",
+    "simplified_text": "For most searches, police need a written warrant from a മജിസ്ട്രേറ്റ്.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "77",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "When Warrant ഉണ്ടായിരിക്കാം Be Issued",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can issue a search warrant if there's reason to believe തെളിവ് is hidden.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "78",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure for Execution of Search Warrant",
+    "simplified_text": "Search warrants are normally executed during the day. Night searches need special permission.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "79",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Search of വ്യക്തി",
+    "simplified_text": "When searching a വ്യക്തി, police must follow proper procedures. A female can only be searched by a female officer.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "80",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Seizure of Things Discovered During Search",
+    "simplified_text": "During a lawful search, police can take anything that appears to be crime തെളിവ്.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "81",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Receipt for Things Seized",
+    "simplified_text": "When police take തെളിവ്, they must give you a receipt listing everything. This prevents police from keeping your സ്വത്ത്.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "82",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Return of സ്വത്ത് Seized",
+    "simplified_text": "After the case is over, police must return seized സ്വത്ത്. They cannot keep your belongings as ശിക്ഷ.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "83",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Custody of സ്വത്ത് Seized",
+    "simplified_text": "Police must properly protect seized തെളിവ്. Loss or damage is their responsibility.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "84",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of Registers",
+    "simplified_text": "Police can examine books and records in banks and shops to find തെളിവ്.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Examine Records",
+    "simplified_text": "Police can access സർക്കാർ records to gather തെളിവ്.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "86",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Summon സാക്ഷി",
+    "simplified_text": "During investigation, police can call witnesses to give statements.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "87",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Record of Examination",
+    "simplified_text": "Police must write down or record സാക്ഷി statements. These can be used in കോടതി.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "88",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Examine the പ്രതിയാളി",
+    "simplified_text": "Police can question you during investigation. You have the right to remain silent and right to a lawyer.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "89",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Statement by the പ്രതിയാളി",
+    "simplified_text": "Your statements to police can be recorded and used in കോടതി. You have the right to a lawyer.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "90",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Seize Passport and Travel Documents",
+    "simplified_text": "Courts can take your passport to prevent you from fleeing the country.",
+    "chapter": "അധ്യായം VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "92",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Issue Notice",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can summon you and ask you to explain why you shouldn't promise to keep peace.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "94",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power of Police to Disperse",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up if they don't obey.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "95",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Bound to Maintain Peace and Good Behaviour",
+    "simplified_text": "You promise in writing to keep peace. Breaking this bond results in 没収 of the security amount.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "96",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Security for Keeping Peace",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can order you to deposit money (up to Rs. 10,000) as security that you'll keep peace.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "97",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duration of Bond",
+    "simplified_text": "A peace bond can last up to 3 years. After that, you're released unless renewed.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "98",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Discharge on Compliance",
+    "simplified_text": "If you post the required security and promise to keep peace, you're released.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Arrest for Breach of Bond",
+    "simplified_text": "If you break your peace bond, police can arrest you without a warrant.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "101",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Impose Conditions",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can add conditions to your bond, like staying away from specific people.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure After Arrest",
+    "simplified_text": "When arrested for breaking a peace bond, മജിസ്ട്രേറ്റ് hears തെളിവ് and decides.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "没収 of Bond",
+    "simplified_text": "If you violated the peace bond, the മജിസ്ട്രേറ്റ് can take your money as ശിക്ഷ.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "If you don't pay the forfeited amount, സർക്കാർ can recover it like unpaid taxes.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Definition of Good Behaviour",
+    "simplified_text": "Good behaviour means: no violence, no threats, no intimidation. Peaceful conduct required.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "106",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the peace bond order, you can appeal to the Sessions കോടതി.",
+    "chapter": "അധ്യായം VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order for Maintenance of Wife, Children, and Parents",
+    "simplified_text": "If you're not supporting your wife, kids, or parents, courts can order you to pay money monthly.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "108",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duty of Persons to Maintain",
+    "simplified_text": "You're legally obligated to support dependents if you have income and സ്വത്ത്.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "109",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Amount of Maintenance",
+    "simplified_text": "The കോടതി decides maintenance amount based on your income.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duration of Maintenance",
+    "simplified_text": "You must pay maintenance until your spouse remarries or child becomes adult.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Recovery of Maintenance",
+    "simplified_text": "If you don't pay maintenance, സർക്കാർ collects it like unpaid taxes.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Modify Order",
+    "simplified_text": "If your income changes, you can ask കോടതി to increase or decrease maintenance.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Enforcement of Order",
+    "simplified_text": "If you don't pay maintenance, your spouse/child can ask police to recover it.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Contravention of Order",
+    "simplified_text": "Not paying maintenance is a crime. You can be jailed for 3 months or fined Rs. 1000.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order to Refund Maintenance",
+    "simplified_text": "If you paid more maintenance than ordered, you can get the extra amount back.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure for Obtaining Maintenance Order",
+    "simplified_text": "To get maintenance from your spouse/parent, you apply to മജിസ്ട്രേറ്റ് with proof of need.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction of മജിസ്ട്രേറ്റ്",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് where you or your spouse lives can order maintenance.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of Witnesses",
+    "simplified_text": "The കോടതി can call witnesses to prove your spouse's income and ability to pay.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Affidavit as തെളിവ്",
+    "simplified_text": "You can give sworn statements about income instead of appearing every time.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order Continued During Appeal",
+    "simplified_text": "Even if your spouse appeals the order, you must keep paying.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order Applicable to Divorced Persons",
+    "simplified_text": "After divorce, you can still be ordered to maintain your ex-wife if she's without means.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order for Maintenance of Illegitimate Children",
+    "simplified_text": "Children born outside marriage have same maintenance rights as legitimate children.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order Based on Presumption of Paternity",
+    "simplified_text": "If you lived with a woman as her husband, കോടതി presumes you're the father.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Summon and Compel തെളിവ്",
+    "simplified_text": "കോടതി can force your employer or bank to reveal your income details.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Interim Order for Maintenance",
+    "simplified_text": "While a maintenance case is pending, കോടതി can order temporary maintenance immediately.",
+    "chapter": "അധ്യായം IX - Order for Maintenance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "A public nuisance is anything that harms or bothers the general public. Examples: blocking roads, pollution, loud noise.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "130",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "ശിക്ഷ for Public Nuisance",
+    "simplified_text": "Creating a public nuisance can get you 3 months jail and Rs. 250 പിഴ.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "131",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power of മജിസ്ട്രേറ്റ് to Suppress Nuisance",
+    "simplified_text": "A മജിസ്ട്രേറ്റ് can order you to stop creating a nuisance, like to remove encroachments.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "132",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure for Suppressing Nuisance",
+    "simplified_text": "Before taking action, മജിസ്ട്രേറ്റ് must tell you about the complaint and give you a chance.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "133",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of Complainant",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് hears from the വ്യക്തി complaining and can call witnesses.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "134",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Order on Completion of Inquiry",
+    "simplified_text": "Based on inquiry, മജിസ്ട്രേറ്റ് orders you to stop the nuisance or pay പിഴ.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "135",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Conditional Orders",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് ഉണ്ടായിരിക്കാം order you to deposit money as security to stop the nuisance.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "136",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Compliance with Order",
+    "simplified_text": "If you obey the order and stop the nuisance, the case is closed.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "137",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Breach of Order",
+    "simplified_text": "If you break the മജിസ്ട്രേറ്റ്'s nuisance order, you face 6 months jail and Rs. 500 പിഴ.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "138",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appeal Against Order",
+    "simplified_text": "If you disagree with the nuisance order, you can appeal to the Sessions കോടതി.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "139",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Issue Warrant",
+    "simplified_text": "If you ignore the nuisance order, the മജിസ്ട്രേറ്റ് can issue an arrest warrant.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "140",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Recovery of Cost",
+    "simplified_text": "If സർക്കാർ has to spend money to stop your nuisance, you pay for it.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "141",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Unlawful Assembly",
+    "simplified_text": "Gathering of 5+ people with intent to commit crime is illegal.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "142",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Dispersal of Unlawful Assembly",
+    "simplified_text": "Police can order a mob to leave and use reasonable force to break it up.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "143",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Notice of Dispersal",
+    "simplified_text": "Police must warn the crowd to leave and give them time before using force.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "144",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Impose Curfew",
+    "simplified_text": "In emergencies, a മജിസ്ട്രേറ്റ് can ban gatherings or movement in an area.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "145",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Definition of Curfew Order",
+    "simplified_text": "A curfew bans people from going out between certain hours.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "146",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Duration of Curfew Order",
+    "simplified_text": "Curfews can last days or weeks depending on the emergency.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "147",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Breach of Curfew Order",
+    "simplified_text": "Breaking curfew leads to 3 months jail and Rs. 250 പിഴ.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "148",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power of Police During Curfew",
+    "simplified_text": "During curfew, police can stop you on the street and ask where you're going.",
+    "chapter": "അധ്യായം X - Public Nuisances"
+  },
+  {
+    "section_number": "149",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power of Police to Prevent Commission of കുറ്റം",
+    "simplified_text": "Police can patrol, watch suspects, and take preventive measures to stop crimes.",
+    "chapter": "അധ്യായം XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "150",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Police Power in Respect of Suspicious Persons",
+    "simplified_text": "Police can stop and question suspicious people. You must give your name and address.",
+    "chapter": "അധ്യായം XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "151",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Detain",
+    "simplified_text": "Police can temporarily hold a suspicious വ്യക്തി, but not for more than 24 hours.",
+    "chapter": "അധ്യായം XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "152",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Information to Police Officer",
+    "simplified_text": "You can report any serious crime to police. They must file an FIR.",
+    "chapter": "അധ്യായം XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "153",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Exercise of Powers at Night",
+    "simplified_text": "Police can question suspicious persons and patrol at any time day or night.",
+    "chapter": "അധ്യായം XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "158",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Scope of Investigation",
+    "simplified_text": "Investigation must cover all areas reasonably suspected to be related to the crime.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "159",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Statements During Investigation",
+    "simplified_text": "Police can record സാക്ഷി statements during investigation for കോടതി use.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "162",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Procedure of Recording Statements",
+    "simplified_text": "Statements must be recorded following the prescribed procedure and format.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "163",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Access to Statements",
+    "simplified_text": "Investigation statements are not directly read in കോടതി but help prove lying witnesses.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "166",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Closing Report",
+    "simplified_text": "When police find no തെളിവ്, they file a closing report and the case is closed.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "168",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Investigation to Be Completed Within Specified Period",
+    "simplified_text": "Police must complete investigation within 60/90 days or get മജിസ്ട്രേറ്റ്'s permission.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "170",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Charge Sheet Contents",
+    "simplified_text": "Charge sheet must list facts, circumstances, and തെളിവ് against the പ്രതിയാളി.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "171",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Charge Sheet Submission",
+    "simplified_text": "After filing charge sheet, the case goes to the മജിസ്ട്രേറ്റ് for വിചാരണ decision.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "172",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്'s Powers on Receiving Charge Sheet",
+    "simplified_text": "മജിസ്ട്രേറ്റ് reviews charge sheet and decides whether to start വിചാരണ.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "174",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Chargesheet Filing",
+    "simplified_text": "Chargesheet must be filed within the specified time period from arrest.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "175",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Closure Report",
+    "simplified_text": "When no തെളിവ് found, police file A Form closing the investigation.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "176",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ്'s Inquiry",
+    "simplified_text": "മജിസ്ട്രേറ്റ് can inquire about the case before deciding on charges.",
+    "chapter": "അധ്യായം XII - Information to Police / Investigation"
+  },
+  {
+    "section_number": "178",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction of Criminal Courts",
+    "simplified_text": "Different courts have jurisdiction based on the type and seriousness of crime.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "179",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Territorial Jurisdiction",
+    "simplified_text": "Courts can only try crimes committed within their geographical area.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Where കുറ്റം ചെയ്യപ്പെടുക on Boundary",
+    "simplified_text": "When crime is on boundary between areas, either കോടതി can try it.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "181",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction in Maritime Offences",
+    "simplified_text": "For crimes at sea, the nearest coastal കോടതി has jurisdiction.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction in Railway Offences",
+    "simplified_text": "For crimes on trains, the കോടതി at the nearest station has jurisdiction.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction of Various Courts",
+    "simplified_text": "Various courts have jurisdiction based on കുറ്റം type and ശിക്ഷ.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "184",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Subject Matter Jurisdiction",
+    "simplified_text": "Courts can only try offences under their power under this സംഹിത.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "185",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Personal Jurisdiction",
+    "simplified_text": "Courts have power over people properly brought before them.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Some courts can only try specific types of crimes.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "Some crimes can be tried by multiple courts having concurrent power.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "188",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Changing Jurisdiction",
+    "simplified_text": "When a case is transferred, the receiving കോടതി gets jurisdiction.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Jurisdiction in Transferred Cases",
+    "simplified_text": "Transferred cases retain jurisdiction in the receiving കോടതി.",
+    "chapter": "അധ്യായം XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Who Can Initiate Proceedings",
+    "simplified_text": "Police, victims, or magistrates can start criminal cases.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "192",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Police Initiation",
+    "simplified_text": "Police start cases by filing a charge sheet (if തെളിവ്) or closure report.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "193",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Complaint Initiation",
+    "simplified_text": "Victims can file complaints directly with magistrates.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "194",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "മജിസ്ട്രേറ്റ് Initiation",
+    "simplified_text": "Magistrates can start cases on their own motion in certain circumstances.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "195",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Direction to Police",
+    "simplified_text": "Magistrates can order police to investigate specific matters.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Sanction for പ്രോസിക്യൂഷൻ",
+    "simplified_text": "Certain crimes need permission from സർക്കാർ before പ്രോസിക്യൂഷൻ.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Public Servant പ്രോസിക്യൂഷൻ",
+    "simplified_text": "Public employee crimes need special സർക്കാർ permission to prosecute.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Military Personnel",
+    "simplified_text": "Military crimes have special പ്രോസിക്യൂഷൻ procedures.",
+    "chapter": "അധ്യായം XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Form of Complaint",
+    "simplified_text": "Complaints can be oral or written, but must be recorded formally.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "202",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Recording Complaint",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് must write down the complaint in official form.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "203",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Examination of Complainant",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് questions the complainant under oath.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "205",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Dismiss Complaint",
+    "simplified_text": "If the മജിസ്ട്രേറ്റ് finds no basis, they can dismiss the complaint.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "206",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Power to Direct Investigation",
+    "simplified_text": "The മജിസ്ട്രേറ്റ് can order police to investigate the complaint.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "208",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Complaints Against Public Officers",
+    "simplified_text": "Public officer complaints have special procedures under this സംഹിത.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "209",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Frivolous Complaints",
+    "simplified_text": "Frivolous complaints can be dismissed by the മജിസ്ട്രേറ്റ്.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "210",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "Appeal Against Dismissal",
+    "simplified_text": "If a complaint is dismissed, you can appeal to a higher കോടതി.",
+    "chapter": "അധ്യായം XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 211 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 212 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 213 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 214 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 215 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 216 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 217 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 218 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 219 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 220 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 221 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 222 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 223 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "224",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 224 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 226 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 229 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 230 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 231 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 233 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 234 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 235 - Commencement of Proceedings before Magistrates",
+    "simplified_text": "This വകുപ്പ് contains provisions governing commencement of proceedings before magistrates in criminal proceedings.",
+    "chapter": "അധ്യായം XVI - Commencement of Proceedings before Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 236 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "237",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 237 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "240",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 240 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "241",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 241 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "242",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 242 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "243",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 243 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "245",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 245 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "246",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 246 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "247",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 247 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "248",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 248 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "249",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 249 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "250",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 250 - Charge",
+    "simplified_text": "This വകുപ്പ് contains provisions governing charge in criminal proceedings.",
+    "chapter": "അധ്യായം XVII - Charge"
+  },
+  {
+    "section_number": "252",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 252 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 253 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 254 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 255 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 256 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 257 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 258 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 259 - വിചാരണ before കോടതി of Session",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ before കോടതി of session in criminal proceedings.",
+    "chapter": "അധ്യായം XVIII - വിചാരണ before കോടതി of Session"
+  },
+  {
+    "section_number": "261",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 261 - വിചാരണ of Warrant Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of warrant cases in criminal proceedings.",
+    "chapter": "അധ്യായം XIX - വിചാരണ of Warrant Cases"
+  },
+  {
+    "section_number": "262",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 262 - വിചാരണ of Warrant Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of warrant cases in criminal proceedings.",
+    "chapter": "അധ്യായം XIX - വിചാരണ of Warrant Cases"
+  },
+  {
+    "section_number": "263",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 263 - വിചാരണ of Warrant Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of warrant cases in criminal proceedings.",
+    "chapter": "അധ്യായം XIX - വിചാരണ of Warrant Cases"
+  },
+  {
+    "section_number": "264",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 264 - വിചാരണ of Warrant Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of warrant cases in criminal proceedings.",
+    "chapter": "അധ്യായം XIX - വിചാരണ of Warrant Cases"
+  },
+  {
+    "section_number": "265",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 265 - വിചാരണ of Warrant Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of warrant cases in criminal proceedings.",
+    "chapter": "അധ്യായം XIX - വിചാരണ of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 266 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "267",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 267 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "268",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 268 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "269",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 269 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "270",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 270 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "271",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 271 - വിചാരണ of Summons Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing വിചാരണ of summons cases in criminal proceedings.",
+    "chapter": "അധ്യായം XX - വിചാരണ of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 272 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "273",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 273 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "274",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 274 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "275",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 275 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "276",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 276 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "277",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 277 - Summary Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing summary trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXI - Summary Trials"
+  },
+  {
+    "section_number": "278",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 278 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "279",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 279 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "280",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 280 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "281",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 281 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "282",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 282 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "283",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 283 - Judgment",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment in criminal proceedings.",
+    "chapter": "അധ്യായം XXII - Judgment"
+  },
+  {
+    "section_number": "284",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 284 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "285",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 285 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "286",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 286 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "287",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 287 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "288",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 288 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "289",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 289 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "290",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 290 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "291",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 291 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "292",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 292 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "293",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 293 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "294",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 294 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "295",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 295 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "296",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 296 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "297",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 297 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "298",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 298 - Sentence",
+    "simplified_text": "This വകുപ്പ് contains provisions governing sentence in criminal proceedings.",
+    "chapter": "അധ്യായം XXIII - Sentence"
+  },
+  {
+    "section_number": "299",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 299 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "300",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 300 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "301",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 301 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "302",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 302 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "303",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 303 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "304",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 304 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "305",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 305 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "306",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 306 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "307",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 307 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "308",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 308 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "309",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 309 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "310",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 310 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "311",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 311 - General Provisions as to Inquiries and Trials",
+    "simplified_text": "This വകുപ്പ് contains provisions governing general provisions as to inquiries and trials in criminal proceedings.",
+    "chapter": "അധ്യായം XXIV - General Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "312",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 312 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "314",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 314 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "315",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 315 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "316",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 316 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "317",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 317 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "318",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 318 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "319",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 319 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "321",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 321 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "322",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 322 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "323",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 323 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "324",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 324 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "325",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 325 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "326",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 326 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "327",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 327 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "328",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 328 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "329",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 329 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "330",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 330 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "331",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 331 - Provisions as to പ്രതിയാളി Persons of Unsound Mind",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to പ്രതിയാളി persons of unsound mind in criminal proceedings.",
+    "chapter": "അധ്യായം XXV - Provisions as to പ്രതിയാളി Persons of Unsound Mind"
+  },
+  {
+    "section_number": "332",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 332 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "333",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 333 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "334",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 334 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "335",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 335 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "336",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 336 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "337",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 337 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "338",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 338 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "339",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 339 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "340",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 340 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "341",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 341 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "342",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 342 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "343",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 343 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "344",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 344 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "345",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 345 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "346",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 346 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "347",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 347 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "348",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 348 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "349",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 349 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "350",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 350 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "351",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 351 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "352",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 352 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "353",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 353 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "355",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 355 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "356",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 356 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "358",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 358 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "359",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 359 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "360",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 360 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "361",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 361 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "362",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 362 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "363",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 363 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "364",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 364 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "365",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 365 - Provisions as to Bail and Bonds",
+    "simplified_text": "This വകുപ്പ് contains provisions governing provisions as to bail and bonds in criminal proceedings.",
+    "chapter": "അധ്യായം XXVI - Provisions as to Bail and Bonds"
+  },
+  {
+    "section_number": "366",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 366 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "367",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 367 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "368",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 368 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "369",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 369 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "370",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 370 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "371",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 371 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "373",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 373 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "375",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 375 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "376",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 376 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "377",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 377 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "379",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 379 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "380",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 380 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "381",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 381 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "382",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 382 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "383",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 383 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "384",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 384 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "385",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 385 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "386",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 386 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "387",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 387 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "388",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 388 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "390",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 390 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "391",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 391 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "392",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 392 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "393",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 393 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "394",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 394 - Judgment and Appeal",
+    "simplified_text": "This വകുപ്പ് contains provisions governing judgment and appeal in criminal proceedings.",
+    "chapter": "അധ്യായം XXVII - Judgment and Appeal"
+  },
+  {
+    "section_number": "395",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 395 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "396",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 396 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "398",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 398 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "399",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 399 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "400",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 400 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "402",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 402 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "403",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 403 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "404",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 404 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "405",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 405 - Reference and Revision",
+    "simplified_text": "This വകുപ്പ് contains provisions governing reference and revision in criminal proceedings.",
+    "chapter": "അധ്യായം XXVIII - Reference and Revision"
+  },
+  {
+    "section_number": "406",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 406 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "407",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 407 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "408",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 408 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "409",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 409 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "410",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 410 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "411",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 411 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "412",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 412 - Transfer of Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXIX - Transfer of Cases"
+  },
+  {
+    "section_number": "413",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 413 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "414",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 414 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "415",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 415 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "416",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 416 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "417",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 417 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "418",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 418 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "419",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 419 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "420",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 420 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "421",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 421 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "422",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 422 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "423",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 423 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "424",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 424 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "425",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 425 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "426",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 426 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "427",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 427 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "428",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 428 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "429",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 429 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "430",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 430 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "431",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 431 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "432",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 432 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "433",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 433 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "434",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 434 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "435",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 435 - Execution, Suspension, Remission and Commutation",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution, suspension, remission and commutation in criminal proceedings.",
+    "chapter": "അധ്യായം XXX - Execution, Suspension, Remission"
+  },
+  {
+    "section_number": "442",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 442 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "443",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 443 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "444",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 444 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "445",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 445 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "446",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 446 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "447",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 447 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "448",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 448 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "449",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 449 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "450",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 450 - Bail and Bonds (Additional)",
+    "simplified_text": "This വകുപ്പ് contains provisions governing bail and bonds (additional) in criminal proceedings.",
+    "chapter": "അധ്യായം XXXI - Bail and Bonds (Additional)"
+  },
+  {
+    "section_number": "451",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 451 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "452",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 452 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "453",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 453 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "454",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 454 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "455",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 455 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "456",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 456 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "457",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 457 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "458",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 458 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "459",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 459 - Execution of Sentences",
+    "simplified_text": "This വകുപ്പ് contains provisions governing execution of sentences in criminal proceedings.",
+    "chapter": "അധ്യായം XXXII - Execution of Sentences"
+  },
+  {
+    "section_number": "461",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 461 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "462",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 462 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "463",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 463 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "464",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 464 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "465",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 465 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "466",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 466 - Disposal of സ്വത്ത്",
+    "simplified_text": "This വകുപ്പ് contains provisions governing disposal of സ്വത്ത് in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIII - Disposal of സ്വത്ത്"
+  },
+  {
+    "section_number": "467",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 467 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "469",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 469 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "470",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 470 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "471",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 471 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "472",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 472 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "473",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 473 - Transfer of Criminal Cases",
+    "simplified_text": "This വകുപ്പ് contains provisions governing transfer of criminal cases in criminal proceedings.",
+    "chapter": "അധ്യായം XXXIV - Transfer of Criminal Cases"
+  },
+  {
+    "section_number": "474",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 474 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "475",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 475 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "476",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 476 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "477",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 477 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "478",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 478 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "479",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 479 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "480",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 480 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "481",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 481 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "483",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 483 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  },
+  {
+    "section_number": "484",
+    "law_code": "CrPC",
+    "language": "ml",
+    "title": "വകുപ്പ് 484 - Irregular Proceedings and Miscellaneous",
+    "simplified_text": "This വകുപ്പ് contains provisions governing irregular proceedings and miscellaneous in criminal proceedings.",
+    "chapter": "അധ്യായം XXXV - Irregular Proceedings / Miscellaneous"
+  }
+]

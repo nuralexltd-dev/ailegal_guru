@@ -1,0 +1,4250 @@
+[
+  {
+    "section_number": "1",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Short Title",
+    "simplified_text": "This is the official title of the new criminal procedure ਕਾਨੂੰਨ that replaced the CrPC 1973.",
+    "chapter": "I - Preliminary"
+  },
+  {
+    "section_number": "2",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Application",
+    "simplified_text": "This ਐਕਟ applies across India with specified exceptions and governs criminal procedure.",
+    "chapter": "I - Preliminary"
+  },
+  {
+    "section_number": "3",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Interpretation of Statute",
+    "simplified_text": "Courts must interpret this Code in a manner that aligns with its objectives and constitutional principles.",
+    "chapter": "I - Preliminary"
+  },
+  {
+    "section_number": "4",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Saving",
+    "simplified_text": "This ਧਾਰਾ preserves the existing jurisdictional powers of various courts.",
+    "chapter": "I - Preliminary"
+  },
+  {
+    "section_number": "5",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Definitions",
+    "simplified_text": "Key terms used throughout the BNSS are formally defined in this ਧਾਰਾ.",
+    "chapter": "I - Preliminary"
+  },
+  {
+    "section_number": "6",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸੰਵਿਧਾਨ of District Courts",
+    "simplified_text": "District Courts are established with judges appointed according to procedures.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "7",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of District ਅਦਾਲਤ",
+    "simplified_text": "The District ਅਦਾਲਤ has broad criminal jurisdiction within its territorial limits.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "8",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Territorial Jurisdiction of Criminal Courts",
+    "simplified_text": "Criminal courts have jurisdiction where the ਅਪਰਾਧ occurred.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "9",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Extension of Jurisdiction",
+    "simplified_text": "Courts can extend jurisdiction in certain circumstances involving multiple jurisdictions.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "10",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਲਜ਼ਮ Person Resident in One District Committed to Another",
+    "simplified_text": "Provisions allow for trying ਮੁਲਜ਼ਮ persons in courts other than their residential district.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "11",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ to Inquire into Commitment",
+    "simplified_text": "Proper procedures are followed when commitments are made.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "12",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Chief Metropolitan ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Metropolitan areas have specialized ਮਜਿਸਟ੍ਰੇਟ structures.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "13",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Powers of Metropolitan ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Metropolitan Magistrates have defined powers in their areas.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "14",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of Metropolitan ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Territorial jurisdiction is defined for Metropolitan Magistrates.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "15",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Determination of Place of ਅਪਰਾਧ",
+    "simplified_text": "Procedures exist for determining jurisdiction when the crime location is unclear.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "16",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ to Decide Jurisdiction",
+    "simplified_text": "Courts must verify their jurisdiction before initiating proceedings.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "17",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure if No ਅਦਾਲਤ Has Jurisdiction",
+    "simplified_text": "Transfer procedures exist when jurisdiction issues arise.",
+    "chapter": "II - ਸੰਵਿਧਾਨ of Criminal Courts"
+  },
+  {
+    "section_number": "18",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Powers of District ਅਦਾਲਤ",
+    "simplified_text": "District Courts exercise specified criminal jurisdiction.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "19",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Powers of ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Magistrates exercise jurisdiction over specified offences.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "20",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "ਮਜਿਸਟ੍ਰੇਟ jurisdiction depends on offense severity.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "21",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of ਮਜਿਸਟ੍ਰੇਟ over Offences",
+    "simplified_text": "Magistrates can try offences with limited ਸਜ਼ਾ.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "22",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure When ਅਦਾਲਤ Lacks Jurisdiction",
+    "simplified_text": "Proper procedures follow when jurisdiction is absent.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "23",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ's Powers Over Persons",
+    "simplified_text": "Courts have authority to direct persons to appear.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "24",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses",
+    "simplified_text": "ਗਵਾਹ examination is a key power of courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "25",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recording of ਸਬੂਤ",
+    "simplified_text": "Complete record of ਸਬੂਤ must be maintained.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "26",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment and Conviction",
+    "simplified_text": "Courts deliver judgment based on ਸਬੂਤ presented.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "27",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentencing",
+    "simplified_text": "Courts impose ਸਜ਼ਾ as prescribed by ਕਾਨੂੰਨ.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "28",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Powers of High ਅਦਾਲਤ",
+    "simplified_text": "High Courts have oversight powers over lower courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "29",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appellate Powers of High ਅਦਾਲਤ",
+    "simplified_text": "High Courts can review decisions of subordinate courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "30",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revisional Powers of High ਅਦਾਲਤ",
+    "simplified_text": "High Courts can revise judgments to ensure justice.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "31",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ's Power to Punish for Contempt",
+    "simplified_text": "Mechanisms exist to maintain ਅਦਾਲਤ authority.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "32",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ's Power to Award Compensation",
+    "simplified_text": "Courts provide restitution to affected persons.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "33",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ's Duty to Protect Rights",
+    "simplified_text": "Procedural safeguards are ensured by courts.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "34",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Limitation of ਅਦਾਲਤ's Powers",
+    "simplified_text": "Courts operate within defined legal boundaries.",
+    "chapter": "III - Power of Courts"
+  },
+  {
+    "section_number": "35",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "When Police May Arrest Without Warrant",
+    "simplified_text": "Under BNSS ਧਾਰਾ 35 (replacing CrPC ਧਾਰਾ 41), a police officer can arrest without a warrant in cognizable offences. Key BNSS change: The officer MUST now record reasons for arrest in writing and produce the arrested person before a ਮਜਿਸਟ੍ਰੇਟ within 24 hours. For offences punishable with less than 3 years, arrest should be avoided unless necessary -- the officer must be satisfied that the arrest is required to prevent the person from committing further offences, tampering with ਸਬੂਤ, or influencing witnesses. This provision aims to reduce unnecessary arrests.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "36",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arrest by Private Person and Procedure",
+    "simplified_text": "A private citizen (any ordinary person, not a police officer) can arrest someone if they see the person committing a non-bailable and cognizable ਅਪਰਾਧ right in front of them, or if the person is a proclaimed offender. After arresting, you must hand over the person to a police officer or take them to the nearest police station without unnecessary delay. This is similar to the old CrPC ਧਾਰਾ 43. You cannot detain the person yourself for a long time.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "37",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arrest -- How Made",
+    "simplified_text": "Under BNSS ਧਾਰਾ 37 (replacing CrPC ਧਾਰਾ 46), an arrest is made by physically touching or confining the person, unless the person surrenders voluntarily by words or actions. If the person resists arrest, the police officer can use necessary force to make the arrest. However, unnecessary force or violence is not permitted. Important: The right to cause موت کی سزا does NOT extend to offences that are not punishable with موت کی سزا or ਜੀਵਨ ਕੈਦ. A woman cannot be arrested after sunset and before sunrise except in exceptional circumstances and with the prior permission of a ਮਜਿਸਟ੍ਰੇਟ.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "38",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "No Unnecessary Restraint -- Restrictions on Handcuffing",
+    "simplified_text": "BNSS ਧਾਰਾ 38 is a NEW provision with no direct CrPC equivalent. It explicitly restricts the use of handcuffs. Handcuffs can ONLY be used on arrested persons in specific cases: (1) habitual, repeat, or proclaimed offenders, (2) persons ਮੁਲਜ਼ਮ of organised crime, terrorist acts, drug trafficking, (3) persons ਮੁਲਜ਼ਮ of illegal arms possession, ਕਤਲ, ਬਲਾਤਕਾਰ, acid attack, counterfeiting, human trafficking, or offences against the ਸੂਬਾ. In all other cases, handcuffing is prohibited. This codifies the Supreme ਅਦਾਲਤ's guidelines from previous judgments on humane treatment of arrested persons.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "39",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Search of Arrested Person",
+    "simplified_text": "When a person is arrested under a warrant (without bail provision, or where the person cannot furnish bail), the police officer can search the arrested person and safely keep all articles found on them. The search must be conducted in the presence of a respectable person of the locality. Any items found can be used as ਸਬੂਤ. A list of all seized items must be prepared and signed by the witnesses. This corresponds to CrPC ਧਾਰਾ 51.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "40",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure of Arrest and Duties of Officer Making Arrest",
+    "simplified_text": "BNSS ਧਾਰਾ 40 (replacing CrPC ਧਾਰਾ 41B/C/D) mandates strict procedures during arrest: (1) The police officer MUST wear a visible name tag/identification. (2) An arrest memo must be prepared, signed by a ਗਵਾਹ (family member or local respectable person). (3) The arrested person has the RIGHT to inform anyone of their choice about their arrest. (4) The arrest MUST be entered in the police station register within 12 hours. (5) Information about the arrest must be displayed on the police station notice board and the district/ਸੂਬਾ police website. These are safeguards against illegal detention.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "41",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Aid to Police",
+    "simplified_text": "Cooperation between agencies supports ਕਾਨੂੰਨ enforcement.",
+    "chapter": "IV - Aid to Police/ਮਜਿਸਟ੍ਰੇਟ"
+  },
+  {
+    "section_number": "42",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Aid to ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Police provide necessary support to magistrates.",
+    "chapter": "IV - Aid to Police/ਮਜਿਸਟ੍ਰੇਟ"
+  },
+  {
+    "section_number": "43",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arrest on Refusal to Give Name and Residence",
+    "simplified_text": "If a person commits or is ਮੁਲਜ਼ਮ of a non-cognizable ਅਪਰਾਧ in front of a police officer and refuses to give their name and address (or gives a false name/address), the officer can arrest them to verify their identity. Once the true name and address are ascertained, the person must be released on bond. If the correct name and address cannot be determined within 24 hours, the person must be produced before a ਮਜਿਸਟ੍ਰੇਟ. This replaces CrPC ਧਾਰਾ 42.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "44",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Pursuit of Offenders into Other Jurisdictions",
+    "simplified_text": "A police officer who is authorized to arrest a person without a warrant can chase and pursue that person across jurisdictions -- meaning into any place in India, regardless of police station or ਸੂਬਾ boundaries. This ensures that an ਮੁਲਜ਼ਮ cannot escape arrest simply by crossing into a different police jurisdiction. This replaces CrPC ਧਾਰਾ 48.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "45",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arrest How Made",
+    "simplified_text": "Arrest involves physical custody or clear indication of intention to detain.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "46",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Officer's Duty on Arrest",
+    "simplified_text": "Arrested persons must be informed of reasons for their arrest.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "47",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Person Arrested to be Taken Before ਮਜਿਸਟ੍ਰੇਟ Without Delay",
+    "simplified_text": "Under BNSS ਧਾਰਾ 47 (replacing CrPC ਧਾਰਾ 56/57), every person arrested without a warrant MUST be produced before a ਮਜਿਸਟ੍ਰੇਟ within 24 hours (excluding travel time). This is a fundamental constitutional right under ਆਰਟੀਕਲ 22 of the ਸੰਵਿਧਾਨ. The police cannot detain anyone beyond 24 hours without a ਮਜਿਸਟ੍ਰੇਟ's order. If the police fail to produce the arrested person within 24 hours, the detention becomes illegal, and the person is entitled to be released. This protects citizens from arbitrary police detention.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "48",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure After Arrest",
+    "simplified_text": "Prompt production before ਮਜਿਸਟ੍ਰੇਟ is mandatory.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "49",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Custody of Arrested Person",
+    "simplified_text": "Police custody is limited in duration and conditions.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "50",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Identification Procedures",
+    "simplified_text": "Formal identification procedures protect ਮੁਲਜ਼ਮ rights.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "51",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Medical Examination of Arrested Person",
+    "simplified_text": "Under BNSS ਧਾਰਾ 51 (replacing CrPC ਧਾਰਾ 53), when an arrested person's body may contain ਸਬੂਤ of a crime (like injuries, blood stains, DNA ਸਬੂਤ), a registered medical practitioner can examine the person at the request of a police officer (sub-inspector or above). The medical examination report must be prepared and given to the police and the arrested person. New in BNSS: For sexual offences, the examination of the ਮੁਲਜ਼ਮ must be done by a registered medical practitioner within 24 hours of arrest. The examination must be done with due regard to the dignity of the person.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "52",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Protection of Persons Arrested",
+    "simplified_text": "Protection measures ensure dignity and safety of arrested persons.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "53",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Forensic Examination",
+    "simplified_text": "Scientific ਸਬੂਤ collection follows defined procedures.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "54",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Officer's Duty to Inform",
+    "simplified_text": "ਮੌਲਿਕ ਅਧਿਕਾਰ of arrested persons are communicated.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "55",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Health and Safety of Arrested Person",
+    "simplified_text": "The person who has custody of the ਮੁਲਜ਼ਮ (whether police officer or jail authority) is legally responsible for the health and safety of the ਮੁਲਜ਼ਮ. This means the ਮੁਲਜ਼ਮ must receive proper food, water, medical care, and humane treatment while in custody. Any موت کی سزا or injury in custody can result in serious consequences for the custodial authority. This replaces CrPC ਧਾਰਾ 55A and reinforces protection against custodial violence and torture.",
+    "chapter": "IV - Arrest of Persons"
+  },
+  {
+    "section_number": "56",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Record of Arrest",
+    "simplified_text": "Complete documentation of arrest is required.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "57",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Custody and Bail",
+    "simplified_text": "Courts decide bail conditions following arrest.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "58",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Right to Know Grounds of Arrest",
+    "simplified_text": "Transparency is ensured in arrest procedures.",
+    "chapter": "V - Arrest"
+  },
+  {
+    "section_number": "59",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons",
+    "simplified_text": "Summons compel attendance at ਅਦਾਲਤ proceedings.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "60",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Issue of Summons",
+    "simplified_text": "Courts can command attendance through summons.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "61",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Service of Summons",
+    "simplified_text": "Proper service ensures effective notice.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "62",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Failure to Appear on Summons",
+    "simplified_text": "Courts can proceed with ਮੁਕੱਦਮਾ if ਮੁਲਜ਼ਮ fails to appear.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "63",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant for Arrest",
+    "simplified_text": "Warrants authorize ਕਾਨੂੰਨ enforcement to arrest.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "64",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Issue of Warrant",
+    "simplified_text": "Escalated process when summons fails.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "65",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Execution of Warrant",
+    "simplified_text": "Specific procedures govern warrant execution.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "66",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Return of Warrant",
+    "simplified_text": "Accountability for warrant execution is maintained.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "67",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons or Warrant for ਗਵਾਹ",
+    "simplified_text": "ਗਵਾਹ attendance is ensured through legal process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "68",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Form of Summons",
+    "simplified_text": "Under BNSS ਧਾਰਾ 68 (replacing CrPC ਧਾਰਾ 61), a ਅਦਾਲਤ summons must be in writing, in duplicate, signed by the presiding officer, and must bear the ਅਦਾਲਤ's seal. NEW in BNSS: Summons can now also be issued in ELECTRONIC form -- via email, SMS, or other electronic means. This is a significant modernization. The summons must specify the details of the case and the date on which the person must appear. Ignoring a ਅਦਾਲਤ summons is a punishable ਅਪਰਾਧ.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "69",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Substituted Service",
+    "simplified_text": "Alternative service methods are available.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "70",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Digital Summons",
+    "simplified_text": "Technology-enabled service is permitted.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "71",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Deemed Service",
+    "simplified_text": "Legal fiction ensures effective process.",
+    "chapter": "VI - Process to Compel Appearance"
+  },
+  {
+    "section_number": "72",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Service of Summons by Electronic Means",
+    "simplified_text": "BNSS ਧਾਰਾ 72 is a NEW provision (no CrPC equivalent). Courts can now serve summons through electronic means including SMS, email, or any other prescribed electronic mode. This is in addition to traditional physical service. This modernizes the criminal justice system, making it faster and more efficient. The electronic service is considered valid service under ਕਾਨੂੰਨ, and failure to appear after electronic service has the same consequences as ignoring a physically served summons.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "73",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons for Production of Documents",
+    "simplified_text": "Courts can compel submission of physical ਸਬੂਤ.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "74",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Search Warrant",
+    "simplified_text": "Warrants authorize search of locations.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "75",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conditions for Search Warrant",
+    "simplified_text": "Judicial authorization required for searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "76",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Contents of Search Warrant",
+    "simplified_text": "Particularity principle protects against unreasonable searches.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "77",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Execution of Search Warrant",
+    "simplified_text": "Specific procedures govern search execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "78",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Officer's Authority During Search",
+    "simplified_text": "Necessary powers ensure effective execution.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "79",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Seizure of Items",
+    "simplified_text": "ਸਬੂਤ collection follows legal procedures.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "80",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preservation of Seized Items",
+    "simplified_text": "Chain of custody is maintained.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "81",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Inspection of Seized Items",
+    "simplified_text": "Transparency in ਸਬੂਤ handling.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "82",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Return of Seized Items",
+    "simplified_text": "ਜਾਇਦਾਦ rights are respected.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "83",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Demolition or Destruction of Seized Items",
+    "simplified_text": "Provisions for items that cannot be returned.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "84",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Proclamation for Person Absconding",
+    "simplified_text": "Under BNSS ਧਾਰਾ 84 (replacing CrPC ਧਾਰਾ 82), if a person against whom an arrest warrant has been issued absconds or hides so the warrant cannot be executed, the ਅਦਾਲਤ can issue a proclamation requiring the person to appear at a specific place and time (not less than 30 days from the date of publication). The proclamation is published: (1) publicly at a conspicuous place in the person's town/village, (2) at a conspicuous place of the ਅਦਾਲਤ, and (3) on the police or ਅਦਾਲਤ website. If the person fails to appear, they can be declared a proclaimed offender, and their ਜਾਇਦਾਦ can be attached.",
+    "chapter": "VII - Processes to Compel Appearance"
+  },
+  {
+    "section_number": "85",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Officer's Authority to Search",
+    "simplified_text": "ਕਾਨੂੰਨ enforcement searches are governed by rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "86",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Seizure of Vehicles",
+    "simplified_text": "Motor vehicles are subject to seizure rules.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "87",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Seizure of Electronic Records",
+    "simplified_text": "Digital ਸਬੂਤ collection is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "88",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Digital ਸਬੂਤ",
+    "simplified_text": "Cybercrime investigation procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "89",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "CCTV and Surveillance Recordings",
+    "simplified_text": "Video ਸਬੂਤ collection is authorized.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "90",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bank Records",
+    "simplified_text": "Financial information access is regulated.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "91",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Telecom Records",
+    "simplified_text": "Communication records are accessible.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "92",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Biological Samples",
+    "simplified_text": "DNA collection procedures are specified.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "93",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Narcotic Substances",
+    "simplified_text": "Drug offences have specific seizure protocols.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "94",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "When Search Warrant May Be Issued",
+    "simplified_text": "Under BNSS ਧਾਰਾ 94 (replacing CrPC ਧਾਰਾ 93), a ਅਦਾਲਤ can issue a search warrant when: (1) a person who was ordered to produce a document/thing is not expected to comply, (2) the ਅਦਾਲਤ does not know who possesses the document/thing, or (3) a general search is needed for the purposes of an inquiry or ਮੁਕੱਦਮਾ. The search warrant authorizes a police officer to search a specified place and seize the items mentioned. NEW in BNSS: Every search under this ਧਾਰਾ must be videographed, and the electronic record must be preserved.",
+    "chapter": "VIII - Search and Seizure"
+  },
+  {
+    "section_number": "95",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sealed Covers and Containers",
+    "simplified_text": "Protective measures ensure ਸਬੂਤ integrity.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "96",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Copies of Seized Documents",
+    "simplified_text": "Documentation procedures preserve rights.",
+    "chapter": "VII - Process to Compel Production of Things"
+  },
+  {
+    "section_number": "97",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Search of Place Suspected to Contain Stolen ਜਾਇਦਾਦ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 97 (replacing CrPC ਧਾਰਾ 94), if a ਮਜਿਸਟ੍ਰੇਟ (District, Sub-Divisional, or First Class) has reason to believe that stolen ਜਾਇਦਾਦ is being stored or sold at a location, the ਮਜਿਸਟ੍ਰੇਟ can issue a warrant authorizing a police officer (above constable rank) to enter and search that place. Any ਜਾਇਦਾਦ found during the search that the officer suspects to be stolen must be seized and brought before the ਮਜਿਸਟ੍ਰੇਟ. The search must follow all procedural safeguards including videography.",
+    "chapter": "VIII - Search and Seizure"
+  },
+  {
+    "section_number": "98",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Prevention of Offences",
+    "simplified_text": "Proactive measures prevent crimes.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "99",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Require Security",
+    "simplified_text": "Magistrates can impose bail conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "100",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure for Search -- Videography Mandatory",
+    "simplified_text": "BNSS ਧਾਰਾ 100 (replacing CrPC ਧਾਰਾ 100) sets out the procedure for conducting searches. Key requirements: (1) The person in charge of the premises must allow entry on production of the warrant. (2) The search must be conducted in presence of two or more independent witnesses from the locality. (3) NEW AND MANDATORY in BNSS: The entire search process MUST be video-recorded. This is a major change from CrPC -- videography of searches is now legally mandatory, not optional. (4) A list of all seized items must be prepared and signed by the witnesses. (5) The occupant has the right to be present during the search.",
+    "chapter": "VIII - Search and Seizure"
+  },
+  {
+    "section_number": "101",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sureties for Security",
+    "simplified_text": "Third parties guarantee compliance.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "102",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Breach of Security",
+    "simplified_text": "Failure to comply has consequences.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "103",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recovery of Forfeited Amount",
+    "simplified_text": "Collection procedures are specified.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "104",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Duration of Security",
+    "simplified_text": "Time limits are imposed on conditions.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "105",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Disposal of ਜਾਇਦਾਦ Pending ਮੁਕੱਦਮਾ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 105 (replacing CrPC ਧਾਰਾ 104/451), during the pendency of a ਮੁਕੱਦਮਾ, the ਅਦਾਲਤ has the power to decide the custody and disposal of seized ਜਾਇਦਾਦ. The ਅਦਾਲਤ can: (1) keep the ਜਾਇਦਾਦ in ਅਦਾਲਤ custody, (2) return it to the rightful owner on a bond, (3) order its sale if it is perishable. The ਅਦਾਲਤ must consider competing claims and ensure ਸਬੂਤ is preserved. For vehicles seized in cases, the BNSS now enables faster release procedures by providing the ਗਾੜੀ to the registered owner on a superdari bond.",
+    "chapter": "VIII - Search and Seizure"
+  },
+  {
+    "section_number": "106",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preventive Detention",
+    "simplified_text": "Exceptional detention powers exist.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "107",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conditions of Preventive Detention",
+    "simplified_text": "Safeguards protect against abuse.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "108",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Review of Preventive Detention",
+    "simplified_text": "Judicial oversight is maintained.",
+    "chapter": "VIII - Security for Keeping Peace"
+  },
+  {
+    "section_number": "109",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Maintenance of Wife and Children",
+    "simplified_text": "Family support obligations are enforced.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "110",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Maintenance of Aged Parents",
+    "simplified_text": "Filial duty is legally required.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "111",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure for Maintenance Order",
+    "simplified_text": "ਅਦਾਲਤ-ordered support is enforceable.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "112",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Quantum of Maintenance",
+    "simplified_text": "Payments are proportionate to earning capacity.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "113",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Variation of Maintenance Order",
+    "simplified_text": "Orders are flexible to changed circumstances.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "114",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Cessation of Maintenance",
+    "simplified_text": "Orders terminate when conditions change.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "115",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Execution of Maintenance Order",
+    "simplified_text": "Enforcement mechanisms ensure compliance.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "116",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Maintenance in Cases of Desertion",
+    "simplified_text": "Protection is afforded to abandoned family.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "117",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Application for Maintenance",
+    "simplified_text": "Procedure for seeking maintenance is available.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "118",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Maintenance of Children After Divorce",
+    "simplified_text": "Child support continues post-divorce.",
+    "chapter": "IX - Order for Maintenance"
+  },
+  {
+    "section_number": "119",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Definition of Public Nuisance",
+    "simplified_text": "Common nuisances affecting community are defined.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "120",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Abatement of Public Nuisance",
+    "simplified_text": "Measures exist to eliminate nuisances.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "121",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure for Abating Public Nuisance",
+    "simplified_text": "Formal process ensures due process.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "122",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Order for Abatement",
+    "simplified_text": "Judicial authority commands removal.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "123",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Enter Premises",
+    "simplified_text": "Access is authorized for enforcement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "124",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Costs of Abatement",
+    "simplified_text": "Responsibility for expenses is assigned.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "125",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Obstruction in Abatement",
+    "simplified_text": "Interference is discouraged and penalized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "126",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Nuisance Order",
+    "simplified_text": "Remedy procedure is available.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "127",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Environmental Nuisances",
+    "simplified_text": "Pollution control is emphasized.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "128",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Noise Nuisance",
+    "simplified_text": "Acoustic pollution is controlled.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "129",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Industrial Nuisances",
+    "simplified_text": "Manufacturing operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "130",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Construction Nuisances",
+    "simplified_text": "Building operations have limitations.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "131",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Traffic and Transportation Nuisances",
+    "simplified_text": "ਗਾੜੀ operations are regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "132",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Dumping and Waste Nuisances",
+    "simplified_text": "Waste management is regulated.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "133",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Religious or Cultural Nuisances",
+    "simplified_text": "Community sensibilities are protected.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "134",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Nuisance Removal Fund",
+    "simplified_text": "Resources are managed for abatement.",
+    "chapter": "X - Public Nuisance"
+  },
+  {
+    "section_number": "135",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Information to Police About Planned ਅਪਰਾਧ",
+    "simplified_text": "Early warning enables prevention.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "136",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Report",
+    "simplified_text": "Documentation of information is maintained.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "137",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Action on Information",
+    "simplified_text": "Proactive ਕਾਨੂੰਨ enforcement is exercised.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "138",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Surveillance",
+    "simplified_text": "Monitoring is used to prevent crimes.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "139",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Under Cover Operations",
+    "simplified_text": "Infiltration techniques are authorized.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "140",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Informants",
+    "simplified_text": "Information networks are established.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "141",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Protection of Informants",
+    "simplified_text": "Confidentiality is maintained.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "142",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preventive Arrests",
+    "simplified_text": "Arrest for prevention is authorized.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "143",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Detention for Prevention",
+    "simplified_text": "Preventive detention has time limits.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "144",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Order for Maintenance of Wives, Children and Parents",
+    "simplified_text": "BNSS ਧਾਰਾ 144 (replacing CrPC ਧਾਰਾ 125) provides the right to maintenance (financial support). A ਮਜਿਸਟ੍ਰੇਟ can order a person with sufficient means to pay monthly maintenance to: (1) their wife who cannot maintain herself (this includes a divorced wife until she remarries), (2) their legitimate or illegitimate minor children, (3) their adult children who are physically or mentally unable to maintain themselves (excluding married daughters), and (4) their father or mother who cannot maintain themselves. NEW in BNSS: The ਮਜਿਸਟ੍ਰੇਟ must try to dispose of the maintenance application within 60 days of service of notice. The interim maintenance must be awarded within 60 days and final order within 90 days. This addresses the issue of long delays in maintenance cases under CrPC.",
+    "chapter": "XI - Maintenance of Wife, Children and Parents"
+  },
+  {
+    "section_number": "145",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Community Policing",
+    "simplified_text": "Cooperation with public is encouraged.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "146",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Checkpoints",
+    "simplified_text": "Traffic stops are authorized.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "147",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Random Checking",
+    "simplified_text": "Verification measures are used.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "148",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Frisking",
+    "simplified_text": "Body searches have limitations.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "149",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Verification of Identity",
+    "simplified_text": "Identity checks are authorized.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "150",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Suspicious Persons",
+    "simplified_text": "Interrogation is authorized in prevention.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "151",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Loitering",
+    "simplified_text": "Vagrancy is controlled.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "152",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police to Prevent Cognizable Offences",
+    "simplified_text": "Under BNSS ਧਾਰਾ 152 (replacing CrPC ਧਾਰਾ 149), every police officer has a DUTY to prevent cognizable offences. This is not merely a power but a legal obligation. If a police officer knows that a cognizable ਅਪਰਾਧ is about to be committed and fails to take preventive action, the officer can be held liable. This ਧਾਰਾ empowers and obligates police officers to intervene before a crime occurs, rather than only reacting after a crime has been committed. Preventive policing is a cornerstone of the criminal justice system.",
+    "chapter": "XII - Prevention of Offences"
+  },
+  {
+    "section_number": "153",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preventive Action Records",
+    "simplified_text": "Documentation ensures accountability.",
+    "chapter": "XI - Preventive Action of Police"
+  },
+  {
+    "section_number": "154",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Entry of Information in Police Record",
+    "simplified_text": "First Information Report is the starting point.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "155",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preliminary Investigation",
+    "simplified_text": "Initial inquiry precedes formal investigation.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "156",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Direction of Police Officer by ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Judicial oversight of police is maintained.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "157",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Duties of Police Officer",
+    "simplified_text": "Investigation procedures are prescribed.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "158",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Questioning of Witnesses",
+    "simplified_text": "ਗਵਾਹ statements are recorded.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "159",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Statement of ਮੁਲਜ਼ਮ",
+    "simplified_text": "Right to silence is protected.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "160",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Rules for Recording Statements",
+    "simplified_text": "Documentation procedures ensure accuracy.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "161",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses",
+    "simplified_text": "Detailed ਗਵਾਹ accounts are obtained.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "162",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Reports",
+    "simplified_text": "Findings are formally documented.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "163",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Issue Order in Urgent Cases of Nuisance or Apprehended Danger",
+    "simplified_text": "BNSS ਧਾਰਾ 163 (replacing CrPC ਧਾਰਾ 144) gives Magistrates the power to issue orders in urgent situations to prevent danger, nuisance, or disturbance of public tranquillity. This is commonly known as 'ਧਾਰਾ 144 orders' (now ਧਾਰਾ 163 under BNSS). The ਮਜਿਸਟ੍ਰੇਟ can: (1) prohibit gatherings of people, (2) restrict movement in certain areas, (3) order any preventive measure. These orders are used during riots, communal tensions, elections, epidemics, and natural disasters. The order can be in force for up to 2 months (extendable to 6 months). No order can remain in force for more than 6 months. Internet shutdowns under this provision have been controversial -- the Supreme ਅਦਾਲਤ in Anuradha Bhasin v. ਯੂਨੀਅਨ of India held that such orders must be proportionate and subject to review.",
+    "chapter": "XII - Prevention of Offences"
+  },
+  {
+    "section_number": "164",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Prohibit Carrying Arms in Procession or Mass Drill",
+    "simplified_text": "Under BNSS ਧਾਰਾ 164 (replacing CrPC ਧਾਰਾ 144A), the District ਮਜਿਸਟ੍ਰੇਟ can prohibit: (1) carrying arms (weapons) in processions, and (2) organizing or participating in mass drill or mass training with arms, when necessary for public peace. This provision is used to prevent communal and political violence, especially during processions, protests, and rallies. Violation of such orders is a punishable ਅਪਰਾਧ. The prohibition is a preventive measure and does not require that an actual breach of peace has occurred -- the apprehension of such breach is sufficient.",
+    "chapter": "XII - Prevention of Offences"
+  },
+  {
+    "section_number": "165",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Special Power of Police",
+    "simplified_text": "Extraordinary measures for special crimes.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "166",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Officer's Duty to Report",
+    "simplified_text": "Regular reporting is required.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "167",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Remand of ਮੁਲਜ਼ਮ",
+    "simplified_text": "Custody for investigation purpose is available.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "168",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail During Investigation",
+    "simplified_text": "Release before investigation conclusion is possible.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "169",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recording of Confessions",
+    "simplified_text": "Voluntary admissions are documented.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "170",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Chargesheet Preparation",
+    "simplified_text": "Formal accusation document is filed.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "171",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Investigation Conclusion",
+    "simplified_text": "Process concludes with formal outcome.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "172",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Report to ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Judicial review of investigation follows.",
+    "chapter": "XII - Information to Police"
+  },
+  {
+    "section_number": "173",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Information Regarding Commission of Cognizable Offences (FIR)",
+    "simplified_text": "BNSS ਧਾਰਾ 173 (replacing CrPC ਧਾਰਾ 154) governs the First Information Report (FIR). Any person can file an FIR about a cognizable ਅਪਰਾਧ at a police station. If given orally, the police must write it down, read it back to the informant, and get their signature. The FIR is entered into the police station's register. MAJOR BNSS CHANGES: (1) e-FIR: Information can now be given through ELECTRONIC COMMUNICATION -- meaning you can file an FIR online or via electronic means. (2) Zero FIR: The FIR must be registered regardless of the police station's jurisdiction -- it will later be transferred to the appropriate police station. (3) The informant must receive a free copy of the FIR. (4) If the police refuse to register an FIR, the informant can send the information to the Superintendent of Police who must investigate or order an investigation.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "174",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Information in Non-Cognizable Cases",
+    "simplified_text": "Under BNSS ਧਾਰਾ 174 (replacing CrPC ਧਾਰਾ 155), if someone reports a non-cognizable ਅਪਰਾਧ (minor offences where police cannot arrest without a warrant, like defamation, cheating, etc.), the Station House Officer (SHO) must: (1) record the substance of the information in the register (known as the Non-Cognizable Report or NCR), and (2) direct the informant to the ਮਜਿਸਟ੍ਰੇਟ. The police cannot investigate a non-cognizable case without the ਮਜਿਸਟ੍ਰੇਟ's written order. If two or more non-cognizable offences are linked to a cognizable ਅਪਰਾਧ, the entire case can be investigated as cognizable.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "175",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Officer's Power to Investigate Cognizable Cases",
+    "simplified_text": "Under BNSS ਧਾਰਾ 175 (replacing CrPC ਧਾਰਾ 156), the officer in charge of a police station (SHO) has the power to investigate any cognizable case within their jurisdiction WITHOUT needing a ਮਜਿਸਟ੍ਰੇਟ's order. The investigation cannot be questioned later on the ground that the officer had no power to investigate. A ਮਜਿਸਟ੍ਰੇਟ can also order such an investigation under ਧਾਰਾ 175(3). KEY BNSS CHANGE: A preliminary inquiry may be conducted within 14 days to determine whether a prima facie case exists before starting a full investigation. This applies to offences punishable with 3-7 years ਕੈਦ.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "176",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure for Investigation",
+    "simplified_text": "Under BNSS ਧਾਰਾ 176 (replacing CrPC ਧਾਰਾ 157), when a cognizable ਅਪਰਾਧ is reported, the investigating officer must: (1) proceed to the spot of the ਅਪਰਾਧ, (2) investigate the facts and circumstances of the case, (3) take measures to discover and arrest the offender. NEW in BNSS: The investigation must be completed expeditiously. For offences punishable with ਕੈਦ of 7 years or more, the scene of crime MUST be visited by a forensic expert, and the forensic report must be filed within 7 days. This makes forensic ਸਬੂਤ collection mandatory for serious offences.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "177",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Require Attendance of Witnesses",
+    "simplified_text": "Under BNSS ਧਾਰਾ 177 (replacing CrPC ਧਾਰਾ 160), the investigating police officer can issue a written order requiring any person who has knowledge about the case to appear before them for questioning. The person must be within the limits of the officer's own station or an adjoining station. Important safeguards: (1) No male person under 15 or woman shall be required to attend at any place other than their residence. (2) The police officer can visit their residence for examination. (3) The ਸੂਬਾ ਸਰਕਾਰ may allow the use of audio-video electronic means for such examination.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "178",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses by Police",
+    "simplified_text": "Under BNSS ਧਾਰਾ 178 (replacing CrPC ਧਾਰਾ 161), during investigation, the police officer can orally examine any person who may know about the case. The person examined is legally bound to answer all questions truthfully, EXCEPT questions that could incriminate them (right against self-incrimination under ਆਰਟੀਕਲ 20(3) of the ਸੰਵਿਧਾਨ). The police officer must reduce the statement to writing. KEY BNSS CHANGE: Statements may now be recorded through audio-video electronic means. The statement is not a confession and cannot be used as direct ਸਬੂਤ in ਅਦਾਲਤ, but can be used for contradicting the ਗਵਾਹ.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "179",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਪਰਾਧ Not Triable in ਅਦਾਲਤ or Cognizable",
+    "simplified_text": "Certain acts may lack prosecutable character.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "180",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Statements to Police Not to Be Signed -- Use of Statements",
+    "simplified_text": "Under BNSS ਧਾਰਾ 180 (replacing CrPC ਧਾਰਾ 162), statements made to the police during investigation must NOT be signed by the person making them. These statements cannot be used as ਸਬੂਤ in ਅਦਾਲਤ EXCEPT for one purpose: to contradict the ਗਵਾਹ if they change their story during ਮੁਕੱਦਮਾ. This is a vital safeguard because police statements are often given under pressure. However, a dying declaration or a statement under ਧਾਰਾ 179 (similar to old ਧਾਰਾ 164 CrPC -- statements before a ਮਜਿਸਟ੍ਰੇਟ) CAN be used as ਸਬੂਤ.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "181",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Exclusive Jurisdiction",
+    "simplified_text": "Certain courts alone can try offences.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "182",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Concurrent Jurisdiction",
+    "simplified_text": "More than one ਅਦਾਲਤ may try ਅਪਰਾਧ.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "183",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Investigation into Cause of موت کی سزا -- Inquest",
+    "simplified_text": "Under BNSS ਧਾਰਾ 183 (replacing CrPC ਧਾਰਾ 174), when police receive information about a موت کی سزا that is suspicious, suicidal, or caused by ਕਤਲ, accident, animal attack, or machinery, the officer must: (1) immediately inform the nearest Executive ਮਜਿਸਟ੍ਰੇਟ, (2) go to the place where the body is found, (3) conduct an inquest (investigation into the cause of موت کی سزا). NEW in BNSS: The inquest must be videographed. The body must be sent for post-mortem examination. In cases of dowry موت کی سزا (موت کی سزا within 7 years of marriage), the inquest must be conducted by an Executive ਮਜਿਸਟ੍ਰੇਟ. A post-mortem report must include photographs and/or videography of the body.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "184",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police to Inquire and Report on Suicide",
+    "simplified_text": "Under BNSS ਧਾਰਾ 184 (replacing CrPC ਧਾਰਾ 175/176), when a موت کی سزا or serious injury occurs in a workplace or labour premises, the police must investigate the cause and circumstances. This is particularly relevant for deaths in factories, construction sites, mines, etc. The police officer must prepare a report about the circumstances of the موت کی سزا/injury. If the موت کی سزا appears to be unnatural, a full investigation under ਧਾਰਾ 175 must be initiated.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "185",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Transfer of Case",
+    "simplified_text": "Jurisdiction can be shifted.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "186",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Stay of Proceedings",
+    "simplified_text": "ਮੁਕੱਦਮਾ can be temporarily halted.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "187",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Report of Police Officer -- Chargesheet",
+    "simplified_text": "BNSS ਧਾਰਾ 187 (replacing CrPC ਧਾਰਾ 173) governs the police report (chargesheet/final report). After completing investigation, the police must file a report before the ਮਜਿਸਟ੍ਰੇਟ. MAJOR BNSS CHANGES: (1) STRICT TIMELINES: Investigation must be completed within 60 days for offences punishable with 10+ years ਕੈਦ, and within 90 days for all other offences. (2) If investigation is not completed within the prescribed time, the ਮਜਿਸਟ੍ਰੇਟ may extend the period after recording reasons. (3) The chargesheet must include all documents, statements, forensic reports, and electronic ਸਬੂਤ collected. (4) The report must be filed along with all ਸਬੂਤ in electronic/digital form where possible. These timelines are meant to prevent indefinite investigation delays.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "188",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal and Discharge",
+    "simplified_text": "Dismissal can occur at various stages.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "189",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of Courts in Different Districts",
+    "simplified_text": "District-based authority is defined.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "190",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ's Authority Over Persons",
+    "simplified_text": "Personal jurisdiction is territorial.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "191",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Substitution of ਮੁਲਜ਼ਮ",
+    "simplified_text": "ਮੁਲਜ਼ਮ can be changed during proceedings.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "192",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of ਅਦਾਲਤ in Absence of ਮੁਲਜ਼ਮ",
+    "simplified_text": "ਮੁਕੱਦਮਾ in absentia is permitted.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "193",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Forensic ਸਬੂਤ Collection Mandatory for Serious Offences",
+    "simplified_text": "BNSS ਧਾਰਾ 193 is a groundbreaking NEW provision (no CrPC equivalent). For all offences punishable with 7 years or more ਕੈਦ (like ਕਤਲ, ਡਕੈਤੀ, ਬਲਾਤਕਾਰ, ਸਸਤਰ ਡਕੈਤੀ, kidnapping), it is MANDATORY for the investigating officer to: (1) Visit the crime scene with a forensic expert, (2) Collect forensic ਸਬੂਤ (DNA, fingerprints, blood samples, digital ਸਬੂਤ, etc.), (3) Send the ਸਬੂਤ to a forensic science laboratory within 7 days, (4) The forensic lab must provide its report within 30 days (extendable to 45 days with reasons). This provision significantly strengthens ਸਬੂਤ-based investigation and reduces reliance on confessions and eyewitness testimony alone.",
+    "chapter": "XIII - Information to Police and Powers to Investigate"
+  },
+  {
+    "section_number": "194",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction of Superior Courts",
+    "simplified_text": "Appellate jurisdiction is exercised.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "195",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ for Contempt of Lawful Authority of Public Servants",
+    "simplified_text": "Under BNSS ਧਾਰਾ 195 (replacing CrPC ਧਾਰਾ 195), for certain offences against public servants (contempt, false ਸਬੂਤ, offences against public justice), the ਅਦਾਲਤ can take cognizance ONLY on a written complaint by the concerned public servant or their administrative superior. This means a private person cannot directly file a case for these offences -- only the public servant can initiate ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ. This provision protects against frivolous cases while ensuring that genuine offences against public servants are properly prosecuted through official channels.",
+    "chapter": "XIV - Conditions Requisite for Initiation of Proceedings"
+  },
+  {
+    "section_number": "196",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction Determination",
+    "simplified_text": "Jurisdictional finding is made.",
+    "chapter": "XIII - Jurisdiction of Criminal Courts"
+  },
+  {
+    "section_number": "197",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conditions for Initiation",
+    "simplified_text": "Prerequisites for ਮੁਕੱਦਮਾ are defined.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "198",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Private Complaint Requirements",
+    "simplified_text": "Non-police complaints follow rules.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "199",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮਜਿਸਟ੍ਰੇਟ's Authority to Call ਸਬੂਤ",
+    "simplified_text": "Preliminary scrutiny is done.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "200",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Determination of Criminality",
+    "simplified_text": "Prima facie case assessment occurs.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "201",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination by ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Preliminary examination is conducted.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "202",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Information Sufficiency",
+    "simplified_text": "Adequate details are required.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "203",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Frivolous or Vexatious Complaint",
+    "simplified_text": "Abuse of process is prevented.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "204",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sanction for ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ",
+    "simplified_text": "Special approval is needed.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "205",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preliminary Inquiry",
+    "simplified_text": "Pre-ਮੁਕੱਦਮਾ investigation may occur.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "206",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Initiation of Proceedings Format",
+    "simplified_text": "Formal commencement procedures apply.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "207",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Jurisdiction Confirmation",
+    "simplified_text": "Authority is verified.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "208",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Competency of Complainant",
+    "simplified_text": "Standing requirements are met.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "209",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recording of Proceeding Initiation",
+    "simplified_text": "Documentation is created.",
+    "chapter": "XIV - Conditions for Initiation of Proceedings"
+  },
+  {
+    "section_number": "210",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint to ਮਜਿਸਟ੍ਰੇਟ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 210 (replacing CrPC ਧਾਰਾ 200), any person can file a criminal complaint before a ਮਜਿਸਟ੍ਰੇਟ. The complaint can be: (1) written, (2) oral (the ਮਜਿਸਟ੍ਰੇਟ will reduce it to writing), or (3) NEW in BNSS -- sent in electronic form (email, online portal, etc.). The ਮਜਿਸਟ੍ਰੇਟ examines the complainant on oath to verify the complaint. If the ਮਜਿਸਟ੍ਰੇਟ finds sufficient ground, they can: (a) issue process (summons/warrant) to the ਮੁਲਜ਼ਮ, (b) direct investigation under ਧਾਰਾ 175(3), or (c) dismiss the complaint if no prima facie case exists. This is the private complaint route -- an alternative to filing an FIR with the police.",
+    "chapter": "XVI - Complaints to Magistrates"
+  },
+  {
+    "section_number": "211",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Defined",
+    "simplified_text": "Complaint initiates criminal proceedings.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "212",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Form of Complaint",
+    "simplified_text": "Formal requirements are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "213",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Where Complaint Can Be Filed",
+    "simplified_text": "Proper venue is required.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "214",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Investigation Before Complaint Disposal",
+    "simplified_text": "Preliminary investigation is discretionary.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "215",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power to Call for Report",
+    "simplified_text": "Information can be requested.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "216",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Complainant",
+    "simplified_text": "Credibility assessment occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "217",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recording of Examination",
+    "simplified_text": "Accurate documentation is maintained.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "218",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Witnesses Examination",
+    "simplified_text": "Corroboration is sought.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "219",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Dismissal of Complaint",
+    "simplified_text": "Lack of merit leads to dismissal.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "220",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Taking Complaint on Record",
+    "simplified_text": "Formal receipt occurs.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "221",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Direction to Police",
+    "simplified_text": "Police are ordered to ਐਕਟ.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "222",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Police Investigation Report",
+    "simplified_text": "Findings are presented.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "223",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Charge -- What Must Be Stated",
+    "simplified_text": "Under BNSS ਧਾਰਾ 223 (replacing CrPC ਧਾਰਾ 211), every criminal charge framed against an ਮੁਲਜ਼ਮ must clearly ਸੂਬਾ: (1) the specific ਅਪਰਾਧ, (2) the ਧਾਰਾ of ਕਾਨੂੰਨ violated, (3) the time and place of the ਅਪਰਾਧ, (4) the person against whom the ਅਪਰਾਧ was committed, and (5) the ਜਾਇਦਾਦ involved (if any). The charge must give the ਮੁਲਜ਼ਮ clear and sufficient notice of what they are ਮੁਲਜ਼ਮ of, so they can prepare their defence. If the charge is defective (vague or unclear), it can prejudice the ਮੁਲਜ਼ਮ's right to a fair ਮੁਕੱਦਮਾ. However, a conviction is not invalidated merely because of a defective charge, unless the ਮੁਲਜ਼ਮ was actually misled or prejudiced by it.",
+    "chapter": "XVIII - Charge"
+  },
+  {
+    "section_number": "224",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Proceeding After Investigation",
+    "simplified_text": "Further action is determined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "225",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Criminal Breach of Trust Complaint",
+    "simplified_text": "Distinct procedures for certain crimes.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "226",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Criminal Intimidation Complaint",
+    "simplified_text": "Threats are properly addressed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "227",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Joinder of Charges",
+    "simplified_text": "Under BNSS ਧਾਰਾ 227 (replacing CrPC ਧਾਰਾ 219), when a person commits multiple similar offences within 12 months, up to 3 such offences can be clubbed together in one charge and tried in a single ਮੁਕੱਦਮਾ. This prevents multiplicity of trials and saves judicial time. For example, if a person committed 3 thefts in 12 months, all 3 can be tried together. However, offences of different kinds generally cannot be joined in one ਮੁਕੱਦਮਾ unless they arise from the same transaction or facts. Misjoinder of charges can be raised as a ground for appeal, but only if it causes actual prejudice to the ਮੁਲਜ਼ਮ.",
+    "chapter": "XVIII - Charge"
+  },
+  {
+    "section_number": "228",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Defamation Complaint",
+    "simplified_text": "Reputation protection is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "229",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Fee",
+    "simplified_text": "Cost recovery mechanisms may apply.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "230",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Service of Complaint Copy",
+    "simplified_text": "Due notice is given.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "231",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Custody During Complaint Processing",
+    "simplified_text": "Bail during initial stages is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "232",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit for Complaint Disposal",
+    "simplified_text": "Swift justice is aimed at.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "233",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Complaint Dismissal",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "234",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Amended Complaint",
+    "simplified_text": "Modifications are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "235",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Withdrawal of Complaint",
+    "simplified_text": "Case closure by complainant is allowed.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "236",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Anonymous Complaint",
+    "simplified_text": "Identity protection is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "237",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Through Video Conference",
+    "simplified_text": "Remote access is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "238",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Multiple Complaints",
+    "simplified_text": "Similar matters are joined.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "239",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Against Group of Persons",
+    "simplified_text": "Collective ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "240",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Supplementary Complaint",
+    "simplified_text": "Incremental information is permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "241",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Processing Timeline",
+    "simplified_text": "Duration limits are specified.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "242",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮਜਿਸਟ੍ਰੇਟ's Discretion in Complaint Matters",
+    "simplified_text": "Judgment calls are permitted.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "243",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judicial Review of Complaint Dismissal",
+    "simplified_text": "Appellate oversight exists.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "244",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Confidentiality",
+    "simplified_text": "Privacy is protected.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "245",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complainant Protection",
+    "simplified_text": "ਗਵਾਹ safety is ensured.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "246",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Framing of Charge in Sessions ਮੁਕੱਦਮਾ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 246 (replacing CrPC ਧਾਰਾ 228), in a Sessions ਮੁਕੱਦਮਾ (for serious offences triable by a Sessions ਜੱਜ), after the ਮੁਲਜ਼ਮ appears before the ਅਦਾਲਤ, the ਜੱਜ reviews the police report, ਸਬੂਤ, and hears both sides. If there is sufficient ground to presume the ਮੁਲਜ਼ਮ committed the ਅਪਰਾਧ, the ਜੱਜ frames a formal charge. The charge must specify the exact ਅਪਰਾਧ, the ਕਾਨੂੰਨ violated, and the time/place of the ਅਪਰਾਧ. If there is no sufficient ground, the ਮੁਲਜ਼ਮ is discharged under ਧਾਰਾ 247. Framing of charge is NOT equivalent to conviction -- it only means there is enough material to proceed with the ਮੁਕੱਦਮਾ.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "247",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge of ਮੁਲਜ਼ਮ in Sessions ਮੁਕੱਦਮਾ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 247 (replacing CrPC ਧਾਰਾ 227), if the Sessions ਜੱਜ, after reviewing all the material on record and hearing both sides, finds that there is NOT sufficient ground to proceed against the ਮੁਲਜ਼ਮ, the ਜੱਜ must discharge (release) the ਮੁਲਜ਼ਮ. The ਜੱਜ must record the reasons for discharge in writing. Discharge at this stage means the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ has failed to make out even a prima facie case. The ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ can challenge a discharge order by filing a revision or appeal before the High ਅਦਾਲਤ.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "248",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Assistance",
+    "simplified_text": "Legal aid is available.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "249",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Complaint Disposal Order",
+    "simplified_text": "Written decision is provided.",
+    "chapter": "XV - Complaints to Magistrates"
+  },
+  {
+    "section_number": "250",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਅਦਾਲਤ of Session ਸੰਵਿਧਾਨ",
+    "simplified_text": "Judges preside over session courts.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "251",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ for ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ in Sessions ਮੁਕੱਦਮਾ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 251 (replacing CrPC ਧਾਰਾ 231), after the charge is framed in a Sessions ਮੁਕੱਦਮਾ, the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ must present its ਸਬੂਤ by examining witnesses. NEW in BNSS: The ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ must examine its witnesses within 30 days of the charge being framed. The ਜੱਜ can allow cross-examination to be deferred. Each ਗਵਾਹ is first examined-in-chief by the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ, then cross-examined by the defence, and may be re-examined by the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ. This timeline provision aims to speed up criminal trials which previously dragged on for years.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "252",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ Procedure Before Session ਅਦਾਲਤ",
+    "simplified_text": "Formal ਮੁਕੱਦਮਾ rules apply.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "253",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Charge Framing",
+    "simplified_text": "Formal accusation precedes ਮੁਕੱਦਮਾ.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "254",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal",
+    "simplified_text": "Under BNSS ਧਾਰਾ 254 (replacing CrPC ਧਾਰਾ 232/248), if after hearing all the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ ਸਬੂਤ and the defence, the ਜੱਜ finds that there is no ਸਬੂਤ that the ਮੁਲਜ਼ਮ committed the ਅਪਰਾਧ, the ਜੱਜ must acquit the ਮੁਲਜ਼ਮ. An acquittal means the ਮੁਲਜ਼ਮ is found not guilty and is released. An acquittal order can be challenged by the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ or the victim through an appeal to the High ਅਦਾਲਤ. The principle of 'innocent until proven guilty' underlies this provision -- the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ must prove guilt beyond reasonable doubt.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "255",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ in Session ਅਦਾਲਤ ਮੁਕੱਦਮਾ",
+    "simplified_text": "Strict ਸਬੂਤ rules apply.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "256",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination in Chief",
+    "simplified_text": "Main testimony is elicited.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "257",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Cross Examination",
+    "simplified_text": "Defense challenges testimony.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "258",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Re-examination",
+    "simplified_text": "Clarification of testimony occurs.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "259",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arguments Before Session ਅਦਾਲਤ",
+    "simplified_text": "Oral submissions are made.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "260",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant ਮੁਕੱਦਮਾ -- Framing of Charge",
+    "simplified_text": "Under BNSS ਧਾਰਾ 260 (replacing CrPC ਧਾਰਾ 240), in a Warrant ਮੁਕੱਦਮਾ before a ਮਜਿਸਟ੍ਰੇਟ (for offences punishable with more than 2 years ਕੈਦ), after hearing the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ and examining the ਸਬੂਤ, if the ਮਜਿਸਟ੍ਰੇਟ is of opinion that there is ground for presuming the ਮੁਲਜ਼ਮ committed the ਅਪਰਾਧ, the ਮਜਿਸਟ੍ਰੇਟ frames a charge. The charge is read and explained to the ਮੁਲਜ਼ਮ. The ਮੁਲਜ਼ਮ is asked whether they plead guilty or claim ਮੁਕੱਦਮਾ (wish to be tried). If the ਮੁਲਜ਼ਮ pleads guilty, the ਮਜਿਸਟ੍ਰੇਟ can convict. If the ਮੁਲਜ਼ਮ claims ਮੁਕੱਦਮਾ, the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ presents its ਸਬੂਤ.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "261",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment in Session ਅਦਾਲਤ",
+    "simplified_text": "Decision is formally pronounced.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "262",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Verdict Recording",
+    "simplified_text": "Finding is documented.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "263",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment Reasons",
+    "simplified_text": "Rationale for decision is explained.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "264",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conviction in Session ਅਦਾਲਤ",
+    "simplified_text": "Guilty finding occurs.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "265",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ of Warrant Cases on Police Report",
+    "simplified_text": "Under BNSS ਧਾਰਾ 265 (replacing CrPC ਧਾਰਾ 238), in warrant cases based on a police chargesheet, when the ਮੁਲਜ਼ਮ appears before the ਮਜਿਸਟ੍ਰੇਟ, the ਮਜਿਸਟ੍ਰੇਟ must supply the ਮੁਲਜ਼ਮ with copies of: (1) the police report (chargesheet), (2) the FIR, (3) statements of witnesses recorded during investigation, (4) confessions/statements recorded under ਧਾਰਾ 179, and (5) all other documents relied upon by the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ. After reviewing these documents and hearing both sides, the ਮਜਿਸਟ੍ਰੇਟ decides whether to frame a charge or discharge the ਮੁਲਜ਼ਮ. Supplying these copies is mandatory for a fair ਮੁਕੱਦਮਾ.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "266",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal in Session ਅਦਾਲਤ",
+    "simplified_text": "Not guilty finding occurs.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "267",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence in Session ਅਦਾਲਤ",
+    "simplified_text": "ਸਜ਼ਾ is pronounced.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "268",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Hearing on Sentence",
+    "simplified_text": "Pre-sentence submissions are made.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "269",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Probation Orders",
+    "simplified_text": "Suspended sentences are imposed.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "270",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਜ਼ੁਰਮਾਨਾ Imposition",
+    "simplified_text": "Monetary penalty is authorized.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "271",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Under BNSS ਧਾਰਾ 271 (replacing CrPC ਧਾਰਾ 251), in Summons ਮੁਕੱਦਮਾ cases (for less serious offences punishable with up to 2 years ਕੈਦ), the procedure is simpler and faster. When the ਮੁਲਜ਼ਮ appears, the ਮਜਿਸਟ੍ਰੇਟ states the particulars of the ਅਪਰਾਧ and asks if the ਮੁਲਜ਼ਮ pleads guilty or wants to defend. If the ਮੁਲਜ਼ਮ pleads guilty, the ਮਜਿਸਟ੍ਰੇਟ records the plea and may convict. If the ਮੁਲਜ਼ਮ wants to defend, the ਮਜਿਸਟ੍ਰੇਟ hears the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ ਸਬੂਤ, then the defence. The ਮੁਕੱਦਮਾ must be concluded as speedily as possible -- NEW in BNSS: Summary disposal is encouraged for petty offences.",
+    "chapter": "XIX - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "272",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Contempt Powers of Session ਅਦਾਲਤ",
+    "simplified_text": "Authority over ਅਦਾਲਤ processes.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "273",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail During Session ਅਦਾਲਤ ਮੁਕੱਦਮਾ",
+    "simplified_text": "Release conditions are set.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "274",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Adjournment During Session ਮੁਕੱਦਮਾ",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuations are authorized.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "275",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Transfer of Session ਅਦਾਲਤ Case",
+    "simplified_text": "Cases may shift between judges.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "276",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision Before Session ਅਦਾਲਤ",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "277",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail During Appeal to Session ਅਦਾਲਤ",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "278",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recording of Session ਅਦਾਲਤ ਮੁਕੱਦਮਾ",
+    "simplified_text": "Documentation is comprehensive.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "279",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment Transcription",
+    "simplified_text": "Written copy is certified.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "280",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Certified Copy of Judgment",
+    "simplified_text": "Official records are available.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "281",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Apprehension Jurisdiction",
+    "simplified_text": "Higher courts hear serious matters.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "282",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Session ਅਦਾਲਤ Appeal Hearing",
+    "simplified_text": "Appellate function is exercised.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "283",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Under BNSS ਧਾਰਾ 283 (replacing CrPC ਧਾਰਾ 262/263), summary trials are designed for quick disposal of minor offences. Key features: (1) Maximum sentence is 3 months ਕੈਦ (1 month for ਧਾਰਾ 2(w) offences). (2) The ਮਜਿਸਟ੍ਰੇਟ records only the substance (summary) of ਸਬੂਤ, not detailed depositions. (3) A brief statement of reasons is recorded with the finding. (4) Summary trials can be conducted for: ਚੋਰੀ under Rs. 20,000, receiving stolen ਜਾਇਦਾਦ under Rs. 20,000, assault not causing grievous hurt, insult with intent to provoke breach of peace, and other petty offences. This enables faster disposal of minor cases.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "284",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Session ਅਦਾਲਤ Powers",
+    "simplified_text": "Authority extends to various matters.",
+    "chapter": "XVI - ਮੁਕੱਦਮਾ Before ਅਦਾਲਤ of Session"
+  },
+  {
+    "section_number": "285",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Record in Summary Trials and Appeal",
+    "simplified_text": "Under BNSS ਧਾਰਾ 285 (replacing CrPC ਧਾਰਾ 264), in summary trials, the ਮਜਿਸਟ੍ਰੇਟ must maintain a proper record including: case serial number, dates, names of complainant and ਮੁਲਜ਼ਮ, ਅਪਰਾਧ details, plea, finding, and sentence. Although the procedure is summary (simplified), proper documentation is still required. An appeal against a summary ਮੁਕੱਦਮਾ conviction lies to the Sessions ਅਦਾਲਤ. If the ਮੁਲਜ਼ਮ is sentenced to ਕੈਦ exceeding one month, the case cannot be tried summarily -- it must be tried as a regular summons or warrant case.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "286",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant Case Definition",
+    "simplified_text": "Serious crimes are warrant matters.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "287",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Framing of Charge in Warrant Case",
+    "simplified_text": "Accusation is precise.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "288",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant Case ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Detailed ਮੁਕੱਦਮਾ rules apply.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "289",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ in Warrant Case",
+    "simplified_text": "Strict rules govern admissibility.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "290",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Application for Plea Bargaining",
+    "simplified_text": "Under BNSS ਧਾਰਾ 290 (replacing CrPC ਧਾਰਾ 265B), an ਮੁਲਜ਼ਮ person can apply for plea bargaining -- a process where the ਮੁਲਜ਼ਮ agrees to plead guilty in exchange for a lesser ਸਜ਼ਾ. Conditions: (1) Available only for offences with ਕੈਦ up to 7 years. (2) NOT available for offences affecting socio-economic conditions (like corruption, food adulteration), offences against women, or offences against children below 14 years. (3) The ਮੁਲਜ਼ਮ must file a voluntary application. (4) The ਅਦਾਲਤ must be satisfied that the application is voluntary. NEW in BNSS: The scope and process remains largely the same as CrPC, but with enhanced provisions for victim compensation.",
+    "chapter": "XXIII - Plea Bargaining"
+  },
+  {
+    "section_number": "291",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment in Warrant Case",
+    "simplified_text": "Decision concludes ਮੁਕੱਦਮਾ.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "292",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conviction in Warrant Case",
+    "simplified_text": "Guilty finding is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "293",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence in Warrant Case",
+    "simplified_text": "ਸਜ਼ਾ is determined.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "294",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal in Warrant Case",
+    "simplified_text": "Not guilty finding is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "295",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal in Warrant Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "296",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail in Warrant Case",
+    "simplified_text": "Release is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "297",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "298",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge in Warrant Case",
+    "simplified_text": "Acquittal before judgment is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "299",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Withdrawal in Warrant Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "300",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Plea in Warrant Case",
+    "simplified_text": "Guilty plea is accepted.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "301",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses in Warrant Case",
+    "simplified_text": "Testimony is elicited.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "302",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arguments in Warrant Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "303",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant Case Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "304",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Warrant Case Adjournment",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuance is authorized.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "305",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit in Warrant Case",
+    "simplified_text": "Swift ਮੁਕੱਦਮਾ is ensured.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "306",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision of Warrant Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "307",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Warrant Case Provisions",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVII - ਮੁਕੱਦਮਾ of Warrant Cases"
+  },
+  {
+    "section_number": "308",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons Case Definition",
+    "simplified_text": "Minor offences are summons cases.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "309",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons Case ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Simplified ਮੁਕੱਦਮਾ process applies.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "310",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ in Summons Case",
+    "simplified_text": "Less formal rules apply.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "311",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment in Summons Case",
+    "simplified_text": "Decision concludes ਮੁਕੱਦਮਾ.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "312",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conviction in Summons Case",
+    "simplified_text": "Guilty finding is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "313",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence in Summons Case",
+    "simplified_text": "ਸਜ਼ਾ is limited.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "314",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal in Summons Case",
+    "simplified_text": "Not guilty finding is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "315",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal in Summons Case",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "316",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail in Summons Case",
+    "simplified_text": "Release is presumptive.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "317",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "318",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge in Summons Case",
+    "simplified_text": "Acquittal before judgment is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "319",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Withdrawal in Summons Case",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "320",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Plea in Summons Case",
+    "simplified_text": "Guilty plea is accepted.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "321",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses in Summons Case",
+    "simplified_text": "Testimony is elicited.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "322",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arguments in Summons Case",
+    "simplified_text": "Oral submissions occur.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "323",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons Case Record",
+    "simplified_text": "Documentation is simple.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "324",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summons Case Adjournment",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuance is authorized.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "325",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit in Summons Case",
+    "simplified_text": "Swift ਮੁਕੱਦਮਾ is ensured.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "326",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision of Summons Case",
+    "simplified_text": "Review is possible.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "327",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Summons Case Provisions",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XVIII - ਮੁਕੱਦਮਾ of Summons Cases"
+  },
+  {
+    "section_number": "328",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Definition",
+    "simplified_text": "Accelerated process for minor offences.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "329",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Eligibility",
+    "simplified_text": "Limited offences qualify.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "330",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Abbreviated process applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "331",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Minimal formality applies.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "332",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Rapid decision-making occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "333",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conviction in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Guilty finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "334",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "ਸਜ਼ਾ is minor.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "335",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Not guilty finding is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "336",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Remedy has limitations.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "337",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Release is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "338",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary Case Transfer",
+    "simplified_text": "Jurisdiction shift is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "339",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Acquittal before judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "340",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Withdrawal in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Case abandonment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "341",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Plea in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Guilty plea is accepted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "342",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Abbreviated testimony occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "343",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arguments in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Oral submissions are limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "344",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Record",
+    "simplified_text": "Basic documentation occurs.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "345",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Adjournment",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuance is restricted.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "346",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit in Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Expedited justice is ensured.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "347",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision of Summary ਮੁਕੱਦਮਾ",
+    "simplified_text": "Review is limited.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "348",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Reopening",
+    "simplified_text": "Limited grounds for reconsideration.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "349",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure for Compounding of Offences",
+    "simplified_text": "Under BNSS ਧਾਰਾ 349 (replacing CrPC ਧਾਰਾ 320), certain criminal offences can be COMPOUNDED (settled between parties). Compounding means the complainant/victim agrees to drop the case, usually because they have been compensated or reconciled with the ਮੁਲਜ਼ਮ. Two categories: (1) Offences compoundable WITHOUT ਅਦਾਲਤ permission (less serious offences like causing simple hurt, defamation, criminal trespass, mischief), (2) Offences compoundable WITH ਅਦਾਲਤ permission (more serious offences like voluntarily causing grievous hurt, ਚੋਰੀ, cheating, dishonest misappropriation). Once compounded, the ਮੁਲਜ਼ਮ is acquitted. Offences against the ਸੂਬਾ, sexual offences, and serious violent offences generally CANNOT be compounded. Compounding promotes settlement and reduces the burden on courts.",
+    "chapter": "XXIV - Compounding of Offences"
+  },
+  {
+    "section_number": "350",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ in Absence of ਮੁਲਜ਼ਮ",
+    "simplified_text": "In absentia judgment is possible.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "351",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary Trials for Traffic Violations",
+    "simplified_text": "Fast-track justice for traffic.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "352",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary Trials for Minor Offences",
+    "simplified_text": "Lesser crimes follow expedited process.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "353",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Summary ਮੁਕੱਦਮਾ Records Preservation",
+    "simplified_text": "Documentation is maintained.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "354",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment of Acquittal or Conviction",
+    "simplified_text": "Under BNSS ਧਾਰਾ 354 (replacing CrPC ਧਾਰਾ 353/354), the judgment in every criminal ਮੁਕੱਦਮਾ must be: (1) pronounced in open ਅਦਾਲਤ, (2) written in the ਅਦਾਲਤ's language, (3) contain the issues, the decision, and the reasons. If convicted, the judgment must specify the exact ਅਪਰਾਧ and the ਕਾਨੂੰਨ ਧਾਰਾ. KEY BNSS CHANGE: The judgment MUST be delivered within 30 days of the completion of arguments. Previously under CrPC, there was no such time limit, leading to long delays. If the ਮੁਲਜ਼ਮ is acquitted, the judgment must explain why the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ failed to prove the case beyond reasonable doubt. The judgment must also be uploaded on the ਅਦਾਲਤ's website.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "355",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Summary ਮੁਕੱਦਮਾ Provisions",
+    "simplified_text": "Other procedures are specified.",
+    "chapter": "XIX - Summary Trials"
+  },
+  {
+    "section_number": "356",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Order to Pay Compensation to Victim",
+    "simplified_text": "Under BNSS ਧਾਰਾ 356 (replacing CrPC ਧਾਰਾ 357), when the ਅਦਾਲਤ convicts an ਮੁਲਜ਼ਮ and imposes a ਜ਼ੁਰਮਾਨਾ, the ਅਦਾਲਤ can order that the ਜ਼ੁਰਮਾਨਾ (whole or ਭਾਗ) be paid as compensation to the victim for the loss or injury caused by the ਅਪਰਾਧ. KEY BNSS CHANGES: (1) The ਅਦਾਲਤ MUST give reasons if it chooses NOT to order compensation. (2) Victim compensation is now given greater emphasis. (3) Every ਸੂਬਾ ਸਰਕਾਰ must prepare a Victim Compensation Scheme. (4) Even if the ਮੁਲਜ਼ਮ is acquitted but the victim needs rehabilitation, the ਅਦਾਲਤ can recommend compensation from the ਸੂਬਾ scheme. This provision significantly strengthens victims' rights in the criminal justice system.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "357",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ ਮੁਕੱਦਮਾ Jurisdiction",
+    "simplified_text": "Serious matters are before high courts.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "358",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Elaborate process applies.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "359",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ Before High ਅਦਾਲਤ",
+    "simplified_text": "Stringent admissibility criteria.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "360",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Release on Probation or After Admonition",
+    "simplified_text": "Under BNSS ਧਾਰਾ 360 (replacing CrPC ਧਾਰਾ 360), the ਅਦਾਲਤ has the power to release a convicted person on probation (conditional release) instead of sentencing them to prison, if: (1) The person is 21 years or older, (2) The ਅਪਰਾਧ is punishable with ਜ਼ੁਰਮਾਨਾ only or up to 7 years ਕੈਦ, (3) The person has no previous conviction. For persons under 21, the ਅਦਾਲਤ can release them after admonition (a stern warning). The ਅਦਾਲਤ considers the character, age, health, and circumstances of the ਮੁਲਜ਼ਮ. This promotes reformation over ਸਜ਼ਾ for first-time offenders in less serious cases.",
+    "chapter": "XXV - Judgment"
+  },
+  {
+    "section_number": "361",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment by High ਅਦਾਲਤ",
+    "simplified_text": "Senior ਅਦਾਲਤ pronounces decision.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "362",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Conviction",
+    "simplified_text": "Guilty verdict is possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "363",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Acquittal",
+    "simplified_text": "Not guilty verdict is possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "364",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Sentence",
+    "simplified_text": "ਸਜ਼ਾ is determined.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "365",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Appeals",
+    "simplified_text": "Further review possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "366",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Bail",
+    "simplified_text": "Release conditions set.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "367",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Transfer",
+    "simplified_text": "Jurisdiction shift possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "368",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Revision",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "369",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Reference",
+    "simplified_text": "Consultative process exists.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "370",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Discharge",
+    "simplified_text": "Acquittal before judgment possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "371",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Plea Recording",
+    "simplified_text": "Formal statements taken.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "372",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ ਗਵਾਹ Examination",
+    "simplified_text": "Testimony elicited formally.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "373",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal from Orders Requiring Security or Refusal of Bail",
+    "simplified_text": "Under BNSS ਧਾਰਾ 373 (replacing CrPC ਧਾਰਾ 374/397), any person who is aggrieved by: (1) an order to give security for keeping peace or good behaviour, (2) an order refusing bail, or (3) an order rejecting a surety, can file an appeal to the Sessions ਅਦਾਲਤ. This provides a remedy for persons who feel the ਮਜਿਸਟ੍ਰੇਟ's order was unjust. The appeal must be filed without unnecessary delay. The appellate ਅਦਾਲਤ can confirm, reverse, or modify the order. This is an important safeguard for personal liberty, especially in bail refusal cases.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "374",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Arguments",
+    "simplified_text": "Full submissions presented.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "375",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ ਮੁਕੱਦਮਾ Adjournment",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuance possible.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "376",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Record Maintenance",
+    "simplified_text": "Complete documentation.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "377",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "378",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "High ਅਦਾਲਤ Certificate Issue",
+    "simplified_text": "Official records provided.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "379",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other High ਅਦਾਲਤ ਮੁਕੱਦਮਾ Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XX - ਮੁਕੱਦਮਾ Before High ਅਦਾਲਤ"
+  },
+  {
+    "section_number": "380",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Conviction",
+    "simplified_text": "Under BNSS ਧਾਰਾ 380 (replacing CrPC ਧਾਰਾ 374), a person convicted in a criminal ਮੁਕੱਦਮਾ has the right to appeal: (1) Conviction by a ਮਜਿਸਟ੍ਰੇਟ -- appeal to the Sessions ਅਦਾਲਤ. (2) Conviction by a Sessions/Additional Sessions ਜੱਜ -- appeal to the High ਅਦਾਲਤ. (3) Conviction by a High ਅਦਾਲਤ (extraordinary jurisdiction) -- appeal to the Supreme ਅਦਾਲਤ. There is generally no appeal against acquittal except by the ਸੂਬਾ/complainant (with leave of the ਅਦਾਲਤ). The appellate ਅਦਾਲਤ can: confirm the conviction, acquit the ਮੁਲਜ਼ਮ, reduce the sentence, or order a retrial. This right of appeal is a fundamental safeguard against miscarriage of justice.",
+    "chapter": "XXVI - Appeals"
+  },
+  {
+    "section_number": "381",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Right of Appeal",
+    "simplified_text": "Remedy is available post-conviction.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "382",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Conviction",
+    "simplified_text": "Conviction can be reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "383",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Sentence",
+    "simplified_text": "ਸਜ਼ਾ can be reviewed.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "384",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Against Order",
+    "simplified_text": "Interlocutory decisions reviewable.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "385",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Procedure of Appeal",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "386",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Grounds of Appeal",
+    "simplified_text": "Appealable issues are defined.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "387",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit for Appeal",
+    "simplified_text": "Deadline is strict.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "388",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal ਅਦਾਲਤ's Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "389",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "390",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Confirmation of Conviction on Appeal",
+    "simplified_text": "Guilty verdict stands.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "391",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal on Appeal",
+    "simplified_text": "Not guilty finding declared.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "392",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence Alteration on Appeal",
+    "simplified_text": "ਸਜ਼ਾ is adjusted.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "393",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Enhancement of Sentence on Appeal",
+    "simplified_text": "Harsher ਸਜ਼ਾ possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "394",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Reduction of Sentence on Appeal",
+    "simplified_text": "Lenient ਸਜ਼ਾ possible.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "395",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail During Appeal",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "396",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appellant's Rights",
+    "simplified_text": "Protection is afforded.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "397",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Appeal Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXI - Appeals"
+  },
+  {
+    "section_number": "398",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision by High ਅਦਾਲਤ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 398 (replacing CrPC ਧਾਰਾ 397), the High ਅਦਾਲਤ has REVISIONAL JURISDICTION -- the power to examine records of any criminal ਅਦਾਲਤ within its jurisdiction to check if the finding, sentence, or order is correct, legal, and proper. The High ਅਦਾਲਤ can: (1) confirm, reverse, or modify the order, (2) order a retrial, (3) enhance or reduce the sentence. Revision is different from appeal -- in revision, the High ਅਦਾਲਤ examines the legality and propriety, not the merits of the case in detail. A revision petition is typically filed when an appeal is not available or when there is a clear illegality or impropriety in the lower ਅਦਾਲਤ's order.",
+    "chapter": "XXVII - Revision"
+  },
+  {
+    "section_number": "399",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revisional Jurisdiction",
+    "simplified_text": "Review mechanism exists.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "400",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Grounds for Revision",
+    "simplified_text": "Reviewable issues are defined.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "401",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Application for Revision",
+    "simplified_text": "Formal review requested.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "402",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision Procedure",
+    "simplified_text": "Formal steps are required.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "403",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision ਅਦਾਲਤ's Powers",
+    "simplified_text": "Authority to reverse or affirm.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "404",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision Decision",
+    "simplified_text": "Judgment is delivered.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "405",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail During Revision",
+    "simplified_text": "Release conditions continue.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "406",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Reference by High ਅਦਾਲਤ",
+    "simplified_text": "Consultation mechanism exists.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "407",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Reference Procedure",
+    "simplified_text": "Formal process applies.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "408",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Opinion on Reference",
+    "simplified_text": "Consultative advice given.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "409",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit for Reference",
+    "simplified_text": "Deadline applies.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "410",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Multiple References",
+    "simplified_text": "Multiple consultations allowed.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "411",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Reference Finality",
+    "simplified_text": "Opinion is authoritative.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "412",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision Record",
+    "simplified_text": "Documentation is complete.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "413",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Revision Judgment Communication",
+    "simplified_text": "Decision is notified.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "414",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Revision Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXII - Reference and Revision"
+  },
+  {
+    "section_number": "416",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Execution of Sentence",
+    "simplified_text": "ਸਜ਼ਾ is implemented.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "417",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Suspension of Sentence",
+    "simplified_text": "Implementation is deferred.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "418",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Remission of Sentence",
+    "simplified_text": "ਸਜ਼ਾ is forgiven.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "419",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Commutation of Sentence",
+    "simplified_text": "ਸਜ਼ਾ is reduced.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "420",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Pardoning Power",
+    "simplified_text": "Executive clemency available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "421",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conditions for Suspension",
+    "simplified_text": "Probation rules govern.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "422",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Supervision During Suspension",
+    "simplified_text": "Probation monitoring occurs.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "423",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Breach of Suspension",
+    "simplified_text": "Breach consequences apply.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "424",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "موت کی سزا Sentence Execution",
+    "simplified_text": "Capital ਸਜ਼ਾ is formalized.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "425",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appeal in موت کی سزا Sentence",
+    "simplified_text": "Special appellate process.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "426",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Mercy Plea Procedure",
+    "simplified_text": "Last resort remedy available.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "427",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Mercy Plea Consideration",
+    "simplified_text": "Review is conducted.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "428",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Time Limit for Mercy Plea",
+    "simplified_text": "Timeline applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "429",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Notification of Execution",
+    "simplified_text": "Information is communicated.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "430",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Body Disposal After Execution",
+    "simplified_text": "Dignified handling applies.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "431",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Remission Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "432",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Commutation Authority",
+    "simplified_text": "Administrative power exercised.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "433",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Execution Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIII - Execution, Suspension, Remission, Commutation"
+  },
+  {
+    "section_number": "435",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Right to Bail",
+    "simplified_text": "Release is default position.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "436",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail Definition",
+    "simplified_text": "Condition for release.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "437",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail Amount Determination",
+    "simplified_text": "Quantum is decided.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "438",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Factors in Bail",
+    "simplified_text": "Criteria are prescribed.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "439",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail Conditions",
+    "simplified_text": "Restrictions are imposed.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "440",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sureties for Bail",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "441",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Execution of Bail Bond",
+    "simplified_text": "Formal document created.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "442",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail Bond Amount",
+    "simplified_text": "Surety amount specified.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "443",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Cancellation of Bail",
+    "simplified_text": "Release can be revoked.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "444",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Surrender on Bail Cancellation",
+    "simplified_text": "Person returns to custody.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "445",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bond Forfeiture",
+    "simplified_text": "Monetary loss results.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "446",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Recovery of Forfeited Bond",
+    "simplified_text": "Collection occurs.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "447",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge from Bail",
+    "simplified_text": "Conditions can end.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "448",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Protection of Members of Armed Forces from Arrest",
+    "simplified_text": "Under BNSS ਧਾਰਾ 448 (replacing CrPC ਧਾਰਾ 197), members of the Armed Forces (Army, Navy, Air Force, Coast Guard) and public servants acting in their official capacity are protected from ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ without prior sanction (permission) from the appropriate ਸਰਕਾਰ. The Central ਸਰਕਾਰ's sanction is required before any ਅਦਾਲਤ can take cognizance of a criminal ਅਪਰਾਧ allegedly committed by an Armed Forces member while on duty. Similarly, for other public servants (like police officers, ਸਰਕਾਰ officials), the ਸੂਬਾ or Central ਸਰਕਾਰ's sanction is needed. This protection prevents frivolous ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ of public servants for bona fide actions in discharge of duty, but has been criticized as sometimes shielding genuine offenders.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "449",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ of Judges and Public Servants",
+    "simplified_text": "Under BNSS ਧਾਰਾ 449 (replacing CrPC ਧਾਰਾ 197), Judges, Magistrates, and public servants who can only be removed with ਸਰਕਾਰ sanction are protected from criminal ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ for acts done in the discharge of official duty, unless the ਸਰਕਾਰ grants prior sanction. This means before a criminal case can proceed against a ਜੱਜ or senior public servant for official acts, the appropriate ਸਰਕਾਰ must give permission. Purpose: Protect officials from harassment through frivolous cases. However, this protection does NOT extend to acts that have no connection with official duty, or to acts done with corrupt or malicious intent.",
+    "chapter": "XXXI - Miscellaneous"
+  },
+  {
+    "section_number": "450",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Personal Bond",
+    "simplified_text": "No surety needed.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "451",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Surety Bond",
+    "simplified_text": "Third-party guarantee.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "452",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Bail Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "453",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail Appeal",
+    "simplified_text": "Remedy is available.",
+    "chapter": "XXIV - Bail and Bonds"
+  },
+  {
+    "section_number": "454",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Preliminary Inquiry",
+    "simplified_text": "Pre-ਮੁਕੱਦਮਾ investigation occurs.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "455",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Inquiry Officer Appointment",
+    "simplified_text": "Investigator is designated.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "456",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Inquiry Procedure",
+    "simplified_text": "Formal steps apply.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "457",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of Witnesses in Inquiry",
+    "simplified_text": "Testimony is recorded.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "458",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Inquiry Report",
+    "simplified_text": "Findings documented.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "459",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Post-Inquiry Action",
+    "simplified_text": "Proceedings initiated.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "460",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ Procedure",
+    "simplified_text": "Formal ਮੁਕੱਦਮਾ process.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "461",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ Commencement",
+    "simplified_text": "Proceedings begin.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "462",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Charge Recording",
+    "simplified_text": "Accusation documented.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "463",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Plea Recording",
+    "simplified_text": "Response documented.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "464",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਸਬੂਤ Presentation",
+    "simplified_text": "Proof offered.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "465",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Cross Examination",
+    "simplified_text": "Defense challenges testimony.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "466",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Arguments",
+    "simplified_text": "Submissions made.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "467",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Judgment Delivery",
+    "simplified_text": "Decision pronounced.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "468",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conviction",
+    "simplified_text": "Guilty verdict delivered.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "469",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Acquittal",
+    "simplified_text": "Not guilty verdict delivered.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "470",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Sentence",
+    "simplified_text": "ਸਜ਼ਾ determined.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "471",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Discharge",
+    "simplified_text": "Case dismissal before ਮੁਕੱਦਮਾ.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "472",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Mercy Petition -- Procedure and Timeline",
+    "simplified_text": "BNSS ਧਾਰਾ 472 is a LANDMARK NEW provision with no direct CrPC equivalent. It provides STRICT TIMELINES for mercy petitions in موت کی سزا sentence cases. Previously, mercy petitions could remain pending for years (even decades), causing extreme mental agony to موت کی سزا row convicts. Now: (1) A mercy petition to the Governor must be disposed of within 30 DAYS. (2) If rejected by the Governor, a petition to the President must be disposed of within 60 DAYS. (3) This timeline ensures that موت کی سزا row convicts are not subjected to prolonged uncertainty. The Supreme ਅਦਾਲਤ has previously held that inordinate delay in deciding mercy petitions itself constitutes a ground for commuting موت کی سزا sentence to ਜੀਵਨ ਕੈਦ. BNSS now codifies this by mandating timelines.",
+    "chapter": "XXXV - Mercy Petition"
+  },
+  {
+    "section_number": "473",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Adjournment",
+    "simplified_text": "ਮੁਕੱਦਮਾ continuance possible.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "474",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ Record",
+    "simplified_text": "Documentation complete.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "475",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Certified Copy",
+    "simplified_text": "Official record available.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "476",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਮੁਕੱਦਮਾ Duration",
+    "simplified_text": "Time limit applied.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "477",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other ਮੁਕੱਦਮਾ Provisions",
+    "simplified_text": "Other procedures specified.",
+    "chapter": "XXV - Provisions as to Inquiries and Trials"
+  },
+  {
+    "section_number": "478",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "When Bail May Be Taken in Case of Non-Bailable ਅਪਰਾਧ",
+    "simplified_text": "BNSS ਧਾਰਾ 478 (replacing CrPC ਧਾਰਾ 437) governs bail in non-bailable offences. A person ਮੁਲਜ਼ਮ of a non-bailable ਅਪਰਾਧ can be granted bail by a ਮਜਿਸਟ੍ਰੇਟ unless: (1) there are reasonable grounds to believe the person is guilty of an ਅਪਰਾਧ punishable with موت کی سزا or ਜੀਵਨ ਕੈਦ, (2) the person is likely to abscond, tamper with ਸਬੂਤ, or threaten witnesses. Special provisions: (a) A person under 16 years, a woman, or a sick/infirm person may be granted bail even in serious offences. (b) If investigation is not completed within 60 days (for offences with 10+ years ਸਜ਼ਾ) or 90 days (for other offences), the person gets DEFAULT BAIL (mandatory release). This 60/90 day default bail rule is a crucial protection under BNSS.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "479",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail in Case of Bailable ਅਪਰਾਧ",
+    "simplified_text": "Under BNSS ਧਾਰਾ 479 (replacing CrPC ਧਾਰਾ 436), bail in bailable offences is a MATTER OF RIGHT -- the police or ਅਦਾਲਤ MUST grant bail if the ਮੁਲਜ਼ਮ is ready to furnish bail. No discretion is involved. If the ਮੁਲਜ਼ਮ is indigent (too poor) and cannot furnish bail, the ਅਦਾਲਤ must release them on a personal bond without sureties. If the person is unable to furnish bail within a week, they must be deemed to have been released on bail. The police officer/ਅਦਾਲਤ cannot refuse bail in bailable offences under any circumstances -- this is an absolute right of the ਮੁਲਜ਼ਮ.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "479A",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Conditions for Grant of Bail in Certain Cases",
+    "simplified_text": "BNSS ਧਾਰਾ 479A imposes additional conditions for bail in serious cases (ਜੀਵਨ ਕੈਦ or موت کی سزا penalty offences). The ਅਦਾਲਤ MUST: (1) give the Public Prosecutor (ਸਰਕਾਰ lawyer) an opportunity to be heard before granting bail, (2) consider the criminal history of the ਮੁਲਜ਼ਮ, (3) assess the risk of absconding, (4) evaluate the possibility of ਸਬੂਤ tampering. For offences involving organized crime, terrorism, NDPS ਐਕਟ, PMLA (money laundering), and similar serious offences, the bail conditions are even more stringent. This provision balances the ਮੁਲਜ਼ਮ's right to liberty with society's interest in ensuring justice is not defeated.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "480",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Maximum Period for Which Undertrial Prisoner Can Be Detained",
+    "simplified_text": "BNSS ਧਾਰਾ 480 (replacing CrPC ਧਾਰਾ 436A) provides a crucial safeguard for undertrial prisoners. If an undertrial has been in jail for HALF the maximum sentence prescribed for the ਅਪਰਾਧ (e.g., if maximum is 10 years, then after 5 years in jail as undertrial), the ਅਦਾਲਤ MUST release them on personal bond. Exceptions: This does not apply to offences punishable with موت کی سزا. NEW in BNSS: For first-time offenders ਮੁਲਜ਼ਮ of offences with up to 7 years ਕੈਦ, if they have served ONE-THIRD of the maximum sentence as undertrial, they must be released on bail. This provision addresses the crisis of prolonged undertrial incarceration in India.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "481",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Appearance by Counsel",
+    "simplified_text": "Legal representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "482",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Anticipatory Bail -- Direction for Grant of Bail",
+    "simplified_text": "BNSS ਧਾਰਾ 482 (replacing CrPC ਧਾਰਾ 438) provides for ANTICIPATORY BAIL -- pre-arrest bail. If a person reasonably believes they may be arrested for a non-bailable ਅਪਰਾਧ, they can apply to the High ਅਦਾਲਤ or Sessions ਅਦਾਲਤ for anticipatory bail BEFORE arrest. The ਅਦਾਲਤ considers: (1) nature and gravity of the accusation, (2) the applicant's background, (3) possibility of fleeing, (4) whether the accusation is motivated by malice. BNSS CHANGES: The anticipatory bail application must be disposed of within 30 days. The ਅਦਾਲਤ may impose conditions such as: cooperating with investigation, not leaving India without permission, not tampering with ਸਬੂਤ, and not making inducements to witnesses. Anticipatory bail protects against malicious and politically motivated arrests.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "483",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bail After Conviction -- Bail Pending Appeal",
+    "simplified_text": "Under BNSS ਧਾਰਾ 483 (replacing CrPC ਧਾਰਾ 389), a person who has been convicted and sentenced to ਕੈਦ can apply for bail pending appeal (suspension of sentence). The appellate ਅਦਾਲਤ considers: (1) the nature of the ਅਪਰਾਧ, (2) the length of sentence imposed, (3) the grounds of appeal and their prima facie merit, (4) the likelihood of the appeal being heard soon. The ਅਦਾਲਤ can grant bail with conditions. Generally, if the sentence is 3 years or less and the appeal has merit, bail is granted. For longer sentences, the ਅਦਾਲਤ exercises greater scrutiny. Bail pending appeal is not a matter of right -- it is at the ਅਦਾਲਤ's discretion.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "484",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "ਗਵਾਹ Examination",
+    "simplified_text": "Testimony procedures prescribed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "485",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Examination of ਮੁਲਜ਼ਮ",
+    "simplified_text": "Self-testimony possible.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "486",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bond of ਮੁਲਜ਼ਮ and Sureties",
+    "simplified_text": "Under BNSS ਧਾਰਾ 486 (replacing CrPC ਧਾਰਾ 441), when a person is granted bail, they must execute a bond (a written undertaking) for a specified sum of money, promising to: (1) appear before the ਅਦਾਲਤ/police on all dates, (2) continue attending until directed otherwise. If bail is granted with sureties, one or more sureties must also sign bonds. The surety must be a person of means (able to pay the bond amount if the ਮੁਲਜ਼ਮ absconds). If the bond amount is excessive, the ਮੁਲਜ਼ਮ can apply to the ਅਦਾਲਤ to reduce it. The ਅਦਾਲਤ should not set bail amounts so high as to make it impossible for the ਮੁਲਜ਼ਮ to get out of jail -- bail should not become a tool of ਸਜ਼ਾ.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "487",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Cancellation of Bail",
+    "simplified_text": "Under BNSS ਧਾਰਾ 487 (replacing CrPC ਧਾਰਾ 437(5)/439(2)), a ਅਦਾਲਤ that granted bail can also cancel it. Bail may be cancelled when: (1) the ਮੁਲਜ਼ਮ misuses bail to tamper with ਸਬੂਤ, threaten witnesses, or obstruct justice, (2) the ਮੁਲਜ਼ਮ is likely to abscond, (3) the ਮੁਲਜ਼ਮ commits another ਅਪਰਾਧ while on bail, (4) the ਮੁਲਜ਼ਮ does not appear in ਅਦਾਲਤ on dates, (5) in cases of serious offences (10+ years or life), if new material shows the ਮੁਲਜ਼ਮ is likely guilty. Bail cancellation is not automatic -- the ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ must file an application showing valid grounds. The ਮੁਲਜ਼ਮ must be given a hearing before bail is cancelled.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "488",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power of High ਅਦਾਲਤ or Sessions ਅਦਾਲਤ to Grant Bail",
+    "simplified_text": "Under BNSS ਧਾਰਾ 488 (replacing CrPC ਧਾਰਾ 439), the High ਅਦਾਲਤ and Sessions ਅਦਾਲਤ have wide powers to grant bail even in non-bailable offences. They can: (1) grant bail to any ਮੁਲਜ਼ਮ in custody, (2) reduce the bail amount set by lower courts/police, (3) impose conditions on bail, (4) cancel bail already granted. The High ਅਦਾਲਤ and Sessions ਅਦਾਲਤ exercise this power as a constitutional safeguard of personal liberty under ਆਰਟੀਕਲ 21. Generally, 'bail is the rule, jail is the exception' -- courts should lean towards granting bail unless there are compelling reasons not to. The Supreme ਅਦਾਲਤ's guidelines in Siddharth v. ਸੂਬਾ of UP (2021) and Satender Kumar Antil v. CBI (2022) on bail reform are relevant here.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "489",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Interpretation of ਸਬੂਤ",
+    "simplified_text": "Meanings are determined.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "490",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Burden of Proof",
+    "simplified_text": "Guilt beyond reasonable doubt.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "491",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Bond to Comply with Conditions of Bail",
+    "simplified_text": "Under BNSS ਧਾਰਾ 491 (replacing CrPC ਧਾਰਾ 437/438 conditions), when bail is granted, the ਅਦਾਲਤ can impose conditions including: (1) regular attendance before the ਅਦਾਲਤ, (2) not leaving the jurisdiction without permission, (3) surrendering passport, (4) not contacting or intimidating witnesses, (5) not committing any ਅਪਰਾਧ, (6) reporting to the police station at specified intervals, (7) cooperating with the investigation, (8) any other condition the ਅਦਾਲਤ deems fit. Violation of bail conditions can lead to cancellation of bail. NEW in BNSS: Electronic monitoring as a bail condition is contemplated -- such as wearing an ankle monitor or location tracking via mobile phone.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "492",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Default Bail -- Release on Expiry of Investigation Period",
+    "simplified_text": "BNSS ਧਾਰਾ 492 (replacing the proviso to CrPC ਧਾਰਾ 167(2)) codifies the right to DEFAULT BAIL (also called statutory bail or compulsive bail). If the police do not file a chargesheet within: (1) 60 DAYS for offences punishable with موت کی سزا, ਜੀਵਨ ਕੈਦ, or 10+ years ਕੈਦ, or (2) 90 DAYS for all other offences, then the ਮੁਲਜ਼ਮ MUST be released on bail if they apply. This is an INDEFEASIBLE RIGHT -- the ਅਦਾਲਤ cannot refuse it. The right arises on the expiry of the period and must be exercised before the chargesheet is filed. Once the chargesheet is filed (even after the period), the default bail right is lost. This is one of the most important safeguards against indefinite police custody without charge.",
+    "chapter": "XXXIII - Bail and Bonds"
+  },
+  {
+    "section_number": "493",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Presumption of Innocence",
+    "simplified_text": "Default position is not guilty.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "494",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Right to Remain Silent",
+    "simplified_text": "Non-cooperation allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "495",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Privilege Against Self-Incrimination",
+    "simplified_text": "Compulsion not allowed.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "496",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Counsel Right",
+    "simplified_text": "Legal representation available.",
+    "chapter": "XXVI - Miscellaneous"
+  },
+  {
+    "section_number": "497",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Saving of Existing ਕਾਨੂੰਨ",
+    "simplified_text": "Prior enactments unaffected.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "498",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "General Saving",
+    "simplified_text": "Broad continuity preserved.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "499",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Repeal of CrPC",
+    "simplified_text": "Old ਕਾਨੂੰਨ is superseded.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "500",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Pending Proceedings",
+    "simplified_text": "Old matters proceed under old ਕਾਨੂੰਨ.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "501",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Pending Appeals",
+    "simplified_text": "Old appeals proceed.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "502",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Pending Revisions",
+    "simplified_text": "Old revisions proceed.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "503",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Transitional Provisions",
+    "simplified_text": "Bridge provisions apply.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "504",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Power of ਸਰਕਾਰ",
+    "simplified_text": "Administrative authority defined.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "505",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Rule Making Power",
+    "simplified_text": "Subordinate legislation authorized.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "506",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Publication of Rules",
+    "simplified_text": "Public notice given.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "507",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Effective Date",
+    "simplified_text": "Implementation date specified.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "508",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Amendment Power",
+    "simplified_text": "Future changes possible.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "509",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Gazette Notification",
+    "simplified_text": "Official publication.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "510",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Other Supplementary Provisions",
+    "simplified_text": "Other rules specified.",
+    "chapter": "XXVII - Supplementary Provisions"
+  },
+  {
+    "section_number": "511",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Short Title",
+    "simplified_text": "ਕਾਨੂੰਨ name confirmed.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "512",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Extent",
+    "simplified_text": "Geographical scope defined.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "513",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Commencement",
+    "simplified_text": "Effective date established.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "514",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Interpretation",
+    "simplified_text": "Construction methodology.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "515",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Schedules",
+    "simplified_text": "Supplementary information.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "516",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Forms",
+    "simplified_text": "Format requirements.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "517",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Rules and Regulations",
+    "simplified_text": "Subordinate regulations.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "518",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Notifications",
+    "simplified_text": "Official announcements.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "519",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Gazette Publication",
+    "simplified_text": "Official publication medium.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "520",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Prior Proceedings",
+    "simplified_text": "Historical cases managed.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "521",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Amendments",
+    "simplified_text": "Modification process.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "522",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Repeal",
+    "simplified_text": "Supersession confirmed.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "523",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Continuity",
+    "simplified_text": "Seamless transition.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "524",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Saving Clause",
+    "simplified_text": "Safeguards specified.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "525",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Construction",
+    "simplified_text": "Broad interpretation approach.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "526",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Reference",
+    "simplified_text": "Updated citations used.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "527",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Authority",
+    "simplified_text": "Powers conferred.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "528",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Inherent Powers of High ਅਦਾਲਤ",
+    "simplified_text": "BNSS ਧਾਰਾ 528 (replacing CrPC ਧਾਰਾ 482) preserves the INHERENT POWERS of the High ਅਦਾਲਤ. These are extraordinary powers that exist independently of any specific statutory provision. The High ਅਦਾਲਤ can use inherent powers to: (1) give effect to any order under BNSS, (2) prevent abuse of the process of any ਅਦਾਲਤ, (3) secure the ends of justice. Common uses: quashing FIRs (e.g., in matrimonial disputes settled between parties), quashing criminal proceedings that are frivolous or vexatious, and transferring cases. The Supreme ਅਦਾਲਤ has held that these powers must be exercised sparingly and with caution. The landmark case of ਸੂਬਾ of Haryana v. Bhajan Lal (1992) laid down guidelines for when FIRs can be quashed under this ਧਾਰਾ.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "529",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Finality",
+    "simplified_text": "Supreme statute.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "530",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Electronic ਸਬੂਤ and Communication",
+    "simplified_text": "BNSS ਧਾਰਾ 530 is a TRANSFORMATIVE NEW provision (no CrPC equivalent). It comprehensively enables the use of electronic/digital means throughout the criminal justice process. Key features: (1) All trials, inquiries, and proceedings can be conducted electronically. (2) Summons, warrants, and notices can be served electronically (via email, SMS, etc.). (3) Communication between ਅਦਾਲਤ, ਪ੍ਰਾਸੀਕਿਊਸ਼ਨ, police, ਮੁਲਜ਼ਮ, and witnesses can be through electronic means. (4) Electronic records are treated as documents under BNSS. (5) FIRs can be filed electronically. (6) Chargesheets can be filed in digital format. (7) ਸਬੂਤ can be presented in electronic form. This provision modernizes India's criminal justice system and was partly inspired by the digital practices adopted during the COVID-19 pandemic.",
+    "chapter": "XXXVI - Miscellaneous"
+  },
+  {
+    "section_number": "531",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Comprehensive Scope",
+    "simplified_text": "All-encompassing coverage.",
+    "chapter": "XXVIII - Final Provisions"
+  },
+  {
+    "section_number": "532",
+    "law_code": "BNSS",
+    "language": "pa",
+    "title": "Audio-Video Recording of ਮੁਕੱਦਮਾ Proceedings",
+    "simplified_text": "BNSS ਧਾਰਾ 532 is a SIGNIFICANT NEW provision (no CrPC equivalent). It mandates that for offences punishable with 7 years or more ਕੈਦ, ALL ਮੁਕੱਦਮਾ proceedings -- including ਗਵਾਹ examination, ਸਬੂਤ recording, and arguments -- should PREFERABLY be recorded through audio-video electronic means. KEY IMPLICATIONS: (1) This creates a verifiable record of what happened in ਅਦਾਲਤ, reducing disputes about ਅਦਾਲਤ proceedings. (2) It enhances transparency and accountability in the judicial process. (3) It helps appellate courts review ਮੁਕੱਦਮਾ proceedings more effectively. (4) ਸੂਬਾ Governments can extend this to all proceedings. (5) This provision complements the mandatory videography of searches (ਧਾਰਾ 100) and forensic ਸਬੂਤ collection (ਧਾਰਾ 193). Together, these provisions push India's criminal justice system toward comprehensive digital documentation.",
+    "chapter": "XXXVI - Miscellaneous"
+  }
+]

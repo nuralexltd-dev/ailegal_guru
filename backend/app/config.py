@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     ANTHROPIC_TRANSLATION_MODEL: str = "claude-haiku-4-5-20251001"
     OPENAI_API_KEY: str = ""
     OPENAI_MODEL: str = "gpt-4o-mini"
+    OPENAI_BASE_URL: str = ""  # Set to "http://localhost:11434/v1" for Ollama
     OPENAI_EMBEDDING_MODEL: str = "text-embedding-3-small"
     JWT_SECRET_KEY: str = "dev-secret-key-change-in-production"
     JWT_ALGORITHM: str = "HS256"
@@ -16,6 +17,9 @@ class Settings(BaseSettings):
     LIVEKIT_API_KEY: str = ""
     LIVEKIT_API_SECRET: str = ""
     LIVEKIT_URL: str = "ws://localhost:7880"
+    FIREBASE_API_KEY: str = ""
+    UPLOAD_DIR: str = "uploads"
+    MAX_UPLOAD_SIZE_MB: int = 10
     APP_ENV: str = "development"
     APP_DEBUG: bool = True
     FRONTEND_URL: str = "http://localhost:5173"

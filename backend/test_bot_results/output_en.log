@@ -1,0 +1,61 @@
+================================================================================
+  AI LEGAL GURU — MULTI-LANGUAGE CHATBOT VALIDATION
+  19 questions × 1 languages = 19 tests
+  Started: 2026-03-17 16:36:55
+================================================================================
+
+── English (en) ──
+  ✓ [  1/19] BNS                  ( 25.5s)
+  ✓ [  2/19] IPC                  ( 19.6s)
+  ✓ [  3/19] CONSTITUTION         ( 26.4s)
+  ✓ [  4/19] CrPC                 ( 26.3s)
+  ✓ [  5/19] BNSS                 ( 25.1s)
+  ✓ [  6/19] MVA                  ( 22.2s)
+  ✓ [  7/19] TPA                  ( 22.2s)
+  ✓ [  8/19] RERA                 ( 24.6s)
+  ✓ [  9/19] BSA                  ( 39.1s)
+  ✓ [ 10/19] IT_ACT               ( 27.8s)
+  ✓ [ 11/19] CONSUMER_PROTECTION  ( 45.4s)
+  ✓ [ 12/19] DV_ACT               ( 31.4s)
+  ✓ [ 13/19] NI_ACT               ( 29.9s)
+  ✓ [ 14/19] ARBITRATION          ( 26.4s)
+  ✓ [ 15/19] LABOUR_CODES         ( 41.4s)
+  ✓ [ 16/19] POCSO                ( 41.6s)
+  ✓ [ 17/19] SC_ST_ACT            ( 50.2s)
+  ✓ [ 18/19] HINDU_MARRIAGE       ( 37.8s)
+  ✓ [ 19/19] GENERAL              ( 31.8s)
+
+================================================================================
+  RESULTS BY LANGUAGE
+================================================================================
+  English      (en): 19/19 ████████████████████ 100.0%
+
+================================================================================
+  RESULTS BY LAW CODE
+================================================================================
+  BNS                   :  1/ 1 (100.0%) ✓ ALL PASS
+  IPC                   :  1/ 1 (100.0%) ✓ ALL PASS
+  CONSTITUTION          :  1/ 1 (100.0%) ✓ ALL PASS
+  CrPC                  :  1/ 1 (100.0%) ✓ ALL PASS
+  BNSS                  :  1/ 1 (100.0%) ✓ ALL PASS
+  MVA                   :  1/ 1 (100.0%) ✓ ALL PASS
+  TPA                   :  1/ 1 (100.0%) ✓ ALL PASS
+  RERA                  :  1/ 1 (100.0%) ✓ ALL PASS
+  BSA                   :  1/ 1 (100.0%) ✓ ALL PASS
+  IT_ACT                :  1/ 1 (100.0%) ✓ ALL PASS
+  CONSUMER_PROTECTION   :  1/ 1 (100.0%) ✓ ALL PASS
+  DV_ACT                :  1/ 1 (100.0%) ✓ ALL PASS
+  NI_ACT                :  1/ 1 (100.0%) ✓ ALL PASS
+  ARBITRATION           :  1/ 1 (100.0%) ✓ ALL PASS
+  LABOUR_CODES          :  1/ 1 (100.0%) ✓ ALL PASS
+  POCSO                 :  1/ 1 (100.0%) ✓ ALL PASS
+  SC_ST_ACT             :  1/ 1 (100.0%) ✓ ALL PASS
+  HINDU_MARRIAGE        :  1/ 1 (100.0%) ✓ ALL PASS
+  GENERAL               :  1/ 1 (100.0%) ✓ ALL PASS
+
+================================================================================
+  OVERALL: 19/19 PASSED (100.0%)
+  Finished: 2026-03-17 16:47:08
+================================================================================
+
+  Saved to test_bot_results/all_languages_results.json
