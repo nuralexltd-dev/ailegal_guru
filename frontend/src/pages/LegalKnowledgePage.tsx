@@ -4,6 +4,7 @@ import { Search, Filter, ChevronLeft, ChevronRight, Scale, X, SlidersHorizontal 
 import { useTranslation } from 'react-i18next';
 import { getSections, getCategories } from '../services/api';
 import { useLanguageStore } from '../store/languageStore';
+import { logCustomEvent } from '../services/firebase';
 import type { LegalSection, Category, PaginatedResponse } from '../types';
 import { LAW_CODES } from '../utils/constants';
 import { CardSkeleton } from '../components/ui/Skeleton';
@@ -52,6 +53,10 @@ export default function LegalKnowledgePage() {
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
+    // GA4: Track search queries with law code filter and language
+    if (search.trim()) {
+      logCustomEvent('search', { search_term: search, law_code: lawCode || 'All', language });
+    }
     updateParam('search', search);
   };
 

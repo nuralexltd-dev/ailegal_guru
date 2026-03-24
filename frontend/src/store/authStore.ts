@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import type { User } from '../types';
 import { getMe, login as apiLogin, register as apiRegister, googleLogin as apiGoogleLogin } from '../services/api';
-import { signInWithGoogle } from '../services/firebase';
+import { signInWithGoogle, logCustomEvent, setAnalyticsUserId } from '../services/firebase';
 
 interface AuthState {
   user: User | null;
@@ -24,6 +24,8 @@ export const useAuthStore = create<AuthState>((set) => ({
     localStorage.setItem('access_token', tokens.access_token);
     localStorage.setItem('refresh_token', tokens.refresh_token);
     const user = await getMe();
+    setAnalyticsUserId(user.id?.toString() ?? null); // GA4: Associate user ID
+    logCustomEvent('login', { method: 'email' }); // GA4: Log email login
     set({ user, isAuthenticated: true });
   },
 
@@ -32,6 +34,8 @@ export const useAuthStore = create<AuthState>((set) => ({
     localStorage.setItem('access_token', tokens.access_token);
     localStorage.setItem('refresh_token', tokens.refresh_token);
     const user = await getMe();
+    setAnalyticsUserId(user.id?.toString() ?? null);
+    logCustomEvent('sign_up', { method: 'email' }); // GA4: Log new user registration
     set({ user, isAuthenticated: true });
   },
 
@@ -41,10 +45,14 @@ export const useAuthStore = create<AuthState>((set) => ({
     localStorage.setItem('access_token', tokens.access_token);
     localStorage.setItem('refresh_token', tokens.refresh_token);
     const user = await getMe();
+    setAnalyticsUserId(user.id?.toString() ?? null);
+    logCustomEvent('login', { method: 'google' }); // GA4: Log Google sign-in
     set({ user, isAuthenticated: true });
   },
 
   logout: () => {
+    logCustomEvent('logout'); // GA4: Log logout event
+    setAnalyticsUserId(null); // GA4: Clear user ID
     localStorage.removeItem('access_token');
     localStorage.removeItem('refresh_token');
     set({ user: null, isAuthenticated: false });
@@ -55,6 +63,7 @@ export const useAuthStore = create<AuthState>((set) => ({
     set({ loading: true });
     try {
       const user = await getMe();
+      setAnalyticsUserId(user.id?.toString() ?? null);
       set({ user, isAuthenticated: true, loading: false });
     } catch {
       localStorage.removeItem('access_token');

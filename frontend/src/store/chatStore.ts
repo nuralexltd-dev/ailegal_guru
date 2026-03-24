@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import type { ChatSession, ChatMessage } from '../types';
 import type { ChatResponsePayload } from '../services/api';
 import { createChatSession, getChatSession, sendChatMessage, sendDocumentMessage, deleteChatSession } from '../services/api';
+import { logCustomEvent } from '../services/firebase';
 
 interface ChatState {
   sessions: ChatSession[];
@@ -84,6 +85,12 @@ export const useChatStore = create<ChatState>((set, get) => ({
     set((s) => ({ messages: [...s.messages, userMsg], sending: true }));
     try {
       const response = await sendChatMessage(currentSession.id, message, language);
+      // GA4: Track text chat message with session context
+      logCustomEvent('chat_message_sent', {
+        session_id: currentSession.id,
+        language,
+        message_length: message.length,
+      });
       const assistantMsg = enrichAssistantMsg(response);
       set((s) => ({
         messages: [
@@ -113,6 +120,13 @@ export const useChatStore = create<ChatState>((set, get) => ({
     set((s) => ({ messages: [...s.messages, userMsg], sending: true }));
     try {
       const response = await sendDocumentMessage(currentSession.id, file, message || 'Please analyze this document', language);
+      // GA4: Track document upload in chat with file metadata
+      logCustomEvent('chat_document_sent', {
+        session_id: currentSession.id,
+        language: language || 'en',
+        file_name: file.name,
+        mime_type: file.type,
+      });
       const assistantMsg = enrichAssistantMsg(response);
       set((s) => ({
         messages: [

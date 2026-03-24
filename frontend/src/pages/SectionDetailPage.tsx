@@ -4,6 +4,7 @@ import { ArrowLeft, Scale, Shield, BookOpen, Gavel, ArrowRightLeft, Tag, Chevron
 import { useTranslation } from 'react-i18next';
 import { getSection } from '../services/api';
 import { useLanguageStore } from '../store/languageStore';
+import { logCustomEvent } from '../services/firebase';
 import type { LegalSection } from '../types';
 import { SectionDetailSkeleton } from '../components/ui/Skeleton';
 
@@ -17,7 +18,18 @@ export default function SectionDetailPage() {
   useEffect(() => {
     if (!id) return;
     setLoading(true);
-    getSection(id, language).then(setSection).catch(() => {}).finally(() => setLoading(false));
+    getSection(id, language).then((s) => {
+      setSection(s);
+      // GA4: Track section detail view with law code metadata
+      if (s) {
+        logCustomEvent('select_content', {
+          content_type: 'legal_section',
+          item_id: s.id,
+          law_code: s.law_code,
+          section_number: s.section_number,
+        });
+      }
+    }).catch(() => {}).finally(() => setLoading(false));
   }, [id, language]);
 
   if (loading) return <SectionDetailSkeleton />;

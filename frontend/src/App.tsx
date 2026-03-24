@@ -15,8 +15,10 @@ import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import NotFoundPage from './pages/NotFoundPage';
 import AdminPage from './pages/AdminPage';
+import AdminLoginPage from './pages/AdminLoginPage';
 import { useAuthStore } from './store/authStore';
 import { useLanguageStore } from './store/languageStore';
+import { usePageViewTracking } from './hooks/useAnalytics';
 
 function DraggableFab() {
   const [pos, setPos] = useState({ x: 0, y: 0 });
@@ -121,6 +123,12 @@ function DraggableFab() {
   );
 }
 
+/** Invisible component that logs page_view + screen_view on every route change. */
+function AnalyticsTracker() {
+  usePageViewTracking();
+  return null;
+}
+
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
   if (!isAuthenticated) {
@@ -128,6 +136,17 @@ function ProtectedRoute({ children }: { children: React.ReactNode }) {
   }
   return <>{children}</>;
 }
+
+function AdminProtectedRoute({ children }: { children: React.ReactNode }) {
+  const { isAuthenticated, user } = useAuthStore();
+  if (!isAuthenticated || !user?.is_admin) {
+    const loginPath = isAdminDomain ? '/login' : '/admin/login';
+    return <Navigate to={loginPath} replace />;
+  }
+  return <>{children}</>;
+}
+
+const isAdminDomain = window.location.hostname.startsWith('adminlegalguru');
 
 export default function App() {
   const loadUser = useAuthStore((s) => s.loadUser);
@@ -142,13 +161,33 @@ export default function App() {
     document.documentElement.dir = direction;
   }, [language, direction]);
 
+  // Admin-only app on adminlegalguru.xappy.io
+  if (isAdminDomain) {
+    return (
+      <ErrorBoundary>
+        <ToastProvider>
+          <BrowserRouter>
+            <AnalyticsTracker />
+            <Routes>
+              <Route path="/login" element={<AdminLoginPage />} />
+              <Route path="/" element={<AdminProtectedRoute><AdminPage /></AdminProtectedRoute>} />
+              <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
+          </BrowserRouter>
+        </ToastProvider>
+      </ErrorBoundary>
+    );
+  }
+
   return (
     <ErrorBoundary>
       <ToastProvider>
         <BrowserRouter>
+          <AnalyticsTracker />
           <Routes>
             {/* Admin — standalone layout, no site header/footer */}
-            <Route path="/admin/*" element={<ProtectedRoute><AdminPage /></ProtectedRoute>} />
+            <Route path="/admin/login" element={<AdminLoginPage />} />
+            <Route path="/admin/*" element={<AdminProtectedRoute><AdminPage /></AdminProtectedRoute>} />
 
             {/* Public site */}
             <Route element={<PageLayout />}>

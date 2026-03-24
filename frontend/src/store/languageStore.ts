@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import i18n from '../i18n/config';
 import { SUPPORTED_LANGUAGES, type LanguageCode } from '../i18n/config';
+import { logCustomEvent, setAnalyticsUserProperties } from '../services/firebase';
 
 interface LanguageState {
   language: LanguageCode;
@@ -31,6 +32,9 @@ export const useLanguageStore = create<LanguageState>((set) => ({
     i18n.changeLanguage(code);
     document.documentElement.lang = code;
     document.documentElement.dir = dir;
+    // GA4: Track language change and set user property for segmentation
+    logCustomEvent('language_changed', { language: code });
+    setAnalyticsUserProperties({ app_language: code });
     set({ language: code, direction: dir });
   },
 }));
