@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     LIVEKIT_API_SECRET: str = ""
     LIVEKIT_URL: str = "ws://localhost:7880"
     FIREBASE_API_KEY: str = ""
+    APPLE_BUNDLE_ID: str = "com.mibirizer.legalguru"
+    FIREBASE_SERVICE_ACCOUNT_PATH: str = ""
     UPLOAD_DIR: str = "uploads"
     MAX_UPLOAD_SIZE_MB: int = 10
     APP_ENV: str = "development"

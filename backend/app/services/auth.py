@@ -1,5 +1,8 @@
 import logging
+import secrets
 import httpx
+import jwt as pyjwt
+from jwt import PyJWKClient
 from fastapi import HTTPException, status
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
@@ -8,6 +11,11 @@ from app.models.user import User
 from app.schemas.auth import UserRegister, UserLogin
 from app.core.security import hash_password, verify_password, create_access_token, create_refresh_token, decode_token
 from app.config import get_settings
+
+# Apple's JWKS endpoint for verifying Sign in with Apple identity tokens
+APPLE_JWKS_URL = "https://appleid.apple.com/auth/keys"
+APPLE_ISSUER = "https://appleid.apple.com"
+_apple_jwk_client = PyJWKClient(APPLE_JWKS_URL, cache_keys=True)
 
 logger = logging.getLogger(__name__)
 
@@ -97,6 +105,65 @@ class AuthService:
         except Exception as e:
             logger.error(f"Google login DB error for {email}: {e}")
             raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail="Login failed. Please try again.")
+
+    async def apple_login(self, id_token: str, full_name: str | None = None):
+        """Verify Apple identity token (JWT) and create/login user.
+
+        Apple signs the identity token with RS256. We fetch Apple's public keys
+        from their JWKS endpoint to verify the signature, issuer, and audience.
+        """
+        try:
+            # Fetch the signing key from Apple's JWKS
+            signing_key = _apple_jwk_client.get_signing_key_from_jwt(id_token)
+
+            # Decode and verify the token
+            payload = pyjwt.decode(
+                id_token,
+                signing_key.key,
+                algorithms=["RS256"],
+                issuer=APPLE_ISSUER,
+                audience=self.settings.APPLE_BUNDLE_ID,
+                options={"verify_exp": True},
+            )
+        except pyjwt.ExpiredSignatureError:
+            raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Apple token expired")
+        except pyjwt.InvalidTokenError as e:
+            logger.error(f"Apple token verification failed: {e}")
+            raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid Apple token")
+
+        email = payload.get("email")
+        if not email:
+            raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Email not found in Apple token")
+
+        # Apple only sends the name on the very first sign-in
+        name = full_name or email.split("@")[0]
+
+        try:
+            result = await self.db.execute(select(User).where(User.email == email))
+            user = result.scalar_one_or_none()
+
+            if not user:
+                user = User(
+                    email=email,
+                    hashed_password=hash_password(secrets.token_hex(32)),
+                    full_name=name,
+                )
+                self.db.add(user)
+                try:
+                    await self.db.flush()
+                except IntegrityError:
+                    await self.db.rollback()
+                    result = await self.db.execute(select(User).where(User.email == email))
+                    user = result.scalar_one_or_none()
+                    if not user:
+                        raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail="Login failed")
+
+            return self._create_tokens(user)
+        except HTTPException:
+            raise
+        except Exception as e:
+            logger.error(f"Apple login DB error for {email}: {e}")
+            raise HTTPException(status_code=status.HTTP_500_INTERNAL_SERVER_ERROR, detail="Login failed")
 
     def _create_tokens(self, user: User):
         return {

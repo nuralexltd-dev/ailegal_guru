@@ -5,7 +5,7 @@ from app.database import get_db
 from app.dependencies import get_current_user
 from app.models.user import User
 from app.models.device_token import DeviceToken
-from app.schemas.auth import UserRegister, UserLogin, TokenResponse, TokenRefresh, UserOut, GoogleAuth
+from app.schemas.auth import UserRegister, UserLogin, TokenResponse, TokenRefresh, UserOut, GoogleAuth, AppleAuth
 from app.schemas.device_token import DeviceTokenRegister, DeviceTokenOut
 from app.services.auth import AuthService
 
@@ -25,6 +25,12 @@ async def login(body: UserLogin, db: AsyncSession = Depends(get_db)):
 @router.post("/google", response_model=TokenResponse)
 async def google_login(body: GoogleAuth, db: AsyncSession = Depends(get_db)):
     return await AuthService(db).google_login(body.id_token)
+
+
+@router.post("/apple", response_model=TokenResponse)
+async def apple_login(body: AppleAuth, db: AsyncSession = Depends(get_db)):
+    """Sign in with Apple — verify the Apple identity token (JWT) and create/login user."""
+    return await AuthService(db).apple_login(body.id_token, body.full_name)
 
 
 @router.post("/refresh", response_model=TokenResponse)
