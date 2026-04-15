@@ -1,7 +1,7 @@
 import re
 from sqlalchemy import select, or_, func
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
+from sqlalchemy.orm import selectinload, load_only
 from app.models.legal_section import LegalSection
 from app.services.embedding import generate_embedding, translate_to_english, translate_to_language
 
@@ -111,6 +111,36 @@ class RAGService:
     def __init__(self, db: AsyncSession):
         self.db = db
 
+    def _base_query(self):
+        """Base LegalSection query without hydrating the pgvector embedding payload."""
+        return (
+            select(LegalSection)
+            .options(
+                load_only(
+                    LegalSection.id,
+                    LegalSection.law_code,
+                    LegalSection.section_number,
+                    LegalSection.title,
+                    LegalSection.description,
+                    LegalSection.simplified_text,
+                    LegalSection.punishment,
+                    LegalSection.is_bailable,
+                    LegalSection.is_cognizable,
+                    LegalSection.bns_equivalent,
+                    LegalSection.ipc_equivalent,
+                    LegalSection.chapter,
+                    LegalSection.search_vector,
+                    LegalSection.amended_on,
+                    LegalSection.is_repealed,
+                    LegalSection.repealed_on,
+                    LegalSection.superseded_by,
+                    LegalSection.amendment_notes,
+                    LegalSection.created_at,
+                ),
+                selectinload(LegalSection.case_laws),
+            )
+        )
+
     def analyze_query(self, message: str) -> dict:
         """Parse user message to extract section numbers, law codes, and search terms."""
         message_lower = message.lower().strip()
@@ -174,8 +204,7 @@ class RAGService:
 
             if conditions:
                 query = (
-                    select(LegalSection)
-                    .options(selectinload(LegalSection.case_laws))
+                    self._base_query()
                     .where(or_(*conditions))
                     .limit(max_sections)
                 )
@@ -209,8 +238,7 @@ class RAGService:
                     conditions.append(LegalSection.section_number == sec_num)
             if conditions:
                 query = (
-                    select(LegalSection)
-                    .options(selectinload(LegalSection.case_laws))
+                    self._base_query()
                     .where(or_(*conditions))
                     .limit(max_sections)
                 )
@@ -225,8 +253,7 @@ class RAGService:
             try:
                 query_embedding = await generate_embedding(english_message)
                 query = (
-                    select(LegalSection)
-                    .options(selectinload(LegalSection.case_laws))
+                    self._base_query()
                     .where(LegalSection.embedding.is_not(None))
                     .order_by(LegalSection.embedding.cosine_distance(query_embedding))
                     .limit(max_sections)
@@ -248,8 +275,7 @@ class RAGService:
             ts_query_str = " & ".join(ts_terms)
             try:
                 query = (
-                    select(LegalSection)
-                    .options(selectinload(LegalSection.case_laws))
+                    self._base_query()
                     .where(
                         LegalSection.search_vector.op("@@")(
                             func.to_tsquery("english", ts_query_str)
@@ -280,8 +306,7 @@ class RAGService:
         if analysis["search_terms"]:
             title_query = "%" + "%".join(analysis["search_terms"][:3]) + "%"
             query = (
-                select(LegalSection)
-                .options(selectinload(LegalSection.case_laws))
+                self._base_query()
                 .where(LegalSection.title.ilike(title_query))
             )
             if analysis["law_codes"]:
@@ -301,8 +326,7 @@ class RAGService:
                 ts_query_str = " | ".join(raw_terms[:5])  # OR matching for broader results
                 try:
                     query = (
-                        select(LegalSection)
-                        .options(selectinload(LegalSection.case_laws))
+                        self._base_query()
                         .where(
                             LegalSection.search_vector.op("@@")(
                                 func.to_tsquery("english", ts_query_str)

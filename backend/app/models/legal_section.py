@@ -30,7 +30,7 @@ class LegalSection(Base):
     ipc_equivalent: Mapped[str | None] = mapped_column(String(50))
     chapter: Mapped[str | None] = mapped_column(String(255))
     search_vector = mapped_column(TSVECTOR)
-    embedding = mapped_column(Vector(768), nullable=True)
+    embedding = mapped_column(Vector(1536), nullable=True)
     amended_on: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     is_repealed: Mapped[bool] = mapped_column(Boolean, default=False, server_default="false")
     repealed_on: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
