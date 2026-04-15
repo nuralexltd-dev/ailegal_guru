@@ -8,7 +8,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 from app.models.chat import ChatSession, ChatMessage
 from app.models.document_template import DocumentTemplate
-from app.core.openai_client import get_openai_client, LEGAL_SYSTEM_PROMPT
+from app.core.openai_client import get_openai_client, get_llm_model, LEGAL_SYSTEM_PROMPT
 from app.services.rag import RAGService
 from app.config import get_settings
 
@@ -235,7 +235,7 @@ class ChatService:
             logger.warning(f"[LLM] Removed repetitions: {len(text)} -> {len(result)} chars")
         return result
 
-    async def send_message(self, session_id: UUID, user_message: str, language: str = "en", document_context: str | None = None):
+    async def send_message(self, session_id: UUID, user_message: str, language: str = "en", document_context: str | None = None, analysis_mode: str | None = None):
         import time as _time
         _t_start = _time.time()
 
@@ -302,7 +302,37 @@ class ChatService:
             })
 
         # Inject uploaded document text for analysis
-        if document_context:
+        if document_context and analysis_mode == "case_analysis":
+            messages.append({
+                "role": "system",
+                "content": (
+                    "--- UPLOADED CASE DOCUMENT ---\n\n"
+                    + document_context
+                    + "\n\n--- END OF CASE DOCUMENT ---\n\n"
+                    "The user has uploaded a case document for STRATEGIC LITIGATION ANALYSIS. "
+                    "Analyze it thoroughly against Indian law and provide a comprehensive JSON object with these fields:\n\n"
+                    "1. \"case_summary\": 2-3 paragraph summary of the case facts, claims, and parties\n"
+                    "2. \"case_type\": type of case — \"Criminal\"/\"Civil\"/\"Consumer\"/\"Family\"/\"Property\"/\"Labour\"/\"Constitutional\"\n"
+                    "3. \"parties\": brief description like \"State vs Rajesh Kumar\" or \"Petitioner vs Respondent\"\n"
+                    "4. \"win_probability\": integer 0-100 estimating the likelihood of success based on facts, evidence, and precedents\n"
+                    "5. \"sub_scores\": {\"legal_merit\": 0-10, \"evidence_strength\": 0-10, \"precedent_support\": 0-10, \"procedural_compliance\": 0-10}\n"
+                    "6. \"strong_points\": [list of strengths and favorable aspects]\n"
+                    "7. \"weak_points\": [list of weaknesses, vulnerabilities, or gaps]\n"
+                    "8. \"improvement_suggestions\": [specific suggestions to improve drafting and presentation]\n"
+                    "9. \"strengthening_strategies\": [actionable strategies to strengthen the case]\n"
+                    "10. \"relevant_sections\": [{\"law_code\": \"...\", \"section_number\": \"...\", \"title\": \"...\"}]\n"
+                    "11. \"risk_assessment\": \"Strong\" or \"Moderate\" or \"Weak\" with brief explanation\n"
+                    "12. \"recommended_next_steps\": [ordered list of what to do next, each with estimated timeframe]\n"
+                    "13. \"draft_petition\": A complete draft legal petition/argument text (2-3 paragraphs) with proper legal formatting, citing relevant sections and facts\n"
+                    "14. \"draft_arguments\": Written arguments as a plain string with section references, structured as numbered points\n"
+                    "15. \"counter_arguments\": [{\"argument\": \"what the opposing side will argue\", \"counter\": \"how to counter it\"}] — predict 3-5 opposition arguments and rebuttals\n"
+                    "16. \"similar_precedents\": [{\"case_name\": \"landmark case name\", \"citation\": \"year/court\", \"relevance\": \"why this case supports the argument\"}] — 3-5 similar Indian landmark judgments\n"
+                    "17. \"evidence_checklist\": [{\"item\": \"evidence description\", \"priority\": \"Critical/Important/Supporting\", \"status\": \"Available/To Collect/Missing\"}] — comprehensive evidence list\n"
+                    "18. \"cross_examination\": [{\"witness\": \"witness name/role\", \"questions\": [\"key question 1\", \"key question 2\"]}] — cross-examination questions for each witness\n\n"
+                    "Be thorough, specific, and practical. Reference actual Indian law sections and real landmark cases."
+                ),
+            })
+        elif document_context:
             messages.append({
                 "role": "system",
                 "content": (
@@ -332,12 +362,11 @@ class ChatService:
         _t_llm = _time.time()
         llm_data = None
         # Non-English needs more tokens (Unicode chars = ~2x tokens); documents need even more
-        max_tokens = 3000 if document_context else (2500 if language != "en" else 1500)
+        max_tokens = 8000 if analysis_mode == "case_analysis" else (3000 if document_context else (2500 if language != "en" else 1500))
         try:
-            settings = get_settings()
             client = get_openai_client()
             response = await client.chat.completions.create(
-                model=settings.OPENAI_MODEL,
+                model=get_llm_model(),
                 max_tokens=max_tokens,
                 temperature=0.3,
                 frequency_penalty=0.3,  # Reduce repetition loops in llama models
@@ -627,6 +656,69 @@ class ChatService:
                     "success_likelihood": strength.get("success_likelihood"),
                     "recommendation": strength.get("recommendation"),
                 }
+
+            # Extract case analysis for uploaded case documents
+            if analysis_mode == "case_analysis":
+                # LLM may nest under "case_analysis" key or put fields at top level
+                ca = llm_data.get("case_analysis")
+                if not ca or not isinstance(ca, dict):
+                    # Check if fields are at top level
+                    if llm_data.get("strong_points") or llm_data.get("weak_points") or llm_data.get("case_summary"):
+                        ca = llm_data
+                if ca and isinstance(ca, dict):
+                    # Extract sub_scores
+                    raw_sub = ca.get("sub_scores")
+                    sub_scores = None
+                    if raw_sub and isinstance(raw_sub, dict):
+                        sub_scores = {
+                            "legal_merit": raw_sub.get("legal_merit"),
+                            "evidence_strength": raw_sub.get("evidence_strength"),
+                            "precedent_support": raw_sub.get("precedent_support"),
+                            "procedural_compliance": raw_sub.get("procedural_compliance"),
+                        }
+                    result["case_analysis"] = {
+                        "case_summary": ca.get("case_summary"),
+                        "case_type": ca.get("case_type"),
+                        "parties": " vs ".join(ca["parties"].values()) if isinstance(ca.get("parties"), dict) else ca.get("parties"),
+                        "win_probability": ca.get("win_probability"),
+                        "sub_scores": sub_scores,
+                        "strong_points": _to_list(ca.get("strong_points")),
+                        "weak_points": _to_list(ca.get("weak_points")),
+                        "improvement_suggestions": _to_list(ca.get("improvement_suggestions")),
+                        "strengthening_strategies": _to_list(ca.get("strengthening_strategies")),
+                        "relevant_sections": [
+                            {"law_code": s.get("law_code", ""), "section_number": s.get("section_number", ""), "title": s.get("title", "")}
+                            for s in _to_list(ca.get("relevant_sections"), split_str=False)
+                            if isinstance(s, dict)
+                        ],
+                        "risk_assessment": ca.get("risk_assessment"),
+                        "recommended_next_steps": [
+                            s.get("action", str(s)) if isinstance(s, dict) else str(s)
+                            for s in _to_list(ca.get("recommended_next_steps"), split_str=False)
+                        ],
+                        "draft_petition": ca["draft_petition"].get("_text", str(ca["draft_petition"])) if isinstance(ca.get("draft_petition"), dict) else ca.get("draft_petition"),
+                        "draft_arguments": ca["draft_arguments"].get("_text", str(ca["draft_arguments"])) if isinstance(ca.get("draft_arguments"), dict) else ca.get("draft_arguments"),
+                        "counter_arguments": [
+                            {"argument": c.get("argument", ""), "counter": c.get("counter", "")}
+                            for c in _to_list(ca.get("counter_arguments"), split_str=False)
+                            if isinstance(c, dict) and c.get("argument")
+                        ],
+                        "similar_precedents": [
+                            {"case_name": p.get("case_name", ""), "citation": p.get("citation"), "relevance": p.get("relevance")}
+                            for p in _to_list(ca.get("similar_precedents"), split_str=False)
+                            if isinstance(p, dict) and p.get("case_name")
+                        ],
+                        "evidence_checklist": [
+                            {"item": e.get("item", ""), "priority": e.get("priority"), "status": e.get("status")}
+                            for e in _to_list(ca.get("evidence_checklist"), split_str=False)
+                            if isinstance(e, dict) and e.get("item")
+                        ],
+                        "cross_examination": [
+                            {"witness": w.get("witness", ""), "questions": _to_list(w.get("questions"))}
+                            for w in _to_list(ca.get("cross_examination"), split_str=False)
+                            if isinstance(w, dict) and w.get("witness")
+                        ],
+                    }
 
         # Extract BNS↔IPC mappings from RAG sections
         bns_ipc = self._extract_bns_ipc_mappings(sections)

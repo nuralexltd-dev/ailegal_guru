@@ -4,7 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException, File, UploadFile, Form
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import get_db
-from app.dependencies import get_optional_user
+from app.dependencies import get_optional_user, check_query_limit
 from app.models.chat import ChatMessage
 from app.models.user import User
 from app.schemas.chat import ChatMessageCreate, ChatResponse, ChatSessionOut, ChatSessionDetail, RAGContextRequest, RAGContextResponse, MessageFeedback
@@ -41,6 +41,7 @@ async def send_message(
     session_id: UUID,
     body: ChatMessageCreate,
     db: AsyncSession = Depends(get_db),
+    _limit: None = Depends(check_query_limit),
 ):
     import logging
     try:
@@ -86,6 +87,7 @@ async def send_document_message(
     message: str = Form("Please analyze this document"),
     language: str = Form("en"),
     db: AsyncSession = Depends(get_db),
+    _limit: None = Depends(check_query_limit),
 ):
     """Upload a legal document (PDF/image) for AI verification and analysis."""
     from app.services.document_extract import extract_text
@@ -128,6 +130,66 @@ async def send_document_message(
         )
     finally:
         # Clean up uploaded file after processing
+        if os.path.exists(saved_path):
+            os.remove(saved_path)
+
+
+@router.post("/sessions/{session_id}/messages/case-analysis", response_model=ChatResponse)
+async def analyze_case(
+    session_id: UUID,
+    file: UploadFile = File(...),
+    message: str = Form("Please analyze this case"),
+    language: str = Form("en"),
+    db: AsyncSession = Depends(get_db),
+    _limit: None = Depends(check_query_limit),
+):
+    """Upload a case document (PDF/image) for AI strategic litigation analysis."""
+    from app.services.document_extract import extract_text
+
+    settings = get_settings()
+
+    # Validate file type
+    if file.content_type not in ALLOWED_TYPES:
+        raise HTTPException(status_code=400, detail="Only PDF, JPG, and PNG files are supported")
+
+    # Validate file size
+    contents = await file.read()
+    max_bytes = settings.MAX_UPLOAD_SIZE_MB * 1024 * 1024
+    if len(contents) > max_bytes:
+        raise HTTPException(status_code=400, detail=f"File size exceeds {settings.MAX_UPLOAD_SIZE_MB}MB limit")
+
+    # Save file
+    upload_dir = settings.UPLOAD_DIR
+    os.makedirs(upload_dir, exist_ok=True)
+    ext = os.path.splitext(file.filename or "file")[1] or ".bin"
+    saved_path = os.path.join(upload_dir, f"{uuid4()}{ext}")
+    with open(saved_path, "wb") as f:
+        f.write(contents)
+
+    # Extract text (higher limit for case analysis)
+    try:
+        extracted_text = extract_text(saved_path, file.content_type, max_chars=8000)
+    except Exception as e:
+        os.remove(saved_path)
+        raise HTTPException(status_code=422, detail=f"Could not extract text from document: {e}")
+
+    if not extracted_text.strip():
+        os.remove(saved_path)
+        raise HTTPException(status_code=422, detail="No readable text found in document. Try a clearer image or text-based PDF.")
+
+    # Send to chat service with case analysis mode
+    import logging as _logging
+    try:
+        result = await ChatService(db).send_message(
+            session_id, message, language,
+            document_context=extracted_text,
+            analysis_mode="case_analysis",
+        )
+        return result
+    except Exception as e:
+        _logging.getLogger(__name__).error(f"[case-analysis] Error: {type(e).__name__}: {e}", exc_info=True)
+        raise
+    finally:
         if os.path.exists(saved_path):
             os.remove(saved_path)
 

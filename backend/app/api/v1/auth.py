@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import get_db
-from app.dependencies import get_current_user
+from app.dependencies import get_current_user, get_optional_user, get_user_query_count_today, FREE_DAILY_LIMIT
 from app.models.user import User
 from app.models.device_token import DeviceToken
 from app.schemas.auth import UserRegister, UserLogin, TokenResponse, TokenRefresh, UserOut, GoogleAuth, AppleAuth
@@ -14,7 +14,10 @@ router = APIRouter(prefix="/auth", tags=["Authentication"])
 
 @router.post("/register", response_model=TokenResponse, status_code=status.HTTP_201_CREATED)
 async def register(body: UserRegister, db: AsyncSession = Depends(get_db)):
-    return await AuthService(db).register(body)
+    raise HTTPException(
+        status_code=status.HTTP_403_FORBIDDEN,
+        detail="Self-service registration is disabled.",
+    )
 
 
 @router.post("/login", response_model=TokenResponse)
@@ -41,6 +44,29 @@ async def refresh(body: TokenRefresh, db: AsyncSession = Depends(get_db)):
 @router.get("/me", response_model=UserOut)
 async def me(user: User = Depends(get_current_user)):
     return user
+
+
+@router.get("/usage")
+async def usage(
+    db: AsyncSession = Depends(get_db),
+    user: User | None = Depends(get_optional_user),
+):
+    """Return the current user's daily AI query usage and limits."""
+    is_premium = bool(user and user.subscription_tier == "pro")
+
+    if not user:
+        return {"used": 0, "limit": FREE_DAILY_LIMIT, "remaining": FREE_DAILY_LIMIT, "is_premium": False}
+
+    if is_premium:
+        return {"used": 0, "limit": None, "remaining": None, "is_premium": True}
+
+    count = await get_user_query_count_today(db, user)
+    return {
+        "used": count,
+        "limit": FREE_DAILY_LIMIT,
+        "remaining": max(0, FREE_DAILY_LIMIT - count),
+        "is_premium": False,
+    }
 
 
 @router.post("/device-token", response_model=DeviceTokenOut, status_code=status.HTTP_200_OK)

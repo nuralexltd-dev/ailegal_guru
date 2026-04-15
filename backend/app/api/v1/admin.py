@@ -1,16 +1,21 @@
 import json
 import logging
 from datetime import datetime, timezone
+from pathlib import Path
+from typing import Optional
 from uuid import UUID
 
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Query, status
+from fastapi.responses import HTMLResponse
+from pydantic import BaseModel
 from sqlalchemy import delete, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.database import async_session, get_db
-from app.dependencies import get_current_user
+from app.dependencies import get_admin_user
 from app.models.category import Category
 from app.models.changelog import SectionChangelog
+from app.models.device_token import DeviceToken
 from app.models.legal_section import LegalSection, section_categories
 from app.models.section_translation import SectionTranslation
 from app.models.user import User
@@ -28,6 +33,163 @@ from app.schemas.admin import (
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/admin", tags=["admin"])
+
+TEMPLATES_DIR = Path(__file__).resolve().parent.parent.parent / "templates"
+
+
+# ── Push Notification Panel ──────────────────────────────────────────
+
+
+class PushSendRequest(BaseModel):
+    title: str = "AI Legal Guru"
+    body: str
+    data: dict[str, str] = {}
+    platform: Optional[str] = None  # "ios" | "android" | None (all)
+    tokens: Optional[list[str]] = None  # specific tokens (selected mode)
+    user_ids: Optional[list[str]] = None  # specific user IDs
+    guests_only: bool = False  # only guest devices
+
+
+@router.get("/push", response_class=HTMLResponse)
+async def push_panel():
+    """Serve the push notification admin panel."""
+    html_path = TEMPLATES_DIR / "push_panel.html"
+    return HTMLResponse(html_path.read_text())
+
+
+@router.get("/push/devices")
+async def list_push_devices(db: AsyncSession = Depends(get_db)):
+    """List all registered device tokens + user list with stats."""
+    # Devices
+    result = await db.execute(
+        select(
+            DeviceToken.id,
+            DeviceToken.token,
+            DeviceToken.platform,
+            DeviceToken.is_active,
+            DeviceToken.user_id,
+            User.email,
+        )
+        .outerjoin(User, DeviceToken.user_id == User.id)
+        .order_by(DeviceToken.is_active.desc(), DeviceToken.created_at.desc())
+    )
+    rows = result.all()
+
+    devices = []
+    ios_count = android_count = guest_count = 0
+    user_id_set = set()
+    for row in rows:
+        devices.append({
+            "id": str(row.id),
+            "token": row.token,
+            "platform": row.platform,
+            "is_active": row.is_active,
+            "user_id": str(row.user_id) if row.user_id else None,
+            "user_email": row.email,
+        })
+        if row.platform == "ios":
+            ios_count += 1
+        elif row.platform == "android":
+            android_count += 1
+        if not row.user_id:
+            guest_count += 1
+        elif row.user_id:
+            user_id_set.add(row.user_id)
+
+    # Users with device tokens (for user targeting)
+    users_result = await db.execute(
+        select(
+            User.id,
+            User.email,
+            User.full_name,
+            func.count(DeviceToken.id).label("device_count"),
+        )
+        .join(DeviceToken, DeviceToken.user_id == User.id)
+        .where(DeviceToken.is_active == True)
+        .group_by(User.id, User.email, User.full_name)
+        .order_by(User.email)
+    )
+    users_list = [
+        {
+            "id": str(row.id),
+            "email": row.email,
+            "name": row.full_name or "",
+            "device_count": row.device_count,
+        }
+        for row in users_result.all()
+    ]
+
+    return {
+        "total": len(devices),
+        "registered_users": len(user_id_set),
+        "ios": ios_count,
+        "android": android_count,
+        "guest": guest_count,
+        "devices": devices,
+        "users": users_list,
+    }
+
+
+@router.post("/push/send")
+async def send_push(
+    req: PushSendRequest,
+    db: AsyncSession = Depends(get_db),
+):
+    """Send push notification to devices."""
+    from app.core.firebase import send_push_notification
+
+    # Build token list based on target
+    if req.tokens:
+        # Selected specific tokens
+        token_strings = req.tokens
+    elif req.user_ids:
+        # Target specific users
+        from sqlalchemy.dialects.postgresql import UUID as PG_UUID
+        user_uuids = [UUID(uid) for uid in req.user_ids]
+        query = (
+            select(DeviceToken.token)
+            .where(DeviceToken.is_active == True, DeviceToken.user_id.in_(user_uuids))
+        )
+        if req.platform:
+            query = query.where(DeviceToken.platform == req.platform)
+        result = await db.execute(query)
+        token_strings = [row[0] for row in result.all()]
+    elif req.guests_only:
+        # Only guest devices (no user_id)
+        query = (
+            select(DeviceToken.token)
+            .where(DeviceToken.is_active == True, DeviceToken.user_id.is_(None))
+        )
+        if req.platform:
+            query = query.where(DeviceToken.platform == req.platform)
+        result = await db.execute(query)
+        token_strings = [row[0] for row in result.all()]
+    else:
+        # All active devices (optionally filtered by platform)
+        query = select(DeviceToken.token).where(DeviceToken.is_active == True)
+        if req.platform:
+            query = query.where(DeviceToken.platform == req.platform)
+        result = await db.execute(query)
+        token_strings = [row[0] for row in result.all()]
+
+    if not token_strings:
+        raise HTTPException(status_code=404, detail="No matching device tokens found")
+
+    failed = send_push_notification(token_strings, req.title, req.body, req.data or {})
+
+    # Deactivate failed tokens
+    if failed:
+        from sqlalchemy import update
+        await db.execute(
+            update(DeviceToken).where(DeviceToken.token.in_(failed)).values(is_active=False)
+        )
+        await db.commit()
+
+    return {
+        "sent": len(token_strings) - len(failed),
+        "failed": len(failed),
+        "total_targeted": len(token_strings),
+    }
 
 
 async def auto_translate_section(section_id: UUID):
@@ -130,7 +292,7 @@ async def _log_change(
 @router.get("/dashboard", response_model=AdminDashboardStats)
 async def get_dashboard(
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     total_sections = (await db.execute(select(func.count()).select_from(LegalSection))).scalar() or 0
     law_codes_result = await db.execute(
@@ -178,7 +340,7 @@ async def list_sections(
     page: int = Query(1, ge=1),
     size: int = Query(20, ge=1, le=100),
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     query = select(LegalSection)
     count_query = select(func.count()).select_from(LegalSection)
@@ -229,7 +391,7 @@ async def create_section(
     data: SectionCreate,
     background_tasks: BackgroundTasks,
     db: AsyncSession = Depends(get_db),
-    user: User = Depends(get_current_user),
+    user: User = Depends(get_admin_user),
 ):
     existing = await db.execute(
         select(LegalSection).where(
@@ -272,7 +434,7 @@ async def update_section(
     data: SectionUpdate,
     background_tasks: BackgroundTasks,
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     result = await db.execute(select(LegalSection).where(LegalSection.id == section_id))
     section = result.scalar_one_or_none()
@@ -302,7 +464,7 @@ async def update_section(
 async def delete_section(
     section_id: UUID,
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     result = await db.execute(select(LegalSection).where(LegalSection.id == section_id))
     section = result.scalar_one_or_none()
@@ -323,7 +485,7 @@ async def repeal_section(
     section_id: UUID,
     data: SectionRepeal,
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     result = await db.execute(select(LegalSection).where(LegalSection.id == section_id))
     section = result.scalar_one_or_none()
@@ -348,7 +510,7 @@ async def bulk_import(
     data: BulkImport,
     background_tasks: BackgroundTasks,
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     created_ids = []
     skipped = 0
@@ -401,7 +563,7 @@ async def list_changelog(
     page: int = Query(1, ge=1),
     size: int = Query(20, ge=1, le=100),
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     query = select(SectionChangelog)
     count_query = select(func.count()).select_from(SectionChangelog)
@@ -443,7 +605,7 @@ async def list_changelog(
 @router.get("/law-codes")
 async def list_law_codes(
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     result = await db.execute(
         select(LegalSection.law_code, func.count()).group_by(LegalSection.law_code).order_by(LegalSection.law_code)
@@ -455,7 +617,7 @@ async def list_law_codes(
 async def trigger_tracker(
     data: TrackerRunRequest,
     background_tasks: BackgroundTasks,
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     from app.services.law_tracker import LawUpdateTracker
 
@@ -473,7 +635,7 @@ async def trigger_tracker(
 @router.get("/tracker/status", response_model=TrackerStatusResponse)
 async def get_tracker_status(
     db: AsyncSession = Depends(get_db),
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     from app.services.law_tracker import UPDATES_DIR as TRACKER_UPDATES_DIR
 
@@ -503,7 +665,7 @@ async def get_tracker_status(
 
 @router.get("/tracker/updates")
 async def get_tracker_updates(
-    _: User = Depends(get_current_user),
+    _: User = Depends(get_admin_user),
 ):
     from app.services.law_tracker import UPDATES_DIR as TRACKER_UPDATES_DIR
 

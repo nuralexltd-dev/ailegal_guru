@@ -171,6 +171,56 @@ export interface CaseStrength {
   recommendation?: string;
 }
 
+export interface CasePrecedent {
+  case_name: string;
+  citation?: string;
+  relevance?: string;
+}
+
+export interface CounterArgument {
+  argument: string;
+  counter: string;
+}
+
+export interface EvidenceItem {
+  item: string;
+  priority?: string;
+  status?: string;
+}
+
+export interface CrossExamQuestion {
+  witness: string;
+  questions: string[];
+}
+
+export interface CaseSubScores {
+  legal_merit?: number;
+  evidence_strength?: number;
+  precedent_support?: number;
+  procedural_compliance?: number;
+}
+
+export interface CaseAnalysis {
+  case_summary?: string;
+  case_type?: string;
+  parties?: string;
+  win_probability?: number;
+  sub_scores?: CaseSubScores;
+  strong_points: string[];
+  weak_points: string[];
+  improvement_suggestions: string[];
+  strengthening_strategies: string[];
+  relevant_sections: ReferencedSection[];
+  risk_assessment?: string;
+  recommended_next_steps: string[];
+  draft_petition?: string;
+  draft_arguments?: string;
+  counter_arguments: CounterArgument[];
+  similar_precedents: CasePrecedent[];
+  evidence_checklist: EvidenceItem[];
+  cross_examination: CrossExamQuestion[];
+}
+
 export interface ChatMessage {
   id: string;
   role: 'user' | 'assistant';
@@ -194,6 +244,7 @@ export interface ChatMessage {
   cost_estimate?: CostEstimate;
   limitation_period?: LimitationPeriod;
   case_strength?: CaseStrength;
+  case_analysis?: CaseAnalysis;
 }
 
 export interface ChatSession {
@@ -211,6 +262,7 @@ export interface User {
   email: string;
   full_name: string;
   is_active: boolean;
+  is_admin: boolean;
 }
 
 export interface AuthTokens {

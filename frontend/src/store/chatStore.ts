@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import type { ChatSession, ChatMessage } from '../types';
 import type { ChatResponsePayload } from '../services/api';
-import { createChatSession, getChatSession, sendChatMessage, sendDocumentMessage, deleteChatSession } from '../services/api';
+import { createChatSession, getChatSession, sendChatMessage, sendDocumentMessage, sendCaseAnalysis, deleteChatSession } from '../services/api';
 import { logCustomEvent } from '../services/firebase';
 
 interface ChatState {
@@ -15,6 +15,7 @@ interface ChatState {
   loadSession: (id: string) => Promise<void>;
   sendMessage: (message: string, language?: string) => Promise<void>;
   sendMessageWithDocument: (file: File, message: string, language?: string) => Promise<void>;
+  sendCaseAnalysis: (file: File, message: string, language?: string) => Promise<void>;
   retryLastMessage: (language?: string) => Promise<void>;
   regenerateResponse: (userMsgIndex: number, language?: string) => Promise<void>;
   deleteSession: (id: string) => Promise<void>;
@@ -122,6 +123,40 @@ export const useChatStore = create<ChatState>((set, get) => ({
       const response = await sendDocumentMessage(currentSession.id, file, message || 'Please analyze this document', language);
       // GA4: Track document upload in chat with file metadata
       logCustomEvent('chat_document_sent', {
+        session_id: currentSession.id,
+        language: language || 'en',
+        file_name: file.name,
+        mime_type: file.type,
+      });
+      const assistantMsg = enrichAssistantMsg(response);
+      set((s) => ({
+        messages: [
+          ...s.messages.map(m => m.id === userMsg.id ? { ...userMsg, id: userMsg.id.replace('temp-', 'user-') } : m),
+          assistantMsg,
+        ],
+        sending: false,
+      }));
+    } catch {
+      set((s) => ({
+        messages: [...s.messages, makeErrorMsg()],
+        sending: false,
+      }));
+    }
+  },
+
+  sendCaseAnalysis: async (file, message, language = 'en') => {
+    const { currentSession } = get();
+    if (!currentSession) return;
+    const userMsg: ChatMessage = {
+      id: 'temp-' + Date.now(),
+      role: 'user',
+      content: `📎 ${file.name}\n${message || 'Analyze this case'}`,
+      created_at: new Date().toISOString(),
+    };
+    set((s) => ({ messages: [...s.messages, userMsg], sending: true }));
+    try {
+      const response = await sendCaseAnalysis(currentSession.id, file, message || 'Analyze this case document', language);
+      logCustomEvent('case_analysis_sent', {
         session_id: currentSession.id,
         language: language || 'en',
         file_name: file.name,

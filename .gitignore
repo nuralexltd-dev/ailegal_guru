@@ -6,6 +6,11 @@ dist/
 .venv/
 venv/
 env/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
 
 # Node
 node_modules/
@@ -17,6 +22,8 @@ frontend/dist/
 
 # Uploads
 uploads/
+backend/uploads/
+backend/test_bot_results/
 
 # IDE
 .vscode/
@@ -56,12 +63,14 @@ ios/*/*.xcodeproj/xcuserdata/
 
 # MCP
 .mcp.json
+.codex/
 
 # Secrets / credentials
 voicebot_local_LiveKit/.env
 voicebot_local_LiveKit/admin_auth.json
 voicebot_local_LiveKit/sessions.json
 voicebot_local_LiveKit/.claude/
+backend/firebase-service-account.json
 
 # Heap dumps
 *.hprof

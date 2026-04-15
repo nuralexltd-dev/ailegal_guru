@@ -14,6 +14,18 @@ import DocumentFillPage from './pages/DocumentFillPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import NotFoundPage from './pages/NotFoundPage';
+import CaseAnalysisPage from './pages/CaseAnalysisPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import SupportPage from './pages/SupportPage';
+import ToolsPage from './pages/ToolsPage';
+import CaseDiaryPage from './pages/CaseDiaryPage';
+import LimitationCalculatorPage from './pages/LimitationCalculatorPage';
+import CourtFeeCalculatorPage from './pages/CourtFeeCalculatorPage';
+import RTIGeneratorPage from './pages/RTIGeneratorPage';
+import TransitionGuidePage from './pages/TransitionGuidePage';
+import ContractScannerPage from './pages/ContractScannerPage';
+import FIRScannerPage from './pages/FIRScannerPage';
+import CourtroomScriptPage from './pages/CourtroomScriptPage';
 import AdminPage from './pages/AdminPage';
 import AdminLoginPage from './pages/AdminLoginPage';
 import { useAuthStore } from './store/authStore';
@@ -195,12 +207,24 @@ export default function App() {
               <Route path="/legal" element={<LegalKnowledgePage />} />
               <Route path="/legal/:id" element={<SectionDetailPage />} />
               <Route path="/chat" element={<ChatPage />} />
+              <Route path="/case-analysis" element={<CaseAnalysisPage />} />
               <Route path="/lawyers" element={<ProtectedRoute><LawyerDirectoryPage /></ProtectedRoute>} />
               <Route path="/lawyers/:id" element={<ProtectedRoute><LawyerProfilePage /></ProtectedRoute>} />
               <Route path="/documents" element={<ProtectedRoute><DocumentsPage /></ProtectedRoute>} />
               <Route path="/documents/:id" element={<ProtectedRoute><DocumentFillPage /></ProtectedRoute>} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
+              <Route path="/tools" element={<ToolsPage />} />
+              <Route path="/tools/limitation-calculator" element={<LimitationCalculatorPage />} />
+              <Route path="/tools/court-fee-calculator" element={<CourtFeeCalculatorPage />} />
+              <Route path="/tools/rti-generator" element={<RTIGeneratorPage />} />
+              <Route path="/tools/transition-guide" element={<TransitionGuidePage />} />
+              <Route path="/tools/contract-scanner" element={<ContractScannerPage />} />
+              <Route path="/tools/fir-scanner" element={<FIRScannerPage />} />
+              <Route path="/tools/courtroom-script" element={<CourtroomScriptPage />} />
+              <Route path="/case-diary" element={<CaseDiaryPage />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+              <Route path="/support" element={<SupportPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Route>
           </Routes>

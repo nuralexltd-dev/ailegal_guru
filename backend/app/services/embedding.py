@@ -3,7 +3,7 @@ import re
 from openai import AsyncOpenAI
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from app.core.openai_client import get_openai_client
+from app.core.openai_client import get_openai_client, get_llm_model, get_embedding_model
 from app.config import get_settings
 from app.models.legal_section import LegalSection
 
@@ -66,7 +66,7 @@ async def translate_to_english(text: str) -> str:
         logger.info(f"[translate_to_english] Translating: {text[:80]}...")
         response = await asyncio.wait_for(
             client.chat.completions.create(
-                model=settings.OPENAI_MODEL,
+                model=get_llm_model(),
                 max_tokens=150,
                 temperature=0,
                 messages=[
@@ -105,7 +105,7 @@ async def translate_to_language(text: str, language: str) -> str:
         client = get_openai_client()
         response = await asyncio.wait_for(
             client.chat.completions.create(
-                model=settings.OPENAI_MODEL,
+                model=get_llm_model(),
                 max_tokens=2000,
                 temperature=0.1,
                 messages=[
@@ -121,12 +121,14 @@ async def translate_to_language(text: str, language: str) -> str:
 
 
 def _get_embedding_client() -> AsyncOpenAI:
-    """Get an OpenAI-compatible client for embeddings (uses Ollama or OpenAI based on config)."""
+    """Get an OpenAI-compatible client for embeddings (uses EMBEDDING_PROVIDER, independent of LLM_PROVIDER)."""
     settings = get_settings()
-    kwargs: dict = {"api_key": settings.OPENAI_API_KEY or "ollama"}
-    if settings.OPENAI_BASE_URL:
-        kwargs["base_url"] = settings.OPENAI_BASE_URL
-    return AsyncOpenAI(**kwargs)
+    if settings.EMBEDDING_PROVIDER == "openai":
+        return AsyncOpenAI(api_key=settings.OPENAI_API_KEY)
+    return AsyncOpenAI(
+        api_key=settings.OLLAMA_API_KEY,
+        base_url=settings.OLLAMA_BASE_URL,
+    )
 
 
 async def generate_embedding(text: str) -> list[float]:
@@ -134,7 +136,7 @@ async def generate_embedding(text: str) -> list[float]:
     settings = get_settings()
     client = _get_embedding_client()
     response = await client.embeddings.create(
-        model=settings.OPENAI_EMBEDDING_MODEL,
+        model=get_embedding_model(),
         input=text,
     )
     return response.data[0].embedding
@@ -166,7 +168,7 @@ async def generate_section_embeddings(db: AsyncSession) -> None:
         # Ollama doesn't support batch embeddings well, send one at a time
         for j, (section, text) in enumerate(zip(batch, texts)):
             response = await client.embeddings.create(
-                model=settings.OPENAI_EMBEDDING_MODEL,
+                model=get_embedding_model(),
                 input=text,
             )
             section.embedding = response.data[0].embedding

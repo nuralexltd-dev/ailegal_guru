@@ -26,11 +26,33 @@ Always recommend consulting a qualified lawyer. Be actionable."""
 
 
 def get_openai_client() -> AsyncOpenAI:
+    """Return an AsyncOpenAI client based on LLM_PROVIDER setting."""
     settings = get_settings()
-    kwargs: dict = {
-        "api_key": settings.OPENAI_API_KEY or "ollama",
-        "timeout": 300.0,  # 5 min timeout for LLM calls (Ollama can be slow with large context)
-    }
-    if settings.OPENAI_BASE_URL:
-        kwargs["base_url"] = settings.OPENAI_BASE_URL
-    return AsyncOpenAI(**kwargs)
+    if settings.LLM_PROVIDER == "openai":
+        return AsyncOpenAI(
+            api_key=settings.OPENAI_API_KEY,
+            timeout=120.0,
+        )
+    else:
+        # Ollama (OpenAI-compatible API)
+        return AsyncOpenAI(
+            api_key=settings.OLLAMA_API_KEY,
+            base_url=settings.OLLAMA_BASE_URL,
+            timeout=300.0,
+        )
+
+
+def get_llm_model() -> str:
+    """Return the model name based on LLM_PROVIDER setting."""
+    settings = get_settings()
+    if settings.LLM_PROVIDER == "openai":
+        return settings.OPENAI_MODEL
+    return settings.OLLAMA_MODEL
+
+
+def get_embedding_model() -> str:
+    """Return the embedding model name based on EMBEDDING_PROVIDER setting."""
+    settings = get_settings()
+    if settings.EMBEDDING_PROVIDER == "openai":
+        return settings.OPENAI_EMBEDDING_MODEL
+    return settings.OLLAMA_EMBEDDING_MODEL

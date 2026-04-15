@@ -382,3 +382,4 @@ Backend runs behind Nginx reverse proxy:
 ## License
 
 Proprietary. All rights reserved.
+# ai_legal_guru

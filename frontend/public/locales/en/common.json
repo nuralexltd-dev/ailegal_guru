@@ -3,6 +3,9 @@
   "nav": {
     "laws": "Laws",
     "aiChat": "AI Chat",
+    "caseAnalysis": "Case Analysis",
+    "tools": "Tools",
+    "caseDiary": "Case Diary",
     "lawyers": "Lawyers",
     "documents": "Documents"
   },

@@ -60,7 +60,12 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 mt-8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
           <p className="text-xs">{t('footer.copyright', { year: new Date().getFullYear() })}</p>
-          <p className="text-xs text-gray-500">{t('footer.itRules')}</p>
+          <div className="flex items-center gap-4">
+            <Link to="/privacy-policy" className="text-xs text-gray-500 hover:text-brand-400 transition-colors">
+              Privacy Policy
+            </Link>
+            <p className="text-xs text-gray-500">{t('footer.itRules')}</p>
+          </div>
         </div>
       </div>
     </footer>

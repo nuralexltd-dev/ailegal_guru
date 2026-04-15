@@ -37,6 +37,17 @@ export function useChat() {
     }
   }, [language]);
 
+  const handleCaseAnalysis = useCallback(async (file: File, message: string) => {
+    try {
+      if (!useChatStore.getState().currentSession) {
+        await useChatStore.getState().createSession();
+      }
+      await useChatStore.getState().sendCaseAnalysis(file, message, language);
+    } catch {
+      // Error handled inside store
+    }
+  }, [language]);
+
   const handleRegenerate = useCallback(async (userMsgIndex: number) => {
     try {
       await useChatStore.getState().regenerateResponse(userMsgIndex, language);
@@ -45,5 +56,5 @@ export function useChat() {
     }
   }, [language]);
 
-  return { ...store, handleSend, handleSendWithDocument, handleRetry, handleRegenerate };
+  return { ...store, handleSend, handleSendWithDocument, handleCaseAnalysis, handleRetry, handleRegenerate };
 }

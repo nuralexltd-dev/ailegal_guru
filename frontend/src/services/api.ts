@@ -87,7 +87,7 @@ export const getChatSessions = () =>
 export const getChatSession = (id: string) =>
   api.get<ChatSession>('/chat/sessions/' + id).then(r => r.data);
 
-import type { ReferencedSection, HelplineInfo, DeadlineInfo, DocumentSuggestion, BnsIpcMapping, UsefulLink, DocumentAnalysis, FIRDraft, DiagnosisFlow, CostEstimate, LimitationPeriod, CaseStrength } from '../types';
+import type { ReferencedSection, HelplineInfo, DeadlineInfo, DocumentSuggestion, BnsIpcMapping, UsefulLink, DocumentAnalysis, FIRDraft, DiagnosisFlow, CostEstimate, LimitationPeriod, CaseStrength, CaseAnalysis } from '../types';
 
 export interface ChatResponsePayload {
   session_id: string;
@@ -110,6 +110,7 @@ export interface ChatResponsePayload {
   cost_estimate?: CostEstimate;
   limitation_period?: LimitationPeriod;
   case_strength?: CaseStrength;
+  case_analysis?: CaseAnalysis;
 }
 
 export const sendChatMessage = (sessionId: string, message: string, language: string = 'en') =>
@@ -129,6 +130,17 @@ export const sendDocumentMessage = (sessionId: string, file: File, message: stri
   return api.post<ChatResponsePayload>(`/chat/sessions/${sessionId}/messages/document`, form, {
     headers: { 'Content-Type': 'multipart/form-data' },
     timeout: 120000,
+  }).then(r => r.data);
+};
+
+export const sendCaseAnalysis = (sessionId: string, file: File, message: string, language: string = 'en') => {
+  const form = new FormData();
+  form.append('file', file);
+  form.append('message', message);
+  form.append('language', language);
+  return api.post<ChatResponsePayload>(`/chat/sessions/${sessionId}/messages/case-analysis`, form, {
+    headers: { 'Content-Type': 'multipart/form-data' },
+    timeout: 180000,
   }).then(r => r.data);
 };
 

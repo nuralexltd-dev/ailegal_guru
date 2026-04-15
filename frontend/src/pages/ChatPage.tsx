@@ -20,12 +20,14 @@ import { useLanguageStore } from '../store/languageStore';
 import type {
   ChatSession, ChatMessage as ChatMsg, ReferencedSection, LegalSection,
   HelplineInfo, DeadlineInfo, DocumentSuggestion, BnsIpcMapping, UsefulLink, DocumentAnalysis,
-  FIRDraft, DiagnosisFlow, CostEstimate, LimitationPeriod, CaseStrength,
+  FIRDraft, DiagnosisFlow, CostEstimate, LimitationPeriod, CaseStrength, CaseAnalysis,
 } from '../types';
 
 /* ── Markdown renderer ── */
 function renderMarkdown(text: string) {
   let cleaned = text
+    // Convert inline numbered points like (1) ... (2) ... to separate lines
+    .replace(/\s*\((\d+)\)\s*/g, '\n$1. ')
     .replace(/\n{3,}/g, '\n\n')
     .replace(/(^[-•] .+)\n\n([-•] )/gm, '$1\n$2')
     .replace(/(^\d+\. .+)\n\n(\d+\. )/gm, '$1\n$2')
@@ -49,7 +51,8 @@ function renderMarkdown(text: string) {
     .replace(/<p><br\s*\/?>/g, '<p>')
     .replace(/<br\s*\/?><\/p>/g, '</p>')
     .replace(/<br\s*\/?><ul/g, '<ul')
-    .replace(/<\/ul><br\s*\/?>/g, '</ul>');
+    .replace(/<\/ul><br\s*\/?>/g, '</ul>')
+    .replace(/<\/li><br\s*\/?><li>/g, '</li><li>');
 
   return DOMPurify.sanitize(`<p>${html}</p>`, { ALLOWED_TAGS: ['p', 'br', 'strong', 'em', 'h3', 'h4', 'hr', 'li', 'ul', 'ol', 'code', 'a'], ALLOWED_ATTR: ['class', 'href', 'target', 'rel'] });
 }
@@ -355,6 +358,145 @@ function DocumentAnalysisCard({ analysis }: { analysis: DocumentAnalysis }) {
           )}
         </div>
       )}
+    </div>
+  );
+}
+
+/* ── Case Analysis Card ── */
+function CaseAnalysisCard({ analysis }: { analysis: CaseAnalysis }) {
+  const [expanded, setExpanded] = useState(true);
+  const riskColors: Record<string, string> = {
+    Strong: 'bg-emerald-100 text-emerald-800 border-emerald-300',
+    Moderate: 'bg-amber-100 text-amber-800 border-amber-300',
+    Weak: 'bg-red-100 text-red-800 border-red-300',
+  };
+  const riskKey = (analysis.risk_assessment || '').split(/[\s—\-:]/)[0];
+
+  return (
+    <div className="mt-3 rounded-xl border border-indigo-200 bg-indigo-50/70 dark:bg-indigo-950/30 dark:border-indigo-800 overflow-hidden">
+      <div className="px-3.5 py-2.5 bg-indigo-100/60 dark:bg-indigo-900/40 flex items-center justify-between">
+        <div className="flex items-center gap-1.5">
+          <Gavel className="w-3.5 h-3.5 text-indigo-600" />
+          <span className="text-[10px] font-bold text-indigo-700 uppercase tracking-wider">Case Analysis</span>
+        </div>
+        {riskKey && (
+          <span className={`inline-flex items-center px-2 py-0.5 text-[10px] font-bold rounded-full border ${riskColors[riskKey] || riskColors.Moderate}`}>
+            {analysis.risk_assessment}
+          </span>
+        )}
+      </div>
+
+      <div className="px-3.5 py-2.5 space-y-2.5">
+        {analysis.case_summary && (
+          <div>
+            <p className="text-[10px] font-bold text-indigo-700 mb-1">Case Summary</p>
+            <p className="text-[11px] text-indigo-900 dark:text-indigo-200 leading-snug whitespace-pre-line">{analysis.case_summary}</p>
+          </div>
+        )}
+
+        <button
+          onClick={() => setExpanded(!expanded)}
+          className="flex items-center gap-1 text-[10px] font-medium text-indigo-600 hover:text-indigo-800 transition-colors"
+        >
+          {expanded ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
+          {expanded ? 'Show less' : 'Show full analysis'}
+        </button>
+
+        {expanded && (
+          <div className="space-y-2.5">
+            {analysis.strong_points.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-emerald-700 mb-0.5 flex items-center gap-1">
+                  <CheckCircle2 className="w-3 h-3" /> Strong Points
+                </p>
+                <ul className="space-y-0.5">
+                  {analysis.strong_points.map((pt, i) => (
+                    <li key={i} className="flex items-start gap-1.5 text-[11px] text-emerald-800 dark:text-emerald-300">
+                      <span className="text-emerald-500 mt-0.5">+</span>
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {analysis.weak_points.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-red-700 mb-0.5 flex items-center gap-1">
+                  <AlertTriangle className="w-3 h-3" /> Weak Points
+                </p>
+                <ul className="space-y-0.5">
+                  {analysis.weak_points.map((pt, i) => (
+                    <li key={i} className="flex items-start gap-1.5 text-[11px] text-red-800 dark:text-red-300">
+                      <span className="text-red-500 mt-0.5">-</span>
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {analysis.improvement_suggestions.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-blue-700 mb-0.5 flex items-center gap-1">
+                  <ArrowRight className="w-3 h-3" /> How to Improve
+                </p>
+                <ul className="space-y-0.5">
+                  {analysis.improvement_suggestions.map((s, i) => (
+                    <li key={i} className="flex items-start gap-1.5 text-[11px] text-blue-800 dark:text-blue-300">
+                      <span className="text-blue-500 mt-0.5">{i + 1}.</span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {analysis.strengthening_strategies.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-amber-700 mb-0.5 flex items-center gap-1">
+                  <Shield className="w-3 h-3" /> Strengthening Strategies
+                </p>
+                <ul className="space-y-0.5">
+                  {analysis.strengthening_strategies.map((s, i) => (
+                    <li key={i} className="flex items-start gap-1.5 text-[11px] text-amber-800 dark:text-amber-300">
+                      <span className="text-amber-500 mt-0.5">{i + 1}.</span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {analysis.relevant_sections.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-indigo-700 mb-0.5">Relevant Sections</p>
+                <div className="flex flex-wrap gap-1">
+                  {analysis.relevant_sections.map((sec, i) => (
+                    <span key={i} className="px-1.5 py-0.5 text-[10px] font-medium bg-indigo-100 text-indigo-800 border border-indigo-200 rounded">
+                      {sec.law_code} {sec.section_number}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {analysis.recommended_next_steps.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold text-gray-700 mb-0.5">Recommended Next Steps</p>
+                <ol className="space-y-0.5">
+                  {analysis.recommended_next_steps.map((step, i) => (
+                    <li key={i} className="flex items-start gap-1.5 text-[11px] text-gray-800 dark:text-gray-300">
+                      <span className="font-bold text-gray-500 mt-0.5">{i + 1}.</span>
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -1110,12 +1252,26 @@ function extractAnswer(content: string): string {
 
 /* ── Extract disclaimer from answer text ── */
 function splitDisclaimer(text: string): { body: string; disclaimer: string } {
-  const match = text.match(/[⚖️]\s*.+$/m) || text.match(/^.*(?:AI-generated|AI-जनित|कानूनी सलाह नहीं|legal advice).*$/mi);
-  if (match) {
+  // Match ⚖️ disclaimer line
+  const emojiMatch = text.match(/[⚖️]\s*.+$/m);
+  if (emojiMatch) {
     return {
-      body: text.replace(match[0], '').trim(),
-      disclaimer: match[0].trim().replace(/^⚖️?\s*/, ''),
+      body: text.replace(emojiMatch[0], '').trim(),
+      disclaimer: emojiMatch[0].trim().replace(/^⚖️?\s*/, ''),
     };
+  }
+  // Match disclaimer sentence — only the last sentence containing the keyword
+  // Split on sentence boundaries (। or .) and check the last few sentences
+  const sentences = text.split(/(?<=[।.])\s*/);
+  const disclaimerIdx = sentences.findIndex(s =>
+    /(?:AI-generated|AI-जनित|कानूनी सलाह नहीं|not legal advice|legal advice)/i.test(s)
+  );
+  if (disclaimerIdx >= 0) {
+    const disclaimer = sentences.slice(disclaimerIdx).join(' ').trim();
+    const body = sentences.slice(0, disclaimerIdx).join(' ').trim();
+    if (body.length > 0) {
+      return { body, disclaimer };
+    }
   }
   return { body: text, disclaimer: '' };
 }
@@ -1253,6 +1409,9 @@ function MessageBubble({ msg, index, isLatestAssistant, onFollowUp, onRetry, onR
                   {msg.document_analysis && (
                     <DocumentAnalysisCard analysis={msg.document_analysis} />
                   )}
+                  {msg.case_analysis && (
+                    <CaseAnalysisCard analysis={msg.case_analysis} />
+                  )}
                   {msg.fir_draft && <FIRDraftCard data={msg.fir_draft} />}
                   {msg.diagnosis_flow && <DiagnosisFlowCard data={msg.diagnosis_flow} />}
                   {msg.cost_estimate && <CostEstimateCard data={msg.cost_estimate} />}
@@ -1344,7 +1503,7 @@ function TypingIndicator() {
 function ChatUI({ fullscreen, onToggleFullscreen }: { fullscreen: boolean; onToggleFullscreen: () => void }) {
   const { t } = useTranslation(['chat', 'common']);
   const rightsScenarios = useRightsScenarios();
-  const { messages, sending, handleSend, handleSendWithDocument, handleRetry, handleRegenerate, currentSession, createSession, loadSession, deleteSession, bookmarkedIds, toggleBookmark } = useChat();
+  const { messages, sending, handleSend, handleSendWithDocument, handleCaseAnalysis, handleRetry, handleRegenerate, currentSession, createSession, loadSession, deleteSession, bookmarkedIds, toggleBookmark } = useChat();
   const language = useLanguageStore((s) => s.language);
   const [input, setInput] = useState('');
   const [sessions, setSessions] = useState<ChatSession[]>([]);
@@ -1899,6 +2058,21 @@ function ChatUI({ fullscreen, onToggleFullscreen }: { fullscreen: boolean; onTog
                     <X className="w-3 h-3" />
                   </button>
                 </span>
+                <button
+                  type="button"
+                  disabled={sending}
+                  onClick={async () => {
+                    const file = selectedFile;
+                    const msg = input.trim() || 'Analyze this case';
+                    setInput('');
+                    setSelectedFile(null);
+                    await handleCaseAnalysis(file, msg);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200 rounded-lg hover:bg-indigo-100 transition-colors disabled:opacity-30"
+                >
+                  <Gavel className="w-3.5 h-3.5" />
+                  Analyze Case
+                </button>
               </div>
             )}
             <div className="flex items-end gap-2">

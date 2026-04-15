@@ -11,9 +11,9 @@ export default defineConfig({
     setupFiles: './src/test/setup.ts',
   },
   server: {
-    port: 5060,
+    port: 5173,
     host: '0.0.0.0',
-    allowedHosts: ['ailegalguru.xappy.io'],
+    allowedHosts: ['ailegalguru.xappy.io', 'adminlegalguru.xappy.io'],
     proxy: {
       '/api': 'http://localhost:8015',
       '/health': 'http://localhost:8015',

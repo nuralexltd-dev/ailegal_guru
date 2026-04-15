@@ -160,7 +160,7 @@ async def _claude_translate(sections: list[dict], language: str) -> list[dict]:
 
 async def _openai_translate(sections: list[dict], language: str) -> list[dict]:
     """Translate sections via OpenAI."""
-    from app.core.openai_client import get_openai_client
+    from app.core.openai_client import get_openai_client, get_llm_model
 
     lang_name = LANGUAGE_NAMES[language]
     to_translate = _build_translate_payload(sections)
@@ -168,7 +168,7 @@ async def _openai_translate(sections: list[dict], language: str) -> list[dict]:
     settings = get_settings()
     client = get_openai_client()
     response = await client.chat.completions.create(
-        model=settings.OPENAI_MODEL,
+        model=get_llm_model(),
         max_tokens=4000,
         temperature=0,
         messages=[

@@ -6,6 +6,7 @@ Create Date: 2026-03-09 20:00:00.000000
 """
 from typing import Sequence, Union
 from alembic import op
+from sqlalchemy import text
 
 revision: str = "b3f8a2c91d04"
 down_revision: Union[str, None] = "ea5819881131"
@@ -14,6 +15,14 @@ depends_on: Union[str, Sequence[str], None] = None
 
 
 def upgrade() -> None:
+    bind = op.get_bind()
+    vector_available = bind.execute(
+        text("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'")
+    ).scalar()
+
+    if not vector_available:
+        return
+
     op.execute("CREATE EXTENSION IF NOT EXISTS vector")
     op.execute("ALTER TABLE legal_sections ADD COLUMN embedding vector(1536)")
     op.execute(

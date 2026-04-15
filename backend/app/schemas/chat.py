@@ -122,6 +122,61 @@ class CaseStrength(BaseModel):
     recommendation: str | None = None
 
 
+class CasePrecedent(BaseModel):
+    case_name: str
+    citation: str | None = None
+    relevance: str | None = None
+
+
+class CounterArgument(BaseModel):
+    argument: str
+    counter: str
+
+
+class EvidenceItem(BaseModel):
+    item: str
+    priority: str | None = None  # "Critical" / "Important" / "Supporting"
+    status: str | None = None  # "Available" / "To Collect" / "Missing"
+
+
+class CrossExamQuestion(BaseModel):
+    witness: str
+    questions: list[str] = []
+
+
+class CaseSubScores(BaseModel):
+    legal_merit: int | None = None  # 0-10
+    evidence_strength: int | None = None  # 0-10
+    precedent_support: int | None = None  # 0-10
+    procedural_compliance: int | None = None  # 0-10
+
+
+class CaseAnalysis(BaseModel):
+    case_summary: str | None = None
+    case_type: str | None = None  # "Criminal" / "Civil" / "Consumer" / etc.
+    parties: str | None = None  # "Petitioner vs Respondent"
+    strong_points: list[str] = []
+    weak_points: list[str] = []
+    improvement_suggestions: list[str] = []
+    strengthening_strategies: list[str] = []
+    relevant_sections: list[ReferencedSection] = []
+    risk_assessment: str | None = None  # "Strong" / "Moderate" / "Weak"
+    win_probability: int | None = None  # 0-100
+    sub_scores: CaseSubScores | None = None
+    recommended_next_steps: list[str] = []
+    # Draft generator
+    draft_petition: str | None = None
+    draft_arguments: str | None = None
+    # Counter arguments
+    counter_arguments: list[CounterArgument] = []
+    # Similar precedents
+    similar_precedents: list[CasePrecedent] = []
+    # Evidence checklist
+    evidence_checklist: list[EvidenceItem] = []
+    # Cross-examination questions
+    cross_examination: list[CrossExamQuestion] = []
+
+
 class ChatResponse(BaseModel):
     session_id: UUID
     message: ChatMessageOut
@@ -143,6 +198,7 @@ class ChatResponse(BaseModel):
     cost_estimate: CostEstimate | None = None
     limitation_period: LimitationPeriod | None = None
     case_strength: CaseStrength | None = None
+    case_analysis: CaseAnalysis | None = None
 
 
 class MessageFeedback(BaseModel):

@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
+import { useAuthStore } from '../store/authStore';
 import {
   getAdminDashboard,
   getAdminSections,
@@ -72,7 +73,7 @@ interface TrackerUpdate {
   status: string;
 }
 
-type Tab = 'dashboard' | 'sections' | 'changelog' | 'tracker';
+type Tab = 'dashboard' | 'sections' | 'changelog' | 'tracker' | 'notifications';
 
 const LAW_CODE_COLORS: Record<string, string> = {
   BNS: 'bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300',
@@ -992,9 +993,9 @@ function SectionsTab() {
 
   const handleSaveSection = async (data: SectionFormData) => {
     if (editSection) {
-      await updateSection(editSection.id, data);
+      await updateSection(editSection.id, data as unknown as Record<string, unknown>);
     } else {
-      await createSection(data);
+      await createSection(data as unknown as Record<string, unknown>);
     }
     loadSections();
   };
@@ -1498,12 +1499,6 @@ function TrackerTab() {
 
 // ─── Main Admin Page ─────────────────────────────────────────────────────────
 
-const tabs: { key: Tab; label: string }[] = [
-  { key: 'dashboard', label: 'Dashboard' },
-  { key: 'sections', label: 'Sections' },
-  { key: 'changelog', label: 'Changelog' },
-  { key: 'tracker', label: 'Law Tracker' },
-];
 
 function SidebarIcon({ d, className = 'w-5 h-5' }: { d: string; className?: string }) {
   return (
@@ -1518,6 +1513,7 @@ const sidebarItems: { key: Tab; label: string; iconPath: string }[] = [
   { key: 'sections', label: 'Sections', iconPath: 'M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25' },
   { key: 'changelog', label: 'Changelog', iconPath: 'M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z' },
   { key: 'tracker', label: 'Law Tracker', iconPath: 'M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z' },
+  { key: 'notifications', label: 'Push Notifications', iconPath: 'M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0' },
 ];
 
 export default function AdminPage() {
@@ -1560,14 +1556,23 @@ export default function AdminPage() {
           ))}
         </nav>
 
-        <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-slate-700/50">
-          <a
-            href="/"
-            className="flex items-center gap-2 px-3 py-2 text-sm text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors"
+        <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-slate-700/50 space-y-1">
+          {!window.location.hostname.startsWith('adminlegalguru') && (
+            <a
+              href="/"
+              className="flex items-center gap-2 px-3 py-2 text-sm text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors"
+            >
+              <SidebarIcon d="M9 15L3 9m0 0l6-6M3 9h12a6 6 0 010 12h-3" />
+              Back to Site
+            </a>
+          )}
+          <button
+            onClick={() => { useAuthStore.getState().logout(); window.location.href = window.location.hostname.startsWith('adminlegalguru') ? '/login' : '/admin/login'; }}
+            className="w-full flex items-center gap-2 px-3 py-2 text-sm text-red-400 hover:text-red-300 rounded-lg hover:bg-slate-800 transition-colors"
           >
-            <SidebarIcon d="M9 15L3 9m0 0l6-6M3 9h12a6 6 0 010 12h-3" />
-            Back to Site
-          </a>
+            <SidebarIcon d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15m3 0l3-3m0 0l-3-3m3 3H9" />
+            Logout
+          </button>
         </div>
       </aside>
 
@@ -1584,7 +1589,7 @@ export default function AdminPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
               </svg>
             </button>
-            <h2 className="text-lg font-semibold text-gray-900 dark:text-white capitalize">{activeTab === 'tracker' ? 'Law Tracker' : activeTab}</h2>
+            <h2 className="text-lg font-semibold text-gray-900 dark:text-white capitalize">{activeTab === 'tracker' ? 'Law Tracker' : activeTab === 'notifications' ? 'Push Notifications' : activeTab}</h2>
           </div>
           <div className="flex items-center gap-2 text-xs text-gray-400 dark:text-slate-500">
             <span className="hidden sm:inline">AI Legal Guru Admin</span>
@@ -1599,6 +1604,14 @@ export default function AdminPage() {
             {activeTab === 'sections' && <SectionsTab />}
             {activeTab === 'changelog' && <ChangelogTab />}
             {activeTab === 'tracker' && <TrackerTab />}
+            {activeTab === 'notifications' && (
+              <iframe
+                src="/api/v1/admin/push"
+                className="w-full border-0 rounded-xl"
+                style={{ height: 'calc(100vh - 8rem)' }}
+                title="Push Notifications"
+              />
+            )}
           </div>
         </main>
       </div>
